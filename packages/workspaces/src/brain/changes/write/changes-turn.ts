@@ -121,7 +121,7 @@ export interface RunChangesDeps {
   retentionDays?: () => number;
 }
 
-/** Ignored for "this turn": Git internals, Pi Bot's own files and dependency trees. */
+/** Ignored for "this turn": Git internals, 心腹的 own files and dependency trees. */
 export function turnIgnored(path: string) {
   return (
     path === ".git" ||

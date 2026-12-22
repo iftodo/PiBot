@@ -18,7 +18,7 @@ export interface ChromiumInstall {
 export type ChromiumMissingReason =
   /** Nothing installed and no pinned build for this platform/CPU. */
   | "chromium_unsupported_platform"
-  /** Only a Snap Chromium: it cannot write Pi Bot's hidden data folder. */
+  /** Only a Snap Chromium: it cannot write 心腹的 hidden data folder. */
   | "chromium_snap_only"
   /** PIBOT_CHROMIUM_PATH does not name an executable file. */
   | "chromium_operator_path_invalid";

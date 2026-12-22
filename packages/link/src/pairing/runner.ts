@@ -12,7 +12,7 @@ export function runnerPairCode(random: RandomBytes, relay?: string) {
   bytes.fill(0);
   const code = value.match(/.{5}/g)?.join("-") ?? "";
   const address = relay ? relayAddress(relay, true) : undefined;
-  return address && address !== "wss://relay.pibot.space"
+  return address && address !== "wss://relay.mofa.work"
     ? `${code}@${address.replace(/^wss:\/\//, "")}`
     : code;
 }

@@ -6,7 +6,7 @@ import { spawnScriptHelper } from "./win-script-helper.ts";
 /*
  * Classic store (UWP) apps — Calculator, Settings — draw inside a window owned by
  * ApplicationFrameHost.exe, a process that belongs to no app. Cua lists only that frame host, so
- * Pi Bot answered "unsupported" while agent-desktop did the same task.
+ * 心腹 answered "unsupported" while agent-desktop did the same task.
  *
  * Windows itself knows the pairing: the app's own window is a child of the frame window and
  * belongs to another process. One PowerShell answers "which process draws in which frame

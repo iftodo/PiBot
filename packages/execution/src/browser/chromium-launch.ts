@@ -31,7 +31,7 @@ export interface ChromiumProcess {
 
 export interface ChromiumLaunchOptions {
   install: ChromiumInstall;
-  /** Pi Bot's own per-Bot profile folder; never a system browser profile. */
+  /** 心腹的 own per-Bot profile folder; never a system browser profile. */
   userDataDir: string;
   platform: NodeJS.Platform;
   /** HOME and TMPDIR for the browser; it inherits nothing else from this process. */

@@ -4,7 +4,7 @@ import { plainText } from "../computer/apps.ts";
 import { IdSchema } from "../core/ids.ts";
 import { CredentialSiteSchema } from "./site.ts";
 
-// Website accounts saved in Pi Bot and used by the Bot browser. The public shape
+// Website accounts saved in 心腹 and used by the Bot browser. The public shape
 // never carries the username or password: the secret is one SecretCipher blob in the database,
 // the renderer only sees the site, a display name and which Bots may use the record.
 export * from "./site.ts";

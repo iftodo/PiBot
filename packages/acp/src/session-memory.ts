@@ -5,7 +5,7 @@ import type { AcpGroupRunReceipt, AcpTarget } from "./types.ts";
  * Sessions this brain created over ACP, kept so a later connection can continue one with
  * session/load (the self-iteration workflow reconnects for every step). Only ACP-created
  * sessions are recorded, so load can never attach a client to a person's ordinary topic. The
- * topics themselves live in Pi Bot's database; with a persistence port the session → topic map
+ * topics themselves live in 心腹的 database; with a persistence port the session → topic map
  * survives an app restart too (maintainers 2026-11-04: keep a task in one topic so it does not rebuild
  * its context — installs restart the app mid-task). It holds ids and folder paths, no content.
  */

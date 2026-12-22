@@ -1,4 +1,4 @@
-// Shares Pi Bot provider identities and routing defaults across packages.
+// Shares 心腹 provider identities and routing defaults across packages.
 export const MAGPIE_PROVIDER = {
   id: "magpie",
   name: "Magpie",

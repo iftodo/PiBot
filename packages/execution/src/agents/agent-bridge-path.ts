@@ -1,4 +1,4 @@
-// Where Pi Bot's MCP bridge socket lives on macOS. Beside the sandbox hosts'
+// Where 心腹的 MCP bridge socket lives on macOS. Beside the sandbox hosts'
 // sockets (SANDBOX_HOST_DIR): every sandbox may write only its own private folder in there, so no
 // sandboxed code can create, remove or replace a name next to it; the agent sandbox additionally
 // denies writes to the socket name itself (external-agent-sandbox.ts).

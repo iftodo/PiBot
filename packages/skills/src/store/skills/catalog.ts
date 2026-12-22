@@ -262,7 +262,7 @@ export class SkillCatalogRepo {
 
   /**
    * Id and scope of live copies (built-in methods excluded: they never name programs to install),
-   * for the check whether any saved skill still uses a program Pi Bot installed.
+   * for the check whether any saved skill still uses a program 心腹 installed.
    */
   liveCopies(limit: number): { id: string; botId: string; groupId: string | null }[] {
     return this.db

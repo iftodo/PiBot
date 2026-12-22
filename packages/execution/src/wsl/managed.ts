@@ -118,7 +118,7 @@ export async function managedRegistration(
         throw new WslError("wsl_distribution_conflict");
     }
   } else if (byInstallPath) {
-    // Same Pi Bot install folder already holds a managed WSL2 registration (e.g. after state reset
+    // Same 心腹 install folder already holds a managed WSL2 registration (e.g. after state reset
     // or reinstall): let prepareManaged re-claim it instead of stranding the user in a conflict.
     const install = await pathInfo(paths.install);
     if (

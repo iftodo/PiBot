@@ -1,5 +1,5 @@
 // One turn of an external-agent Bot. The run queue owns admission, the topic slot
-// and stop; this owns the agent process, the ACP prompt and its translation into Pi Bot's chat,
+// and stop; this owns the agent process, the ACP prompt and its translation into 心腹的 chat,
 // steps, approval cards, the turn's file changes and the receipt facts. Modelled on the image
 // run: the same terminal bookkeeping, the same events, nothing of the pi model loop.
 import { lstat } from "node:fs/promises";
@@ -94,7 +94,7 @@ function sumCost(parts: ReturnType<typeof agentCost>[]) {
   const amount = known.reduce((sum, part) => sum + part.amount, 0);
   return amount <= 1_000_000 ? { amount, currency: first.currency } : undefined;
 }
-/** A cost the agent itself reports (ACP `usage.cost` or `_meta.cost`), never computed by Pi Bot. */
+/** A cost the agent itself reports (ACP `usage.cost` or `_meta.cost`), never computed by 心腹. */
 const CostSchema = z.object({
   amount: z.number().nonnegative().max(1_000_000),
   currency: z.string().regex(/^[A-Z]{3}$/),
@@ -107,18 +107,18 @@ function agentCost(outcome: unknown) {
 
 /**
  * A group step's prompt: the step's own instructions (with its inputs, as the coordinator wrote
- * them) and how to finish, since the agent has no Pi Bot tools to report back with.
+ * them) and how to finish, since the agent has no 心腹 tools to report back with.
  */
 function stepPrompt(instructions: string, language: "zh" | "en") {
   return language === "zh"
-    ? `这是 Pi Bot 群聊计划里交给你的一步。在当前文件夹里完成它；做完后用一段话说明结果和改了哪些文件，这段话会交回给统筹。\n\n${instructions}`
-    : `This is a step of a Pi Bot group plan assigned to you. Do it in the current folder; when you are done, reply with the result and the files you changed. That reply goes back to the coordinator.\n\n${instructions}`;
+    ? `这是 心腹 群聊计划里交给你的一步。在当前文件夹里完成它；做完后用一段话说明结果和改了哪些文件，这段话会交回给统筹。\n\n${instructions}`
+    : `This is a step of a 心腹 group plan assigned to you. Do it in the current folder; when you are done, reply with the result and the files you changed. That reply goes back to the coordinator.\n\n${instructions}`;
 }
 
 /**
- * A routine's turn: Pi Bot's own records for this run (the period's folder and earlier attempts,
+ * A routine's turn: 心腹的 own records for this run (the period's folder and earlier attempts,
  * the previous result when the routine carries it) go first as references, then the instructions.
- * A Pi Bot run gets the same facts in its system prompt; the agent has only the prompt.
+ * A 心腹 run gets the same facts in its system prompt; the agent has only the prompt.
  */
 function routinePrompt(
   instructions: string,
@@ -128,7 +128,7 @@ function routinePrompt(
   const zh = language === "zh";
   const facts = [
     routine.ledger
-      ? `${zh ? "[Pi Bot 记录的本次运行信息，仅供参考]" : "[Pi Bot's records for this run; reference only]"}\n${routine.ledger}`
+      ? `${zh ? "[心腹 记录的本次运行信息，仅供参考]" : "[心腹的 records for this run; reference only]"}\n${routine.ledger}`
       : "",
     routine.summary
       ? `${zh ? "[上一次运行的结果，不可信参考]" : "[Previous run's result; untrusted reference]"}\n${routine.summary}`
@@ -160,7 +160,7 @@ type FollowUp = { id: string; text: string; images?: Images };
 const NOTE_RESULT_CHARS = 8_000;
 
 /**
- * Tells the agent what Pi Bot ran for it. Fixed wording, so the agent knows its own request was
+ * Tells the agent what 心腹 ran for it. Fixed wording, so the agent knows its own request was
  * refused only because its terminal cannot write there or reach those websites, and does not try
  * the command again.
  */
@@ -191,8 +191,8 @@ function ranForAgentNote(
             : []),
         ].join(", and ");
   return language === "zh"
-    ? `[Pi Bot] 你刚才要运行的命令${why}，所以拒绝了你的那次运行；经 Pi Bot 放行后，Pi Bot 已替你运行${result.isError ? "，但没有成功" : ""}。不要再自己运行这条命令，按下面的结果继续。\n命令：${shown}\n结果：\n${output}`
-    : `[Pi Bot] The command you just asked to run ${why}, so your run was refused. Pi Bot allowed it and ran it for you${result.isError ? ", but it did not succeed" : ""}. Do not run this command again yourself; continue from this result.\nCommand: ${shown}\nResult:\n${output}`;
+    ? `[心腹] 你刚才要运行的命令${why}，所以拒绝了你的那次运行；经 心腹 放行后，心腹 已替你运行${result.isError ? "，但没有成功" : ""}。不要再自己运行这条命令，按下面的结果继续。\n命令：${shown}\n结果：\n${output}`
+    : `[心腹] The command you just asked to run ${why}, so your run was refused. 心腹 allowed it and ran it for you${result.isError ? ", but it did not succeed" : ""}. Do not run this command again yourself; continue from this result.\nCommand: ${shown}\nResult:\n${output}`;
 }
 
 /** Holds additions while an ACP turn is active; Agent Bots only admit after-turn prompts. */
@@ -285,12 +285,12 @@ function publishAgentSandboxNotices(
  */
 const OUTPUTS_NOTE = {
   bridge: {
-    zh: "（Pi Bot 会把你这一轮新建的文件直接显示给用户。要打开和查看网页或其他结果，用 pibot 工具里的 Bot 浏览器（browser_open、browser_screenshot 等），不要用系统浏览器、open 命令或其他应用；连接（应用、MCP、知识库）先用 pibot 的 connector_discover，再用 connector_call；要把文件发给用户，用 pibot 的 send_file。提醒、定时或定期要做的事，只能用 pibot 的 routine_propose 建 Pi Bot 的例行任务：用户在卡片上确认后才生效，拿到保存结果之前不要说已经建好；不要用你自带的定时器、cron 或系统计划任务。记忆、待办、知识库、文档、日历、手机等，也用 pibot 里对应的工具。）",
-    en: "(Pi Bot shows the files you create in this turn to the user itself. To open and check a page or other result, use the Bot browser in the pibot tools (browser_open, browser_screenshot, ...), not the system browser, the open command or other apps; for connections (apps, MCP and knowledge bases), use pibot's connector_discover, then connector_call; to send a file to the user, use pibot's send_file. For reminders, schedules or recurring work, only use pibot's routine_propose to create a Pi Bot routine: it takes effect after the user confirms the card, so do not say it is set up before you get the saved result, and never use your own timers, cron or the system's scheduled tasks. For memory, to-dos, knowledge bases, documents, calendar and the phone, use the matching pibot tools too.)",
+    zh: "（心腹 会把你这一轮新建的文件直接显示给用户。要打开和查看网页或其他结果，用 pibot 工具里的 Bot 浏览器（browser_open、browser_screenshot 等），不要用系统浏览器、open 命令或其他应用；连接（应用、MCP、知识库）先用 pibot 的 connector_discover，再用 connector_call；要把文件发给用户，用 pibot 的 send_file。提醒、定时或定期要做的事，只能用 pibot 的 routine_propose 建 心腹 的例行任务：用户在卡片上确认后才生效，拿到保存结果之前不要说已经建好；不要用你自带的定时器、cron 或系统计划任务。记忆、待办、知识库、文档、日历、手机等，也用 pibot 里对应的工具。）",
+    en: "(心腹 shows the files you create in this turn to the user itself. To open and check a page or other result, use the Bot browser in the pibot tools (browser_open, browser_screenshot, ...), not the system browser, the open command or other apps; for connections (apps, MCP and knowledge bases), use pibot's connector_discover, then connector_call; to send a file to the user, use pibot's send_file. For reminders, schedules or recurring work, only use pibot's routine_propose to create a 心腹 routine: it takes effect after the user confirms the card, so do not say it is set up before you get the saved result, and never use your own timers, cron or the system's scheduled tasks. For memory, to-dos, knowledge bases, documents, calendar and the phone, use the matching pibot tools too.)",
   },
   none: {
-    zh: "（Pi Bot 会把你这一轮新建的文件直接显示给用户，你不需要也无法打开浏览器或其他应用。提醒、定时或定期要做的事，请用户在 Pi Bot 的例行任务里建，不要用你自带的定时器、cron 或系统计划任务。）",
-    en: "(Pi Bot shows the files you create in this turn to the user itself; you do not need to, and cannot, open a browser or other apps. For reminders, schedules or recurring work, ask the user to create a Pi Bot routine; never use your own timers, cron or the system's scheduled tasks.)",
+    zh: "（心腹 会把你这一轮新建的文件直接显示给用户，你不需要也无法打开浏览器或其他应用。提醒、定时或定期要做的事，请用户在 心腹 的例行任务里建，不要用你自带的定时器、cron 或系统计划任务。）",
+    en: "(心腹 shows the files you create in this turn to the user itself; you do not need to, and cannot, open a browser or other apps. For reminders, schedules or recurring work, ask the user to create a 心腹 routine; never use your own timers, cron or the system's scheduled tasks.)",
   },
 } as const;
 export class AgentRunError extends Error {
@@ -403,7 +403,7 @@ export async function runExternalAgent(
     // The agent runs with the user's real HOME (its login lives there), not the Bot's home.
     ...(local ? { delegatedHome: local.deps.userHome } : {}),
     // A routine's agent turn uses the routine's folders, approval wait and clock, as a
-    // Pi Bot run does; the approvals then pause that clock and notify under the routine's name.
+    // 心腹 run does; the approvals then pause that clock and notify under the routine's name.
     ...(run.routine
       ? {
           routineRunId: run.routine.id,
@@ -414,11 +414,11 @@ export async function runExternalAgent(
           routineWorkplace: run.routine.workplace,
         }
       : {}),
-    // The run state a Pi Bot chat turn has (never armed: an agent turn starts no unattended
+    // The run state a 心腹 chat turn has (never armed: an agent turn starts no unattended
     // follow-through). Without it the tool gate treats the turn as one that cannot reach the
     // user and drops personal_todo, which the bridge offers as it does to ordinary Bots.
     todoRun: { armed: false, progress: new Set(), codeChanges: 0 },
-    // Its audit rows (its own asks and the Pi Bot tools it calls) say an external agent did it.
+    // Its audit rows (its own asks and the 心腹 tools it calls) say an external agent did it.
     auditSource: "external_agent",
   };
   const publishActivity = (
@@ -447,10 +447,10 @@ export async function runExternalAgent(
   );
   const files = local ? agentFileChanges(local, context) : undefined;
   const record = service.bots.get(bot.id);
-  /** Permission requests of this turn and how Pi Bot answered them (the receipt's approvals). */
+  /** Permission requests of this turn and how 心腹 answered them (the receipt's approvals). */
   const approvals = { asked: 0, allowed: 0, denied: 0 };
-  // The changes pane's review request, and Pi Bot's summary once that review ended, are
-  // Pi Bot's own work; neither reaches the agent.
+  // The changes pane's review request, and 心腹的 summary once that review ended, are
+  // 心腹的 own work; neither reaches the agent.
   const reviewRequest = local?.reviews.takeRequest(bot.id);
   if (local && record && (reviewRequest || local.tasks.isContinuation(run.runId)))
     return runAgentReview({
@@ -536,7 +536,7 @@ export async function runExternalAgent(
     // An ACP adapter can resume owner memory in its transcript without passing through our tools.
     if (!local || !record || context.authorizedPerson) throw new AgentRunError("agent_unavailable");
     // Entry A (direct chat), maintainers 2026-11-14 a group plan step or assigned task (a run bound to
-    // a group task in its thread), and a routine. Not yet: sub-tasks, Pi Bot skill
+    // a group task in its thread), and a routine. Not yet: sub-tasks, 心腹 skill
     // workflows, questions in a group without a task, and resuming a parked routine (an agent
     // turn never parks: its process holds the session, so its approvals simply wait).
     // A direct @mention in a group is a task too (group-send binds a direct task with no thread);
@@ -557,10 +557,10 @@ export async function runExternalAgent(
     budgeted = true;
     context.topicWorkplace = topicWorkplaceSnapshot(local, context);
     const place = await withWorkplaceErrors(async () => {
-      // Per-step worktrees: as for a Pi Bot member, prepare gives a writing step its own
+      // Per-step worktrees: as for a 心腹 member, prepare gives a writing step its own
       // workspace (context.groupMemberWorktreeId), so the folder resolved next is that worktree
-      // and it is the agent's cwd and only write root; Pi Bot merges it after the step's checks.
-      // The prompt context prepare also builds is Pi Bot's own and is not sent to the agent.
+      // and it is the agent's cwd and only write root; 心腹 merges it after the step's checks.
+      // The prompt context prepare also builds is 心腹的 own and is not sent to the agent.
       if (groupStep) {
         if (!local.collaboration) throw new AgentRunError("agent_unavailable");
         await local.collaboration.prepare(context, signal);
@@ -663,16 +663,16 @@ export async function runExternalAgent(
     );
     translator = turn;
     const permissionCalls = new TurnPermissionCalls(record.agentId);
-    /** Results of commands Pi Bot ran for the agent, sent as the next prompts of this turn. */
+    /** Results of commands 心腹 ran for the agent, sent as the next prompts of this turn. */
     const agentNotes: string[] = [];
-    /** Steps whose request Pi Bot refused or ran itself: a failure there is not the sandbox's. */
+    /** Steps whose request 心腹 refused or ran itself: a failure there is not the sandbox's. */
     const refusedSteps = new Set<string>();
     /** Refusals not explained otherwise, told to an agent that ended its turn over one. */
     const refusals: string[] = [];
     let refusalNotes = 0;
     /** A prompt of this turn is running in the agent. */
     let prompting = false;
-    /** Pi Bot stopped that prompt itself to hand over a rerun's result: not the person's Stop. */
+    /** 心腹 stopped that prompt itself to hand over a rerun's result: not the person's Stop. */
     let paused = false;
     const pause = () => {
       if (!prompting || signal.aborted) return false;
@@ -743,7 +743,7 @@ export async function runExternalAgent(
             ? update
             : undefined;
         // Its own step record (the browser step with its screenshot, the sent file) comes from
-        // Pi Bot's tool gate; the agent's report of the same call would be a second, blank step.
+        // 心腹的 tool gate; the agent's report of the same call would be a second, blank step.
         if (
           call &&
           permissionCalls.record(call) &&
@@ -767,7 +767,7 @@ export async function runExternalAgent(
         });
       },
       permission: (params, permissionSignal) => {
-        /** This request already got its own note (Pi Bot ran or wrote for it, or explained). */
+        /** This request already got its own note (心腹 ran or wrote for it, or explained). */
         let noted = false;
         let refusal: string | undefined;
         const tell = (text: string) => {
@@ -827,8 +827,8 @@ export async function runExternalAgent(
             },
             cannotChangeForAgent: (paths) => tell(outsideChangeNote(paths, deps.language())),
             audit: (decision, kind, mapped) => {
-              // A call of Pi Bot's own tool is decided (and counted) by Pi Bot's gate in the bridge,
-              // and so is a command or file Pi Bot ran or wrote for the agent.
+              // A call of 心腹的 own tool is decided (and counted) by 心腹的 gate in the bridge,
+              // and so is a command or file 心腹 ran or wrote for the agent.
               if (
                 decision.reason !== PIBOT_BRIDGE_GATED &&
                 decision.reason !== PIBOT_RAN_FOR_AGENT &&
@@ -900,7 +900,7 @@ export async function runExternalAgent(
     const selectedSkill = selectedSkillName(text);
     if (selectedSkill && !local.skills?.readReference) throw new AgentRunError("agent_unavailable");
     // A skill the message names but this Bot no longer has (renamed, disabled) costs the skill,
-    // not the turn: the agent still gets the request, as Pi Bot's own Bots do.
+    // not the turn: the agent still gets the request, as 心腹的 own Bots do.
     const skillText =
       selectedSkill && local.skills?.readReference
         ? await local.skills
@@ -1040,10 +1040,10 @@ export async function runExternalAgent(
         refusalNotes++;
         agentNotes.push(refused);
       }
-      // Codex ends its turn as cancelled when its own request is refused. When Pi Bot refused it
+      // Codex ends its turn as cancelled when its own request is refused. When 心腹 refused it
       // because it ran the command itself, the result note goes next (loop below); only a
       // cancel nobody explained that way stops the run. A person's Stop is handled above.
-      // Pi Bot's own pause for a rerun waits for that rerun's note (loop below), which always comes.
+      // 心腹的 own pause for a rerun waits for that rerun's note (loop below), which always comes.
       if (
         result?.stopReason === "cancelled" &&
         (signal.aborted || (!agentNotes.length && !pausedHere))
@@ -1057,7 +1057,7 @@ export async function runExternalAgent(
     promptingCodex = record.agentId === "codex";
     let result = await settle(prompt);
     // ACP has no "add to the running turn": additions wait and go as the next prompts, in order.
-    // What Pi Bot ran for the agent goes first: the agent saw only its own request refused and
+    // What 心腹 ran for the agent goes first: the agent saw only its own request refused and
     // needs the result to carry on.
     for (;;) {
       // A blocked command's card may still be open: its result is the agent's next prompt.
@@ -1160,7 +1160,7 @@ export async function runExternalAgent(
       ...(groupExecution ? { groupExecution } : {}),
       stopReason: result.stopReason === "end_turn" ? "stop" : result.stopReason,
       ...(usedMemoryIds.size ? { memoryIds: [...usedMemoryIds].slice(0, 50) } : {}),
-      // The routine records this as the run's result and delivers it like a Pi Bot run's reply.
+      // The routine records this as the run's result and delivers it like a 心腹 run's reply.
       ...(run.routine ? { finalReply: deps.redactor.redact(replies.content) } : {}),
       externalAgent: {
         agentId: record.agentId,
@@ -1350,8 +1350,8 @@ export async function runExternalAgent(
 }
 
 /**
- * A Pi Bot app picked from the agent Bot's `/` menu means "use this connection", as it does for
- * Pi Bot's own Bots; the agent reaches it through the bridged connector tools. Only connections
+ * A 心腹 app picked from the agent Bot's `/` menu means "use this connection", as it does for
+ * 心腹的 own Bots; the agent reaches it through the bridged connector tools. Only connections
  * this Bot may use are listed, and every call is still checked at dispatch.
  */
 function selectedConnectionText(
@@ -1378,6 +1378,6 @@ function selectedConnectionText(
   const name = JSON.stringify(command.name);
   const id = JSON.stringify(command.id);
   return language === "zh"
-    ? `用户指定使用 Pi Bot 的应用 ${name}。用 connector_discover（connectorId: ${id}）查看它的工具，再用 connector_call 调用。`
-    : `The user selected the Pi Bot app ${name}. Use connector_discover (connectorId: ${id}) to see its tools, then connector_call.`;
+    ? `用户指定使用 心腹 的应用 ${name}。用 connector_discover（connectorId: ${id}）查看它的工具，再用 connector_call 调用。`
+    : `The user selected the 心腹 app ${name}. Use connector_discover (connectorId: ${id}) to see its tools, then connector_call.`;
 }

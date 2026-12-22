@@ -37,7 +37,7 @@ export const WslDetectedAgentSchema = z.strictObject({
   adapter: z
     .strictObject({ version, bytes: z.number().int().min(0), installed: z.boolean() })
     .nullable(),
-  /** True when this distro is Pi Bot's configured WSL2 isolation sandbox. */
+  /** True when this distro is 心腹的 configured WSL2 isolation sandbox. */
   sandboxed: z.boolean(),
   confirmedUnisolated: z.boolean(),
   /** Adapter-based agents (Codex / Claude) need Linux Node.js inside the distro. */
@@ -58,7 +58,7 @@ export const AgentBotSummarySchema = z.strictObject({
   shareScopedMemory: z.boolean().optional(),
   /** Windows: WSL2 distribution hosting this agent, if installed inside WSL. */
   wslDistro: z.string().min(1).max(256).nullable().optional(),
-  /** True when this WSL Bot runs inside Pi Bot's WSL2 isolation sandbox. */
+  /** True when this WSL Bot runs inside 心腹的 WSL2 isolation sandbox. */
   wslSandboxed: z.boolean().optional(),
 });
 export type AgentBotSummary = z.infer<typeof AgentBotSummarySchema>;
@@ -106,7 +106,7 @@ export const AgentSessionOptionsSchema = z.strictObject({
    * own default); shown next to the model picker.
    */
   refusedModel: z.string().max(600).nullable().default(null),
-  /** The configured default before Pi Bot applies a Bot or topic preference. */
+  /** The configured default before 心腹 applies a Bot or topic preference. */
   reportedDefaultModel: z.string().max(600).optional(),
   /** A model the Codex CLI explicitly reported missing metadata for. */
   modelMetadataMissing: z.string().max(120).optional(),
@@ -203,7 +203,7 @@ export const ExternalAgentMethods = {
     params: z.strictObject({ agentId: ExternalAgentIdSchema }),
     result: z.strictObject({ removed: z.boolean() }),
   },
-  /** Only the local desktop can confirm running without Pi Bot isolation. */
+  /** Only the local desktop can confirm running without 心腹 isolation. */
   "externalAgents.confirmUnisolated": {
     params: z.strictObject({
       agentId: ExternalAgentIdSchema,
@@ -272,7 +272,7 @@ export const ExternalAgentMethods = {
       unisolated: z.boolean().optional(),
       /** True while background default-option discovery is still running for this Bot. */
       loading: z.boolean().optional(),
-      /** What Pi Bot tells the user about this agent here (Codex command approvals). */
+      /** What 心腹 tells the user about this agent here (Codex command approvals). */
       notices: z
         // no_ask_mode_reset: a no-ask mode saved before confirmations existed is not applied.
         .array(z.enum(["codex_command_approvals", "no_ask_mode_reset"]))

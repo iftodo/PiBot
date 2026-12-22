@@ -16,7 +16,7 @@ const FeedSchema = z.object({
 });
 
 export type AndroidUpdate = z.infer<typeof FeedSchema> & { productionFeed: boolean };
-const FEED_URL = "https://pibot.space/updates/android.json";
+const FEED_URL = "https://xinfu.mofa.work/updates/android.json";
 const TIMEOUT_MS = 20_000;
 const CACHE_NAME = "pibot-android-update.apk";
 
@@ -27,7 +27,7 @@ function feedUrl() {
 
 function assertOfficialUrl(value: string) {
   const parsed = new URL(value);
-  if (parsed.protocol !== "https:" || parsed.hostname !== "pibot.space")
+  if (parsed.protocol !== "https:" || parsed.hostname !== "xinfu.mofa.work")
     throw new Error("update_url_rejected");
 }
 

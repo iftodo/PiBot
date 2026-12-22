@@ -1,5 +1,5 @@
 // DeepSeek Harness's ACP bridge reports every tool call as kind "other", titled with the tool's
-// own name. Pi Bot judges permission requests, shows steps and lists changed files by kind, so
+// own name. 心腹 judges permission requests, shows steps and lists changed files by kind, so
 // its built-in tools get the kind they are, and their bare name ("bash", "read") gives way to the
 // command or path in rawInput, as with OpenCode's empty titles. Any other name (MCP tools such as
 // `mcp__pibot__…`, subagents) stays "other" with its title. `str_replace_editor` is left
@@ -21,9 +21,9 @@ const DSH_TOOL_KINDS: Readonly<Record<string, ToolKind>> = {
 };
 
 /**
- * One DeepSeek Harness session's updates as Pi Bot reads them. Its shell tool reports a failed
+ * One DeepSeek Harness session's updates as 心腹 reads them. Its shell tool reports a failed
  * command as `completed`, with the exit code only as the last line of its text (`[exit code: N]`,
- * dsh-tool-bash render.ts); Pi Bot reads a step's exit code from rawOutput, so a command the
+ * dsh-tool-bash render.ts); 心腹 reads a step's exit code from rawOutput, so a command the
  * sandbox refused would otherwise look like a success and never get its rerun card. Only the
  * session's own shell calls are read that way, so a file that happens to end in such a line is
  * not.

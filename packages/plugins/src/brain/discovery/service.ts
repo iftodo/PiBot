@@ -56,7 +56,7 @@ export interface DiscoveryDeps {
         "bringOver" | "previewBringOver" | "cancelPreview" | "knownSkills" | "freeSkillName"
       >
     | undefined;
-  /** Whether Pi Bot's keychain already holds a user key of this name (never its value). */
+  /** Whether 心腹的 keychain already holds a user key of this name (never its value). */
   secretExists(name: string): boolean;
   importHost?: ConnectorImportHost;
   shutdown: AbortSignal;

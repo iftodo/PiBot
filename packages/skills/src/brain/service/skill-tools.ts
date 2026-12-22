@@ -218,7 +218,7 @@ export class SkillToolService implements SkillToolLookup {
     );
   }
 
-  /** Programs this Bot's skills use that Pi Bot installed; the rest of PATH is left alone. */
+  /** Programs this Bot's skills use that 心腹 installed; the rest of PATH is left alone. */
   async toolIds(programs: ReadonlySet<string>): Promise<string[]> {
     if (!programs.size) return [];
     return (await this.list())
@@ -694,7 +694,7 @@ export class SkillToolService implements SkillToolLookup {
   /**
    * npm writes `x`, `x.cmd` and `x.ps1` for each program. PowerShell picks `.ps1` first, and
    * Windows' default execution policy refuses to run it, so a Bot typing `x` got "running scripts
-   * is disabled". Removing the `.ps1` from Pi Bot's own folder lets PowerShell fall back to
+   * is disabled". Removing the `.ps1` from 心腹的 own folder lets PowerShell fall back to
    * `x.cmd`, which runs the same program, without loosening the person's execution policy. Only
    * a `.ps1` with a `.cmd` beside it goes, so no program disappears. uv writes `.exe` launchers
    * and is untouched.

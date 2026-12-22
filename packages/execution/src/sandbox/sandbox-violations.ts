@@ -33,7 +33,7 @@ export const OFFLINE_READ_RULE = "offline_read";
 const KEYCHAIN = /^com\.apple\.(?:SecurityServer|securityd(?:\..+)?|security\..+|secd)$/;
 /**
  * lsof and fuser stat every open file of every process they list, so each run is refused metadata
- * of whatever other apps keep open in protected locations (browser profiles, Pi Bot's own data,
+ * of whatever other apps keep open in protected locations (browser profiles, 心腹的 own data,
  * gpg's keyboxd socket in ~/.gnupg, other apps' temp folders). The refusal stays; reporting it only
  * told the Bot its check was incomplete and offered no way on (Mac, 2026-12-06: a cleanup the user
  * had approved ended with nothing deleted). A program merely named lsof gains nothing either: the
@@ -151,7 +151,7 @@ function seatbelt(detail: string, context: ViolationContext): ViolationItem | un
     if (name.startsWith(".zcompdump") || target.split(sep).includes(".zsh_sessions"))
       return undefined;
     // The login record a shell tries to update (Codex's `zsh -l`): no command needs it, and as a
-    // system-folder write it made Pi Bot refuse every "run once outside the sandbox" of that
+    // system-folder write it made 心腹 refuse every "run once outside the sandbox" of that
     // command (Mac acceptance 2026-12-06).
     if (target === "/private/var/run/utmpx" || target === "/var/run/utmpx") return undefined;
     if (target === "/dev" || target.startsWith(`/dev${sep}`))
@@ -169,7 +169,7 @@ function seatbelt(detail: string, context: ViolationContext): ViolationItem | un
   if (operation === "mach-register") {
     // Chromium / Electron register a MachPortRendezvousServer port via bootstrap_check_in at start
     // and abort with SIGTRAP when Seatbelt denies mach-register. Never open mach-register globally
-    // in the default sandbox or via a mach-lookup card: classify it so Pi Bot surfaces the reason
+    // in the default sandbox or via a mach-lookup card: classify it so 心腹 surfaces the reason
     // and routes to explicit user-confirmed "run once outside isolation".
     return {
       item: { kind: "system_service", rule: "mach_register", target: "sandbox" },

@@ -1,6 +1,6 @@
 export const EXTERNAL_AGENT_EXPLICIT_ALWAYS_REQUIRED = "external_agent_explicit_always_required";
 
-/** Pi Bot can answer an external agent's request with consent for the current action only. */
+/** 心腹 can answer an external agent's request with consent for the current action only. */
 export function externalAgentPermissionDenial(
   options: readonly { kind: string; optionId: string }[],
 ) {

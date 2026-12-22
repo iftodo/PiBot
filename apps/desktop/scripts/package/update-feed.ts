@@ -3,11 +3,11 @@ import { join } from "node:path";
 
 /**
  * electron-builder's update manifests (latest.yml, latest-mac.yml, latest-linux.yml) for the
- * generic feed at https://pibot.space/updates/. Builder writes file names relative to the feed;
+ * generic feed at https://xinfu.mofa.work/updates/. Builder writes file names relative to the feed;
  * installers are served from R2 at DOWNLOAD_ORIGIN/<version>/<file> instead, so the names become
  * absolute URLs, which electron-updater resolves as-is (it still checks sha512 and size).
  */
-export const DOWNLOAD_ORIGIN = "https://pibot.space/downloads";
+export const DOWNLOAD_ORIGIN = "https://xinfu.mofa.work/downloads";
 export const FEED_FILE = /^latest(-mac|-linux(-arm64)?)?\.yml$/;
 
 type Entry = [key: string, raw: string];

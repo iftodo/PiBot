@@ -16,7 +16,7 @@ const NOTICE: Record<SmsLinkOutcome | "unsupported", MobileKey> = {
 };
 
 /**
- * `pibot-mobile://sms-code?code=…&sender=…`, opened by the owner's Shortcuts automation: hands
+ * `xinfu://sms-code?code=…&sender=…`, opened by the owner's Shortcuts automation: hands
  * the code to the inbox, says in one line what happened, and goes straight back. Nothing on
  * this page shows or keeps the code.
  */

@@ -45,7 +45,7 @@ async function resolveTargetAddresses(url: URL, signal: AbortSignal): Promise<st
 
 /**
  * SSRF safety check for outbound routine webhooks.
- * Cloud metadata and Pi Bot's own service endpoints (including the inbound webhook listener) are
+ * Cloud metadata and 心腹的 own service endpoints (including the inbound webhook listener) are
  * always blocked. Loopback and RFC1918/LAN addresses are blocked unless `allowLocal` is explicitly
  * opted in by the user.
  */
@@ -112,7 +112,7 @@ function buildPayload(
     return data;
   }
   const statusLabel = data.event === "routine.webhook.test" ? "Test" : data.status;
-  const header = `Pi Bot · ${data.routineName} (${statusLabel})`;
+  const header = `心腹 · ${data.routineName} (${statusLabel})`;
   const lines = [header];
   if (data.attentionReason) lines.push(`Attention: ${data.attentionReason}`);
   if (data.errorCode) lines.push(`Error: ${data.errorCode}`);
@@ -320,14 +320,14 @@ export async function testRoutineWebhookDelivery(params: {
     event: "routine.webhook.test",
     routineId: null,
     routineName: params.redactor
-      .redact(params.routineName?.trim() || "Pi Bot Routine")
+      .redact(params.routineName?.trim() || "心腹 Routine")
       .slice(0, 80),
     runId: null,
     status: "test",
     attention: false,
     attentionReason: null,
     errorCode: null,
-    summary: "Pi Bot routine webhook test message / Pi Bot 例行任务 Webhook 测试消息",
+    summary: "心腹 routine webhook test message / 心腹 例行任务 Webhook 测试消息",
     finishedAt: new Date().toISOString(),
   });
   const endpoints = [...params.local.pibotServiceEndpoints(), ...params.extraEndpoints];

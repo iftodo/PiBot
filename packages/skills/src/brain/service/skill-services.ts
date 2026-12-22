@@ -26,7 +26,7 @@ export class SkillServices {
   readonly packages: SharedSkillPackages;
   /** One store of prepared runtimes for every skill of this Bot, groups included. */
   readonly runtime: SkillRuntimeService;
-  /** Command-line programs Pi Bot installed for skills, shared by every Bot and group. */
+  /** Command-line programs 心腹 installed for skills, shared by every Bot and group. */
   readonly tools: SkillToolService;
   private readonly groups = new Map<string, SkillService>();
   /** Program names per skill row version, so a command does not reread unchanged SKILL.md files. */
@@ -174,7 +174,7 @@ export class SkillServices {
       declined: "Declined installing a program for a skill / 未安装技能需要的程序",
       installed: "Installed a program for a skill / 已为技能安装程序",
       failed: "Program installation failed / 程序安装失败",
-      removed: "Removed a program Pi Bot installed / 已移除 Pi Bot 安装的程序",
+      removed: "Removed a program 心腹 installed / 已移除 心腹 安装的程序",
     }[input.result];
     new AuditRepo(ctx.db, ctx.redactor).append({
       botId: input.botId,
@@ -183,7 +183,7 @@ export class SkillServices {
       detail: {
         target: input.skillName.slice(0, 200),
         // Only a click on this computer's card plans, confirms or removes a program (ACP is
-        // refused); the offer and the install itself are Pi Bot's own work.
+        // refused); the offer and the install itself are 心腹的 own work.
         actor: ["approved", "declined", "removed"].includes(input.result) ? "user" : "system",
         skillTool: {
           program: input.program,
@@ -218,7 +218,7 @@ export class SkillServices {
     return names;
   }
   /**
-   * Programs Pi Bot installed that this Bot's enabled skills use, for its command PATH. With no
+   * Programs 心腹 installed that this Bot's enabled skills use, for its command PATH. With no
    * installed program (the usual case) no skill file is read at all.
    */
   async commandToolIds(

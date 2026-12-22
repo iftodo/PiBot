@@ -130,7 +130,7 @@ export function externalAgentsCapability(): BrainCapability {
           logger: ctx.logger,
         }),
       );
-      // Pi Bot's own Bots hand work to an agent Bot (delegate_to_agent).
+      // 心腹的 own Bots hand work to an agent Bot (delegate_to_agent).
       const releaseDelegationTools = delegationTools(ctx, service);
       const handle = <K extends Method>(
         method: K,
@@ -588,7 +588,7 @@ export function externalAgentsCapability(): BrainCapability {
             authorizeNoAsk,
           );
           if (dangerous) auditMode(record.agentId, botId, "unisolated_no_ask_confirmed", request);
-          // A mode decides whether the agent still asks Pi Bot before acting: every switch is
+          // A mode decides whether the agent still asks 心腹 before acting: every switch is
           // evidence. Mode ids and the confirmation only; existing kind and fields, so an older
           // phone still reads the audit list.
           if (kind === "mode" && before?.current !== value) {

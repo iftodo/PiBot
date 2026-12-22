@@ -1,5 +1,5 @@
 // A minimal ACP (JSON-RPC 2.0 over newline-delimited stdio) client on top of execution's stdio
-// stream. Pi Bot is the client: it sends initialize / session/* requests and answers the agent's
+// stream. 心腹 is the client: it sends initialize / session/* requests and answers the agent's
 // requests. Every inbound frame is untrusted and checked by @pibot/acp-schemas at this boundary;
 // nothing here logs message content.
 
@@ -34,7 +34,7 @@ type NotificationHandler = (params: unknown) => void;
 
 /** Too many frames that are not JSON-RPC means the other side is not an ACP agent. */
 const MAX_INVALID_FRAMES = 20;
-/** Requests the agent may have open toward Pi Bot at once (permission cards wait on a person). */
+/** Requests the agent may have open toward 心腹 at once (permission cards wait on a person). */
 const MAX_INBOUND_REQUESTS = 16;
 
 export class AcpConnection {
@@ -171,7 +171,7 @@ export class AcpConnection {
       try {
         handler(frame.params);
       } catch {
-        // A handler failure is Pi Bot's bug; record the method only and keep the session.
+        // A handler failure is 心腹的 bug; record the method only and keep the session.
         this.onProtocolNote({ event: "notification_failed", method: frame.method });
       }
       return;

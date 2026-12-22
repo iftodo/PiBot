@@ -122,7 +122,7 @@ export async function withPublicDownload<T>(
             redirect: "manual",
             credentials: "omit",
             headers: {
-              "User-Agent": options.video ? "Pi Bot" : "Pi Bot skill import",
+              "User-Agent": options.video ? "心腹" : "心腹 skill import",
               Accept:
                 options.video || pinnedRelease ? "application/octet-stream" : "application/zip",
               "Accept-Encoding": "identity",

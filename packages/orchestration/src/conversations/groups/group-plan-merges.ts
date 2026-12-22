@@ -17,7 +17,7 @@ const MERGE_MS = 10 * 60_000;
 const MERGE_REASONS = new Set(["merge_conflict", "merge_timeout", "merge_failed"]);
 
 /**
- * Maintainers 2026-11-14: Pi Bot merges each passed writing step into the group folder, one at a time
+ * Maintainers 2026-11-14: 心腹 merges each passed writing step into the group folder, one at a time
  * per group and in plan order, under the same integration policy as any other merge (the
  * coordinator is not woken per step). A conflict blocks the step with its files so the
  * coordinator can redo it from the merged base; the sweep removes workspaces nothing needs.
@@ -223,7 +223,7 @@ export class GroupPlanMerges {
 
   /**
    * Removes workspaces nothing needs any more (a redone attempt, a replaced or ended plan) and
-   * Pi Bot's folder repositories of ended plans; restarts merges a crash interrupted.
+   * 心腹的 folder repositories of ended plans; restarts merges a crash interrupted.
    */
   sweep(startup = false) {
     if (this.stopped || this.sweeping) return this.sweeping;
@@ -322,7 +322,7 @@ export class GroupPlanMerges {
     this.service.changed(record.groupId, "updated");
   }
 
-  /** A plan ended: its leftover workspaces and Pi Bot's folder repository go. */
+  /** A plan ended: its leftover workspaces and 心腹的 folder repository go. */
   ended(record: GroupWorkflowRunRecord) {
     const planKey = record.budgetRootRunId;
     if (this.stopped || !planKey || this.engine.repo.chainActive(planKey)) return;
@@ -353,7 +353,7 @@ function planPrimary(workflow: ReturnType<typeof workflowOf>) {
   );
 }
 
-/** The folder a workspace mirrors: Pi Bot's folder repository sits three levels below it. */
+/** The folder a workspace mirrors: 心腹的 folder repository sits three levels below it. */
 function primaryOf(integrationPath: string) {
   const parts = integrationPath.split(/[\\/]/);
   return parts.at(-2) === "managed-git" && parts.at(-3) === ".pibot"
@@ -389,8 +389,8 @@ function turnsReason(reason: string, zh: boolean) {
       return zh ? "这次建独立工作区没有成功" : "setting up its own workspace failed this time";
     case "group_workspace_cleanup_pending":
       return zh
-        ? "之前的独立工作区还没清理完，重启 Pi Bot 后才能再建"
-        : "an earlier workspace here is still being cleaned up; restart Pi Bot to use own workspaces again";
+        ? "之前的独立工作区还没清理完，重启 心腹 后才能再建"
+        : "an earlier workspace here is still being cleaned up; restart 心腹 to use own workspaces again";
     case "worktree_quota":
       return zh
         ? "这个仓库的独立工作区已达上限"

@@ -27,7 +27,7 @@ export type CustomVideoModel = z.infer<typeof CustomVideoModelSchema>;
 
 /**
  * What a provider's catalog says a model accepts. Each list is absent when the catalog does not
- * say, so Pi Bot passes that value through instead of guessing; an empty `frames` list means the
+ * say, so 心腹 passes that value through instead of guessing; an empty `frames` list means the
  * model takes no frame images.
  */
 export const VideoModelSupportSchema = z.strictObject({

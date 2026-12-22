@@ -44,7 +44,7 @@ const CreatedGroupSchema = z.object({ id: z.string(), name: z.string() });
 
 /**
  * One message from a messaging app: who sent it, may they, where does it go (program rules,
- * never the model), and hand it to the same admission as a message typed in Pi Bot.
+ * never the model), and hand it to the same admission as a message typed in 心腹.
  */
 export class InboundHandler {
   private readonly groupBuffer = new Map<string, BufferedGroupMessage[]>();
@@ -545,7 +545,7 @@ export class InboundHandler {
   }
 
   /**
-   * Routes a multi-Bot mention (`@BotA @BotB ...`) to an existing Pi Bot group with the exact
+   * Routes a multi-Bot mention (`@BotA @BotB ...`) to an existing 心腹 group with the exact
    * same member set (that the sender is permitted to use), or creates a temporary group on demand.
    */
   private async handleMultiBot(

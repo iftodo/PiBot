@@ -82,7 +82,7 @@ import { yoloEn } from "./sections/yolo.ts";
 import type { TranslationTable } from "./zh.ts";
 
 const common = {
-  "app.name": "Pi Bot",
+  "app.name": "心腹",
   "common.back": "Back",
   "common.continue": "Continue",
   "common.getStarted": "Get started",
@@ -178,13 +178,13 @@ const common = {
   "welcome.stage.pairWithHelperBubble": "{agent} and {helper} are joining!",
   "welcome.stage.pairChatBubble": "Both ready! Chat with either of us first 🙌",
   "welcome.privacy.intro":
-    "Chats, files, and keys stay on this computer. Pi Bot collects no usage data.",
+    "Chats, files, and keys stay on this computer. 心腹 collects no usage data.",
   "credentialStore.darwin": "system Keychain",
   "credentialStore.win32": "Windows credential store",
   "credentialStore.linux": "system keyring",
   "credentialStore.other": "system credential store",
   "welcome.privacy.model":
-    "Keys are encrypted and kept in the {store}. Pi Bot keeps them out of uploads and logs. You can change them in Settings · Models & API keys.",
+    "Keys are encrypted and kept in the {store}. 心腹 keeps them out of uploads and logs. You can change them in Settings · Models & API keys.",
   "welcome.privacy.helper":
     "Pi can chat about anything; helpers specialize in one area. Invite more anytime or put them in a group.",
   "welcome.privacy.permissions":
@@ -208,7 +208,7 @@ const common = {
   "welcome.model.agentInstallingAdapter": "Downloading and verifying {name}’s adapter…",
   "welcome.helper.externalTitle": "Invite external agents on this computer",
   "welcome.helper.externalSubtitle":
-    "Uses your existing accounts at no extra charge; runs in Pi Bot’s sandbox without reading your tokens.",
+    "Uses your existing accounts at no extra charge; runs in 心腹’s sandbox without reading your tokens.",
   "welcome.helper.agentBillingNote": "Uses your existing {vendor} account, no extra charge",
   "welcome.external.stepTitle": "Invite an external agent on this computer",
   "welcome.external.stepSubtitle":
@@ -363,13 +363,13 @@ const common = {
   "welcome.computer.howToFix": "How to fix",
   "welcome.computer.allReadyTitle": "All set",
   "welcome.computer.allReadyRestart":
-    "Screen Recording was just enabled — reopen Pi Bot once for it to take effect.",
+    "Screen Recording was just enabled — reopen 心腹 once for it to take effect.",
   "welcome.computer.reopenNow": "Reopen now",
   "welcome.computer.reopenReturns": "(returns to this step)",
   "welcome.computer.restartHint":
-    "If Screen Recording still has not taken effect after you enable it, restart Pi Bot.",
-  "welcome.computer.restart": "Restart Pi Bot",
-  "welcome.computer.restartFailed": "Couldn’t restart Pi Bot. Fully quit and reopen it.",
+    "If Screen Recording still has not taken effect after you enable it, restart 心腹.",
+  "welcome.computer.restart": "Restart 心腹",
+  "welcome.computer.restartFailed": "Couldn’t restart 心腹. Fully quit and reopen it.",
   "welcome.computer.granted": "Enabled",
   "welcome.pi.title": "Pi is ready",
   "welcome.pi.titleWithHelper": "Pi and {name} are ready",
@@ -405,21 +405,21 @@ const common = {
   "welcomeCards.browser.title": "Do something in my browser",
   "welcomeCards.browser.detail": "Uses the sites you're signed in to, like the page you have open",
   "welcomeCards.browser.detailSetup":
-    "Connect the Pi Bot browser extension first; it takes a minute",
+    "Connect the 心腹 browser extension first; it takes a minute",
   "welcomeCards.browser.prompt":
     "Use my own browser to look at the page I have open, sum up the key points, then tell me what you could do next with it.",
   "welcomeCards.browser.optedOutTitle": "You chose the Bot's own browser",
   "welcomeCards.browser.optedOutBody":
     "To let the Bot use your browser and the sites you're signed in to, switch in Settings › Browser.",
   "welcomeCards.browser.unsupportedTitle":
-    "Your default browser can't take the Pi Bot extension yet",
+    "Your default browser can't take the 心腹 extension yet",
   "welcomeCards.browser.unsupportedBody":
     "The extension works in Chrome, Edge, Brave and Firefox; Settings › Browser shows how to connect. Until then the Bot uses its own browser.",
   "welcomeCards.browser.failed": "Couldn't read the browser extension's status right now.",
   "welcomeCards.browser.settings": "Open browser settings",
   "welcomeCards.team.title": "Set up a team in one tap",
   "welcomeCards.team.detail": "Two or three Bots in one group, each with a job",
-  "welcomeCards.team.agentTitle": "Put your {agent} in a group with Pi Bot's reviewer and tester",
+  "welcomeCards.team.agentTitle": "Put your {agent} in a group with 心腹's reviewer and tester",
   "welcomeCards.team.agentDetail": "Code by {agent}; review and testing keep it in check",
   "welcomeCards.team.pickTitle": "Pick a team",
   "welcomeCards.team.pickBody":
@@ -469,10 +469,10 @@ const common = {
   "startup.clearFailed":
     "The interface cache could not be cleared; old previews may remain on disk. Retry; run history has not been cleaned.",
   "startup.installIncomplete":
-    "Pi Bot's installation is incomplete: some program files are missing (usually because an update was interrupted). Download the installer and install over it to fix this. Your chats, Bots and settings stay as they are.",
+    "心腹's installation is incomplete: some program files are missing (usually because an update was interrupted). Download the installer and install over it to fix this. Your chats, Bots and settings stay as they are.",
   "startup.installDownload": "Download installer",
   "startup.newerData":
-    "This data was created by a newer version of Pi Bot and cannot be opened by this version. Update Pi Bot and retry; do not delete the data.",
+    "This data was created by a newer version of 心腹 and cannot be opened by this version. Update 心腹 and retry; do not delete the data.",
   "startup.clear": "Clear startup preview cache",
   "startup.clearNote":
     "Clears only the cached sidebar and recent-message preview used during startup. Does not delete chats or data.",
@@ -508,7 +508,7 @@ const common = {
   "chat.inputHint":
     "Enter to send, Shift+Enter for a new line, ↑/↓ on first/last line for input history",
   "chat.startingWait": "Still starting — sending will be ready in a moment…",
-  "chat.queuedSendWaiting": "Waiting for Pi Bot to finish starting — will send automatically…",
+  "chat.queuedSendWaiting": "Waiting for 心腹 to finish starting — will send automatically…",
   "media.fromPrice": "From {price} per image",
   "media.modelFailure": "The image model couldn’t complete this request. {reason}",
   "media.chooseImageModel": "Choose an image model",
@@ -532,7 +532,7 @@ const common = {
   "settings.browserSection": "Browser",
   "settings.browserDefault": "Default browser",
   "settings.browserUnknown": "Unknown",
-  "settings.browserExtension": "Pi Bot browser extension",
+  "settings.browserExtension": "心腹 browser extension",
   "settings.browserExtensionNeedsApproval":
     "The browser updated the extension: choose “Re-enable” on its extensions page to accept the new permission",
   "settings.browserExtensionStatus.connected": "Connected",
@@ -542,32 +542,32 @@ const common = {
   "settings.browserExtensionStatus.not_installed": "Extension not detected yet",
   "settings.browserExtensionStatus.unsupported": "Uses Bot browser",
   "settings.browserExtensionStatus.separate_data_dir":
-    "This Pi Bot runs with its own data folder (a test copy, for example), so it does not connect to the browser extension. To use the extension, open your installed Pi Bot.",
+    "This 心腹 runs with its own data folder (a test copy, for example), so it does not connect to the browser extension. To use the extension, open your installed 心腹.",
   "settings.browserExtensionStatus.other_instance":
-    "The browser extension is connected to another Pi Bot. Choose Connect here to switch it to this one.",
+    "The browser extension is connected to another 心腹. Choose Connect here to switch it to this one.",
   "settings.browserExtensionInstall": "Open store",
   "settings.browserExtensionCheck": "Check connection",
   "settings.browserExtensionRetry": "Try connecting again",
   "settings.browserExtensionEdgeHelp":
     "Install from the Chrome Web Store. If Edge asks, allow extensions from other stores.",
   "settings.browserExtensionSafariHelp":
-    "There is no Pi Bot extension for Safari. Bots use the Bot browser automatically. Install the extension in Chrome or Firefox to use your existing sign-ins.",
+    "There is no 心腹 extension for Safari. Bots use the Bot browser automatically. Install the extension in Chrome or Firefox to use your existing sign-ins.",
   "settings.browserExtensionStoreHelp":
-    "If the Chrome Web Store is unavailable, check your browser’s network or proxy settings. You can also install the Pi Bot extension in Firefox or keep using the Bot browser.",
+    "If the Chrome Web Store is unavailable, check your browser’s network or proxy settings. You can also install the 心腹 extension in Firefox or keep using the Bot browser.",
   "settings.browserExtensionCheckHelp":
-    "Open the Pi Bot extension from your browser toolbar, then choose Check connection again.",
+    "Open the 心腹 extension from your browser toolbar, then choose Check connection again.",
   "settings.browserExtensionStatus.registration_failed":
-    "Pi Bot could not set up the browser connection. Choose Try connecting again.",
+    "心腹 could not set up the browser connection. Choose Try connecting again.",
   "settings.browserExtensionConnectHere": "Connect here",
   "settings.browserPreference": "Use browser",
   "settings.browserPreferenceUser": "Prefer your browser (use your sign-in)",
   "settings.browserPreferenceBot": "Use only the Bot browser",
   "settings.startup": "Startup",
   "settings.openAtLogin": "Open at login",
-  "settings.openAtLoginNote": "Start Pi Bot automatically when you log in to this computer.",
+  "settings.openAtLoginNote": "Start 心腹 automatically when you log in to this computer.",
   "settings.showTrayIcon": "Show tray icon",
   "settings.showTrayIconNote":
-    "After you close the window, Pi Bot keeps running in the background; open it from the tray or menu bar. To quit completely, use Quit completely in the tray menu.",
+    "After you close the window, 心腹 keeps running in the background; open it from the tray or menu bar. To quit completely, use Quit completely in the tray menu.",
   "settings.about": "About",
   "settings.exportLogs": "Export logs",
   "settings.exportLogsNote":
@@ -603,7 +603,7 @@ const common = {
   "settings.runCleanupEstimateError":
     "Couldn’t estimate reclaimable space right now. You can retry the estimate or still proceed with cleanup.",
   "settings.runCleanupEstimateIncomplete":
-    "This estimate only counts files Pi Bot could check. Retry for a fuller estimate.",
+    "This estimate only counts files 心腹 could check. Retry for a fuller estimate.",
   "settings.runCleanupEstimateRetry": "Estimate again",
   "settings.runCleanupDays": "Days",
   "settings.backgroundCommands": "Background commands",
@@ -633,7 +633,7 @@ const common = {
   "errors.no_model":
     "No model is available. Configure a provider in Settings and choose a model for this Bot first.",
   "errors.secrets_unavailable":
-    "Couldn’t access credentials in the system secret store (re-approval may be needed after an app update). Retry and approve any system prompt, or quit Pi Bot completely and reopen it.",
+    "Couldn’t access credentials in the system secret store (re-approval may be needed after an app update). Retry and approve any system prompt, or quit 心腹 completely and reopen it.",
   "errors.subscription_unsupported":
     "Subscription sign-in is temporarily unavailable. Use an API key instead.",
   "errors.claude_subscription_unsupported":
@@ -663,13 +663,13 @@ const common = {
   "errors.aborted": "The reply was stopped. The text generated so far has been kept.",
   "errors.internal":
     "Something went wrong internally. Try again. If the problem continues, export the logs and contact the developer.",
-  "tray.open": "Open Pi Bot",
+  "tray.open": "Open 心腹",
   "tray.quit": "Quit",
-  "tray.backgroundTitle": "Pi Bot is still running in the background",
+  "tray.backgroundTitle": "心腹 is still running in the background",
   "tray.backgroundBody":
-    "Open Pi Bot from the tray. To exit completely, choose Quit completely from the tray menu.",
+    "Open 心腹 from the tray. To exit completely, choose Quit completely from the tray menu.",
   "tray.backgroundBodyLinux":
-    "Open Pi Bot from its top-bar icon. If you can't see the icon (GNOME needs the AppIndicator extension), open Pi Bot again from your app list to get the window back.",
+    "Open 心腹 from its top-bar icon. If you can't see the icon (GNOME needs the AppIndicator extension), open 心腹 again from your app list to get the window back.",
 } as const;
 
 export const enSections = {

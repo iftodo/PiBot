@@ -8,7 +8,7 @@ import { useOptionalUpdates } from "./updates.tsx";
 
 export async function openWebsite(
   peer: ReturnType<typeof useRpc>["peer"],
-  url = "https://pibot.space",
+  url = "https://xinfu.mofa.work",
 ) {
   if (!peer) throw new Error("app_offline");
   await peer.call("app.openLink", { url });
@@ -317,11 +317,11 @@ export function AboutPanel({
           type="button"
           className={styles.aboutFooterLink}
           disabled={!peer}
-          onClick={() => openAboutLink("https://pibot.space")}
+          onClick={() => openAboutLink("https://xinfu.mofa.work")}
         >
           {piVersion
-            ? t("appMenu.aboutFooter", { site: "pibot.space", piVersion })
-            : t("appMenu.aboutFooterSiteOnly", { site: "pibot.space" })}
+            ? t("appMenu.aboutFooter", { site: "xinfu.mofa.work", piVersion })
+            : t("appMenu.aboutFooterSiteOnly", { site: "xinfu.mofa.work" })}
         </button>
       </p>
     </div>

@@ -1,6 +1,6 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: unchanged apart from this header.
+// Modified by 心腹: unchanged apart from this header.
 // Upstream file: abort.ts
 export function throwIfAborted(signal?: AbortSignal): void {
   if (!signal?.aborted) return;

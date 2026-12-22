@@ -43,10 +43,10 @@ function requestedFacts(call: LocalToolCall, result: PolicyResult): ApprovalFact
 
 /**
  * An external agent runs its own tools, but whenever it asks first
- * (`session/request_permission`) the answer goes through Pi Bot's ordinary gate. The action is
- * judged as the Pi Bot tool it resembles (a command as `run_command`, an edit as `write_file`,
+ * (`session/request_permission`) the answer goes through 心腹的 ordinary gate. The action is
+ * judged as the 心腹 tool it resembles (a command as `run_command`, an edit as `write_file`,
  * …), so the Bot's permission levels, remembered grants, YOLO limits, danger rules, the card and
- * the audit are exactly those of a Pi Bot Bot doing the same thing. Pi Bot only answers: the
+ * the audit are exactly those of a 心腹 Bot doing the same thing. 心腹 only answers: the
  * agent performs the action itself, inside the agent's outer sandbox (none on Windows).
  */
 export async function authorizeDelegatedAction(
@@ -54,7 +54,7 @@ export async function authorizeDelegatedAction(
   context: ToolRunContext,
   call: LocalToolCall,
   options: {
-    /** No Pi Bot sandbox around the agent; a command cannot be allowed silently. */
+    /** No 心腹 sandbox around the agent; a command cannot be allowed silently. */
     unisolated: boolean;
     /** Managed Codex asks for commands even when ordinary read-only calls would pass. */
     confirmReadOnlyCommand?: boolean;
@@ -207,10 +207,10 @@ function agentAllows(host: string, allowlist: readonly string[]) {
 }
 
 /**
- * What a command reaches that a sandboxed agent's own terminal cannot, as Pi Bot's own command
+ * What a command reaches that a sandboxed agent's own terminal cannot, as 心腹的 own command
  * policy sees it: files outside the agent's folders, and websites outside the network allowlist
  * its sandbox was launched with. That sandbox is fixed at launch, so allowing the agent's request
- * would only let it fail; Pi Bot runs such a command itself instead (owner 2026-12-02). Both are
+ * would only let it fail; 心腹 runs such a command itself instead (owner 2026-12-02). Both are
  * empty when the command stays inside or policy refuses it outright. A command whose websites
  * are unknown is not counted: there is nothing to name on a card or to limit the run to.
  */
@@ -318,7 +318,7 @@ export async function recordDelegatedSandboxBlock(
 }
 
 /**
- * An agent request Pi Bot cannot map to one of its tools (mode switches, the agent's own MCP
+ * An agent request 心腹 cannot map to one of its tools (mode switches, the agent's own MCP
  * tools, unknown kinds) always asks a person: there is no policy to judge it by, so neither a
  * remembered grant nor YOLO answers it.
  */
@@ -393,7 +393,7 @@ export async function askForUnmappedAction(
 const OWN_TURN_WAIT_MS = 86_400_000;
 
 /**
- * A Pi Bot run pauses on an unanswered card and continues from the late answer. An agent cannot be
+ * A 心腹 run pauses on an unanswered card and continues from the late answer. An agent cannot be
  * resumed that way, but it waits inside its own request, so the card stays open as long as a
  * routine's does instead of being refused while the person is away. A hand-off keeps the usual
  * wait (it holds up the delegating run), and a routine has its own.
@@ -404,8 +404,8 @@ function ownTurnWait(context: ToolRunContext, card: ToolRunContext | undefined) 
 
 /**
  * A run shows one pending card at a time (the approvals table allows one per run and topic), and
- * Pi Bot's own steps wait for theirs in this run's approval queue. An agent's request waits in the
- * same queue: asked while another card of the run was open (Pi Bot's offer to rerun the agent's
+ * 心腹的 own steps wait for theirs in this run's approval queue. An agent's request waits in the
+ * same queue: asked while another card of the run was open (心腹的 offer to rerun the agent's
  * blocked command), creating its card failed and the request was refused without one.
  */
 function queuedCard<T>(local: LocalService, scope: ToolRunContext, card: () => Promise<T>) {

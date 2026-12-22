@@ -5,7 +5,7 @@
   "compatibility_date": "2026-10-19",
   "send_metrics": false,
   // Official relay (maintainers 2026-10-22): a subdomain of the website's zone. Self-hosters change it.
-  "routes": [{ "pattern": "relay.pibot.space", "custom_domain": true }],
+  "routes": [{ "pattern": "relay.mofa.work", "custom_domain": true }],
   // Maintainers 2026-11-17: keep full Workers Logs (request URL, headers, IP, outcome) to diagnose
   // users whose devices cannot reach the relay; Cloudflare retains them for its standard window.
   "observability": { "enabled": true, "head_sampling_rate": 1 },

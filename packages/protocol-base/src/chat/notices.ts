@@ -286,8 +286,8 @@ export const ChatNoticeSchema = z.discriminatedUnion("kind", [
         approvalId: IdSchema.optional(),
         approvalToolCallId: z.string().min(1).optional(),
         /**
-         * An external agent's blocked command that Pi Bot then ran for it (or was not allowed
-         * to): the agent's own step stays failed, and this says how Pi Bot's run ended.
+         * An external agent's blocked command that 心腹 then ran for it (or was not allowed
+         * to): the agent's own step stays failed, and this says how 心腹的 run ended.
          */
         rerun: z.enum(["done", "failed", "refused"]).optional(),
         /** Brain-issued public-domain candidate, with the original permission owner. */

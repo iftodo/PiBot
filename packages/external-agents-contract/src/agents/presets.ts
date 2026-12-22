@@ -1,6 +1,6 @@
 /**
- * Community ACP configurations shipped with Pi Bot. These invoke local programs only.
- * Install commands are text for the user to copy and run outside Pi Bot.
+ * Community ACP configurations shipped with 心腹. These invoke local programs only.
+ * Install commands are text for the user to copy and run outside 心腹.
  */
 export const AGENT_PRESET_IDS = [
   "goose",

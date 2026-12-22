@@ -5,7 +5,7 @@ import type { AppInfo as CuaAppInfo } from "@trycua/cua-driver";
 /*
  * Cua lists a running packaged (MSIX / Store) app — Notepad, Calculator, Terminal, Photos — and
  * some system programs by exe name and pid only: it cannot read their image path, so they never
- * matched the AUMID their installed row (and the user's grant) carries. Pi Bot asks Windows for
+ * matched the AUMID their installed row (and the user's grant) carries. 心腹 asks Windows for
  * the image path of exactly those pids; `windowsAppId` then maps a path inside the system package
  * store to its AUMID, and any other path to its exe name as for ordinary desktop apps. A process
  * Windows will not describe (elevated, already gone) keeps its bare row: unsupported, not guessed.

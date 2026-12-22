@@ -140,7 +140,7 @@ export const RoutineWebhookDeliverySchema = z.strictObject({
     }, "Expected http:// or https:// URL"),
   format: RoutineWebhookFormatSchema.default("generic"),
   on: z.enum(["always", "on_attention", "on_error"]).default("always"),
-  /** Opt-in flag allowing loopback or LAN targets (cloud metadata and Pi Bot endpoints remain blocked). */
+  /** Opt-in flag allowing loopback or LAN targets (cloud metadata and 心腹 endpoints remain blocked). */
   allowLocal: z.boolean().default(false),
 });
 export type RoutineWebhookDelivery = z.infer<typeof RoutineWebhookDeliverySchema>;

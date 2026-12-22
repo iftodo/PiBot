@@ -284,7 +284,7 @@ export const auditReasonKeys: Record<string, TranslationKey> = {
 };
 /**
  * Refusals whose writer stored only its own fixed sentence, no code (records from before the code
- * was added, and writers that still do). Matched against Pi Bot's constant English half only, so
+ * was added, and writers that still do). Matched against 心腹的 constant English half only, so
  * no free text from a record ever becomes the shown reason.
  */
 const reasonSentences: readonly (readonly [string, TranslationKey])[] = [

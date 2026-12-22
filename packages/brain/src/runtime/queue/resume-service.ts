@@ -30,7 +30,7 @@ import { eventBackedRun, type ResumePlan, retryDmRun } from "./retry-service.ts"
  * resume plan, so every guard of `runs.retry` applies unchanged (latest run, topic idle, group
  * and task state, session readable, model available) and a second click returns the same run.
  * What differs: the new run keeps the interrupted run's budget root (ledger and execution
- * journal), the model gets Pi Bot's note on the calls with an unknown outcome, and a workflow run
+ * journal), the model gets 心腹的 note on the calls with an unknown outcome, and a workflow run
  * stays the same workflow. Permissions are judged again by the new run's own policy checks.
  *
  * `raiseBudget`: the same resume for a workflow run stopped at its cost cap, with the cap

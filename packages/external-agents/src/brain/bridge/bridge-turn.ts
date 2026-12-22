@@ -1,6 +1,6 @@
 // One external-agent turn as seen by the `pibot` bridge. Each call the agent makes runs in
-// this turn's own context (run, Bot, topic, group task) through Pi Bot's tool gate exactly like a
-// call of Pi Bot's own model: `runSynthetic` takes the same policy decision, approval card, budget,
+// this turn's own context (run, Bot, topic, group task) through 心腹的 tool gate exactly like a
+// call of 心腹的 own model: `runSynthetic` takes the same policy decision, approval card, budget,
 // step record, execution and audit, so there is no second way to run a tool.
 import { randomUUID } from "node:crypto";
 import { resolve } from "node:path";
@@ -24,7 +24,7 @@ const refused = (text: string): BridgeCallResult => ({
 });
 
 export const OUTSIDE_TURN =
-  "Pi Bot 的工具只在 Pi Bot 正在运行这一轮时可用 / Pi Bot tools work only while Pi Bot is running this turn";
+  "心腹 的工具只在 心腹 正在运行这一轮时可用 / 心腹 tools work only while 心腹 is running this turn";
 
 /** Under the 60 s every agent gives an MCP call. */
 const WAIT_MS = 45_000;
@@ -35,7 +35,7 @@ export const STILL_WAITING: BridgeCallResult = {
   content: [
     {
       type: "text",
-      text: "Pi Bot 正在等用户在审批卡上决定（卡片还开着，最多 10 分钟）。用完全相同的参数再调用一次这个工具来继续等，不要换别的做法。 / Pi Bot is waiting for the user to answer the approval card (it stays open for up to 10 minutes). Call this tool again with exactly the same arguments to keep waiting; do not try another way.",
+      text: "心腹 正在等用户在审批卡上决定（卡片还开着，最多 10 分钟）。用完全相同的参数再调用一次这个工具来继续等，不要换别的做法。 / 心腹 is waiting for the user to answer the approval card (it stays open for up to 10 minutes). Call this tool again with exactly the same arguments to keep waiting; do not try another way.",
     },
   ],
 };
@@ -78,14 +78,14 @@ export class BridgeTurn {
   }
 
   /**
-   * One call at a time: Pi Bot's own model gets the batch scheduler, the bridge has no batch, and
+   * One call at a time: 心腹的 own model gets the batch scheduler, the bridge has no batch, and
    * the browser and the reply's attachments are one shared state per run.
    */
   call(tool: string, input: Record<string, unknown>, signal: AbortSignal) {
     if (!this.live) return Promise.resolve(refused(OUTSIDE_TURN));
     if (!this.allowsMemoryRead(tool, input)) return Promise.resolve(this.memoryNotShared(tool));
     // Agents give an MCP call 60 s (Codex tool_timeout_sec, OpenCode) and then cancel it, while a
-    // Pi Bot card waits up to 10 minutes; the Windows acceptance saw cards cancelled and counted
+    // 心腹 card waits up to 10 minutes; the Windows acceptance saw cards cancelled and counted
     // as "denied", and the agent's retry stacking a second card. So the call runs on the turn's
     // own signal, the agent is answered within WAIT_MS, and calling again with the same input
     // joins the same call instead of asking twice.
@@ -154,7 +154,7 @@ export class BridgeTurn {
     if (!bridgeToolOffered(this.local, tool)) return refused(`Unknown tool / 未知工具`);
     if (!this.allowsMemoryRead(tool, input)) return this.memoryNotShared(tool);
     const started = performance.now();
-    // Created on the first call: a turn whose agent never calls Pi Bot costs nothing.
+    // Created on the first call: a turn whose agent never calls 心腹 costs nothing.
     this.run ??= this.toolRun();
     let outcome: Awaited<ReturnType<ToolRun["runSynthetic"]>>;
     try {
@@ -164,7 +164,7 @@ export class BridgeTurn {
       );
     } catch (error) {
       // A program error in the gate: the step was recorded as failed there; the agent gets the
-      // same fixed text Pi Bot's model would, never the error's message.
+      // same fixed text 心腹的 model would, never the error's message.
       this.note({
         event: "bridge_call",
         tool,
@@ -203,7 +203,7 @@ export class BridgeTurn {
 
   /**
    * A command the agent's own terminal cannot run because it changes files outside the agent's
-   * folders or reaches websites outside its sandbox's allowlist: Pi Bot runs it as its own
+   * folders or reaches websites outside its sandbox's allowlist: 心腹 runs it as its own
    * `run_command`, through the same gate, card, executor and audit as for its own Bots, in this
    * turn's queue so it never overlaps a bridge call. With `limitNetwork` the run reaches only the
    * websites its card names, however widely the Bot's own network setting is open.
@@ -243,7 +243,7 @@ export class BridgeTurn {
 
   /**
    * A whole file the agent asked to create or replace outside its folders, which its own process
-   * cannot write (owner 2026-12-05): Pi Bot writes it as its own `write_file`, through the same
+   * cannot write (owner 2026-12-05): 心腹 writes it as its own `write_file`, through the same
    * gate, card, checked write path (protected paths, links, size) and audit as for its own Bots,
    * in this turn's queue.
    */
@@ -287,7 +287,7 @@ export class BridgeTurn {
   runBlockedForAgent(
     input: { command: string; cwd: string; stepId: string },
     block: SandboxBlock,
-    /** Called once Pi Bot will run the command (card or not), before it waits for the card. */
+    /** Called once 心腹 will run the command (card or not), before it waits for the card. */
     offering?: () => void,
     /** The network allowlist the agent's sandbox was launched with. */
     agentNetwork?: readonly string[],

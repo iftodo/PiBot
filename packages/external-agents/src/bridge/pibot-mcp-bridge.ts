@@ -1,5 +1,5 @@
 // The `pibot` MCP server an external agent starts over stdio. It runs inside the
-// agent's own sandbox, on Pi Bot's helper Node, and is only a pipe: it hands the session token to
+// agent's own sandbox, on 心腹的 helper Node, and is only a pipe: it hands the session token to
 // the brain once, then copies MCP frames both ways. Everything else (the tools, policy, approvals,
 // audit) happens in the brain. Node built-ins only: this file runs as its own entry.
 import { readFileSync } from "node:fs";
@@ -95,17 +95,17 @@ function open(): Promise<Socket> {
 }
 
 if (!/^[a-f0-9]{64}$/.test(token)) fail("not configured");
-const timer = setTimeout(() => fail("Pi Bot did not answer"), HELLO_LIMIT_MS);
+const timer = setTimeout(() => fail("心腹 did not answer"), HELLO_LIMIT_MS);
 open().then(
   (socket) => {
     clearTimeout(timer);
     socket.write(`${JSON.stringify({ pibot: "bridge/1", token })}\n`);
     process.stdin.pipe(socket);
     socket.pipe(process.stdout);
-    // Pi Bot closes the connection when it refuses the token or the session ends.
+    // 心腹 closes the connection when it refuses the token or the session ends.
     socket.on("close", () => process.exit(0));
     socket.on("error", () => process.exit(1));
     process.stdin.on("end", () => socket.end());
   },
-  () => fail("Pi Bot is not reachable"),
+  () => fail("心腹 is not reachable"),
 );

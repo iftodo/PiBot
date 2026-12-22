@@ -67,7 +67,7 @@ interface RetainedDrain {
   timer?: ReturnType<typeof setTimeout>;
 }
 
-/** What the person is told: commands are paused while Pi Bot checks, or until they act. */
+/** What the person is told: commands are paused while 心腹 checks, or until they act. */
 export type CommandPauseState = "retrying" | "stuck" | null;
 
 /** Records are merged by tree identity so the same group is never checked or killed twice. */

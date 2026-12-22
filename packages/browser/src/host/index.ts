@@ -19,7 +19,7 @@ export const MAX_BOTS_WITH_PAGES = 3;
 
 /**
  * Sites treat the Electron/app tokens as an unknown browser; present plain Chromium. The app
- * token is the name without spaces ("PiBotDev/0.0.0" for "Pi Bot Dev" was once left in),
+ * token is the name without spaces ("PiBotDev/0.0.0" for "心腹 Dev" was once left in),
  * so drop whatever sits between the engine and the Chrome token instead of matching the name.
  */
 function chromiumUserAgent(app: BrowserPlatform["app"]) {

@@ -60,7 +60,7 @@ export interface ToolRunContext {
   /** The external agent's real HOME; its delegated requests expand `~` to it. */
   delegatedHome?: string;
   /**
-   * Kernel-issued ids of commands Pi Bot runs for an external agent because they reach websites
+   * Kernel-issued ids of commands 心腹 runs for an external agent because they reach websites
    * the agent's sandbox cannot: each reaches only the websites its own card names. Never taken
    * from tool or RPC arguments.
    */
@@ -234,7 +234,7 @@ export interface ToolRunContext {
   routineApprovalWaitMs?: number;
   routineSource?: "routine" | "trial";
   /**
-   * An external agent's turn. Its audit rows (its own permission asks and the Pi Bot tools it
+   * An external agent's turn. Its audit rows (its own permission asks and the 心腹 tools it
    * called through the bridge) say so instead of "chat"; nothing else changes.
    */
   auditSource?: "external_agent";

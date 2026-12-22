@@ -250,7 +250,7 @@ export class ProviderAuth {
   }
   /**
    * A second sign-in while one is pending restarts it: the person clicked again because the first
-   * browser tab is gone or never reached Pi Bot, so the old listener is cancelled and fully closed
+   * browser tab is gone or never reached 心腹, so the old listener is cancelled and fully closed
    * (it may hold 127.0.0.1:1455) before a new one starts. Without a pending flow this stays
    * synchronous, so refusals still throw at the call.
    */
@@ -398,7 +398,7 @@ export class ProviderAuth {
     this.cancel(id);
     await Promise.allSettled([...(this.providerWork.get(id) ?? [])]);
     await this.vault.remove(id);
-    // Disconnecting forgets the registration too; the next sign-in registers Pi Bot anew.
+    // Disconnecting forgets the registration too; the next sign-in registers 心腹 anew.
     this.patch(id, {
       chatgptAccount: null,
       chatgptUsageLimited: null,

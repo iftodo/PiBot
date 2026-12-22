@@ -4,10 +4,10 @@ import { copyFile, link, mkdir, readdir, rm, stat } from "node:fs/promises";
 import { basename, extname, join } from "node:path";
 
 /**
- * Chat attachments are stored under Pi Bot's own name (`<uuid>.txt`), and a page reads the name
+ * Chat attachments are stored under 心腹的 own name (`<uuid>.txt`), and a page reads the name
  * of the file it is given. An upload of one hands the page a link (or, where links are not
  * possible, a copy) named as the person's file, in a folder private to the run. The folder sits
- * in Pi Bot's data folder, on the attachment's volume, and goes when the run finishes.
+ * in 心腹的 data folder, on the attachment's volume, and goes when the run finishes.
  */
 const ROOT = "browser-uploads";
 /** Leftovers of a run that never finished (a crash) are removed by a later upload. */

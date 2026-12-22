@@ -11,7 +11,7 @@ const kind = (item: unknown) =>
     ? [item.type, item.role].filter((part) => typeof part === "string").join("/") || "?"
     : "?";
 const TOOL_OUTPUTS = new Set(["function_call_output", "custom_tool_call_output"]);
-/** Pi Bot's own state item; only the opening of its first text block is inspected. */
+/** 心腹的 own state item; only the opening of its first text block is inspected. */
 const isState = (item: unknown) => {
   if (!isRecord(item)) return false;
   const first = Array.isArray(item.content) ? item.content[0] : item.content;

@@ -84,7 +84,7 @@ export class TeamsRepo {
               coordinator: group.coordinatorBotId,
               announcement: this.redact(group.announcement),
               autoRoundLimit: group.autoRoundLimit,
-              // Written only when the group has rules: older Pi Bot versions read this file
+              // Written only when the group has rules: older 心腹 versions read this file
               // strictly and would refuse an unknown (even empty) field.
               ...(() => {
                 const verification =

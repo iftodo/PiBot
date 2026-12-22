@@ -67,7 +67,7 @@ export function privateTarget(value: string, tunnel = false) {
 /**
  * Names select a destination class, never confer trust on DNS answers. Every resolved IP for an
  * approved private IP, `.local`, `.ts.net` or internal domain must stay inside approvable private
- * ranges and never reach cloud metadata, link-local, loopback or Pi Bot's own services.
+ * ranges and never reach cloud metadata, link-local, loopback or 心腹的 own services.
  */
 export function scopedPrivateAddress(
   host: string,

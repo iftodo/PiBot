@@ -254,7 +254,7 @@ function notePathFromLink(file: string, hasSource: boolean): string {
   if (parts.some((part) => !part || part === "." || part === ".." || part.startsWith(".")))
     throw referenceInvalid();
   const extension = extname(file).toLowerCase();
-  // Before source IDs, Pi Bot only cited Markdown and stripped its final extension.
+  // Before source IDs, 心腹 only cited Markdown and stripped its final extension.
   if (!hasSource) return extension === ".md" ? file : `${file}.md`;
   if (!extension) return `${file}.md`;
   if (!localDocumentKind(file)) throw referenceInvalid();

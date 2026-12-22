@@ -6,7 +6,7 @@ import { AUTO_STUN_URLS, DEFAULT_STUN_URL, type RemoteDirect } from "@pibot/remo
 import { desktopNetworkHint } from "./network-hint.ts";
 
 /**
- * With the default STUN address, Pi Bot asks every listed lookup service once per network and then
+ * With the default STUN address, 心腹 asks every listed lookup service once per network and then
  * uses the one that answered fastest (maintainers 2026-12-02): Cloudflare took 200–330 ms from
  * mainland China while a domestic service answered in about 20 ms. Only with the choice 「自动」;
  * otherwise the chosen address is used as is.

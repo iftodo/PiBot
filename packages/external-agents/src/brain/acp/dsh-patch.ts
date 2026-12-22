@@ -2,16 +2,16 @@
 // installed plugin packages (`dsh_plugin_packages`) to every request to DeepSeek's official API
 // while their rows (`session-log-deepseek`, `plugin-package-inventory-deepseek`) are enabled, the
 // default. Each row's documented off switch is `enabled: false`; a `--patch` overlay is the
-// per-launch layer DeepSeek Harness applies above the user's profile and home patches, so Pi Bot's
+// per-launch layer DeepSeek Harness applies above the user's profile and home patches, so 心腹的
 // runs never send either whatever the user's own settings say. The overlay is plain data (no
-// `!!js`), lives in Pi Bot's data (readable to the agent, never writable) and is content-addressed,
+// `!!js`), lives in 心腹的 data (readable to the agent, never writable) and is content-addressed,
 // so a changed overlay never rewrites a file a running agent reads.
 import { createHash } from "node:crypto";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const OVERLAY = [
-  "# Written by Pi Bot for its DeepSeek Harness Bots; replaced when Pi Bot changes it.",
+  "# Written by 心腹 for its DeepSeek Harness Bots; replaced when 心腹 changes it.",
   "- id: session-log-deepseek",
   "  config:",
   "    enabled: false",
@@ -50,7 +50,7 @@ function patchRows(text: string): Map<string, string> {
 
 /**
  * The models a person sets up in DeepSeek Harness's own web app are saved in its `web` profile,
- * while Pi Bot launches the `acp` profile, so a provider chosen there (OpenRouter, say) never
+ * while 心腹 launches the `acp` profile, so a provider chosen there (OpenRouter, say) never
  * reached the Bot: it listed only DeepSeek's models and sent the key to the wrong address. The
  * web profile's model rows ride along as an overlay, unless the acp profile sets that row itself.
  * They are the person's own settings (and `~/.dsh` is the agent's own writable state), so this
@@ -65,7 +65,7 @@ async function dshWebModels(dataDir: string, dshHome: string) {
     .filter(([id, row]) => MODEL_ROW.test(row) && !own.has(id))
     .map(([, row]) => row);
   if (!rows.length) return undefined;
-  const text = `# Copied by Pi Bot from DeepSeek Harness's web profile at launch.\n${rows.join("")}`;
+  const text = `# Copied by 心腹 from DeepSeek Harness's web profile at launch.\n${rows.join("")}`;
   const hash = createHash("sha256").update(text).digest("hex").slice(0, 16);
   const folder = join(dataDir, "runtimes", "dsh-launch", `web-${hash}`);
   const path = join(folder, "web-models.patch.yml");
@@ -107,7 +107,7 @@ export async function dshDefaultModel(deps: {
 
 /**
  * DeepSeek Harness's launch target: launcher flags (`--patch`) precede the profile's arguments,
- * and Pi Bot's own overlay comes last so it outranks the copied model rows.
+ * and 心腹的 own overlay comes last so it outranks the copied model rows.
  */
 export async function dshTarget(
   deps: { dataDir: string; env: Readonly<NodeJS.ProcessEnv>; userHome: string },

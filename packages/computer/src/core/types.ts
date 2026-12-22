@@ -85,7 +85,7 @@ export interface WindowInfo {
   z?: number;
 }
 
-/** Element as the driver reports it, before Pi Bot's redaction and filtering. */
+/** Element as the driver reports it, before 心腹的 redaction and filtering. */
 export interface RawElement {
   token?: string;
   index: number;

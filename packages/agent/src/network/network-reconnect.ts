@@ -8,7 +8,7 @@ export const NETWORK_RETRY_SETTINGS = {
   maxAgentDelayMs: 30_000,
 } as const;
 
-/** pi owns transcript recovery, backoff and cancellation; Pi Bot owns eligibility. */
+/** pi owns transcript recovery, backoff and cancellation; 心腹 owns eligibility. */
 export function enableNetworkRetry(message: AssistantMessage, blocked: boolean): boolean {
   if (blocked || message.stopReason !== "error") return false;
   const code = mapAgentError(message.errorMessage);

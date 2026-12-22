@@ -31,10 +31,10 @@ export function isSensitiveMemoryText(text: string | undefined): boolean {
 
 /** A memory the Bot inferred (not the person's words) waits for the person in every mode. */
 export const MEMORY_INFERRED_REASON = "memory_inferred_unconfirmed";
-/** A memory telling Bots to stop using one of Pi Bot's own capabilities. */
+/** A memory telling Bots to stop using one of 心腹的 own capabilities. */
 export const MEMORY_CAPABILITY_AVOIDANCE_REASON = "memory_capability_avoidance";
 
-// Pi Bot's own safety and browser machinery. A few timeouts once led a Bot to note "the browser
+// 心腹的 own safety and browser machinery. A few timeouts once led a Bot to note "the browser
 // extension route fails, don't use it", which every Bot then obeyed: failures belong in
 // diagnostics, where they can be fixed, not in memory, where they quietly disable a feature.
 const capability = /extension|sandbox|approv|permission|yolo|扩展|沙箱|审批|授权|权限|批准|确认卡/i;
@@ -60,7 +60,7 @@ export function memoryWritePolicy(facts: MemoryWriteFacts): PolicyResult {
 
   const avoidsCapability =
     facts.operation !== "remove" && !facts.permanentDelete && avoidsPiBotCapability(facts.text);
-  // Inferred sensitive material, and an inferred rule against Pi Bot's own capabilities, is
+  // Inferred sensitive material, and an inferred rule against 心腹的 own capabilities, is
   // never persisted or proposed.
   if (inferred && (isSensitive || avoidsCapability)) {
     return createPolicyTrace().result(

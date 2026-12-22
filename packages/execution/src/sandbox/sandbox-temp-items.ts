@@ -1,4 +1,4 @@
-// Pi Bot's own folders inside the OS temp folder, and how a refused read there is reported. One
+// 心腹的 own folders inside the OS temp folder, and how a refused read there is reported. One
 // table for temp-boundary.ts (which hides them), the read path (sandbox-violations.ts) and the
 // write path (sandbox-block.ts), so the three cannot disagree about whose folder is whose.
 import { join, relative, sep } from "node:path";
@@ -17,7 +17,7 @@ export function isRunTempNamespace(name: string) {
 }
 
 /**
- * Anything Pi Bot keeps straight in the OS temp folder: every run's private folder plus the agent
+ * Anything 心腹 keeps straight in the OS temp folder: every run's private folder plus the agent
  * temp parent and the SRT socket folders. Another run's entry here is never this command's to read
  * or to open on a card.
  */
@@ -49,7 +49,7 @@ export function tempReadItem(path: string, context: ViolationContext): Violation
       (root) =>
         within(root, entry) && entry !== root && AGENT_TEMP_PARENT.test(relative(root, entry)),
     );
-  // If a real protected root (Pi Bot dataDir, browser profile, credential store) also covers this
+  // If a real protected root (心腹 dataDir, browser profile, credential store) also covers this
   // path, keep it as protected_read rather than treating it as shared OS temp.
   if (context.denyRead.some((deny) => !isTempDenyRoot(deny) && within(deny, path)))
     return undefined;
@@ -67,6 +67,6 @@ export function tempReadItem(path: string, context: ViolationContext): Violation
   }
   // Reading macOS `$TMPDIR` (`/private/var/folders/.../T`) or other entries under shared OS temp
   // stays denied inside the sandbox, but must not be tagged `protected_read` (which is for
-  // browser profiles / Pi Bot data and vetoes offering a user-confirmed run outside isolation).
+  // browser profiles / 心腹 data and vetoes offering a user-confirmed run outside isolation).
   return { item: { kind: "other", rule: "system_temp", target: "sandbox" }, strong: false };
 }

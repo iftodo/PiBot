@@ -55,8 +55,8 @@ export function registerPiManager(
         ...card,
         lead: say(
           language,
-          "这项申请来自 ACP 会话。请核对下方对象，再在 Pi Bot 内确认。",
-          "This request came from an ACP session. Review the details below and confirm in Pi Bot.",
+          "这项申请来自 ACP 会话。请核对下方对象，再在 心腹 内确认。",
+          "This request came from an ACP session. Review the details below and confirm in 心腹.",
         ),
       };
     };

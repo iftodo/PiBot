@@ -160,7 +160,7 @@ export async function executeFileTool(
     const content = json(runtime, result);
     const skill = runtime.markSkillUsed(path);
     if (!skill) return { text: content };
-    // After the JSON and labelled as Pi Bot's own check, so it never reads as skill text.
+    // After the JSON and labelled as 心腹的 own check, so it never reads as skill text.
     const note = await runtime.skillReadNote?.(path, signal);
     const text = note ? `${content}\n\n${note}` : content;
     return {

@@ -94,7 +94,7 @@ export async function prepareSandboxHost(options: {
         TMPDIR: dir,
       };
   return {
-    // The separately signed helper Node, never Pi Bot's own executable.
+    // The separately signed helper Node, never 心腹的 own executable.
     executable: childNodeRuntime().executable,
     args: options.args ?? [options.scriptPath ?? hostScript()],
     env,

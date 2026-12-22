@@ -27,41 +27,41 @@ type Sibling =
 
 const text = {
   zh: {
-    title: "[Pi Bot 的检查结果，不是技能内容]",
+    title: "[心腹 的检查结果，不是技能内容]",
     siblings: "这个技能用 ../ 指向的其他技能文件夹（导入后不在 ../ 旁边，请按下面的实际位置读）：",
     given: (name: string, folder: string) =>
       `- ../${name}/ → 实际在 ${folder}（已给这个 Bot 的技能「${name}」）`,
     notGiven: (name: string) =>
       `- ../${name}/ → 技能「${name}」已导入，但没有给这个 Bot；用户可以在「连接 → 技能」里把它给这个 Bot`,
-    missing: (name: string) => `- ../${name}/ → Pi Bot 里没有导入名为「${name}」的技能`,
+    missing: (name: string) => `- ../${name}/ → 心腹 里没有导入名为「${name}」的技能`,
     programs: "这个技能要用的程序：",
     found: (name: string) => `- ${name}：已在这台电脑上找到`,
     notFound: (name: string) => `- ${name}：这台电脑上没有找到`,
     unknown: (name: string) => `- ${name}：无法确认是否已安装`,
     install: (command: string) => `（技能给出的安装命令：${command}）`,
     managed: (name: string, version: string) =>
-      `- ${name}：Pi Bot 已把它装在自己的文件夹里（版本 ${version}），直接运行即可`,
+      `- ${name}：心腹 已把它装在自己的文件夹里（版本 ${version}），直接运行即可`,
     offer: (pkg: string) =>
-      `（Pi Bot 可以替用户安装 ${pkg}：请告诉用户在技能详情里点「让 Pi Bot 安装」，不要自己安装）`,
+      `（心腹 可以替用户安装 ${pkg}：请告诉用户在技能详情里点「让 心腹 安装」，不要自己安装）`,
   },
   en: {
-    title: "[Pi Bot's check, not part of the skill]",
+    title: "[心腹的 check, not part of the skill]",
     siblings:
       "Other skill folders this skill points at with ../ (after import they are not next to it; read them at the real location below):",
     given: (name: string, folder: string) =>
       `- ../${name}/ → actually at ${folder} (skill "${name}", given to this Bot)`,
     notGiven: (name: string) =>
       `- ../${name}/ → skill "${name}" is imported but not given to this Bot; the user can give it in Connections → Skills`,
-    missing: (name: string) => `- ../${name}/ → no skill named "${name}" is imported into Pi Bot`,
+    missing: (name: string) => `- ../${name}/ → no skill named "${name}" is imported into 心腹`,
     programs: "Programs this skill uses:",
     found: (name: string) => `- ${name}: found on this computer`,
     notFound: (name: string) => `- ${name}: not found on this computer`,
     unknown: (name: string) => `- ${name}: could not check whether it is installed`,
     install: (command: string) => ` (the skill's install command: ${command})`,
     managed: (name: string, version: string) =>
-      `- ${name}: installed by Pi Bot in its own folder (version ${version}); run it directly`,
+      `- ${name}: installed by 心腹 in its own folder (version ${version}); run it directly`,
     offer: (pkg: string) =>
-      ` (Pi Bot can install ${pkg} for the user: ask them to choose "Let Pi Bot install it" in the skill details; do not install it yourself)`,
+      ` (心腹 can install ${pkg} for the user: ask them to choose "Let 心腹 install it" in the skill details; do not install it yourself)`,
   },
 } as const;
 

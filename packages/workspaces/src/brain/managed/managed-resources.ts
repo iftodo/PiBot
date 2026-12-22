@@ -191,7 +191,7 @@ export function createManagedResources(
         const scope = await local.changes.scope(target, signal);
         if (owner.getStore() !== undefined && owner.getStore() !== scope.botId)
           managedError("managed_source_changed");
-        // A working folder Pi Bot may not manage (one inside a protected location such as
+        // A working folder 心腹 may not manage (one inside a protected location such as
         // ~/.claude) still lets the conversation branch; only file restores need it, and the
         // caller refuses those (maintainers 2026-11-18: 小译's folder blocked retry with no files).
         const managed = await authority.read(scope, signal).then(

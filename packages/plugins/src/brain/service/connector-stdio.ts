@@ -79,7 +79,7 @@ export async function startStdioStream(options: StdioStartOptions): Promise<Conn
   const roots = options.importedRoots;
   let command: string | undefined;
   try {
-    // Inside the try: finding Pi Bot's own Node can already refuse, and that is a start failure
+    // Inside the try: finding 心腹的 own Node can already refuse, and that is a start failure
     // the person should see a reason for, like any other.
     command = bundledNodeCommand(options.command, roots !== undefined);
     const common = {

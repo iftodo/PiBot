@@ -1,5 +1,5 @@
-// Pi Bot's own MCP server for external agents, the only way an agent reaches
-// Pi Bot's tools. Each agent session gets a random token in its `pibot` MCP configuration; the
+// 心腹的 own MCP server for external agents, the only way an agent reaches
+// 心腹的 tools. Each agent session gets a random token in its `pibot` MCP configuration; the
 // relay the agent starts (pibot-mcp-bridge.ts) presents it once per connection. A connection is
 // accepted only while that session's topic has a turn running, every call is checked against the
 // running turn again, and the token dies with its session. Tokens are never logged or stored.
@@ -132,7 +132,7 @@ export class PibotBridge {
 
   /**
    * A new session's credential and its `pibot` MCP entry (ACP `mcpServers`). The token appears
-   * only in that entry; Pi Bot keeps its digest.
+   * only in that entry; 心腹 keeps its digest.
    */
   issue(key: TopicKey) {
     const token = randomBytes(32).toString("hex");
@@ -248,7 +248,7 @@ export class PibotBridge {
   private async serve(socket: Socket, entry: SessionEntry) {
     await serveToolsOnStream(socket, {
       name: "pibot",
-      title: "Pi Bot",
+      title: "心腹",
       version: "1",
       listTools: () => bridgeToolListing(this.deps.local),
       callTool: async (name, args, signal) => {

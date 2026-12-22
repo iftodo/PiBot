@@ -31,7 +31,7 @@ export const channelsZh = {
   "channels.disconnect": "断开",
   "channels.remove": "移除",
   "channels.removeConfirm":
-    "移除 {platform} 连接？这会忘记该平台的凭据、授权的人和群对应关系，Pi Bot 里的历史对话不会删除。",
+    "移除 {platform} 连接？这会忘记该平台的凭据、授权的人和群对应关系，心腹 里的历史对话不会删除。",
   "channels.manage": "管理",
   "channels.edit": "编辑",
   "channels.save": "保存",
@@ -49,7 +49,7 @@ export const channelsZh = {
   "channels.openProxy": "检查代理设置",
   "channels.disclosure.title": "连接前请了解",
   "channels.disclosure.body":
-    "在{platform}里和 Pi 说的话、Bot 的回复和通知，会经过{company}的服务器。Pi Bot 自己不经手这些消息，只在你的电脑上处理。电脑睡眠或关机时，Pi 不会回复。",
+    "在{platform}里和 Pi 说的话、Bot 的回复和通知，会经过{company}的服务器。心腹 自己不经手这些消息，只在你的电脑上处理。电脑睡眠或关机时，Pi 不会回复。",
   "channels.disclosure.accept": "我了解，继续",
   "channels.company.telegram": "Telegram",
   "channels.company.feishu": "飞书（字节跳动）",
@@ -164,13 +164,13 @@ export const channelsZh = {
   "channels.groups.pending": "等待确认",
   "channels.groups.active": "已启用",
   "channels.groups.blocked": "已停用",
-  "channels.groups.unmapped": "尚未指定对应的 Pi Bot 群",
+  "channels.groups.unmapped": "尚未指定对应的 心腹 群",
   "channels.groups.mappedTo": "对应：{name}",
   "channels.groups.configure": "设置",
   "channels.groups.editTitle": "设置群「{title}」",
-  "channels.groups.targetLabel": "对应的 Pi Bot 群或 Bot",
+  "channels.groups.targetLabel": "对应的 心腹 群或 Bot",
   "channels.groups.statusLabel": "群状态",
-  "channels.groups.emptyGroups": "还没有可用的 Pi Bot 群",
+  "channels.groups.emptyGroups": "还没有可用的 心腹 群",
   "channels.notify.title": "审批和通知",
   "channels.notify.approvals": "在私聊里审批",
   "channels.notify.approvalsNote":
@@ -183,7 +183,7 @@ export const channelsZh = {
   "channels.notify.sendToHint": "不勾选具体私聊时，自动发到主人最近用过的那个私聊。",
   "channels.notify.summaries": "通知里带内容摘要",
   "channels.notify.summariesHint":
-    "关闭时只发「小研：回复完成」这类短句，内容在 Pi Bot 里看。打开后摘要会经过平台的服务器。",
+    "关闭时只发「小研：回复完成」这类短句，内容在 心腹 里看。打开后摘要会经过平台的服务器。",
   "channels.notify.quiet": "免打扰时段",
   "channels.notify.quietNote": "期间只发审批，其他通知结束后合并成一条",
   "channels.notify.quietOff": "关闭",
@@ -200,7 +200,7 @@ export const channelsZh = {
   "channels.notify.event.background_done": "后台任务结束",
   "channels.privacy.title": "隐私详情",
   "channels.privacy.body":
-    "通讯软件接入默认关闭。开启后，本机直接向对应平台官方服务器建立出站连接，不经过 Pi Bot 的中继或任何第三方服务器。发出的消息、回复和通知会经过该平台的服务器，并受其隐私政策约束。你发给 Bot 的图片和文件会下载到这台电脑的 Pi Bot 数据目录。机器人令牌与密钥只保存在系统凭据存储里，消息正文不写入数据库或审计日志。",
+    "通讯软件接入默认关闭。开启后，本机直接向对应平台官方服务器建立出站连接，不经过 心腹 的中继或任何第三方服务器。发出的消息、回复和通知会经过该平台的服务器，并受其隐私政策约束。你发给 Bot 的图片和文件会下载到这台电脑的 心腹 数据目录。机器人令牌与密钥只保存在系统凭据存储里，消息正文不写入数据库或审计日志。",
   "channels.profile.title": "在通讯软件里找它",
   "channels.profile.empty": "还没连接通讯软件",
   "channels.profile.connected": "{platform}：输入「{name}」直达",
@@ -216,14 +216,14 @@ export const channelsZh = {
 
   // Written by Pi inside the messaging app, in the owner's language.
   "channels.im.pairing":
-    "你好，我是 Pi。你的配对码是 {code}，请让 Pi Bot 的主人在电脑上确认（1 小时内有效）。",
+    "你好，我是 Pi。你的配对码是 {code}，请让 心腹 的主人在电脑上确认（1 小时内有效）。",
   "channels.im.pairingOwner":
-    "你好，我是 Pi。请在电脑上的 Pi Bot 里确认配对码 {code}，确认后你就是主人（1 小时内有效）。",
+    "你好，我是 Pi。请在电脑上的 心腹 里确认配对码 {code}，确认后你就是主人（1 小时内有效）。",
   "channels.im.needsOwner": "需要主人授权后才能用。",
   "channels.im.groupPending": "等主人确认（已在私聊里发给主人确认这个群怎么用）。",
   "channels.im.groupSetup":
-    "我被拉进了群「{title}」。这个群对应 Pi Bot 里的哪个群、哪些 Bot 参与、谁能指挥？",
-  "channels.im.groupSetup.createNew": "新建 Pi Bot 群「{title}」",
+    "我被拉进了群「{title}」。这个群对应 心腹 里的哪个群、哪些 Bot 参与、谁能指挥？",
+  "channels.im.groupSetup.createNew": "新建 心腹 群「{title}」",
   "channels.im.groupSetup.bindExisting": "绑定「{name}」",
   "channels.im.groupSetup.block": "停用此群",
   "channels.im.groupSetup.bound": "已将群「{title}」绑定到「{target}」。群里谁可以指挥？",
@@ -251,16 +251,16 @@ export const channelsZh = {
   "channels.im.question.answeredElsewhere": "已在其他端回答。",
   "channels.im.question.expired": "这个问题已经回答或失效。",
   "channels.im.question.batchMore":
-    "另有 {count} 个决定在 Pi Bot 的「需要你」里等你，按挡住的步数排好了。",
-  "channels.im.notAllowed": "你还不能找{name}。可以请主人在 Pi Bot 里给你开通。",
+    "另有 {count} 个决定在 心腹 的「需要你」里等你，按挡住的步数排好了。",
+  "channels.im.notAllowed": "你还不能找{name}。可以请主人在 心腹 里给你开通。",
   "channels.im.multiBotNoGroup":
-    "这几个 Bot 还没有共同的群。请主人在 Pi Bot 里建好群，再在这里找它们。",
+    "这几个 Bot 还没有共同的群。请主人在 心腹 里建好群，再在这里找它们。",
   "channels.im.whoTitle": "找谁？",
   "channels.im.whoNumbered": "回数字选择：",
   "channels.im.ambiguous": "有几个叫「{name}」的，你找哪个？",
   "channels.im.notFound": "没找到「{name}」。",
-  "channels.im.openInPiBot": "在 Pi Bot 里打开",
-  "channels.im.offline": "电脑上的 Pi Bot 没在运行，打开后再说。",
+  "channels.im.openInPiBot": "在 心腹 里打开",
+  "channels.im.offline": "电脑上的 心腹 没在运行，打开后再说。",
   "channels.im.hello":
     "你好，我是 Pi。直接说事就行；发 /switch 换 Bot，或输入「名字 + 空格 + 内容」只发一条。",
   "channels.im.hello.text":
@@ -287,7 +287,7 @@ export const channelsZh = {
   "channels.im.help.empty": "当前 Bot 暂无其他命令。",
   "channels.im.help.more": "发 /help（命令）看常用命令",
   "channels.im.help.rest":
-    "……还有 {count} 个，直接发 /命令名 就能用，全部列表在 Pi Bot 里这个 Bot 的输入框打 / 查看。",
+    "……还有 {count} 个，直接发 /命令名 就能用，全部列表在 心腹 里这个 Bot 的输入框打 / 查看。",
   "channels.im.command.unknown": "当前 Bot 没有 /{name} 这个命令。",
   "channels.im.failed": "没能交给{name}，请稍后再试。",
   "channels.im.approval.title": "{bot} 需要你确认",
@@ -295,7 +295,7 @@ export const channelsZh = {
   "channels.im.approval.round": "这一轮都允许",
   "channels.im.approval.phoneConversation": "这个对话里都允许",
   "channels.im.approval.deny": "拒绝",
-  "channels.im.approval.localOnly": "这一步需要到 Pi Bot 里处理（电脑或手机端）。",
+  "channels.im.approval.localOnly": "这一步需要到 心腹 里处理（电脑或手机端）。",
   "channels.im.approval.ownerOnly": "只有主人能审批。",
   "channels.im.approval.resolved": "已在{place}处理：{decision}",
   "channels.im.approval.expired": "这条审批已经过期。",
@@ -306,7 +306,7 @@ export const channelsZh = {
   "channels.im.approval.numberInvalid": "这条审批没有这个选项，请回复上面列出的数字。",
   "channels.im.approval.oneTimeOnly": "这条审批已暂停，现在只能「允许这一次」或「拒绝」。",
   "channels.im.notice.reply_done": "{bot}：回复完成",
-  "channels.im.file.notSent": "「{name}」没发到这里（{reason}），在 Pi Bot 里能看到",
+  "channels.im.file.notSent": "「{name}」没发到这里（{reason}），在 心腹 里能看到",
   "channels.im.file.tooLarge": "超过这个平台的大小上限",
   "channels.im.file.unsupported": "这个平台暂时不能发文件",
   "channels.im.file.failed": "上传失败",
@@ -379,7 +379,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.disconnect": "Disconnect",
   "channels.remove": "Remove",
   "channels.removeConfirm":
-    "Remove the {platform} connection? This forgets its credentials, authorized people and group mappings. Your Pi Bot conversations stay.",
+    "Remove the {platform} connection? This forgets its credentials, authorized people and group mappings. Your 心腹 conversations stay.",
   "channels.manage": "Manage",
   "channels.edit": "Edit",
   "channels.save": "Save",
@@ -397,7 +397,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.openProxy": "Check proxy settings",
   "channels.disclosure.title": "Before you connect",
   "channels.disclosure.body":
-    "What you say to Pi in {platform}, your Bots' replies and notifications pass through {company}'s servers. Pi Bot itself does not handle these messages anywhere but on your computer. Pi does not reply while your computer sleeps or is off.",
+    "What you say to Pi in {platform}, your Bots' replies and notifications pass through {company}'s servers. 心腹 itself does not handle these messages anywhere but on your computer. Pi does not reply while your computer sleeps or is off.",
   "channels.disclosure.accept": "I understand, continue",
   "channels.company.telegram": "Telegram",
   "channels.company.feishu": "Feishu / Lark (ByteDance)",
@@ -478,7 +478,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
     "Another computer is connected to this bot. Only one computer can connect at a time.",
   "channels.failure.session_expired": "The session expired. Reconnect to continue.",
   "channels.failure.platform_unavailable":
-    "{platform} is temporarily unavailable. Pi Bot retries by itself.",
+    "{platform} is temporarily unavailable. 心腹 retries by itself.",
   "channels.failure.unsupported": "The {platform} adapter is not enabled in this build yet.",
   "channels.failure.secrets_unavailable":
     "Cannot read the system credential store. Unlock it and try again.",
@@ -523,13 +523,13 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.groups.pending": "Waiting for setup",
   "channels.groups.active": "Active",
   "channels.groups.blocked": "Blocked",
-  "channels.groups.unmapped": "Not linked to a Pi Bot group yet",
+  "channels.groups.unmapped": "Not linked to a 心腹 group yet",
   "channels.groups.mappedTo": "Linked to: {name}",
   "channels.groups.configure": "Configure",
   "channels.groups.editTitle": 'Configure group "{title}"',
-  "channels.groups.targetLabel": "Linked Pi Bot group or Bot",
+  "channels.groups.targetLabel": "Linked 心腹 group or Bot",
   "channels.groups.statusLabel": "Group status",
-  "channels.groups.emptyGroups": "No Pi Bot groups yet",
+  "channels.groups.emptyGroups": "No 心腹 groups yet",
   "channels.notify.title": "Approvals and notifications",
   "channels.notify.approvals": "Approve in the private chat",
   "channels.notify.approvalsNote":
@@ -560,7 +560,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.notify.event.background_done": "Background task finished",
   "channels.privacy.title": "Privacy details",
   "channels.privacy.body":
-    "Messaging app connections are off by default. When enabled, this computer connects directly to each platform's official servers — never through Pi Bot's relay or any third-party service. Messages, replies and notifications pass through that platform's servers under its privacy policy. Images and files you send to a Bot are downloaded to Pi Bot's data folder on this computer. Bot tokens and secrets stay in your system credential store, and message text is never saved to the channel database or audit log.",
+    "Messaging app connections are off by default. When enabled, this computer connects directly to each platform's official servers — never through 心腹的 relay or any third-party service. Messages, replies and notifications pass through that platform's servers under its privacy policy. Images and files you send to a Bot are downloaded to 心腹的 data folder on this computer. Bot tokens and secrets stay in your system credential store, and message text is never saved to the channel database or audit log.",
   "channels.profile.title": "Find this Bot in messaging apps",
   "channels.profile.empty": "No messaging apps connected",
   "channels.profile.connected": "{platform}: Type “{name}” to reach this Bot",
@@ -577,15 +577,15 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.sourceNamed": "From {platform} · {name}",
 
   "channels.im.pairing":
-    "Hi, I'm Pi. Your pairing code is {code}. Ask the owner of this Pi Bot to confirm it on their computer (valid for 1 hour).",
+    "Hi, I'm Pi. Your pairing code is {code}. Ask the owner of this 心腹 to confirm it on their computer (valid for 1 hour).",
   "channels.im.pairingOwner":
-    "Hi, I'm Pi. Confirm the pairing code {code} in Pi Bot on your computer to become the owner (valid for 1 hour).",
+    "Hi, I'm Pi. Confirm the pairing code {code} in 心腹 on your computer to become the owner (valid for 1 hour).",
   "channels.im.needsOwner": "Owner authorization is required before you can use Pi.",
   "channels.im.groupPending":
     "Waiting for owner confirmation (sent a setup card to the owner in private chat).",
   "channels.im.groupSetup":
-    'I was added to the group "{title}". Which Pi Bot group should it use, which Bots take part, and who may direct them?',
-  "channels.im.groupSetup.createNew": 'Create Pi Bot group "{title}"',
+    'I was added to the group "{title}". Which 心腹 group should it use, which Bots take part, and who may direct them?',
+  "channels.im.groupSetup.createNew": 'Create 心腹 group "{title}"',
   "channels.im.groupSetup.bindExisting": 'Link to "{name}"',
   "channels.im.groupSetup.block": "Block this group",
   "channels.im.groupSetup.bound": 'Linked group "{title}" to "{target}". Who may direct it?',
@@ -614,16 +614,16 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.im.question.answeredElsewhere": "Answered elsewhere.",
   "channels.im.question.expired": "This question was already answered or expired.",
   "channels.im.question.batchMore":
-    "More decisions waiting in Needs you in Pi Bot: {count}, sorted by how many steps each one blocks.",
-  "channels.im.notAllowed": "You can't reach {name} yet. Ask the owner to allow it in Pi Bot.",
+    "More decisions waiting in Needs you in 心腹: {count}, sorted by how many steps each one blocks.",
+  "channels.im.notAllowed": "You can't reach {name} yet. Ask the owner to allow it in 心腹.",
   "channels.im.multiBotNoGroup":
-    "These Bots don't share a group yet. Ask the owner to create one in Pi Bot, then reach them here.",
+    "These Bots don't share a group yet. Ask the owner to create one in 心腹, then reach them here.",
   "channels.im.whoTitle": "Who do you want?",
   "channels.im.whoNumbered": "Reply with a number:",
   "channels.im.ambiguous": 'There is more than one "{name}". Which one?',
   "channels.im.notFound": 'Couldn\'t find "{name}".',
-  "channels.im.openInPiBot": "Open in Pi Bot",
-  "channels.im.offline": "Pi Bot isn't running on the computer. Try again once it's open.",
+  "channels.im.openInPiBot": "Open in 心腹",
+  "channels.im.offline": "心腹 isn't running on the computer. Try again once it's open.",
   "channels.im.hello":
     "Hi, I'm Pi. Just tell me what you need; send /switch to change Bots, or type a name, a space, and your message to reach a Bot for one message.",
   "channels.im.hello.text":
@@ -652,7 +652,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.im.help.empty": "The current Bot has no other commands.",
   "channels.im.help.more": "Send /help (commands) for the main ones.",
   "channels.im.help.rest":
-    "…and {count} more. Send /name to use one; type / in this Bot’s message box in Pi Bot for the full list.",
+    "…and {count} more. Send /name to use one; type / in this Bot’s message box in 心腹 for the full list.",
   "channels.im.command.unknown": "The current Bot doesn’t have a /{name} command.",
   "channels.im.failed": "Couldn't pass this to {name}. Try again in a moment.",
   "channels.im.approval.title": "{bot} needs your OK",
@@ -661,7 +661,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.im.approval.phoneConversation": "Allow in this conversation",
   "channels.im.approval.deny": "Deny",
   "channels.im.approval.localOnly":
-    "Please handle this step in Pi Bot (on your computer or phone).",
+    "Please handle this step in 心腹 (on your computer or phone).",
   "channels.im.approval.ownerOnly": "Only the owner can approve.",
   "channels.im.approval.resolved": "Handled on the {place}: {decision}",
   "channels.im.approval.expired": "This approval has expired.",
@@ -674,7 +674,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.im.approval.oneTimeOnly":
     "This approval is paused. You can only allow it once or deny it now.",
   "channels.im.notice.reply_done": "{bot}: reply finished",
-  "channels.im.file.notSent": '"{name}" was not sent here ({reason}); it is in Pi Bot',
+  "channels.im.file.notSent": '"{name}" was not sent here ({reason}); it is in 心腹',
   "channels.im.file.tooLarge": "over this platform's size limit",
   "channels.im.file.unsupported": "this platform cannot take files yet",
   "channels.im.file.failed": "upload failed",

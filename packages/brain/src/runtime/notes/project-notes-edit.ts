@@ -55,7 +55,7 @@ export function projectNotesEdit(input: z.infer<typeof projectNotesInput>, langu
   )
     throw invalid();
   const eol = before.includes("\r\n") ? "\r\n" : "\n";
-  const title = language === "zh" ? "Pi Bot 记下的项目背景" : "Project notes from Pi Bot";
+  const title = language === "zh" ? "心腹 记下的项目背景" : "Project notes from 心腹";
   const section = [OPEN, `## ${title}`, "", input.text.replace(/\r?\n/g, eol), CLOSE].join(eol);
   const oldSection = start >= 0 ? before.slice(start, end + CLOSE.length) : "";
   const content =

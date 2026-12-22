@@ -42,7 +42,7 @@ export const groupPlanZh = {
   gpGroupResumedToast: "已继续",
   gpDesktopOnly: "修改计划请在电脑上操作。",
   gpDecisionOlderHost:
-    "这台电脑上的 Pi Bot 较旧，手机端暂只支持「再试一次」；跳过、改派或确认通过请在电脑上处理，或更新电脑端。",
+    "这台电脑上的 心腹 较旧，手机端暂只支持「再试一次」；跳过、改派或确认通过请在电脑上处理，或更新电脑端。",
   gpDecisionApplied: "已记录你的选择",
   gpDecisionViewChanges: "看改动",
   gpBack: "返回",
@@ -138,7 +138,7 @@ export const groupPlanEn: Record<keyof typeof groupPlanZh, string> = {
   gpGroupResumedToast: "Resumed",
   gpDesktopOnly: "Edit the plan on your computer.",
   gpDecisionOlderHost:
-    "This computer runs an older Pi Bot. Only Try again is supported from the phone here; skip, reassign, or accept on your computer, or update desktop.",
+    "This computer runs an older 心腹. Only Try again is supported from the phone here; skip, reassign, or accept on your computer, or update desktop.",
   gpDecisionApplied: "Your choice was recorded",
   gpDecisionViewChanges: "Changes",
   gpBack: "Back",

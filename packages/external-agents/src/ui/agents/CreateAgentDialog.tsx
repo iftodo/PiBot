@@ -311,7 +311,7 @@ export function CreateAgentDialog({
             }}
           />
           <p className={styles.note}>
-            {/* An agent that does not ask inside Pi Bot's sandbox says so in place of the usual line. */}
+            {/* An agent that does not ask inside 心腹的 sandbox says so in place of the usual line. */}
             {wsl && sandboxAvailable && !runUnisolated
               ? t("externalAgents.wsl.sandboxHint", { distro: wsl.distro })
               : t(

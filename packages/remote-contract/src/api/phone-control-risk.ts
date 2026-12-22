@@ -203,7 +203,7 @@ const BLOCKED_NAMES = [
   /1password|bitwarden|lastpass|keepass|dashlane/i,
   /authenticator|身份验证器/i,
 ];
-// Apps a Bot could use to give itself more power: Pi Bot itself (its approval cards, switches and
+// Apps a Bot could use to give itself more power: 心腹 itself (its approval cards, switches and
 // settings), the system permission dialog and the package installer. Shown by name, never acted on.
 export const PROTECTED_PHONE_APP_IDS: readonly string[] = [
   "space.pibot.mobile",
@@ -239,7 +239,7 @@ export function isBlockedPhoneApp(app: { id?: string; name?: string }): boolean 
   return !!app.name && BLOCKED_NAMES.some((pattern) => pattern.test(app.name ?? ""));
 }
 
-/** Pi Bot itself, the permission dialog or the installer: a Bot never reads or acts in them. */
+/** 心腹 itself, the permission dialog or the installer: a Bot never reads or acts in them. */
 export function isProtectedPhoneApp(app: { id?: string; name?: string }): boolean {
   const id = app.id?.toLowerCase();
   if (id && PROTECTED_PHONE_APP_IDS.includes(id)) return true;
@@ -458,7 +458,7 @@ export function phoneStepRisks(
 
 /**
  * Nothing of a blocked app (name, content, picture) reaches a Bot; only that one is in front. A
- * protected app keeps its name so the Bot can say why it stopped (Pi Bot itself, a permission
+ * protected app keeps its name so the Bot can say why it stopped (心腹 itself, a permission
  * dialog, the installer); its content is withheld all the same.
  */
 export function hideBlockedApp(screen: PhoneScreen): PhoneScreen {

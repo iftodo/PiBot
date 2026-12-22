@@ -254,7 +254,7 @@ function configFolder(text: string, program: string): string | undefined {
     if (match[0] === expected) return expected;
 }
 
-/** A package Pi Bot may install into its own folder, after a person confirms name and version. */
+/** A package 心腹 may install into its own folder, after a person confirms name and version. */
 export interface SkillToolOffer {
   manager: "npm" | "pypi";
   package: string;
@@ -262,7 +262,7 @@ export interface SkillToolOffer {
   version?: string;
 }
 
-/** What the skill checks borrow from the installer, so a program Pi Bot installed counts. */
+/** What the skill checks borrow from the installer, so a program 心腹 installed counts. */
 export interface SkillToolLookup {
   installed(program: string): Promise<{ version: string; toolId: string } | undefined>;
   /** Remembers an offer derived from a skill, so only those can be planned and installed. */
@@ -330,7 +330,7 @@ const SYSTEM_TABLE: Readonly<Record<string, SystemPackages>> = {
   pandoc: { brew: "pandoc", winget: "JohnMacFarlane.Pandoc", apt: "pandoc", dnf: "pandoc" },
   // winget-pkgs manifests/o/oschwartz10612/Poppler: a portable zip whose pdf*.exe files winget
   // links into its Links folder on the user PATH (a first portable install adds that folder, which
-  // Pi Bot then sees only after it restarts; the still-missing line says so).
+  // 心腹 then sees only after it restarts; the still-missing line says so).
   poppler: {
     brew: "poppler",
     winget: "oschwartz10612.Poppler",
@@ -372,7 +372,7 @@ const SYSTEM_PROGRAMS: Readonly<Record<string, string>> = {
 };
 
 /**
- * Commands a person can copy to install a system program (Pi Bot never runs them): the skill's own
+ * Commands a person can copy to install a system program (心腹 never runs them): the skill's own
  * simple `brew` / `winget` / `apt` / `dnf` line for this platform, else a small fixed table.
  */
 export function systemInstallCommands(

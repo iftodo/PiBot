@@ -47,7 +47,7 @@ export interface WinNativeInstallResult {
 /**
  * Installs the Windows native sandbox (`srt-sandbox` account + WFP egress fence) via
  * `@anthropic-ai/sandbox-runtime`'s elevated installer. Always passes `skipProfileGrant: true`
- * so the user's profile is never opened broadly; Pi Bot grants only explicit workspace and
+ * so the user's profile is never opened broadly; 心腹 grants only explicit workspace and
  * toolchain paths per session.
  */
 export async function installWinNativeSandbox(

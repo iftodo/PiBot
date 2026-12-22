@@ -35,7 +35,7 @@ import type { VaultAccess } from "./obsidian.ts";
  *
  * Owner decision 2026-11-05: assigning a vault to this Bot or group *is* the consent to read it, so
  * an "ask" here is taken as allowed and no card is raised; the audit record below is where that
- * consent stays visible. A "deny" (system folders, Pi Bot's own data, secrets) still refuses, which
+ * consent stays visible. A "deny" (system folders, 心腹的 own data, secrets) still refuses, which
  * keeps a mistakenly chosen home folder from becoming readable. Only sources assigned to this Bot
  * or group reach this function at all: `selectSources` reads the assignment on every call.
  */

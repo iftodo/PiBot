@@ -7,25 +7,25 @@ export const externalAgentsZh = {
   "externalAgents.memory.scopedNote":
     "将这个 Bot 自己的、当前群和当前项目的相关记忆发送给 Agent 及它的模型服务商。不会共享其他 Bot 或群的记忆；默认关闭，关闭后不再发送但无法收回之前发送的内容。",
   "externalAgents.memory.extractionNote":
-    "使用 Pi Bot 配置的记忆模型，从 Pi Bot 中保存的聊天整理新的记忆候选，须确认后才保存。不读取外部 Agent 的历史对话。默认关闭。",
+    "使用 心腹 配置的记忆模型，从 心腹 中保存的聊天整理新的记忆候选，须确认后才保存。不读取外部 Agent 的历史对话。默认关闭。",
   "externalAgents.category": "外部 Agent",
   "externalAgents.categoryHint":
-    "外部 Agent 是你电脑上已经装好的编程助手，在 Pi Bot 里作为 Bot 使用。",
+    "外部 Agent 是你电脑上已经装好的编程助手，在 心腹 里作为 Bot 使用。",
   "externalAgents.detectAgain": "重新检测",
   "externalAgents.detecting": "正在查看这台电脑上装了哪些……",
   "externalAgents.detectFailed": "没能查看这台电脑上的程序，请稍后重试。",
   "externalAgents.retry": "再试一次",
   "externalAgents.privacyNote":
-    "Pi Bot 在启动后不久和你打开这一类时查看这些程序装没装（只看程序路径和版本），不读它们的账号和对话。",
+    "心腹 在启动后不久和你打开这一类时查看这些程序装没装（只看程序路径和版本），不读它们的账号和对话。",
   "externalAgents.installed": "已安装",
   "externalAgents.notInstalled": "未安装",
   "externalAgents.installHelp": "安装说明",
   "externalAgents.notFound": "未在这台电脑上找到",
   "externalAgents.preview": "开发预览",
   "externalAgents.agentNote.dsh":
-    "DeepSeek 仍把 DeepSeek Harness 标为开发预览，版本之间可能不兼容，遇到问题先更新到最新版。第一次用前在终端运行 dsh web，在「设置 → 模型」里给要用的模型服务（如 DeepSeek、OpenRouter）填好 API 密钥并点「保存」。只放在终端环境变量里的密钥，Pi Bot 启动的 DeepSeek Harness 读不到。Pi Bot 不读、不保存这些密钥。",
+    "DeepSeek 仍把 DeepSeek Harness 标为开发预览，版本之间可能不兼容，遇到问题先更新到最新版。第一次用前在终端运行 dsh web，在「设置 → 模型」里给要用的模型服务（如 DeepSeek、OpenRouter）填好 API 密钥并点「保存」。只放在终端环境变量里的密钥，心腹 启动的 DeepSeek Harness 读不到。心腹 不读、不保存这些密钥。",
   "externalAgents.agentSandboxNote.dsh":
-    "在 Pi Bot 的沙箱里运行，不逐条询问：只能改这个话题的工作文件夹、只能连上面列出的网站；被沙箱挡住的命令，Pi Bot 会弹审批卡问你要不要代它执行。改了什么在「改动」里都能看到；它的全局配置和其他启动配置在沙箱里只读",
+    "在 心腹 的沙箱里运行，不逐条询问：只能改这个话题的工作文件夹、只能连上面列出的网站；被沙箱挡住的命令，心腹 会弹审批卡问你要不要代它执行。改了什么在「改动」里都能看到；它的全局配置和其他启动配置在沙箱里只读",
   "externalAgents.localProgram": "{vendor} · 本机 {version}",
   "externalAgents.localProgramNoVersion": "{vendor} · 已在这台电脑上找到",
   "externalAgents.custom": "其他",
@@ -40,8 +40,8 @@ export const externalAgentsZh = {
     "没找到 {program}，或适配器、沙箱不可用。请点「返回修改」检查程序路径，或确认已安装后再试。",
   "externalAgents.create.account": "账号与计费",
   "externalAgents.create.accountValue":
-    "用 {name} 自己的登录，由 {vendor} 计费；Pi Bot 不读、不保存它的令牌",
-  "externalAgents.create.accountValueCustom": "用它自己的登录和计费；Pi Bot 不读、不保存它的令牌",
+    "用 {name} 自己的登录，由 {vendor} 计费；心腹 不读、不保存它的令牌",
+  "externalAgents.create.accountValueCustom": "用它自己的登录和计费；心腹 不读、不保存它的令牌",
   "externalAgents.create.trustd":
     "系统证书服务（trustd：它在沙箱外按证书里的地址取中间证书，这条外发不受上面的域名限制）",
   "externalAgents.create.write": "能写的地方",
@@ -51,14 +51,14 @@ export const externalAgentsZh = {
   "externalAgents.create.allow": "需要放行",
   "externalAgents.create.allowNone": "不需要",
   "externalAgents.create.run": "运行方式",
-  "externalAgents.create.modeSandbox": "在 Pi Bot 沙箱里",
+  "externalAgents.create.modeSandbox": "在 心腹 沙箱里",
   "externalAgents.create.modeWindows": "不隔离运行",
   "externalAgents.create.chooseUnisolated":
-    "这里没有 Pi Bot 的沙箱可用。要创建，请先选「不隔离运行」并确认。",
+    "这里没有 心腹 的沙箱可用。要创建，请先选「不隔离运行」并确认。",
   "externalAgents.create.runSandbox":
-    "在 Pi Bot 的沙箱里运行；它要动手前会在 Pi Bot 里弹审批卡；改了什么在「改动」里都能看到。它的钩子、权限规则、插件配置和项目里的 .git 钩子在沙箱里只读",
+    "在 心腹 的沙箱里运行；它要动手前会在 心腹 里弹审批卡；改了什么在「改动」里都能看到。它的钩子、权限规则、插件配置和项目里的 .git 钩子在沙箱里只读",
   "externalAgents.create.runWindows":
-    "Windows 上没有命令沙箱：它会直接在这台电脑上运行，只靠它自己的审批；要动手前仍会在 Pi Bot 里弹审批卡",
+    "Windows 上没有命令沙箱：它会直接在这台电脑上运行，只靠它自己的审批；要动手前仍会在 心腹 里弹审批卡",
   "externalAgents.create.keychain": "钥匙串文件（只读）",
   "externalAgents.create.readOnlyPath": "{path}（只读）",
   "externalAgents.create.dnsSocket":
@@ -68,7 +68,7 @@ export const externalAgentsZh = {
   "externalAgents.create.pty":
     "终端设备（它在伪终端里运行每条命令；沙箱里的代码也能打开你这台电脑上其他终端窗口的设备）",
   "externalAgents.codexCommandApprovals":
-    "在 Pi Bot 沙箱模式下，{name} 会在执行未被 Codex 规则放行的命令前交给 Pi Bot 审批。你可以只允许这一次或允许本轮同类操作，也可以开启自动批准（YOLO）来放行符合条件的命令。",
+    "在 心腹 沙箱模式下，{name} 会在执行未被 Codex 规则放行的命令前交给 心腹 审批。你可以只允许这一次或允许本轮同类操作，也可以开启自动批准（YOLO）来放行符合条件的命令。",
   "externalAgents.create.adapter":
     "第一次使用需要下载 {name} 的 ACP 适配器 {package} {version}（{size}，固定版本，下载后校验）。",
   "externalAgents.create.footnote": "名字和头像之后可以改；头像默认是 {name} 的 logo。",
@@ -81,14 +81,14 @@ export const externalAgentsZh = {
   "externalAgents.custom.plainCli": "这是 {name} 的命令行，不是 ACP Agent。用内置的 {name} 就行。",
   "externalAgents.custom.useBuiltIn": "使用内置的 {name}",
   "externalAgents.custom.geminiCli":
-    "Gemini CLI 当前以交互模式启动。切换到 ACP 模式后，Pi Bot 才能连上它。",
+    "Gemini CLI 当前以交互模式启动。切换到 ACP 模式后，心腹 才能连上它。",
   "externalAgents.custom.useGeminiAcp": "使用 Gemini ACP",
   "externalAgents.presets.label": "社区预设",
   "externalAgents.presets.manual": "手动填写",
   "externalAgents.presets.review": "检查配置",
   "externalAgents.presets.ampAdapter":
     "连接 Amp 还需要单独的 ACP 适配器。下方是 Amp 官方命令行的安装说明。",
-  "externalAgents.presets.disclaimer": "社区配置，Pi Bot 没有逐个测试。",
+  "externalAgents.presets.disclaimer": "社区配置，心腹 没有逐个测试。",
   "externalAgents.presets.install": "安装 {name}",
   "externalAgents.presets.installHint": "在终端按官方说明安装，装好后回来重新检测。",
   "externalAgents.presets.installLink": "打开官方安装说明",
@@ -104,7 +104,7 @@ export const externalAgentsZh = {
   "externalAgents.custom.required": "请填写名字和程序。",
   "externalAgents.custom.access": "它能碰的",
   "externalAgents.custom.useBuiltinHint":
-    "这是 {name} 的命令行。用 Pi Bot 为它准备的方式连接，启动和权限设置已经配好。",
+    "这是 {name} 的命令行。用 心腹 为它准备的方式连接，启动和权限设置已经配好。",
   "externalAgents.custom.useBuiltin": "使用 {name} 的配置",
   "externalAgents.custom.systemShell":
     "这是 Windows 的命令提示符。要添加 Command Code，请用下面的配置。",
@@ -112,7 +112,7 @@ export const externalAgentsZh = {
     "请选择程序本身。这里不能用 PowerShell 或批处理脚本启动 Agent。",
   "externalAgents.custom.needsAcpFlag": "请添加 --acp 启动 ACP 模式。单独写 acp 会被当作一条消息。",
   "externalAgents.custom.requiresBuiltinAdapter":
-    "这个程序本身不支持直接以 ACP 模式启动，需要通过 Pi Bot 内置适配器连接。请点击下面的按钮使用内置配置。",
+    "这个程序本身不支持直接以 ACP 模式启动，需要通过 心腹 内置适配器连接。请点击下面的按钮使用内置配置。",
   "externalAgents.errors.start.program":
     "启动不了这个程序。请检查路径，或选择程序本身，别选启动脚本。",
   "externalAgents.errors.start.arguments": "这个程序不认识启动参数。请检查它的 ACP 启动方式。",
@@ -125,9 +125,9 @@ export const externalAgentsZh = {
   "externalAgents.custom.invalid": "请检查名字、程序、文件夹和域名的格式。",
   "externalAgents.windows.title": "在 Windows 上不隔离运行 {name}？",
   "externalAgents.windows.body":
-    "Windows 上 Pi Bot 没有命令沙箱。{name} 会以你的身份直接在这台电脑上读写文件、运行命令，只靠它自己的审批来拦。",
+    "Windows 上 心腹 没有命令沙箱。{name} 会以你的身份直接在这台电脑上读写文件、运行命令，只靠它自己的审批来拦。",
   "externalAgents.windows.advice":
-    "建议只在你信任的项目文件夹里用；它要动手前仍会在 Pi Bot 里弹审批卡。",
+    "建议只在你信任的项目文件夹里用；它要动手前仍会在 心腹 里弹审批卡。",
   "externalAgents.windows.band":
     "Windows 上没有命令沙箱：外部 Agent 会直接在这台电脑上运行，只靠它自己的审批。每个 agent 第一次使用前要你确认。",
   "externalAgents.settings.added": "已接入",
@@ -148,12 +148,12 @@ export const externalAgentsZh = {
   "externalAgents.settings.adapterMissing": "未下载",
   "externalAgents.settings.download": "下载",
   "externalAgents.settings.remove": "删除",
-  "externalAgents.settings.adapterNote": "适配器按固定版本下载并校验；Pi Bot 升级时随新版本更新。",
+  "externalAgents.settings.adapterNote": "适配器按固定版本下载并校验；心腹 升级时随新版本更新。",
   "externalAgents.profile.kind": "外部 Agent · {vendor}",
   "externalAgents.profile.program": "程序",
   "externalAgents.profile.account": "账号",
   "externalAgents.profile.accountValue": "用 {name} 自己的登录",
-  "externalAgents.profile.accountNote": "由 {vendor} 计费；Pi Bot 不读它的令牌",
+  "externalAgents.profile.accountNote": "由 {vendor} 计费；心腹 不读它的令牌",
   "externalAgents.profile.sandbox": "沙箱",
   "externalAgents.profile.canWrite": "能写",
   "externalAgents.profile.canReach": "能连",
@@ -175,13 +175,13 @@ export const externalAgentsZh = {
   "externalAgents.session.topicHint":
     "只改这个话题，也会成为新话题的默认；Agent 正在做事时，下一轮开始生效。",
   "externalAgents.session.botHint": "新话题默认用这些；已经开始的话题保留各自的选择。",
-  "externalAgents.session.none": "{name} 还没告诉 Pi Bot 它有哪些设置，第一次对话后这里会列出来。",
+  "externalAgents.session.none": "{name} 还没告诉 心腹 它有哪些设置，第一次对话后这里会列出来。",
   "externalAgents.session.failed": "没改成，稍后再试一次。",
   "externalAgents.noAskMode.title": "切到「{mode}」模式？",
   "externalAgents.noAskMode.body":
-    "在这个模式下，{name} 改文件、运行命令前不会再逐条问 Pi Bot，Pi Bot 的权限规则和审批卡就拦不到这些操作了。它做过的命令和改动仍会记在审计里。",
+    "在这个模式下，{name} 改文件、运行命令前不会再逐条问 心腹，心腹 的权限规则和审批卡就拦不到这些操作了。它做过的命令和改动仍会记在审计里。",
   "externalAgents.noAskMode.sandbox":
-    "它仍在 Pi Bot 的沙箱里：只能写放行的文件夹、只能连放行的网站。",
+    "它仍在 心腹 的沙箱里：只能写放行的文件夹、只能连放行的网站。",
   "externalAgents.noAskMode.windows":
     "Windows 上没有沙箱：它会以你的身份直接动这台电脑上的文件和程序，没有任何东西替你拦。",
   "externalAgents.noAskMode.undo": "随时可以在这里把模式切回来。",
@@ -228,9 +228,9 @@ export const externalAgentsZh = {
   "externalAgents.session.codexModelUnknown": "这个版本的 Codex 可能不认识这个模型",
   "externalAgents.errors.notAcp": "这个程序不是 ACP Agent。外部 Agent 需要支持 ACP 协议。",
   "externalAgents.errors.dshProviderKeyMissing":
-    "DeepSeek Harness 里的 {provider} 没有保存 API 密钥。如果它在终端里能用，那是因为密钥放在终端的环境变量里，而 Pi Bot 启动的 DeepSeek Harness 读不到这些环境变量。请在终端运行 dsh web，打开「设置 → 模型」，点 {provider} 旁的「编辑」，在「API 密钥」里填好密钥并点「保存」（这样密钥存在 DeepSeek Harness 自己那里，不靠环境变量），然后回来再发一次。",
+    "DeepSeek Harness 里的 {provider} 没有保存 API 密钥。如果它在终端里能用，那是因为密钥放在终端的环境变量里，而 心腹 启动的 DeepSeek Harness 读不到这些环境变量。请在终端运行 dsh web，打开「设置 → 模型」，点 {provider} 旁的「编辑」，在「API 密钥」里填好密钥并点「保存」（这样密钥存在 DeepSeek Harness 自己那里，不靠环境变量），然后回来再发一次。",
   "externalAgents.errors.providerKeyMissing":
-    "{agent} 里的模型服务 {provider} 没有保存 API 密钥。如果它在终端里能用，那是因为密钥放在终端的环境变量里，而 Pi Bot 启动的 {agent} 读不到这些环境变量。请在 {agent} 自己的设置里保存这个密钥，然后回来再发一次。",
+    "{agent} 里的模型服务 {provider} 没有保存 API 密钥。如果它在终端里能用，那是因为密钥放在终端的环境变量里，而 心腹 启动的 {agent} 读不到这些环境变量。请在 {agent} 自己的设置里保存这个密钥，然后回来再发一次。",
   "externalAgents.panel.botDefaults": "这个 Bot 的默认",
   "externalAgents.panel.thisTopic": "这个话题",
   "externalAgents.panel.signIn": "没登录时在终端运行 {command}",
@@ -242,7 +242,7 @@ export const externalAgentsZh = {
   "externalAgents.session.modelValue": "发给它的值：",
   "externalAgents.settings.update": "更新",
   "externalAgents.unisolated.badge": "未隔离",
-  "externalAgents.unisolated.hint": "这个 Agent 在 Pi Bot 沙箱外运行，能做什么由它自己的设置决定。",
+  "externalAgents.unisolated.hint": "这个 Agent 在 心腹 沙箱外运行，能做什么由它自己的设置决定。",
   "externalAgents.unisolated.auditLaunch": "{name} 进程已在沙箱外启动",
   "externalAgents.unisolated.auditEnabled": "已允许 {name} 不隔离运行",
   "externalAgents.unisolated.auditRevoked": "已撤销 {name} 的不隔离运行许可",
@@ -251,7 +251,7 @@ export const externalAgentsZh = {
   "externalAgents.unisolated.access":
     "{name} 能像你一样读取和修改电脑上的文件、联网，以及使用你的登录和系统里保存的凭据。",
   "externalAgents.unisolated.controls":
-    "它发给 Pi Bot 的权限请求仍会经过检查，需要时会弹卡，并留下记录。你可以随时停止它。Pi Bot 不会把自己的密钥交给它，每次启动也会留下记录。",
+    "它发给 心腹 的权限请求仍会经过检查，需要时会弹卡，并留下记录。你可以随时停止它。心腹 不会把自己的密钥交给它，每次启动也会留下记录。",
   "externalAgents.unisolated.undo": "可在 Bot 资料页改回沙箱，下次开始对话时生效。",
   "externalAgents.unisolated.stay": "留在沙箱里",
   "externalAgents.unisolated.confirm": "我明白，不隔离运行",
@@ -267,12 +267,12 @@ export const externalAgentsZh = {
   "errors.strict_sandbox_on": "严格沙箱开着时不能不隔离运行。",
   "errors.agent_unisolated_danger": "同时开启不隔离运行和不询问就执行，需要再确认一次。",
   "externalAgents.create.copilotMacLogin":
-    "Copilot 的安全登录保存在 macOS 钥匙串中。Pi Bot 的沙箱无法只开放 Copilot 的登录项。",
+    "Copilot 的安全登录保存在 macOS 钥匙串中。心腹 的沙箱无法只开放 Copilot 的登录项。",
   "externalAgents.unisolated.note":
-    "直接在这台电脑上运行，不经 Pi Bot 的沙箱；第一次使用前要你确认，它要动手前仍会在 Pi Bot 里弹审批卡。",
+    "直接在这台电脑上运行，不经 心腹 的沙箱；第一次使用前要你确认，它要动手前仍会在 心腹 里弹审批卡。",
   "externalAgents.commands.title": "{name} 的命令",
   "externalAgents.commands.noMatch": "{name} 没有匹配「{query}」的命令",
-  "externalAgents.commands.none": "{name} 还没告诉 Pi Bot 它有哪些命令",
+  "externalAgents.commands.none": "{name} 还没告诉 心腹 它有哪些命令",
   "externalAgents.commands.noneHint": "第一次对话后这里会列出它自己的命令；也可以直接输入后发送。",
   "externalAgents.commands.hint": "接着输入：{hint}",
   "externalAgents.commands.more": "还有 {count} 个，继续输入可以缩小范围",
@@ -306,12 +306,12 @@ export const externalAgentsZh = {
   "externalAgents.receipt.toolOutput": "步骤输出",
   "externalAgents.receipt.locations": "涉及的路径",
   "externalAgents.receipt.billing": "费用由 {name} 账号承担",
-  "externalAgents.receipt.billingCustom": "费用按 {name} 自己的设置计算，不经过 Pi Bot",
+  "externalAgents.receipt.billingCustom": "费用按 {name} 自己的设置计算，不经过 心腹",
   "externalAgents.receipt.plan": "{name} 的计划",
   "errors.agent_unavailable":
     "这个外部 Agent 现在启动不了：程序、适配器或沙箱不可用。请到这个 Bot 资料的「Agent」标签查看。",
   "errors.agent_external_request":
-    "这个外部 Agent 无法为受授权联系人的请求逐步审批。请选普通 Bot，或请主人在 Pi Bot 中发起。",
+    "这个外部 Agent 无法为受授权联系人的请求逐步审批。请选普通 Bot，或请主人在 心腹 中发起。",
   "errors.agent_group_task_required":
     "这轮群聊没有分配任务。请在群聊中 @ 这个外部 Agent，或让统筹在计划里给它分配一个步骤。",
   "errors.agent_folder_required":
@@ -340,16 +340,16 @@ export const externalAgentsZh = {
   "externalAgents.startupNotice": "{agent} 启动提示：{text}",
   "externalAgents.wsl.promptTitle": "看看 WSL 里装了哪些 Agent",
   "externalAgents.wsl.promptBody":
-    "这台电脑上有 WSL 发行版（{distros}）。同意后，Pi Bot 会在检测外部 Agent 时只读查看里面装了哪些编程助手（路径和版本）；检查已停止的发行版会先唤醒它。Pi Bot 不会修改你的发行版，也不读里面的账号或对话。",
+    "这台电脑上有 WSL 发行版（{distros}）。同意后，心腹 会在检测外部 Agent 时只读查看里面装了哪些编程助手（路径和版本）；检查已停止的发行版会先唤醒它。心腹 不会修改你的发行版，也不读里面的账号或对话。",
   "externalAgents.wsl.allow": "查看 WSL 里的 Agent",
   "externalAgents.wsl.disable": "停止检查 WSL",
   "externalAgents.wsl.enabledHint": "已开启 WSL 检查（{distros}）",
   "externalAgents.wsl.badge": "WSL · {distro}",
   "externalAgents.wsl.createSubtitle": "使用 WSL（{distro}）里已安装的 {program}",
   "externalAgents.wsl.sandboxHint":
-    "在 Pi Bot 的 WSL2 隔离沙箱里运行（{distro}）：只能改这个话题的工作文件夹、只能连上面列出的网站，无法调用 Windows 程序或访问其他盘符；要动手前会在 Pi Bot 里弹审批卡。",
+    "在 心腹 的 WSL2 隔离沙箱里运行（{distro}）：只能改这个话题的工作文件夹、只能连上面列出的网站，无法调用 Windows 程序或访问其他盘符；要动手前会在 心腹 里弹审批卡。",
   "externalAgents.wsl.unisolatedHint":
-    "这个 WSL 发行版（{distro}）不是 Pi Bot 的隔离沙箱：它会在该发行版里直接运行（不隔离）；要动手前仍会在 Pi Bot 里弹审批卡。",
+    "这个 WSL 发行版（{distro}）不是 心腹 的隔离沙箱：它会在该发行版里直接运行（不隔离）；要动手前仍会在 心腹 里弹审批卡。",
   "externalAgents.wsl.nodeMissing":
     "在 WSL（{distro}）里运行 {name} 需要 Linux 版 Node.js，请先在该发行版里安装 Node.js 后重新检测。",
   "externalAgents.wsl.loginCommand": "wsl -d {distro} -- {command}",
@@ -363,25 +363,25 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.memory.scopedNote":
     "Sends relevant notes of this Bot, the current group and the current project to the agent and its model provider. Never shares other Bots' or groups' notes. Off by default; turning it off cannot recall notes already sent.",
   "externalAgents.memory.extractionNote":
-    "Uses Pi Bot's configured memory model to propose notes from chats saved in Pi Bot. Notes require confirmation. Does not read the external agent's conversation history. Off by default.",
+    "Uses 心腹的 configured memory model to propose notes from chats saved in 心腹. Notes require confirmation. Does not read the external agent's conversation history. Off by default.",
   "externalAgents.category": "External agents",
   "externalAgents.categoryHint":
-    "External agents are coding assistants already installed on your computer, used as Bots in Pi Bot.",
+    "External agents are coding assistants already installed on your computer, used as Bots in 心腹.",
   "externalAgents.detectAgain": "Detect again",
   "externalAgents.detecting": "Checking what is installed on this computer…",
   "externalAgents.detectFailed": "Could not check the programs on this computer. Try again later.",
   "externalAgents.retry": "Try again",
   "externalAgents.privacyNote":
-    "Pi Bot checks whether these programs are installed (their paths and versions only) shortly after it starts and when you open this category. It never reads their accounts or chats.",
+    "心腹 checks whether these programs are installed (their paths and versions only) shortly after it starts and when you open this category. It never reads their accounts or chats.",
   "externalAgents.installed": "Installed",
   "externalAgents.notInstalled": "Not installed",
   "externalAgents.installHelp": "How to install",
   "externalAgents.notFound": "Not found on this computer",
   "externalAgents.preview": "Preview",
   "externalAgents.agentNote.dsh":
-    "DeepSeek still calls DeepSeek Harness a developer preview: versions may not work with each other, so update to the latest one first if something goes wrong. Before the first use, run dsh web in a terminal, open Settings → Models and enter the API key for each provider you use (such as DeepSeek or OpenRouter), then click Apply. A key kept only in the terminal's environment variables cannot be seen by the DeepSeek Harness that Pi Bot starts. Pi Bot never reads or stores these keys.",
+    "DeepSeek still calls DeepSeek Harness a developer preview: versions may not work with each other, so update to the latest one first if something goes wrong. Before the first use, run dsh web in a terminal, open Settings → Models and enter the API key for each provider you use (such as DeepSeek or OpenRouter), then click Apply. A key kept only in the terminal's environment variables cannot be seen by the DeepSeek Harness that 心腹 starts. 心腹 never reads or stores these keys.",
   "externalAgents.agentSandboxNote.dsh":
-    "Runs in Pi Bot's sandbox without asking before each step: it can only change this topic's working folder and reach the websites listed above. When the sandbox blocks one of its commands, Pi Bot shows an approval card asking whether to run it for the agent. Everything it changes shows under Changes; its global settings and other launch profiles are read-only in the sandbox",
+    "Runs in 心腹的 sandbox without asking before each step: it can only change this topic's working folder and reach the websites listed above. When the sandbox blocks one of its commands, 心腹 shows an approval card asking whether to run it for the agent. Everything it changes shows under Changes; its global settings and other launch profiles are read-only in the sandbox",
   "externalAgents.localProgram": "{vendor} · installed {version}",
   "externalAgents.localProgramNoVersion": "{vendor} · found on this computer",
   "externalAgents.custom": "Other",
@@ -396,9 +396,9 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
     "Could not find {program}, or its adapter or sandbox is unavailable. Click Back to check the command path, or make sure it is installed and try again.",
   "externalAgents.create.account": "Account and billing",
   "externalAgents.create.accountValue":
-    "{name}'s own sign-in, billed by {vendor}; Pi Bot never reads or stores its tokens",
+    "{name}'s own sign-in, billed by {vendor}; 心腹 never reads or stores its tokens",
   "externalAgents.create.accountValueCustom":
-    "Its own sign-in and billing; Pi Bot never reads or stores its tokens",
+    "Its own sign-in and billing; 心腹 never reads or stores its tokens",
   "externalAgents.create.trustd":
     "system certificate service (trustd: it fetches intermediate certificates outside the sandbox from addresses in the certificate, which the domain list above does not limit)",
   "externalAgents.create.write": "Where it can write",
@@ -408,14 +408,14 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.create.allow": "Also allowed",
   "externalAgents.create.allowNone": "Nothing",
   "externalAgents.create.run": "How it runs",
-  "externalAgents.create.modeSandbox": "In Pi Bot’s sandbox",
+  "externalAgents.create.modeSandbox": "In 心腹的 sandbox",
   "externalAgents.create.modeWindows": "Run without isolation",
   "externalAgents.create.chooseUnisolated":
-    "Pi Bot has no sandbox here. To create this Bot, first choose to run it without isolation and confirm.",
+    "心腹 has no sandbox here. To create this Bot, first choose to run it without isolation and confirm.",
   "externalAgents.create.runSandbox":
-    "Inside Pi Bot's sandbox; before it acts it asks in Pi Bot with an approval card; what it changed shows in Changes. Its hooks, permission rules, plugin settings and the project's .git hooks are read-only there",
+    "Inside 心腹的 sandbox; before it acts it asks in 心腹 with an approval card; what it changed shows in Changes. Its hooks, permission rules, plugin settings and the project's .git hooks are read-only there",
   "externalAgents.create.runWindows":
-    "Windows has no command sandbox: it runs directly on this computer, guarded only by its own approvals; it still asks in Pi Bot before it acts",
+    "Windows has no command sandbox: it runs directly on this computer, guarded only by its own approvals; it still asks in 心腹 before it acts",
   "externalAgents.create.keychain": "keychain file (read-only)",
   "externalAgents.create.readOnlyPath": "{path} (read-only)",
   "externalAgents.create.dnsSocket":
@@ -425,7 +425,7 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.create.pty":
     "terminal devices (it runs every command in a pseudo-terminal; code in the sandbox can also open the devices of your other terminal windows on this computer)",
   "externalAgents.codexCommandApprovals":
-    "In Pi Bot sandbox mode, {name} sends commands to Pi Bot for approval before running them, unless a Codex rule already allows them. You can allow a command once, allow similar actions for this round, or use auto-approve (YOLO) for eligible commands.",
+    "In 心腹 sandbox mode, {name} sends commands to 心腹 for approval before running them, unless a Codex rule already allows them. You can allow a command once, allow similar actions for this round, or use auto-approve (YOLO) for eligible commands.",
   "externalAgents.create.adapter":
     "First use downloads {name}'s ACP adapter {package} {version} ({size}, pinned version, checked after download).",
   "externalAgents.create.footnote":
@@ -440,15 +440,15 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
     "This is the {name} command line. Use the built-in {name} setup to connect it over ACP.",
   "externalAgents.custom.useBuiltIn": "Use built-in {name}",
   "externalAgents.custom.geminiCli":
-    "Gemini CLI is set to start in interactive mode. Switch to ACP mode to connect it to Pi Bot.",
+    "Gemini CLI is set to start in interactive mode. Switch to ACP mode to connect it to 心腹.",
   "externalAgents.custom.useGeminiAcp": "Use Gemini ACP",
   "externalAgents.presets.label": "Community preset",
   "externalAgents.presets.manual": "Enter a command",
   "externalAgents.presets.review": "Review configuration",
   "externalAgents.presets.ampAdapter":
-    "Pi Bot needs a separate ACP adapter for Amp. The link shows how to install the official Amp CLI.",
+    "心腹 needs a separate ACP adapter for Amp. The link shows how to install the official Amp CLI.",
   "externalAgents.presets.disclaimer":
-    "Community configuration. Pi Bot hasn’t tested every preset.",
+    "Community configuration. 心腹 hasn’t tested every preset.",
   "externalAgents.presets.install": "Install {name}",
   "externalAgents.presets.installHint":
     "Follow the official instructions in your terminal, then check again here.",
@@ -467,7 +467,7 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.custom.required": "Enter a name and program.",
   "externalAgents.custom.access": "What it can access",
   "externalAgents.custom.useBuiltinHint":
-    "This is the {name} command-line program. Pi Bot already has a setup for starting it with the right permissions.",
+    "This is the {name} command-line program. 心腹 already has a setup for starting it with the right permissions.",
   "externalAgents.custom.useBuiltin": "Use the {name} setup",
   "externalAgents.custom.systemShell":
     "This is the Windows Command Prompt. To add Command Code, use the setup below.",
@@ -476,7 +476,7 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.custom.needsAcpFlag":
     "Add --acp to start ACP mode. The program treats acp on its own as a message.",
   "externalAgents.custom.requiresBuiltinAdapter":
-    "This CLI does not speak ACP directly and needs Pi Bot’s built-in adapter. Click the button below to use the built-in setup instead.",
+    "This CLI does not speak ACP directly and needs 心腹的 built-in adapter. Click the button below to use the built-in setup instead.",
   "externalAgents.errors.start.program":
     "The program could not start. Check its path, or choose the program itself instead of a launcher script.",
   "externalAgents.errors.start.arguments":
@@ -490,9 +490,9 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.custom.invalid": "Check the name, program, folders and domains.",
   "externalAgents.windows.title": "Run {name} without isolation on Windows?",
   "externalAgents.windows.body":
-    "Pi Bot has no command sandbox on Windows. {name} will read and write files and run commands directly on this computer as you, guarded only by its own approvals.",
+    "心腹 has no command sandbox on Windows. {name} will read and write files and run commands directly on this computer as you, guarded only by its own approvals.",
   "externalAgents.windows.advice":
-    "Use it only in project folders you trust; it still asks in Pi Bot before it acts.",
+    "Use it only in project folders you trust; it still asks in 心腹 before it acts.",
   "externalAgents.windows.band":
     "Windows has no command sandbox: external agents run directly on this computer, guarded only by their own approvals. Each agent needs your confirmation before its first use.",
   "externalAgents.settings.added": "Added",
@@ -514,12 +514,12 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.settings.download": "Download",
   "externalAgents.settings.remove": "Remove",
   "externalAgents.settings.adapterNote":
-    "Adapters are downloaded at a pinned version and checked; a Pi Bot update brings newer ones.",
+    "Adapters are downloaded at a pinned version and checked; a 心腹 update brings newer ones.",
   "externalAgents.profile.kind": "External agent · {vendor}",
   "externalAgents.profile.program": "Program",
   "externalAgents.profile.account": "Account",
   "externalAgents.profile.accountValue": "{name}'s own sign-in",
-  "externalAgents.profile.accountNote": "Billed by {vendor}; Pi Bot never reads its tokens",
+  "externalAgents.profile.accountNote": "Billed by {vendor}; 心腹 never reads its tokens",
   "externalAgents.profile.sandbox": "Sandbox",
   "externalAgents.profile.canWrite": "Can write",
   "externalAgents.profile.canReach": "Can reach",
@@ -544,13 +544,13 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.session.botHint":
     "New topics start with these; topics already started keep their own choices.",
   "externalAgents.session.none":
-    "{name} has not told Pi Bot its settings yet; they appear here after the first turn.",
+    "{name} has not told 心腹 its settings yet; they appear here after the first turn.",
   "externalAgents.session.failed": "That did not change. Try again in a moment.",
   "externalAgents.noAskMode.title": "Switch to {mode}?",
   "externalAgents.noAskMode.body":
-    "In this mode {name} edits files and runs commands without asking Pi Bot first, so Pi Bot's permission rules and approval cards no longer stop them. Its commands and edits are still recorded in the audit log.",
+    "In this mode {name} edits files and runs commands without asking 心腹 first, so 心腹的 permission rules and approval cards no longer stop them. Its commands and edits are still recorded in the audit log.",
   "externalAgents.noAskMode.sandbox":
-    "It still runs in Pi Bot's sandbox: it can write only the folders allowed and reach only the sites allowed.",
+    "It still runs in 心腹的 sandbox: it can write only the folders allowed and reach only the sites allowed.",
   "externalAgents.noAskMode.windows":
     "Windows has no sandbox: it works directly on this computer's files and programs as you, and nothing stops it.",
   "externalAgents.noAskMode.undo": "You can switch the mode back here at any time.",
@@ -603,9 +603,9 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.errors.notAcp":
     "This program did not start as an ACP agent. External agents need to speak ACP.",
   "externalAgents.errors.dshProviderKeyMissing":
-    "{provider} has no API key saved in DeepSeek Harness. If it works in your terminal, that is because the key is in the terminal's environment variables, which the DeepSeek Harness that Pi Bot starts cannot see. In a terminal, run dsh web, open Settings → Models, click Edit next to {provider}, enter the key under API key and click Apply (this saves it inside DeepSeek Harness instead of relying on environment variables), then come back and send again.",
+    "{provider} has no API key saved in DeepSeek Harness. If it works in your terminal, that is because the key is in the terminal's environment variables, which the DeepSeek Harness that 心腹 starts cannot see. In a terminal, run dsh web, open Settings → Models, click Edit next to {provider}, enter the key under API key and click Apply (this saves it inside DeepSeek Harness instead of relying on environment variables), then come back and send again.",
   "externalAgents.errors.providerKeyMissing":
-    "The model provider {provider} has no API key saved in {agent}. If it works in your terminal, that is because the key is in the terminal's environment variables, which the {agent} that Pi Bot starts cannot see. Save the key in {agent}'s own settings, then come back and send again.",
+    "The model provider {provider} has no API key saved in {agent}. If it works in your terminal, that is because the key is in the terminal's environment variables, which the {agent} that 心腹 starts cannot see. Save the key in {agent}'s own settings, then come back and send again.",
   "externalAgents.panel.botDefaults": "This Bot's defaults",
   "externalAgents.panel.thisTopic": "This topic",
   "externalAgents.panel.signIn": "If it is not signed in, run {command} in a terminal",
@@ -619,7 +619,7 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.settings.update": "Update",
   "externalAgents.unisolated.badge": "Unisolated",
   "externalAgents.unisolated.hint":
-    "This agent runs outside the Pi Bot sandbox. Its own settings determine what it can do.",
+    "This agent runs outside the 心腹 sandbox. Its own settings determine what it can do.",
   "externalAgents.unisolated.auditLaunch": "Started the {name} process outside the sandbox",
   "externalAgents.unisolated.auditEnabled": "Allowed {name} to run outside the sandbox",
   "externalAgents.unisolated.auditRevoked":
@@ -630,7 +630,7 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.unisolated.access":
     "{name} can read and change files on this computer, connect to the internet, and use your sign-ins and saved system credentials as you can.",
   "externalAgents.unisolated.controls":
-    "Pi Bot still checks and records requests the agent sends it, and asks you when approval is needed. You can stop the agent at any time. Pi Bot keeps its own keys private and records each launch.",
+    "心腹 still checks and records requests the agent sends it, and asks you when approval is needed. You can stop the agent at any time. 心腹 keeps its own keys private and records each launch.",
   "externalAgents.unisolated.undo":
     "You can switch back to the sandbox in the Bot profile. The change takes effect the next time you start a conversation.",
   "externalAgents.unisolated.stay": "Stay in the sandbox",
@@ -651,9 +651,9 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "errors.agent_unisolated_danger":
     "Confirm again to let this agent run outside the sandbox without asking.",
   "externalAgents.create.copilotMacLogin":
-    "Copilot saves its secure sign-in in the macOS Keychain. Pi Bot’s sandbox cannot open just the Copilot sign-in item.",
+    "Copilot saves its secure sign-in in the macOS Keychain. 心腹的 sandbox cannot open just the Copilot sign-in item.",
   "externalAgents.unisolated.note":
-    "Runs directly on this computer, outside Pi Bot's sandbox; you confirm it before its first use, and it still asks in Pi Bot before it acts.",
+    "Runs directly on this computer, outside 心腹的 sandbox; you confirm it before its first use, and it still asks in 心腹 before it acts.",
   "externalAgents.commands.title": "{name} commands",
   "externalAgents.commands.noMatch": "No {name} command matches “{query}”",
   "externalAgents.commands.none": "{name} has not listed its commands yet",
@@ -692,12 +692,12 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.receipt.toolOutput": "Step output",
   "externalAgents.receipt.locations": "Paths involved",
   "externalAgents.receipt.billing": "Billed to your {name} account",
-  "externalAgents.receipt.billingCustom": "Any cost follows {name}'s own setup, not Pi Bot",
+  "externalAgents.receipt.billingCustom": "Any cost follows {name}'s own setup, not 心腹",
   "externalAgents.receipt.plan": "{name}'s plan",
   "errors.agent_unavailable":
     "This external agent cannot start right now: its program, adapter or sandbox is unavailable. See the Agent tab of this Bot's panel.",
   "errors.agent_external_request":
-    "This external agent cannot ask for approval on each action for an authorized contact. Choose a regular Bot or ask the owner to start it in Pi Bot.",
+    "This external agent cannot ask for approval on each action for an authorized contact. Choose a regular Bot or ask the owner to start it in 心腹.",
   "errors.agent_group_task_required":
     "This group turn had no assigned task. Mention the external agent in the group or have the coordinator assign it a plan step.",
   "errors.agent_folder_required":
@@ -731,16 +731,16 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.startupNotice": "{agent} startup notice: {text}",
   "externalAgents.wsl.promptTitle": "Look for agents installed inside WSL",
   "externalAgents.wsl.promptBody":
-    "This computer has WSL distros ({distros}). With your permission, Pi Bot will inspect them read-only for installed coding agents (paths and versions only). Checking a stopped distro wakes it up. Pi Bot never modifies your distros or reads accounts or chats.",
+    "This computer has WSL distros ({distros}). With your permission, 心腹 will inspect them read-only for installed coding agents (paths and versions only). Checking a stopped distro wakes it up. 心腹 never modifies your distros or reads accounts or chats.",
   "externalAgents.wsl.allow": "Look inside WSL",
   "externalAgents.wsl.disable": "Stop checking WSL",
   "externalAgents.wsl.enabledHint": "Checking WSL ({distros})",
   "externalAgents.wsl.badge": "WSL · {distro}",
   "externalAgents.wsl.createSubtitle": "Uses {program} installed inside WSL ({distro})",
   "externalAgents.wsl.sandboxHint":
-    "Runs inside Pi Bot's WSL2 isolation sandbox ({distro}): can only edit this topic's work folder and reach the listed sites, with Windows interop and other drives blocked. Asks in Pi Bot before acting.",
+    "Runs inside 心腹的 WSL2 isolation sandbox ({distro}): can only edit this topic's work folder and reach the listed sites, with Windows interop and other drives blocked. Asks in 心腹 before acting.",
   "externalAgents.wsl.unisolatedHint":
-    "This WSL distro ({distro}) is not Pi Bot's isolation sandbox: it runs directly inside that distro without sandbox isolation. It still asks in Pi Bot before acting.",
+    "This WSL distro ({distro}) is not 心腹的 isolation sandbox: it runs directly inside that distro without sandbox isolation. It still asks in 心腹 before acting.",
   "externalAgents.wsl.nodeMissing":
     "Running {name} inside WSL ({distro}) requires Linux Node.js in that distro. Install Node.js there and detect again.",
   "externalAgents.wsl.loginCommand": "wsl -d {distro} -- {command}",

@@ -8,7 +8,7 @@ import { ExecError } from "../core/types.ts";
 export const DIAGNOSIS_STDERR_CHARS = 4 * 1024;
 
 export interface ConnectorServerDiagnosis {
-  /** The server process ended by itself, before Pi Bot asked it to stop. */
+  /** The server process ended by itself, before 心腹 asked it to stop. */
   exited: boolean;
   exitCode: number | null;
   signal: string | null;

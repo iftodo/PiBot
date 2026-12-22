@@ -28,7 +28,7 @@ import type { OutboundQueue } from "./outbound.ts";
 // The protocol's own fact shape, so the desktop's wording rules see every field they read.
 const Fact = ApprovalFactSchema;
 const Text = z.object({ title: z.string(), lead: z.string().optional(), facts: z.array(Fact) });
-/** Only what the card shows and how it may be answered; everything else stays in Pi Bot. */
+/** Only what the card shows and how it may be answered; everything else stays in 心腹. */
 const Approval = RememberFields.extend({
   id: z.string(),
   botId: z.string(),
@@ -68,7 +68,7 @@ const DEFAULT_REMIND_BEFORE_MS = 2 * 60 * 1000;
 /**
  * Approval cards in the owner's private chats (spec §6a). Only the owner, in a private chat, can
  * answer; steps that need this computer (keys, unlocking, taking over the browser, reviewing a
- * draft, choosing a model) are announced with "open in Pi Bot" instead of buttons.
+ * draft, choosing a model) are announced with "open in 心腹" instead of buttons.
  */
 export class ApprovalCards {
   private readonly reminders = new Map<string, ReturnType<typeof setTimeout>>();
@@ -325,8 +325,8 @@ export class ApprovalCards {
       const openComputerLabel = lang === "zh" ? "在电脑上打开" : "Open on computer";
       const openHint =
         lang === "zh"
-          ? "如需按项勾选，请在电脑端 Pi Bot 中打开。"
-          : "Open on computer in Pi Bot to pick individual items.";
+          ? "如需按项勾选，请在电脑端 心腹 中打开。"
+          : "Open on computer in 心腹 to pick individual items.";
       if (!connection.capabilities.buttons) {
         return {
           markdown: [
@@ -488,8 +488,8 @@ export class ApprovalCards {
     if (key === "l") {
       await press.ack(
         this.language() === "zh"
-          ? "请在电脑端 Pi Bot 中打开此审批卡片，按项勾选需要允许的内容。"
-          : "Open this approval card in Pi Bot on your computer to pick individual items.",
+          ? "请在电脑端 心腹 中打开此审批卡片，按项勾选需要允许的内容。"
+          : "Open this approval card in 心腹 on your computer to pick individual items.",
       );
       return true;
     }

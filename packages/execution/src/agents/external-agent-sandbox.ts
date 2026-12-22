@@ -1,7 +1,7 @@
 // The outer sandbox of an external coding agent (Codex, Claude Agent, Cursor,
 // OpenCode, a custom ACP command). The agent runs its own tools, so the boundary is the whole
 // process: it writes only the topic's folders, its private temp folder and its own config/login
-// folder, reads nothing Pi Bot protects except the exact exceptions below, and reaches only its
+// folder, reads nothing 心腹 protects except the exact exceptions below, and reaches only its
 // own service. The agent's own sandbox is off (macOS cannot nest Seatbelt; Linux bwrap
 // cannot create a user namespace inside SRT), so this boundary must start or nothing runs.
 import { constants } from "node:fs";
@@ -106,13 +106,13 @@ export interface ExternalAgentSandboxInput {
   /** The user's real home: the agent finds its login there. */
   systemHome: string;
   env: Readonly<NodeJS.ProcessEnv>;
-  /** Pi Bot's data directory: unreadable, except `readRoots` below. */
+  /** 心腹的 data directory: unreadable, except `readRoots` below. */
   dataDir: string;
   /** The topic's working folders (primary first); the agent's cwd must be inside one. */
   writeRoots: readonly string[];
   /**
    * The agent Bot's id. Its default folder `<data>/bots/<id>/home` (the folder every Bot works in
-   * when the topic has none) is the one place inside Pi Bot's data an agent may use as a write
+   * when the topic has none) is the one place inside 心腹的 data an agent may use as a write
    * root; the rest of the data directory, other Bots' folders included, stays hidden.
    */
   botId?: string;
@@ -126,14 +126,14 @@ export interface ExternalAgentSandboxInput {
   allowances: AgentAllowanceInput;
   /** Parent proxy URL of the user's network settings, or none. */
   parentProxy?: string;
-  /** Pi Bot's exec temp folder: other runs' namespaces there stay unreadable. */
+  /** 心腹的 exec temp folder: other runs' namespaces there stay unreadable. */
   tempDir: string;
   /** Packaged resources (ripgrep, seccomp helper); absent when running from the workspace. */
   resourcesDir?: string;
   /** Physical file access for the hard-link scan; Node's own unless the host differs. */
   aliasFileSystem?: AliasFileSystem;
   /**
-   * Pi Bot's own MCP bridge, the one Pi Bot endpoint the agent may reach. macOS:
+   * 心腹的 own MCP bridge, the one 心腹 endpoint the agent may reach. macOS:
    * exactly this unix socket (connect only; its name stays unwritable). Linux: exactly
    * 127.0.0.1:<port> through the sandbox proxy (seccomp refuses every unix socket there).
    */
@@ -152,7 +152,7 @@ export type AgentBridgeEndpoint = (
 const BRIDGE_SOCKET = /^[A-Za-z0-9._-]{1,40}\.sock$/;
 
 /**
- * The bridge endpoint as sandbox rules, refused unless it is exactly Pi Bot's: a socket name the
+ * The bridge endpoint as sandbox rules, refused unless it is exactly 心腹的: a socket name the
  * agent could write (inside its folders or grants) could be swapped for one of its own.
  */
 function bridgeAllowance(
@@ -180,8 +180,8 @@ function bridgeAllowance(
 }
 
 /**
- * The exact relay files Pi Bot itself uses outside a packaged resources folder (unpackaged
- * `pnpm dev` and workspace plain-Node runs): the resolved child Node executable and Pi Bot's own
+ * The exact relay files 心腹 itself uses outside a packaged resources folder (unpackaged
+ * `pnpm dev` and workspace plain-Node runs): the resolved child Node executable and 心腹的 own
  * `pibot-mcp-bridge` entry. Packaged Electron (`source: "bundled"`) returns nothing here.
  */
 async function knownDevRelayFiles(): Promise<string[]> {
@@ -213,7 +213,7 @@ async function knownDevRelayFiles(): Promise<string[]> {
  * The folders of the relay program, read-only. In a packaged build, every file must resolve inside
  * the packaged resources folder. In unpackaged dev/workspace runs (where `resourcesDir` is either
  * absent or holds only dev native assets like ripgrep/wasm without the bundled helper Node), only
- * Pi Bot's own resolved child Node and `pibot-mcp-bridge` entry qualify, so no caller-supplied
+ * 心腹的 own resolved child Node and `pibot-mcp-bridge` entry qualify, so no caller-supplied
  * path can open an arbitrary folder.
  */
 async function bridgeRelayReads(
@@ -282,14 +282,14 @@ export async function externalAgentSandboxConfig(
       (AGENT_SANDBOX_VENDOR_STATE[relative] !== undefined &&
         AGENT_SANDBOX_VENDOR_STATE[relative] === input.agentKind);
     for (const target of targets) {
-      // A grant may never contain a protected root or Pi Bot's data (e.g. "Library" or ".").
+      // A grant may never contain a protected root or 心腹的 data (e.g. "Library" or ".").
       if (
         protectedRoots.some((root) => within(target, root) && !targets.includes(root)) ||
         dataRoots.some((root) => within(target, root) || within(root, target))
       )
         throw new ExecError("invalid_input", "write_path_protected");
       // Inside a protected root only the fixed exceptions apply; elsewhere (a custom agent's own
-      // data folder) the grant opens nothing Pi Bot protects.
+      // data folder) the grant opens nothing 心腹 protects.
       if (protectedRoots.some((root) => within(root, target)) && !permitted)
         throw new ExecError("invalid_input", "write_path_protected");
     }
@@ -361,7 +361,7 @@ export async function externalAgentSandboxConfig(
   const relayReads = await bridgeRelayReads(input.bridge, input.resourcesDir, input.platform);
   input.signal.throwIfAborted();
 
-  // OS temp and Pi Bot's exec temp are unreadable (other runs' namespaces, other agents' private
+  // OS temp and 心腹的 exec temp are unreadable (other runs' namespaces, other agents' private
   // HOME/TMPDIR); the host adds this process's own private folder back.
   const temporary = await commandTempBoundary(input.tempDir, undefined, input.platform, roots, [
     ...(helper ? [dirname(helper)] : []),
@@ -379,7 +379,7 @@ export async function externalAgentSandboxConfig(
     // SRT's own default writable paths (e.g. ~/.npm/_logs) outside what this agent may write.
     ...(await gitDefaultWriteDenies([...roots, ...writable])),
     ...(await hookDenies(input.platform, home, writable, roots)),
-    // Nothing inside may remove or replace Pi Bot's socket with one of its own.
+    // Nothing inside may remove or replace 心腹的 socket with one of its own.
     ...(bridge.socket ? [bridge.socket] : []),
   ];
   if (input.platform === "linux") {

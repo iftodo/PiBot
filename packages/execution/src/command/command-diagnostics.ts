@@ -39,7 +39,7 @@ export function commandFailure(
       code,
       ...(error instanceof ExecError && error.reason ? { reason: error.reason } : {}),
       ...(error instanceof IsolationStartError ? error.facts : {}),
-      // A fixed reason from Pi Bot's own WSL checks, which otherwise reads as "unclassified".
+      // A fixed reason from 心腹的 own WSL checks, which otherwise reads as "unclassified".
       ...(error instanceof WslError ? { hostCode: error.reason } : {}),
       ...(error instanceof ExecError && error.profileWriteRoot
         ? {

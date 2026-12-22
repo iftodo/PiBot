@@ -9,7 +9,7 @@ export const BrowserExtensionMethods = {
   "browserExtension.setPreference": {
     params: z.strictObject({
       preference: z.enum(["user", "bot"]),
-      /** "Connect here": take the extension over from another Pi Bot or the main install. */
+      /** "Connect here": take the extension over from another 心腹 or the main install. */
       takeOver: z.literal(true).optional(),
     }),
     result: BrowserExtensionStatusSchema,

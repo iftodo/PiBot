@@ -22,7 +22,7 @@ export interface ComposerEntry {
 /** What a publishing step sends, judged before it runs and bound into its approval. */
 export interface BrowserPublish {
   site: string;
-  /** The publish button or composer field ("" when Pi Bot cannot name it). */
+  /** The publish button or composer field ("" when 心腹 cannot name it). */
   label: string;
   entries: ComposerEntry[];
 }
@@ -148,7 +148,7 @@ type Args = {
   screenshotId?: string;
 };
 
-/** The element a step names, as far as Pi Bot knows it; undefined when it cannot tell. */
+/** The element a step names, as far as 心腹 knows it; undefined when it cannot tell. */
 function elementOf(local: LocalService, key: string, args: Args): Element | undefined {
   if (args.target)
     return { role: args.target.role ?? "", name: args.target.name ?? args.target.text ?? "" };

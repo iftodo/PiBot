@@ -23,7 +23,7 @@ import { createCuaLifetime } from "./lifetime.ts";
 import type { Cua } from "./loader.ts";
 
 /**
- * Pi Bot only uses Cua's interface and input tools. Anything that starts or kills
+ * 心腹 only uses Cua's interface and input tools. Anything that starts or kills
  * processes, installs software, runs scripts, records, or drives a browser over CDP
  * (launch_app, kill_app, install_ffmpeg, run_script, run_steps, page, browser_*, recording,
  * parse_visual_regions, clipboard_*, set_config, set_window_frame) is never reachable.
@@ -46,7 +46,7 @@ export const CUA_TOOL_WHITELIST = new Set([
   "hotkey",
   "set_value",
   // Presses one item of the app's own menu bar by its path, through Accessibility; it
-  // starts nothing and never falls back to pixels. Pi Bot refuses the Apple and Services menus.
+  // starts nothing and never falls back to pixels. 心腹 refuses the Apple and Services menus.
   "invoke_menu",
   // Raises one window for a foreground step the user agreed to; starts nothing.
   "bring_to_front",

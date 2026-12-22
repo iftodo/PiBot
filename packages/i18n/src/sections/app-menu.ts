@@ -6,10 +6,10 @@ export const appMenuZh = {
   "appMenu.feedbackConfirm":
     "将打开 github.com/{repository} 的 Issue 草稿，包含上面的标题、描述、版本与系统。请先检查描述中没有私密信息。",
   "appMenu.feedbackOpened": "已在浏览器打开草稿，尚未发布。",
-  "nativeMenu.hide": "隐藏 Pi Bot",
+  "nativeMenu.hide": "隐藏 心腹",
   "nativeMenu.hideOthers": "隐藏其他",
   "nativeMenu.showAll": "显示全部",
-  "nativeMenu.quit": "退出 Pi Bot",
+  "nativeMenu.quit": "退出 心腹",
   "nativeMenu.edit": "编辑",
   "nativeMenu.undo": "撤销",
   "nativeMenu.redo": "重做",
@@ -37,8 +37,8 @@ export const appMenuZh = {
   "appMenu.avatarError":
     "图片无法处理或保存。请确认是有效且大小符合要求的 PNG、JPEG 或 WebP 后重试。",
   "appMenu.website": "官网",
-  "appMenu.productName": "Pi Bot",
-  "appMenu.about": "关于 Pi Bot",
+  "appMenu.productName": "心腹",
+  "appMenu.about": "关于 心腹",
   "appMenu.aboutVersion": "版本 {version}",
   "appMenu.aboutUpdateReady": "{version} 已下载 · 重启并更新",
   "appMenu.aboutUpdateAvailable": "发现新版本 {version} · 去更新",
@@ -57,7 +57,7 @@ export const appMenuZh = {
   "appMenu.releaseNotesFooter": "以前的版本可以在上面切换，也在官网",
   "appMenu.releaseNotesEmpty": "这个版本暂无更新说明。",
   "appMenu.autoCheckTitle": "自动检查",
-  "appMenu.update.cannotInApp": "这份 Pi Bot 不能在应用里更新",
+  "appMenu.update.cannotInApp": "这份 心腹 不能在应用里更新",
   "appMenu.avatarChoiceHint": "用下面选的样子，或者上传一张图片",
   "appMenu.avatarPersonalHint": "选一种颜色，或者用一张自己的照片",
   "appMenu.avatarColor": "头像颜色",
@@ -101,17 +101,17 @@ export const appMenuZh = {
   "appMenu.sourceCode": "源代码",
   "appMenu.update.downloaded": "新版本已下载，重启后完成更新",
   "appMenu.update.restartHint":
-    "「立即重启」会关闭 Pi Bot 和后台服务，安装后自动重新打开；选「稍后」则在下次退出 Pi Bot 时自动安装。",
+    "「立即重启」会关闭 心腹 和后台服务，安装后自动重新打开；选「稍后」则在下次退出 心腹 时自动安装。",
   "appMenu.update.restartHintWin":
-    "「立即重启」会关闭 Pi Bot 和后台服务并安装更新，期间屏幕上会显示「正在更新」，完成后自动重新打开；选「稍后」则在下次退出 Pi Bot 时静默安装。",
-  "appMenu.update.installing": "正在关闭 Pi Bot 并安装更新…",
-  "appMenu.update.updatingTitle": "正在更新 Pi Bot…",
-  "appMenu.update.updatingDetail": "更新完成后 Pi Bot 会自动打开。",
+    "「立即重启」会关闭 心腹 和后台服务并安装更新，期间屏幕上会显示「正在更新」，完成后自动重新打开；选「稍后」则在下次退出 心腹 时静默安装。",
+  "appMenu.update.installing": "正在关闭 心腹 并安装更新…",
+  "appMenu.update.updatingTitle": "正在更新 心腹…",
+  "appMenu.update.updatingDetail": "更新完成后 心腹 会自动打开。",
   "appMenu.update.downloadInstaller": "下载安装包",
   "appMenu.update.error.signature": "无法验证新版本的签名",
   "appMenu.update.signatureFailedDetail":
-    "这份 Pi Bot 无法核实新版本的签名，更新已停止。请从官网下载完整安装包。",
-  "appMenu.update.error.network": "连不上 pibot.space",
+    "这份 心腹 无法核实新版本的签名，更新已停止。请从官网下载完整安装包。",
+  "appMenu.update.error.network": "连不上 xinfu.mofa.work",
   "appMenu.update.error.networkDetail":
     "所以检查不了更新，这不是你的错。如果你平时要开代理才能访问外网，先设置代理再试一次，也可以直接去官网下载。",
   "appMenu.update.error.download": "新版本没有下载完成，请重试。",
@@ -121,10 +121,10 @@ export const appMenuZh = {
   "appMenu.update.reason.mac_unsigned":
     "这个版本没有可用于应用内更新的签名，请前往官网下载新版本。",
   "appMenu.update.reason.mac_location":
-    "请先把 Pi Bot 移到「应用程序」文件夹，才能在应用内更新；也可以前往官网下载。",
+    "请先把 心腹 移到「应用程序」文件夹，才能在应用内更新；也可以前往官网下载。",
   "appMenu.update.reason.linux_format": "只有 AppImage 版本能在应用内更新，请前往官网下载。",
   "appMenu.update.reason.linux_deb":
-    "请从官网下载新版 .deb 安装包，或在已配置 Pi Bot 软件源时使用 apt 更新。",
+    "请从官网下载新版 .deb 安装包，或在已配置 心腹 软件源时使用 apt 更新。",
   "appMenu.update.reason.unsupported_copy": "这份副本不支持应用内更新，请前往官网下载新版本。",
   "appMenu.update.update": "更新",
   "appMenu.update.later": "稍后",
@@ -136,18 +136,18 @@ export const appMenuZh = {
   "appMenu.update.skipVersion": "跳过此版本",
   "appMenu.update.unskipVersion": "取消跳过",
   "appMenu.update.skippedNote": "已跳过 v{version}，不再主动提醒这个版本。",
-  "appMenu.whatsNew.title": "欢迎使用 Pi Bot v{version}",
+  "appMenu.whatsNew.title": "欢迎使用 心腹 v{version}",
   "appMenu.whatsNew.subtitle": "这次更新带来的主要变化：",
   "appMenu.whatsNew.done": "开始使用",
   "appMenu.update.signatureNoticeLabel": "签名变更提示",
   "appMenu.update.signatureNoticeTitle": "已切换为 Apple 公证签名",
   "appMenu.update.signatureNoticeBody":
-    "本次更新改用了 Apple 公证签名。macOS 可能会弹出一次钥匙串权限提示，请选择「始终允许」。如果「操作电脑」不再生效，请打开「设置 › 操作电脑」，在系统设置中选中 Pi Bot 点「−」移除再点「+」加回。",
+    "本次更新改用了 Apple 公证签名。macOS 可能会弹出一次钥匙串权限提示，请选择「始终允许」。如果「操作电脑」不再生效，请打开「设置 › 操作电脑」，在系统设置中选中 心腹 点「−」移除再点「+」加回。",
   "appMenu.update.signatureNoticeComputerSettings": "打开操作电脑设置",
   "appMenu.update.signatureNoticeDismiss": "知道了",
   "appMenu.currentVersion": "当前版本 v{version}",
   "appMenu.manualUpdates":
-    "Pi Bot 启动后和运行期间每隔几小时向 pibot.space 查询一次新版本，只读取版本信息，不发送任何身份或使用数据。下载和安装都要你确认。",
+    "心腹 启动后和运行期间每隔几小时向 xinfu.mofa.work 查询一次新版本，只读取版本信息，不发送任何身份或使用数据。下载和安装都要你确认。",
   "appMenu.download": "前往下载",
   "appMenu.diagnostics": "诊断",
   "appMenu.feedbackNote": "在浏览器里打开预填好的 Issue，发不发布由你在 GitHub 上决定。",
@@ -198,10 +198,10 @@ export const appMenuEn = {
   "appMenu.feedbackConfirm":
     "Open an issue draft at github.com/{repository} with the title, description, version and OS above. Check the description for private information first.",
   "appMenu.feedbackOpened": "Draft opened in your browser; it has not been published.",
-  "nativeMenu.hide": "Hide Pi Bot",
+  "nativeMenu.hide": "Hide 心腹",
   "nativeMenu.hideOthers": "Hide Others",
   "nativeMenu.showAll": "Show All",
-  "nativeMenu.quit": "Quit Pi Bot",
+  "nativeMenu.quit": "Quit 心腹",
   "nativeMenu.edit": "Edit",
   "nativeMenu.undo": "Undo",
   "nativeMenu.redo": "Redo",
@@ -230,8 +230,8 @@ export const appMenuEn = {
   "appMenu.avatarError":
     "Couldn’t process or save this image. Check that it is a valid PNG, JPEG or WebP within the size limit.",
   "appMenu.website": "Website",
-  "appMenu.productName": "Pi Bot",
-  "appMenu.about": "About Pi Bot",
+  "appMenu.productName": "心腹",
+  "appMenu.about": "About 心腹",
   "appMenu.aboutVersion": "Version {version}",
   "appMenu.aboutUpdateReady": "{version} ready · Restart and update",
   "appMenu.aboutUpdateAvailable": "Version {version} available · Update",
@@ -250,7 +250,7 @@ export const appMenuEn = {
   "appMenu.releaseNotesFooter": "Switch versions above, or view all on the website",
   "appMenu.releaseNotesEmpty": "No release notes are available for this version.",
   "appMenu.autoCheckTitle": "Automatic checks",
-  "appMenu.update.cannotInApp": "This copy of Pi Bot can’t update itself",
+  "appMenu.update.cannotInApp": "This copy of 心腹 can’t update itself",
   "appMenu.avatarChoiceHint": "Use the look you pick below, or upload a picture",
   "appMenu.avatarPersonalHint": "Choose a color or use your own photo",
   "appMenu.avatarColor": "Avatar color",
@@ -295,19 +295,19 @@ export const appMenuEn = {
   "appMenu.sourceCode": "Source code",
   "appMenu.update.downloaded": "The new version is downloaded and finishes installing on restart",
   "appMenu.update.restartHint":
-    "Restart now closes Pi Bot and its background service, installs the update and reopens Pi Bot. Choose Later to install it the next time you quit Pi Bot.",
+    "Restart now closes 心腹 and its background service, installs the update and reopens 心腹. Choose Later to install it the next time you quit 心腹.",
   "appMenu.update.restartHintWin":
-    "Restart now closes Pi Bot and its background service and installs the update, showing “Updating Pi Bot…” until Pi Bot reopens. Choose Later to install it quietly the next time you quit Pi Bot.",
-  "appMenu.update.installing": "Closing Pi Bot to install the update…",
-  "appMenu.update.updatingTitle": "Updating Pi Bot…",
-  "appMenu.update.updatingDetail": "Pi Bot opens again when the update is done.",
+    "Restart now closes 心腹 and its background service and installs the update, showing “Updating 心腹…” until 心腹 reopens. Choose Later to install it quietly the next time you quit 心腹.",
+  "appMenu.update.installing": "Closing 心腹 to install the update…",
+  "appMenu.update.updatingTitle": "Updating 心腹…",
+  "appMenu.update.updatingDetail": "心腹 opens again when the update is done.",
   "appMenu.update.downloadInstaller": "Download installer",
   "appMenu.update.error.signature": "Couldn’t verify the update’s signature",
   "appMenu.update.signatureFailedDetail":
-    "Pi Bot stopped the update because it couldn’t verify the signature against this installed copy. Download the full installer from the official website.",
-  "appMenu.update.error.network": "Can’t reach pibot.space",
+    "心腹 stopped the update because it couldn’t verify the signature against this installed copy. Download the full installer from the official website.",
+  "appMenu.update.error.network": "Can’t reach xinfu.mofa.work",
   "appMenu.update.error.networkDetail":
-    "So Pi Bot couldn’t check for updates. This isn’t your fault: if you normally need a proxy to get online, set one up and try again, or download from the website.",
+    "So 心腹 couldn’t check for updates. This isn’t your fault: if you normally need a proxy to get online, set one up and try again, or download from the website.",
   "appMenu.update.error.download": "The new version didn’t finish downloading. Try again.",
   "appMenu.update.error.install":
     "Couldn’t install this update. Try again, or download it from the website.",
@@ -318,11 +318,11 @@ export const appMenuEn = {
   "appMenu.update.reason.mac_unsigned":
     "This build isn’t signed for in-app updates. Download the new version from the website.",
   "appMenu.update.reason.mac_location":
-    "Move Pi Bot to the Applications folder to update it in the app, or download from the website.",
+    "Move 心腹 to the Applications folder to update it in the app, or download from the website.",
   "appMenu.update.reason.linux_format":
     "Only the AppImage can update itself. Download the new version from the website.",
   "appMenu.update.reason.linux_deb":
-    "Download the new .deb from the website, or update with apt if you have a Pi Bot package source configured.",
+    "Download the new .deb from the website, or update with apt if you have a 心腹 package source configured.",
   "appMenu.update.reason.unsupported_copy":
     "This copy doesn’t support in-app updates. Download the new version from the website.",
   "appMenu.update.update": "Update",
@@ -335,18 +335,18 @@ export const appMenuEn = {
   "appMenu.update.skipVersion": "Skip this version",
   "appMenu.update.unskipVersion": "Stop skipping",
   "appMenu.update.skippedNote": "Skipped v{version}. You won’t be prompted for this version again.",
-  "appMenu.whatsNew.title": "Welcome to Pi Bot v{version}",
+  "appMenu.whatsNew.title": "Welcome to 心腹 v{version}",
   "appMenu.whatsNew.subtitle": "Here’s what’s new in this version:",
   "appMenu.whatsNew.done": "Get started",
   "appMenu.update.signatureNoticeLabel": "Signature change notice",
   "appMenu.update.signatureNoticeTitle": "Switched to Apple’s notarized signature",
   "appMenu.update.signatureNoticeBody":
-    "This update switched to Apple’s notarized signature. macOS may ask once for Keychain access—choose “Always Allow”. If Computer Use stops working, open Settings › Computer Use and remove Pi Bot with − then add it back with +.",
+    "This update switched to Apple’s notarized signature. macOS may ask once for Keychain access—choose “Always Allow”. If Computer Use stops working, open Settings › Computer Use and remove 心腹 with − then add it back with +.",
   "appMenu.update.signatureNoticeComputerSettings": "Open Computer Use settings",
   "appMenu.update.signatureNoticeDismiss": "Got it",
   "appMenu.currentVersion": "Current version v{version}",
   "appMenu.manualUpdates":
-    "After it starts and every few hours while running, Pi Bot asks pibot.space for the latest version. Only version information is read; no identity or usage data is sent. Downloading and installing always wait for you.",
+    "After it starts and every few hours while running, 心腹 asks xinfu.mofa.work for the latest version. Only version information is read; no identity or usage data is sent. Downloading and installing always wait for you.",
   "appMenu.download": "Open download",
   "appMenu.diagnostics": "Diagnostics",
   "appMenu.feedbackNote":

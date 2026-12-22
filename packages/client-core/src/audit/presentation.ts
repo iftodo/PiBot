@@ -186,7 +186,7 @@ const kindGroups: Record<AuditKind, readonly [AuditGroup, ...AuditGroup[]]> = {
   "skill.changed": ["connectors"],
   // Preparing a runtime installs a skill's dependencies, so it belongs beside the skill it serves.
   "skill.runtime.prepared": ["connectors"],
-  // A program installed into Pi Bot's own folder for a skill; it belongs beside that skill.
+  // A program installed into 心腹的 own folder for a skill; it belongs beside that skill.
   "skill.tool.installed": ["connectors"],
   "skill.downloaded": ["connectors"],
   // A system installer the user started from a Git card; it ran outside the sandbox.

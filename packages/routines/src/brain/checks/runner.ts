@@ -82,7 +82,7 @@ const ERROR_MESSAGES: Record<string, string> = {
   check_access_required:
     "需要你确认一次才能在后台读取 / Needs your one-time OK to read in the background",
   cloud_metadata_denied: "云服务器元数据地址不能读取 / Cloud metadata addresses can't be read",
-  pibot_local_service_denied: "不能读取 Pi Bot 自己的服务 / Pi Bot's own services can't be read",
+  pibot_local_service_denied: "不能读取 心腹 自己的服务 / 心腹的 own services can't be read",
   local_network_denied: "这个本机或局域网地址不能读取 / This local address can't be read",
   domain_denied: "域名未被权限策略放行 / Domain blocked by permission policy",
   unsupported_content_type: "不支持的网页内容类型 / Unsupported content type",
@@ -214,7 +214,7 @@ export async function executeRoutineCheck(
     ? {
         matches: (url: URL) => checkOrigin(url) === access.origin,
         // Re-classified on every request: a name now answering with a public, loopback,
-        // metadata or Pi Bot address fails closed instead of reaching it.
+        // metadata or 心腹 address fails closed instead of reaching it.
         addressAllowed: (address: string, url: URL) => {
           const classified = classifyAddresses(url, [address], endpoints);
           return "local" in classified && classified.local;

@@ -5,16 +5,16 @@ export const connectionDrawerZh = {
   "connections.drawer.chip.plugin": "插件包 {version}",
   "connections.drawer.chip.pluginNoVersion": "插件包",
   "connections.drawer.chip.mcp": "MCP 配置",
-  "connections.drawer.chip.builtin": "Pi Bot 自带",
+  "connections.drawer.chip.builtin": "心腹 自带",
   "connections.drawer.chip.local": "在这台电脑上运行",
   "connections.drawer.chip.remote": "远程服务",
-  "connections.drawer.importTrust": "这个连接来自你提供的配置，Pi Bot 无法完全确认它是否安全。",
+  "connections.drawer.importTrust": "这个连接来自你提供的配置，心腹 无法完全确认它是否安全。",
   "connections.drawer.importTrust.trusted": "只连接你信任的来源。",
   "connections.drawer.importTrust.sandboxed":
     "只连接你信任的来源；它在沙箱里运行，用到新网站会先问你。",
   "connections.drawer.importTrust.mixed":
     "只连接你信任的来源。本机部分在沙箱里运行，用到新网站会先问你。",
-  "connections.drawer.importTrust.remote": "Pi Bot 会直接连接配置里的远程服务。",
+  "connections.drawer.importTrust.remote": "心腹 会直接连接配置里的远程服务。",
   "connections.drawer.prep": "准备工作",
   "connections.drawer.prepLink": "{name} 的说明",
   "connections.drawer.prepLinkCjk": "{name}的说明",
@@ -43,12 +43,12 @@ export const connectionDrawerZh = {
   "connections.drawer.tech": "技术详情",
   "connections.drawer.techSummary": "运行方式、能连的网站、密钥和来源",
   "connections.drawer.run": "运行方式",
-  "connections.drawer.run.node": "在这台电脑上的独立进程里运行（用 Pi Bot 自带的 Node）",
+  "connections.drawer.run.node": "在这台电脑上的独立进程里运行（用 心腹 自带的 Node）",
   "connections.drawer.run.command": "在这台电脑上的独立进程里运行（{command}）",
   "connections.drawer.run.sandboxed": "，在沙箱里",
   "connections.drawer.run.unsandboxed": "，Windows 上不在沙箱里",
   "connections.drawer.run.remote": "连接远程服务 {url}",
-  "connections.drawer.run.builtin": "Pi Bot 自带，用这台电脑的系统接口",
+  "connections.drawer.run.builtin": "心腹 自带，用这台电脑的系统接口",
   "connections.drawer.run.extra": "{id}：{detail}",
   "connections.drawer.sites": "能连的网站",
   "connections.drawer.sitesNote": "只能连这些，别的都会被拦下",
@@ -144,13 +144,13 @@ export const connectionDrawerZh = {
   "connections.drawer.threeThings": "要知道的三件事",
   "connections.drawer.thingDownloadTitle": "会下载{name}官方程序",
   "connections.drawer.thingDownloadNote":
-    "固定版本，下载后和每次运行前都会核对，放在 Pi Bot 自己的文件夹里",
+    "固定版本，下载后和每次运行前都会核对，放在 心腹 自己的文件夹里",
   "connections.drawer.thingOutsideTitle": "它在沙箱外、以你的身份运行",
   "connections.drawer.thingOutsideNote":
-    "官方程序在沙箱里登录不了；会直接联网并访问你账号能访问的文件和网络，Pi Bot 记录每一次运行",
+    "官方程序在沙箱里登录不了；会直接联网并访问你账号能访问的文件和网络，心腹 记录每一次运行",
   "connections.drawer.thingPrivacyTitle": "登录时会采集设备信息，凭据存在系统凭据存储",
   "connections.drawer.thingPrivacyNote":
-    "登录信息存在系统凭据存储，Pi Bot 拿不到；随时可以退出登录或删除程序",
+    "登录信息存在系统凭据存储，心腹 拿不到；随时可以退出登录或删除程序",
   "connections.drawer.seeFullDescription": "展开查看完整说明",
   "connections.drawer.seeFullDescriptionWithMeta": "展开查看完整说明：会连哪些网站、版本和校验值",
   "connections.drawer.hideFullDescription": "收起完整说明",
@@ -193,7 +193,7 @@ export const connectionDrawerZh = {
   "connections.drawer.otherDirectGrants": "其他已允许直接做",
   "connections.drawer.testShort": "测试",
   "connections.drawer.updateSection": "更新",
-  "connections.drawer.updateBuiltinNote": "已是最新 · Pi Bot 自带",
+  "connections.drawer.updateBuiltinNote": "已是最新 · 心腹 自带",
   "connections.drawer.checkUpdate": "检查更新",
   "connections.drawer.sitesRow": "能连的网站",
   "connections.drawer.sitesEditShort": "修改",
@@ -205,7 +205,7 @@ export const connectionDrawerZh = {
   "connections.drawer.whereRunsRemote": "远程服务",
   "connections.drawer.whereRunsBuiltin": "本机系统接口",
   "connections.drawer.whereRunsSummarySandbox":
-    "Pi Bot 默认把本机连接放进沙箱里运行，限制它能读取的文件和能访问的网站。",
+    "心腹 默认把本机连接放进沙箱里运行，限制它能读取的文件和能访问的网站。",
   "connections.drawer.whereRunsSummaryOutside":
     "这个连接现在以你的账户身份在沙箱外运行，没有沙箱的文件和网络隔离。Bot 调用工具时仍按确认设置并记录日志。",
   "connections.drawer.whySandbox": "为什么",
@@ -219,7 +219,7 @@ export const connectionDrawerZh = {
   "connections.drawer.deleteImpactBots": "{who} 就用不了这个连接了",
   "connections.drawer.deleteImpactRunning": "正在进行的任务在用到它时会停下来问你",
   "connections.drawer.deleteImpactData": "你原本的数据不受影响",
-  "connections.drawer.deleteImpactDataSub": "Pi Bot 只删掉自己的连接和授权记录",
+  "connections.drawer.deleteImpactDataSub": "心腹 只删掉自己的连接和授权记录",
   "connections.drawer.deleteImpactSkills": "随包带来的技能也会一起移除",
   "connections.drawer.deleteImpactReconnect": "想用时可以再连接",
   "connections.drawer.deleteImpactReconnectSub": "谁能用、能做什么要重新选",
@@ -227,8 +227,8 @@ export const connectionDrawerZh = {
   "connections.drawer.signOutNote": "退出后 Bot 将无法继续读取你的账号数据，直到你重新扫码登录。",
   "connections.drawer.removeRuntimeTitle": "删除「{name}」官方程序？",
   "connections.drawer.removeRuntimeNote":
-    "会同时退出登录并从 Pi Bot 文件夹里删除已下载的程序，需要时可以重新下载。",
-  "connections.drawer.mcpSubtitle": "粘贴服务网址、启动命令或配置，Pi Bot 自动识别",
+    "会同时退出登录并从 心腹 文件夹里删除已下载的程序，需要时可以重新下载。",
+  "connections.drawer.mcpSubtitle": "粘贴服务网址、启动命令或配置，心腹 自动识别",
   "connections.drawer.mcpDetectedLocal": "认出来了：在这台电脑上运行的服务",
   "connections.drawer.mcpDetectedRemote": "认出来了：远程服务",
   "connections.drawer.mcpDetectedJson": "认出来了：MCP 配置",
@@ -264,18 +264,18 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
   "connections.drawer.chip.plugin": "Plugin {version}",
   "connections.drawer.chip.pluginNoVersion": "Plugin",
   "connections.drawer.chip.mcp": "MCP configuration",
-  "connections.drawer.chip.builtin": "Built into Pi Bot",
+  "connections.drawer.chip.builtin": "Built into 心腹",
   "connections.drawer.chip.local": "Runs on this computer",
   "connections.drawer.chip.remote": "Remote service",
   "connections.drawer.importTrust":
-    "This connection comes from a configuration you provided, so Pi Bot can't fully confirm it is safe.",
+    "This connection comes from a configuration you provided, so 心腹 can't fully confirm it is safe.",
   "connections.drawer.importTrust.trusted": "Only connect sources you trust.",
   "connections.drawer.importTrust.sandboxed":
     "Only connect sources you trust; it runs in the sandbox and asks you before reaching a new website.",
   "connections.drawer.importTrust.mixed":
     "Only connect sources you trust. The local part runs in the sandbox and asks you before reaching a new website.",
   "connections.drawer.importTrust.remote":
-    "Pi Bot connects directly to the configured remote service.",
+    "心腹 connects directly to the configured remote service.",
   "connections.drawer.prep": "Before you start",
   "connections.drawer.prepLink": "{name}'s guide",
   "connections.drawer.prepLinkCjk": "{name}'s guide",
@@ -306,12 +306,12 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
   "connections.drawer.tech": "Technical details",
   "connections.drawer.techSummary": "How it runs, sites it can reach, keys, and source",
   "connections.drawer.run": "How it runs",
-  "connections.drawer.run.node": "Its own process on this computer (Pi Bot's built-in Node)",
+  "connections.drawer.run.node": "Its own process on this computer (心腹的 built-in Node)",
   "connections.drawer.run.command": "Its own process on this computer ({command})",
   "connections.drawer.run.sandboxed": ", sandboxed",
   "connections.drawer.run.unsandboxed": ", not sandboxed on Windows",
   "connections.drawer.run.remote": "Connects to the remote service {url}",
-  "connections.drawer.run.builtin": "Built into Pi Bot, through this computer's system interfaces",
+  "connections.drawer.run.builtin": "Built into 心腹, through this computer's system interfaces",
   "connections.drawer.run.extra": "{id}: {detail}",
   "connections.drawer.sites": "Sites it can reach",
   "connections.drawer.sitesNote": "Only these; everything else is blocked",
@@ -412,14 +412,14 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
   "connections.drawer.threeThings": "Three things to know",
   "connections.drawer.thingDownloadTitle": "Downloads {name}'s official program",
   "connections.drawer.thingDownloadNote":
-    "Pinned version, checksum-verified on download and before every run, stored in Pi Bot's own folder",
+    "Pinned version, checksum-verified on download and before every run, stored in 心腹的 own folder",
   "connections.drawer.thingOutsideTitle": "Runs outside the sandbox as you",
   "connections.drawer.thingOutsideNote":
-    "The official program can't sign in inside the sandbox; it connects directly with your account's file and network access, and Pi Bot records every run",
+    "The official program can't sign in inside the sandbox; it connects directly with your account's file and network access, and 心腹 records every run",
   "connections.drawer.thingPrivacyTitle":
     "Sign-in collects device info; credentials stay in system credential storage",
   "connections.drawer.thingPrivacyNote":
-    "Credentials stay in system storage where Pi Bot can't read them; sign out or delete the program anytime",
+    "Credentials stay in system storage where 心腹 can't read them; sign out or delete the program anytime",
   "connections.drawer.seeFullDescription": "See full description",
   "connections.drawer.seeFullDescriptionWithMeta":
     "See full description: websites, version, and checksum",
@@ -465,7 +465,7 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
   "connections.drawer.otherDirectGrants": "Other direct permissions",
   "connections.drawer.testShort": "Test",
   "connections.drawer.updateSection": "Updates",
-  "connections.drawer.updateBuiltinNote": "Up to date · Built into Pi Bot",
+  "connections.drawer.updateBuiltinNote": "Up to date · Built into 心腹",
   "connections.drawer.checkUpdate": "Check for updates",
   "connections.drawer.sitesRow": "Websites it can reach",
   "connections.drawer.sitesEditShort": "Edit",
@@ -477,7 +477,7 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
   "connections.drawer.whereRunsRemote": "Remote service",
   "connections.drawer.whereRunsBuiltin": "Local system interface",
   "connections.drawer.whereRunsSummarySandbox":
-    "By default, Pi Bot runs local connections inside a sandbox, limiting which files and websites they can reach.",
+    "By default, 心腹 runs local connections inside a sandbox, limiting which files and websites they can reach.",
   "connections.drawer.whereRunsSummaryOutside":
     "This connection runs outside the sandbox with your account's permissions. Bot tool calls still follow your confirmation setting and are logged.",
   "connections.drawer.whySandbox": "Why",
@@ -493,7 +493,7 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
   "connections.drawer.deleteImpactRunning": "In-progress tasks will pause and ask if they need it",
   "connections.drawer.deleteImpactData": "Your own data is not affected",
   "connections.drawer.deleteImpactDataSub":
-    "Pi Bot only removes its connection and permission records",
+    "心腹 only removes its connection and permission records",
   "connections.drawer.deleteImpactSkills": "Skills bundled in this package will be removed too",
   "connections.drawer.deleteImpactReconnect": "You can connect it again anytime",
   "connections.drawer.deleteImpactReconnectSub":
@@ -503,9 +503,9 @@ export const connectionDrawerEn: Record<keyof typeof connectionDrawerZh, string>
     "Bots won't be able to access your account data until you sign in again.",
   "connections.drawer.removeRuntimeTitle": "Delete {name}'s official program?",
   "connections.drawer.removeRuntimeNote":
-    "This signs you out and removes the downloaded program from Pi Bot's folder. You can download it again anytime.",
+    "This signs you out and removes the downloaded program from 心腹的 folder. You can download it again anytime.",
   "connections.drawer.mcpSubtitle":
-    "Paste a service URL, launch command, or config — Pi Bot detects it automatically",
+    "Paste a service URL, launch command, or config — 心腹 detects it automatically",
   "connections.drawer.mcpDetectedLocal": "Detected: local service on this computer",
   "connections.drawer.mcpDetectedRemote": "Detected: remote service",
   "connections.drawer.mcpDetectedJson": "Detected: MCP configuration",

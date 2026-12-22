@@ -31,7 +31,7 @@ export interface GoogleTokenSource {
 }
 
 /**
- * Pi Bot exchanges the stored Google credential itself, over the global fetch the brain routes
+ * 心腹 exchanges the stored Google credential itself, over the global fetch the brain routes
  * through the user's proxy. google-auth-library's gaxios transport uses node-fetch and would
  * reach oauth2.googleapis.com directly, bypassing a manual proxy.
  */

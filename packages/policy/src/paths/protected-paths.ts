@@ -151,7 +151,7 @@ function protectedPathProbes(fs: FileSystem): FileSystem {
 }
 /**
  * Built for outside writes and explicit additional-root validation, where a root must not
- * turn a protected tree into an ordinary inside write. `extra` comes from brain (exec's sensitive roots and the Pi Bot data directory); both the
+ * turn a protected tree into an ordinary inside write. `extra` comes from brain (exec's sensitive roots and the 心腹 data directory); both the
  * spelled and the canonical form are kept so a link cannot move a protected folder out of reach.
  */
 export async function protectedPaths(

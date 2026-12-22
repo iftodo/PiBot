@@ -82,7 +82,7 @@ export interface RoutineAutoApproveOptions {
 
 /**
  * Per-routine auto-approve gate. Runs strictly inside `packages/policy` with zero bypasses:
- * - Every `deny` result (sudo/privilege escalation, protected paths, Pi Bot self data / secrets /
+ * - Every `deny` result (sudo/privilege escalation, protected paths, 心腹 self data / secrets /
  *   other Bots, cloud metadata, local network, blocked apps, `permission_never`) stays `deny`.
  * - Hard limits (`danger`, strict sandbox / outside-sandbox, outside-workspace writes, user sends,
  *   paid generation, secrets (unless the routine's own token grants cover every use), computer

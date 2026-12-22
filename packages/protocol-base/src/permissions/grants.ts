@@ -52,7 +52,7 @@ export const GrantScopeSchema = z.discriminatedUnion("kind", [
   }),
   z.strictObject({ kind: z.literal("domain"), domain: DomainSchema }),
   // Remembered Bot-browser access to a specific private/intranet origin (scheme + host + port).
-  // Cloud metadata, link-local, loopback and Pi Bot's own services are never allowed here.
+  // Cloud metadata, link-local, loopback and 心腹的 own services are never allowed here.
   z.strictObject({ kind: z.literal("private_origin"), origin: PrivateOriginSchema }),
   // Routine preauthorization of operating the computer. Only app IDs; the
   // screenshot-click option has no representation, so it can never be preauthorized.

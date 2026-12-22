@@ -1,6 +1,6 @@
 /*
- * The zod schemas that bound every ACP request Pi Bot accepts while it is the agent (editors drive
- * Pi Bot). The SDK owns framing; these remain the input boundary. Shared with the client side
+ * The zod schemas that bound every ACP request 心腹 accepts while it is the agent (editors drive
+ * 心腹). The SDK owns framing; these remain the input boundary. Shared with the client side
  * through this package so neither layer depends on the other.
  */
 import { z } from "zod";
@@ -86,7 +86,7 @@ export const newSession = z.object({
   cwd: absolutePath,
   additionalDirectories: z.array(absolutePath).max(20).optional(),
   mcpServers,
-  // Pi Bot extension: start this session's topics in YOLO. Unknown _meta keys stay ignored.
+  // 心腹 extension: start this session's topics in YOLO. Unknown _meta keys stay ignored.
   _meta: z
     .object({
       "pibot/yolo": z.boolean().optional(),

@@ -5,7 +5,7 @@ import {
   updateUserAgent,
 } from "@pibot/protocol-base";
 
-export const UPDATE_MANIFEST_URL = "https://pibot.space/updates/stable.json";
+export const UPDATE_MANIFEST_URL = "https://xinfu.mofa.work/updates/stable.json";
 /** A manual check only: neither the manifest nor a version comparison can start an installer. */
 export class AppUpdates {
   private pending?: Promise<KernelMethodResults["app.checkUpdates"]>;

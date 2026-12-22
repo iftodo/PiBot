@@ -73,7 +73,7 @@ export function connectionBlock(
   return "not_running";
 }
 
-/** The built-in local calendar app, whose catalog and arguments Pi Bot itself defines. */
+/** The built-in local calendar app, whose catalog and arguments 心腹 itself defines. */
 export function isLocalCalendar(local: LocalService, connector: Connector) {
   const plugin = local.connectors?.plugin(connector.pluginInstallationId);
   return plugin?.sourceKind === "builtin" && plugin.pluginId === "pibot.calendar";
@@ -195,7 +195,7 @@ export async function readConnection(
 }
 
 /**
- * The tool's answer as data. MCP wraps it in a single text part (often JSON), Pi Bot's native
+ * The tool's answer as data. MCP wraps it in a single text part (often JSON), 心腹的 native
  * apps in `{ ok, value }`; an error answer is a failed check, never "nothing new".
  */
 export function connectionValue(value: unknown): unknown {

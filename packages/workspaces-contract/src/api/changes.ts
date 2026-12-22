@@ -49,7 +49,7 @@ export const GitSetupStatusSchema = z.strictObject({
   version: z.string().max(100).optional(),
   /** xcode: Apple's Command Line Tools; package: the system installer; manual: no in-app installer. */
   installer: z.enum(["xcode", "package", "manual"]).optional(),
-  /** What Pi Bot runs, e.g. "dnf install -y git". */
+  /** What 心腹 runs, e.g. "dnf install -y git". */
   command: shortText.optional(),
   /** What the user can run in a terminal instead, e.g. "sudo dnf install -y git". */
   manualCommand: shortText.optional(),
@@ -258,7 +258,7 @@ export const ChangesMethods = {
     params: scopedTarget({}),
     result: z.strictObject({ runIds: z.array(IdSchema).max(6) }),
   },
-  /** Who can review this chat's code, who reviews now and whom Pi Bot recommends. */
+  /** Who can review this chat's code, who reviews now and whom 心腹 recommends. */
   "changes.reviewers": {
     params: scopedTarget({}),
     result: z.strictObject({
@@ -286,8 +286,8 @@ export const ChangesMethods = {
   },
   /**
    * The Bot that should review this target's next review request (used once). `review`
-   *What the request asks for, so an author that cannot call Pi Bot's review tool (an
-   * external agent) has Pi Bot start the same review itself.
+   *What the request asks for, so an author that cannot call 心腹的 review tool (an
+   * external agent) has 心腹 start the same review itself.
    */
   "changes.reviewerSet": {
     params: scopedTarget({
@@ -305,7 +305,7 @@ export const ChangesMethods = {
     result: ok,
   },
   /**
-   * Whether this computer has Git, and how Pi Bot would install it (maintainers 2026-11-21). Every
+   * Whether this computer has Git, and how 心腹 would install it (maintainers 2026-11-21). Every
    * call looks again, so it doubles as 「再检查」. Windows ships Git and answers "unsupported".
    */
   "changes.gitStatus": { params: z.strictObject({}), result: GitSetupStatusSchema },

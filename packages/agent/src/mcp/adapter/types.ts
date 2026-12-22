@@ -1,6 +1,6 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: server entries keep only the tool-selection fields; transport and credentials are resolved by Pi Bot.
+// Modified by 心腹: server entries keep only the tool-selection fields; transport and credentials are resolved by 心腹.
 // Upstream file: types.ts
 // types.ts - Core type definitions
 
@@ -43,7 +43,7 @@ export interface McpContent {
 // Pi content block type
 export type ContentBlock = TextContent | ImageContent;
 
-// Server configuration. Pi Bot resolves transport and credentials in brain;
+// Server configuration. 心腹 resolves transport and credentials in brain;
 // the derived runtime only consumes the tool-selection surface (the other upstream fields
 // were trimmed).
 export interface ServerEntry {
@@ -111,7 +111,7 @@ function encodeServerNamespace(name: string): string {
       : `_${character.codePointAt(0)?.toString(16)}_`;
   }).join("");
 }
-// Settings: Pi Bot keeps only what the derived runtime consumes
+// Settings: 心腹 keeps only what the derived runtime consumes
 // (tool prefix, call timeout, output guard); everything TUI/config-scoped is cut.
 export interface McpSettings {
   toolPrefix?: ToolPrefix;

@@ -536,7 +536,7 @@ export async function executeTool(
 }
 
 /**
- * Maintainers 2026-11-14: network state and a ping to an allowed local device, run by Pi Bot itself
+ * Maintainers 2026-11-14: network state and a ping to an allowed local device, run by 心腹 itself
  * with fixed arguments (`@pibot/execution`). Policy already judged the call: state is read-only,
  * and a ping host passed its ask-each-time card for this run.
  */

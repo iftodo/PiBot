@@ -103,7 +103,7 @@ export const CAPABILITIES = [
     id: "calendar",
     name: { zh: "日历", en: "Calendar" },
     builtinTools: ["calendar_list_events", "calendar_create_event"],
-    // Pi Bot's own Local calendar is an ordinary connection, like any calendar MCP (maintainers 2026-10-24).
+    // 心腹的 own Local calendar is an ordinary connection, like any calendar MCP (maintainers 2026-10-24).
     hasBuiltin: false,
     permissionCategory: "connector",
   },

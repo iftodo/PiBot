@@ -26,7 +26,7 @@ const SKILL_FILE = "skill.md";
 
 // Version-control folders, caches, local runtime environments and OS metadata are not part of a
 // skill and would only push a cloned folder over the file limit. Environments in particular hold
-// interpreter symlinks that the import refuses (ppt-master's .venv, 2026-11-14); Pi Bot builds its
+// interpreter symlinks that the import refuses (ppt-master's .venv, 2026-11-14); 心腹 builds its
 // own environment for a skill, so a source tool's copy is never needed.
 const JUNK_DIRS = new Set([
   ".git",

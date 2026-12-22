@@ -1,6 +1,6 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: host temp directories, global caches and environment switches removed; files and redaction go through Pi Bot ports.
+// Modified by 心腹: host temp directories, global caches and environment switches removed; files and redaction go through 心腹 ports.
 // Upstream file: mcp-output-guard.ts
 import {
   DEFAULT_MAX_BYTES,
@@ -11,9 +11,9 @@ import {
 } from "@earendil-works/pi-coding-agent/truncate";
 import type { ContentBlock, McpSettings } from "./types.ts";
 
-// Cut: temp-file spill of oversized output/raw results (Pi Bot never writes
+// Cut: temp-file spill of oversized output/raw results (心腹 never writes
 // model-visible files outside managed workspace ports) and the process.env kill
-// switch — the guard stays on unless Pi Bot settings disable it.
+// switch — the guard stays on unless 心腹 settings disable it.
 
 export const DEFAULT_MCP_OUTPUT_MAX_BYTES = DEFAULT_MAX_BYTES;
 export const DEFAULT_MCP_OUTPUT_MAX_LINES = DEFAULT_MAX_LINES;
@@ -289,7 +289,7 @@ function formatTruncationNotice(truncation: TruncationResult): string {
 /**
  * Bound details.mcpResult: keep the raw result when its JSON fits within
  * detailsMaxBytes; otherwise replace it with a compact summary. There is no
- * temp-file spill in the Pi Bot derivation.
+ * temp-file spill in the 心腹 derivation.
  */
 async function boundMcpResult(result: unknown, detailsMaxBytes: number): Promise<unknown> {
   const raw = safeStringify(result);

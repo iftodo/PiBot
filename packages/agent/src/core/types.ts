@@ -147,7 +147,7 @@ export interface CacheDiagnostic {
   /** type/role of the last three input items. */
   tail: string[];
   /**
-   * Indices of Pi Bot's runtime state items. Append-only (Responses APIs): earlier
+   * Indices of 心腹的 runtime state items. Append-only (Responses APIs): earlier
    * indices stay put and a new one appears only when the state changed mid-run.
    */
   states: number[];
@@ -281,11 +281,11 @@ export interface PromptContext {
   routineSummary?: string;
   routineResume?: string;
   /**
-   * Pi Bot's note on a run the user resumed after a restart cut it off: that it was
+   * 心腹的 note on a run the user resumed after a restart cut it off: that it was
    * interrupted and which calls have an unknown outcome (tool names and classes only).
    */
   runResume?: string;
-  /** Pi Bot's own run ledger facts (output folder, previous period, earlier attempts). */
+  /** 心腹的 own run ledger facts (output folder, previous period, earlier attempts). */
   routineLedger?: string;
   group?: {
     /** Fixed lines (safety notice, identity); never trimmed. */

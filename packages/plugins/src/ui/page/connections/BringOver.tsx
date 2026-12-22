@@ -399,8 +399,8 @@ export function BringOverDialog({
           : row.conflict === "same_name"
             ? t("connections.dialog.sameName", { name: row.name })
             : [row.description, ...keyNotes(row)].filter(Boolean).join(" · ");
-  // Keys by name: written-in ones are saved into Pi Bot, environment ones must be filled in
-  // afterwards unless Pi Bot already holds one of that name.
+  // Keys by name: written-in ones are saved into 心腹, environment ones must be filled in
+  // afterwards unless 心腹 already holds one of that name.
   const keyNotes = (row: DiscoveredRow) => {
     const names = (kind: "stored" | "needed", existing: boolean) =>
       row.secrets

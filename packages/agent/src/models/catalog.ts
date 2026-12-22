@@ -1,4 +1,4 @@
-// Lists model providers from pi and the Pi Bot gateway presets.
+// Lists model providers from pi and the 心腹 gateway presets.
 // `./env-api-keys` (add-only patch) has no SDK imports; `./compat` would load pi-ai and typebox.
 import { findEnvKeys } from "@earendil-works/pi-ai/env-api-keys";
 import { builtinProviders } from "@earendil-works/pi-ai/providers/all";

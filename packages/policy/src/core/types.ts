@@ -123,7 +123,7 @@ export type PolicyRequest =
     } & import("./memory-write.ts").MemoryWriteFacts)
   /** Reading the Bot's own memory notes reaches nothing new; no confirmation needed. */
   | { category: "memory_read"; groupOnly?: boolean }
-  /** A review note in Pi Bot's own database; reads and writes no files. */
+  /** A review note in 心腹的 own database; reads and writes no files. */
   | { category: "review" }
   /** Read data on the paired phone; the phone's own switches and consent decide. */
   | {
@@ -143,7 +143,7 @@ export type PolicyRequest =
       writePaths?: string[];
       outsideSandbox?: true;
       /**
-       * Maintainers 2026-11-14: present for a command whose network goes through Pi Bot's sandbox
+       * Maintainers 2026-11-14: present for a command whose network goes through 心腹的 sandbox
        * proxy (brain leaves it out on Windows, outside the sandbox and for Docker). A
        * local-network host the command names asks unless this run's user already allowed it.
        */
@@ -379,7 +379,7 @@ export interface EvaluationInput {
     host: string,
     signal: AbortSignal,
   ) => Promise<readonly { address: string; family: number }[] | undefined>;
-  /** Pi Bot's own active local/LAN service endpoints, which always stay hard-denied. */
+  /** 心腹的 own active local/LAN service endpoints, which always stay hard-denied. */
   pibotServiceEndpoints?: readonly { host: string; port: number }[];
   /** Brain's facts on whether this call may leave the sandbox; never model input. */
   outsideSandbox?: import("./outside-sandbox.ts").OutsideSandboxFacts;
@@ -415,7 +415,7 @@ export interface EvaluationInput {
   /** Trusted lexical/canonical deny roots supplied by brain from exec's sole sensitive list. */
   sensitiveReadRoots?: readonly string[];
   /**
-   * Pi Bot's data layout: other Bots' skills, memory and sessions sit under these roots and are
+   * 心腹的 data layout: other Bots' skills, memory and sessions sit under these roots and are
    * never this run's to read. Refusing them is the point — an approval card with "always allow"
    * would have handed another Bot's data over for good. `allowed` names the roots of the
    * current Bot and group that stay readable inside the same layout.
@@ -423,7 +423,7 @@ export interface EvaluationInput {
   botData?: {
     roots: readonly string[];
     allowed: readonly string[];
-    /** Pi Bot's whole data directory; a command outside the sandbox may never name a file in it. */
+    /** 心腹的 whole data directory; a command outside the sandbox may never name a file in it. */
     dataDir?: string;
   };
   boundary?: WorkspaceSnapshot;
@@ -462,7 +462,7 @@ export interface EvaluationInput {
   /** Brain-selected, enabled local skill for this literal command. Allows only a script pin. */
   boundSkillScript?: { folder: string; dataDir: string };
   /**
-   * The Bot's own managed attachments folder. Pi Bot writes these files itself and names
+   * The Bot's own managed attachments folder. 心腹 writes these files itself and names
    * the path in the message, so reading one back is intrinsic app data, never a grant.
    */
   attachmentsRoot?: string;
@@ -484,7 +484,7 @@ export interface EvaluationInput {
   /** With `realpath`: the whole-path resolver of the same machine (see FileSystem.canonicalize). */
   canonicalize?: FileSystem["canonicalize"];
   /**
-   * Brain's protected write roots (exec's sensitive list and the Pi Bot data directory),
+   * Brain's protected write roots (exec's sensitive list and the 心腹 data directory),
    * used for outside writes and Windows command text warnings. A caller that supplies none cannot
    * show the per-call card, so its outside writes stay refused (`outside_workplace_write_denied`).
    */

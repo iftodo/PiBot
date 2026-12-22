@@ -1,6 +1,6 @@
-// ACP `session/request_permission` → Pi Bot's own gate. The agent's request
-// is judged as the Pi Bot tool it resembles, so permission levels, remembered grants, YOLO limits,
-// danger rules, the approval card and the audit all apply unchanged. Pi Bot only answers; the
+// ACP `session/request_permission` → 心腹的 own gate. The agent's request
+// is judged as the 心腹 tool it resembles, so permission levels, remembered grants, YOLO limits,
+// danger rules, the approval card and the audit all apply unchanged. 心腹 only answers; the
 // agent performs the action itself, inside its outer sandbox (none on Windows).
 import { resolve, win32 } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -87,7 +87,7 @@ interface InputFacts {
   namedFromUri?: boolean;
   /**
    * The whole new content of the file a write step creates or replaces (Antigravity
-   * `write_to_file` `CodeContent`; Claude Code and OpenCode `content`), so Pi Bot can write it
+   * `write_to_file` `CodeContent`; Claude Code and OpenCode `content`), so 心腹 can write it
    * for a sandboxed agent. Absent for partial edits (replacements, diffs, appends).
    */
   newContent?: string;
@@ -95,7 +95,7 @@ interface InputFacts {
   createOnly?: boolean;
 }
 
-/** Larger contents are not carried: Pi Bot then cannot write that file for the agent. */
+/** Larger contents are not carried: 心腹 then cannot write that file for the agent. */
 const MAX_CONTENT_CHARS = 16 * 1024 * 1024;
 /** Argument names of partial edits, whose `content` (if any) is not the whole file. */
 const PARTIAL_EDIT = [
@@ -219,14 +219,14 @@ function inputFacts(
 }
 
 /**
- * Audit reason of an agent's command Pi Bot ran itself because it writes outside the agent's
- * folders or reaches websites its sandbox blocks; the run, its card and its audit are Pi Bot's
+ * Audit reason of an agent's command 心腹 ran itself because it writes outside the agent's
+ * folders or reaches websites its sandbox blocks; the run, its card and its audit are 心腹的
  * own, so it is not counted again here.
  */
 export const PIBOT_RAN_FOR_AGENT = "pibot_ran_for_agent";
-/** The same, when the person or policy refused Pi Bot's run: its card already counted it. */
+/** The same, when the person or policy refused 心腹的 run: its card already counted it. */
 export const PIBOT_RUN_REFUSED = "pibot_run_refused";
-/** Audit reason of an agent's ask to call a Pi Bot bridge tool, answered without a card. */
+/** Audit reason of an agent's ask to call a 心腹 bridge tool, answered without a card. */
 export const PIBOT_BRIDGE_GATED = "pibot_bridge_gated";
 const CHANGES = new Set<ToolKind>(["execute", "edit", "delete", "move"]);
 const PIBOT_TITLE = /^mcp(?:\.|__)pibot(?:\.|__)([a-z_]{1,64})$/;
@@ -234,7 +234,7 @@ const PIBOT_TITLE = /^mcp(?:\.|__)pibot(?:\.|__)([a-z_]{1,64})$/;
  * Antigravity names MCP tools `mcp_<server>_<tool>` and titles the ask `Run mcp_pibot_<tool>` or
  * `Run <tool> from MCP server pibot`, also when it reports the kind as a command. Taking such an
  * ask for a bridge call is safe either way: the title is one bare word (no arguments a command
- * could carry), the name must be a bridge tool, and the call itself still passes Pi Bot's gate.
+ * could carry), the name must be a bridge tool, and the call itself still passes 心腹的 gate.
  */
 const PIBOT_RUN_TITLE =
   /^(?:Run )?(?:mcp_pibot_([a-z_]{1,64})|([a-z_]{1,64}) from MCP server pibot)$/;
@@ -278,7 +278,7 @@ function openCodeBridgeTitle(toolCall: {
 }
 
 /**
- * The Pi Bot bridge tool an agent's step is a call of, as agents name their MCP calls
+ * The 心腹 bridge tool an agent's step is a call of, as agents name their MCP calls
  * (Codex: rawInput `{ server, tool }` and title `mcp.pibot.<tool>`; Cursor: rawInput
  * `{ providerIdentifier, toolName }`; Claude: `mcp__pibot__<tool>`; Antigravity and OpenCode: see above).
  */
@@ -435,7 +435,7 @@ export class TurnPermissionCalls {
   /**
    * Files the agent reported writing this turn: the structured paths of its edit and move steps
    * (never a title, never a command), absolute against the session folder. Steps that failed or
-   * whose request Pi Bot refused (`skip`) wrote nothing of their own.
+   * whose request 心腹 refused (`skip`) wrote nothing of their own.
    */
   written(cwd: string, skip: ReadonlySet<string>, wslDistro?: string) {
     const paths = new Set<string>();
@@ -494,8 +494,8 @@ const CURSOR_WEB_ID = /^web_(fetch|search)_\d{1,6}$/;
 const LOCAL_KINDS = new Set<ToolKind>(["edit", "delete", "move", "read", "search"]);
 
 /**
- * Pi Bot tool calls that stand for this request; empty means "no policy to judge it by" (the card).
- * A web search is judged as Pi Bot's own web search, so it passes or asks as for any Bot.
+ * 心腹 tool calls that stand for this request; empty means "no policy to judge it by" (the card).
+ * A web search is judged as 心腹的 own web search, so it passes or asks as for any Bot.
  */
 function mappedCalls(
   kind: ToolKind,
@@ -527,7 +527,7 @@ function mappedCalls(
   return [];
 }
 
-/** A command Pi Bot runs for a sandboxed agent, and why its own terminal could not. */
+/** A command 心腹 runs for a sandboxed agent, and why its own terminal could not. */
 export interface AgentCommand {
   command: string;
   cwd: string;
@@ -552,18 +552,18 @@ export interface PermissionScope {
   beforeWrite?: (path: string) => Promise<void>;
   /**
    * Sandboxed agents: the network allowlist the agent's sandbox was launched with. A command that
-   * names a website outside it is run by Pi Bot (`runForAgent`), never by widening the list.
+   * names a website outside it is run by 心腹 (`runForAgent`), never by widening the list.
    */
   agentNetwork?: readonly string[];
   /**
    * Sandboxed agents: runs a command that writes outside the agent's folders or reaches websites
-   * outside `agentNetwork` as Pi Bot's own command (card, executor, audit), limited to the
+   * outside `agentNetwork` as 心腹的 own command (card, executor, audit), limited to the
    * websites its card names, and hands the result to the agent; false when it did not run.
    */
   runForAgent?: (input: AgentCommand) => Promise<boolean>;
   /**
    * Sandboxed agents: writes a whole file the agent asked to create or replace outside its
-   * folders as Pi Bot's own write (card, checked write path, audit) and tells the agent; false
+   * folders as 心腹的 own write (card, checked write path, audit) and tells the agent; false
    * when it was not written.
    */
   writeForAgent?: (input: AgentFileWrite) => Promise<boolean>;
@@ -572,7 +572,7 @@ export interface PermissionScope {
   audit(decision: DelegatedDecision, kind: ToolKind, mapped: boolean): void;
 }
 
-/** A whole file Pi Bot writes for a sandboxed agent outside the agent's folders. */
+/** A whole file 心腹 writes for a sandboxed agent outside the agent's folders. */
 export interface AgentFileWrite {
   path: string;
   content: string;
@@ -580,9 +580,9 @@ export interface AgentFileWrite {
   createOnly: boolean;
 }
 
-/** Audit reason of a file Pi Bot wrote for an agent; its own card and audit count it. */
+/** Audit reason of a file 心腹 wrote for an agent; its own card and audit count it. */
 export const PIBOT_WROTE_FOR_AGENT = "pibot_wrote_for_agent";
-/** The same, when Pi Bot's write was refused or did not happen. */
+/** The same, when 心腹的 write was refused or did not happen. */
 export const PIBOT_WRITE_REFUSED = "pibot_write_refused";
 /** A partial change outside the agent's folders, refused with a note to the agent. */
 export const AGENT_OUTSIDE_CHANGE_REFUSED = "agent_outside_change_refused";
@@ -723,7 +723,7 @@ export async function answerPermission(
         ? undefined
         : scope.cwd
       : permissionPath(scope, requestedCwd);
-  // Agents' own web search, judged as Pi Bot's web search (Cursor's id, OpenCode's search service).
+  // Agents' own web search, judged as 心腹的 web search (Cursor's id, OpenCode's search service).
   const webSearch =
     webId === "search" ||
     (kind === "other" && !!own.query && !!own.provider && !outside && !command);
@@ -745,7 +745,7 @@ export async function answerPermission(
       ? `${scope.agentName} 请求：${action || "执行一个操作"}`
       : `${scope.agentName} asks: ${action || "to perform an action"}`;
   };
-  // Pi Bot's bridge tools check their own policy before running.
+  // 心腹的 bridge tools check their own policy before running.
   const bridge =
     !command &&
     !announced?.commandReported &&
@@ -808,7 +808,7 @@ export async function answerPermission(
   }
   // A sandboxed agent's terminal is fixed at launch to its folders and its network allowlist, so a
   // card allowing it to write elsewhere or reach another website could only let it fail (owner
-  // 2026-12-02): Pi Bot runs that command itself, after its own card, and the agent's own attempt
+  // 2026-12-02): 心腹 runs that command itself, after its own card, and the agent's own attempt
   // is refused so the command never runs twice. The agent's allowlist itself never widens.
   const single = calls.length === 1 ? calls[0] : undefined;
   if (
@@ -841,7 +841,7 @@ export async function answerPermission(
           domains: reach.domains,
         });
       } catch {
-        // Pi Bot's own run recorded its failure; the agent's request is refused either way.
+        // 心腹的 own run recorded its failure; the agent's request is refused either way.
       }
       scope.audit(
         { allowed: false, reason: ran ? PIBOT_RAN_FOR_AGENT : PIBOT_RUN_REFUSED },
@@ -852,7 +852,7 @@ export async function answerPermission(
     }
   }
   // The same for files (owner 2026-12-05): a card allowing the agent to change a file outside
-  // its folders could only let its own attempt fail. A whole new file Pi Bot writes itself, after
+  // its folders could only let its own attempt fail. A whole new file 心腹 writes itself, after
   // its own card; a partial edit nobody can make for it, so the agent is told to ask for the
   // folder. Either way the agent's own attempt is refused, so the file is never written twice.
   const outsideFiles =
@@ -872,7 +872,7 @@ export async function answerPermission(
       try {
         wrote = await scope.writeForAgent({ path, content, createOnly: facts.createOnly === true });
       } catch {
-        // Pi Bot's own write recorded its failure; the agent's request is refused either way.
+        // 心腹的 own write recorded its failure; the agent's request is refused either way.
       }
       reason = wrote ? PIBOT_WROTE_FOR_AGENT : PIBOT_WRITE_REFUSED;
     } else scope.cannotChangeForAgent?.(outsideFiles);
@@ -953,7 +953,7 @@ export async function answerPermission(
           // Bookkeeping cannot grant or revoke the already decided permission.
           local.deps.logger.warn("External agent before-image unavailable");
         });
-  // An allow reaching here was decided by Pi Bot's gate, which wrote its own approval record
+  // An allow reaching here was decided by 心腹的 gate, which wrote its own approval record
   // (automatic or a card); the records page therefore keeps this row behind 「显示内部事件」
   // (protocol-base audit-quiet.ts).
   scope.audit(decision, kind, calls.length > 0);

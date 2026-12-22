@@ -260,7 +260,7 @@ function fileExtension(name: string): string {
 
 /**
  * Picks how DingTalk can carry the file: images it renders inline, office/archive files as a file
- * card. Other formats are rejected by media/upload, so they never leave Pi Bot.
+ * card. Other formats are rejected by media/upload, so they never leave 心腹.
  */
 function dingTalkMedia(file: OutboundFile): { type: "image" | "file"; ext: string; name: string } {
   const ext = fileExtension(file.name);

@@ -32,7 +32,7 @@ type AuthClient = NonNullable<
 >;
 
 // Public SDK adapters receive credentials in memory; ADC discovery and key files are never used.
-// Pi Bot mints the access token itself (google-token.ts) and gives the SDK a client that only
+// 心腹 mints the access token itself (google-token.ts) and gives the SDK a client that only
 // returns that header, so google-auth-library never opens its own unproxied connection. The
 // SDK's model requests use the global fetch, which the brain routes through the manual proxy.
 // The Google SDK (with google-auth-library and gaxios, ~60 modules) and pi's Google helpers

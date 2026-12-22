@@ -18,7 +18,7 @@ type Failure = NonNullable<GitSetupStatus["reason"]>;
 
 /**
  * Installs Git system-wide when the user clicks 「安装」 on a Git card (maintainers 2026-11-21):
- * macOS and Linux only; Windows ships Git with Pi Bot. One install at a time per brain; every
+ * macOS and Linux only; Windows ships Git with 心腹. One install at a time per brain; every
  * start and end is audited with the command, never the installer's output.
  */
 export class GitSetup {

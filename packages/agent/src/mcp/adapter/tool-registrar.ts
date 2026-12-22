@@ -1,9 +1,9 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: host temp directories, global caches and environment switches removed; files and redaction go through Pi Bot ports.
+// Modified by 心腹: host temp directories, global caches and environment switches removed; files and redaction go through 心腹 ports.
 // Upstream file: tool-registrar.ts
 // MCP content transformation. Cut: binary resource materialization to the host
-// temp directory and its cleanup/retry machinery — Pi Bot round 1 never writes
+// temp directory and its cleanup/retry machinery — 心腹 round 1 never writes
 // model-visible files outside managed workspace ports, so binary blobs are
 // omitted with a notice instead. The `scope` parameter is therefore dropped.
 import type { ContentBlock, McpContent } from "./types.ts";

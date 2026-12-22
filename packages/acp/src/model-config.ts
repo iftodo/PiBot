@@ -4,11 +4,11 @@ import type { AcpBot, AcpDefaultModel, AcpRuntimePort, AcpThinkingLevel } from "
 
 /*
  * ACP session config option "model" (category model): which model the session's Bot runs on.
- * Setting it changes that Bot's model in Pi Bot — the same switch as the Bot settings panel, so
+ * Setting it changes that Bot's model in 心腹 — the same switch as the Bot settings panel, so
  * it shows there and applies to the Bot's other topics too. Maintainers 2026-11-04: the
  * self-iteration workflow keeps 小栈 on its main model and switches to a fallback when the main one
  * keeps failing.
- * Options are the models Pi Bot can run now (configured providers only).
+ * Options are the models 心腹 can run now (configured providers only).
  */
 
 export const MODEL_CONFIG_ID = "model";
@@ -82,7 +82,7 @@ export function extraConfig(
       offered.unshift({ value: current, name: current || "Not set" });
     extra.push({
       id: DEFAULT_MODEL_CONFIG_ID,
-      name: "Pi Bot default model",
+      name: "心腹 default model",
       category: "_pibot_default_model",
       type: "select",
       currentValue: current,
@@ -120,7 +120,7 @@ export function modelConfig(
   const offered = options.map(({ value, name }) => ({ value, name }));
   // A Bot on the app's default model has no own choice; show that instead of a wrong pick.
   if (!options.some((option) => option.value === current))
-    offered.unshift({ value: current, name: current ? current : "Pi Bot default" });
+    offered.unshift({ value: current, name: current ? current : "心腹 default" });
   return [
     {
       id: MODEL_CONFIG_ID,

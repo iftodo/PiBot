@@ -91,7 +91,7 @@ export interface State {
     | ReturnType<typeof questionPendingFailure>;
   /** The step (or an operation derived from it) was allowed by YOLO, with this risk. */
   yolo?: "normal" | "danger";
-  /** Automatic check started by Pi Bot itself (runSynthetic); not journalled. */
+  /** Automatic check started by 心腹 itself (runSynthetic); not journalled. */
   synthetic?: boolean;
   /** Admission classification only; execution revalidates the policy proof after waiting. */
   batchParallel?: boolean;

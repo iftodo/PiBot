@@ -63,7 +63,7 @@ function hostMatch(alias: string, patterns: readonly string[]) {
 
 /**
  * ConnectTimeout joined this set later: it cannot widen the recipe, and the effective value is
- * still the smaller of the configuration's and Pi Bot's own 15-second default.
+ * still the smaller of the configuration's and 心腹的 own 15-second default.
  */
 const ordinary = new Set([
   "hostname",
@@ -439,7 +439,7 @@ async function prepareHostSshCurrent(
       port: target.port,
       identity,
       knownHosts,
-      // A ConnectTimeout line in the config is allowed but never extends Pi Bot's own
+      // A ConnectTimeout line in the config is allowed but never extends 心腹的 own
       // wait; the shorter of the two wins.
       connectTimeout: Math.min(
         target.connectTimeout ?? Number.POSITIVE_INFINITY,

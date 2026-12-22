@@ -1,4 +1,4 @@
-/** Built-in interface languages bundled directly in every Pi Bot build. */
+/** Built-in interface languages bundled directly in every 心腹 build. */
 export const BUILTIN_LANGUAGES = ["zh", "en"] as const;
 export type BuiltinLanguage = (typeof BUILTIN_LANGUAGES)[number];
 
@@ -93,7 +93,7 @@ export function toBuiltinLanguage(language: LanguageSetting, systemLocale = "en"
   return effective?.split("-")[0] === "zh" ? "zh" : "en";
 }
 
-/** Converts a Pi Bot language tag into a safe BCP-47 locale for `Intl` APIs and `<html lang>`. */
+/** Converts a 心腹 language tag into a safe BCP-47 locale for `Intl` APIs and `<html lang>`. */
 export function toIntlLocale(language: string): string {
   const normalized = normalizeLanguageTag(language);
   if (!normalized) return "en";

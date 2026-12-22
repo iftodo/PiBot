@@ -8,8 +8,8 @@ import { PhoneControlError } from "@pibot/remote-contract";
 import { type PinkyReply, pinkyReply } from "./parse.ts";
 
 /**
- * The only Pinky tools Pi Bot calls. Files, app installs, logs, device settings and Pinky's own
- * model (`phone_task_*`) stay closed: the last would let another model act outside Pi Bot's Bots
+ * The only Pinky tools 心腹 calls. Files, app installs, logs, device settings and Pinky's own
+ * model (`phone_task_*`) stay closed: the last would let another model act outside 心腹的 Bots
  * and approvals.
  */
 const PINKY_TOOLS = new Set([
@@ -48,7 +48,7 @@ interface Session {
 /**
  * One `pinkyctl mcp` process, started on first use and stopped after ten idle minutes. Calls
  * are serialized: Pinky binds approvals and leases to one session and one phone at a time, and
- * the Bots of one Pi Bot share this session.
+ * the Bots of one 心腹 share this session.
  */
 export class PinkyClient {
   private session?: Promise<Session>;

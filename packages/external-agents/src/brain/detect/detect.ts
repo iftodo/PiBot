@@ -89,7 +89,7 @@ async function* programsOnPath(
     const found = await Promise.all(candidates.map((path) => probeExecutable(path, deps.platform)));
     for (const hit of found) {
       signal?.throwIfAborted();
-      // Never treat something inside Pi Bot's own data as the user's agent.
+      // Never treat something inside 心腹的 own data as the user's agent.
       if (
         !hit ||
         insidePath(dataDir, hit.resolved, deps.platform) ||
@@ -260,7 +260,7 @@ export function versionFromPath(agentId: KnownAgentId, program: string) {
 
 /**
  * `--version` results by program file (canonical path, size, mtime, inode): an unchanged binary
- * never starts a process again, also after a restart (a small JSON file in Pi Bot's data).
+ * never starts a process again, also after a restart (a small JSON file in 心腹的 data).
  */
 export class VersionCache {
   private entries?: Promise<Map<string, string | null>>;

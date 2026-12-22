@@ -64,7 +64,7 @@ function isEmptyCapture(image: RawImage): boolean {
 /**
  * A window capture. The owner's Notes / WeChat windows failed most of the time (Cua: "No content
  * produced") while visible, on this Space and not minimised, with tree reads of the same window
- * working; Pi Bot's probes could not reproduce it. So: a TCC preflight that says
+ * working; 心腹的 probes could not reproduce it. So: a TCC preflight that says
  * no is reported as such, one retry covers a transient failure, then the window's area of the
  * display is captured and masked exactly like a display screenshot, which shows no
  * more than a window capture would.

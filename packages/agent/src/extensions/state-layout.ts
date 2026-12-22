@@ -17,7 +17,7 @@ import { stateBody, stateText } from "./volatile-state.ts";
 type Message = ContextEvent["messages"][number];
 
 /**
- * Pi Bot's trusted state messages. Numbers count up across the whole session, so "the
+ * 心腹的 trusted state messages. Numbers count up across the whole session, so "the
  * highest number wins" holds in every request even when states of earlier runs are in it.
  *
  * Every provider uses the append-only layout (maintainers 2026-11-18; until then only the
@@ -27,7 +27,7 @@ type Message = ContextEvent["messages"][number];
  * the content differs from the newest one the request already shows (also across runs: an
  * unchanged plan adds nothing at a run's start). Earlier states are never edited or annotated.
  *
- * Pi Bot messages that directly follow a user message are shown right before it
+ * 心腹 messages that directly follow a user message are shown right before it
  * (`beforeUserMessage`): on chat-completions APIs they are user-side messages, and a translator Bot
  * on DeepSeek Flash took a state that came after the user's message for the latest input
  * (2026-11-18). The rule is applied to every request, so a run's own requests and later runs, which
@@ -51,7 +51,7 @@ export class RunStates {
   apply(messages: Message[], current: PromptContext | undefined) {
     const body = stateBody(current);
     if (body === undefined) {
-      // Pi Bot stopped reporting a state: show none rather than stale limits, including states
+      // 心腹 stopped reporting a state: show none rather than stale limits, including states
       // persisted by earlier runs. Rare, and costs one cache miss. The counter is untouched, so a
       // later state can never reuse a number.
       this.created = [];
@@ -86,7 +86,7 @@ export class RunStates {
 }
 
 /**
- * Moves each run of Pi Bot messages (states, references) that directly follows a user message to
+ * Moves each run of 心腹 messages (states, references) that directly follows a user message to
  * just before that message, keeping their order; nothing else moves. Pure and deterministic, so the
  * same transcript always renders the same request.
  */

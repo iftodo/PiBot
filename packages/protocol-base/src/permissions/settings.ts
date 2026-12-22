@@ -155,7 +155,7 @@ export const DockerRuntimeSchema = z.enum(["disabled", "orbstack", "desktop", "e
  */
 export const SshHostAliasSchema = z.string().regex(/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/);
 /**
- * Only a bare file name in ~/.ssh: Pi Bot never rewrites the user's config, so a stored identity
+ * Only a bare file name in ~/.ssh: 心腹 never rewrites the user's config, so a stored identity
  * must stay a single path segment (no separators, no "." / "..", no control characters).
  */
 export const SshIdentityFileSchema = z.string().regex(/^(?!\.{1,2}$)[^/\\\p{Cc}]{1,255}$/u);

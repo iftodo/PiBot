@@ -187,7 +187,7 @@ async function main() {
     },
     self: () => ({
       desktopId: settings.desktopId(),
-      desktopName: "Pi Bot",
+      desktopName: "心腹",
       deviceId: id,
       deviceName: "Development phone",
     }),

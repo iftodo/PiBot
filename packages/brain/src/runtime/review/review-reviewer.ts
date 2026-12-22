@@ -39,7 +39,7 @@ export function resolveReviewer(local: Pick<LocalService, "deps">, author: Bot, 
  * The reviewer's memory, connections and permissions never come along.
  */
 export function reviewerBrain(author: Bot, reviewer: Bot): Bot {
-  // An external agent's code reviewed by a Pi Bot Bot: the child thinks in Pi Bot's runtime.
+  // An external agent's code reviewed by a 心腹 Bot: the child thinks in 心腹的 runtime.
   const { kind: _kind, ...identity } = author;
   return {
     ...identity,

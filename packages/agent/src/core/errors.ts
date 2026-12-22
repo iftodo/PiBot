@@ -66,7 +66,7 @@ export function agentHttpStatus(err: unknown): number | undefined {
     if (typeof value === "string") {
       const parsed = readProviderError(value);
       if (parsed.status !== undefined) return parsed.status;
-      // Fixed Pi Bot errors also carry trailing "HTTP 503"; numbers in arbitrary prose are not statuses.
+      // Fixed 心腹 errors also carry trailing "HTTP 503"; numbers in arbitrary prose are not statuses.
       const match = /\b(?:HTTP(?:\/\d(?:\.\d)?)?|status(?: code)?)\s*[:=]?\s*([45]\d\d)\b/i.exec(
         parsed.message?.split("\n", 1)[0] ?? "",
       );

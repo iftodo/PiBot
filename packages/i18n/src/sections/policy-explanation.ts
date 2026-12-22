@@ -37,7 +37,7 @@ export const policyExplanationZh = {
   "policy.reason.workspace_link":
     "工作文件夹里的 .git（或其他受保护的位置）是一个链接，WSL 隔离没法保护它指向的内容，命令没有运行",
   "policy.reason.workspace_protected":
-    "这个工作文件夹和受保护的位置（系统文件、登录信息或 Pi Bot 数据）重叠，命令没有运行。请换一个文件夹",
+    "这个工作文件夹和受保护的位置（系统文件、登录信息或 心腹 数据）重叠，命令没有运行。请换一个文件夹",
   "policy.reason.execution_isolation_scan_limit": "工作位置只读保护扫描达到上限",
   "policy.reason.execution_authorization_changed": "工作位置授权或路径状态已变化",
   "policy.reason.execution_timeout": "工作位置检查超时",
@@ -89,7 +89,7 @@ export const policyExplanationZh = {
   "policy.reason.permission_never": "此类操作设为不允许",
   "policy.reason.permission_ask": "此类操作需要逐次确认",
   "policy.reason.external_request_approval": "这是受授权联系人发起的操作，需要你确认这一次。",
-  "policy.reason.external_request_owner_only": "只有主人可以执行此操作。请让主人在 Pi Bot 中操作。",
+  "policy.reason.external_request_owner_only": "只有主人可以执行此操作。请让主人在 心腹 中操作。",
   "policy.reason.yolo_not_covered": "自动批准不管这一类，仍要你确认",
   "policy.reason.conversation_command": "可以在这个对话里一次放行这类命令",
   "policy.reason.conversation_command_allowed": "你已允许这个对话里在沙箱外运行这类命令",
@@ -104,7 +104,7 @@ export const policyExplanationZh = {
   "policy.reason.outside_workplace_write_denied": "不能写入工作文件夹之外",
   "policy.reason.outside_workplace_write": "要写工作文件夹之外的路径，只能允许这一次",
   "policy.reason.protected_path":
-    "根目录、主目录本身、系统目录、Pi Bot 数据目录和凭据位置始终不能写",
+    "根目录、主目录本身、系统目录、心腹 数据目录和凭据位置始终不能写",
   "policy.reason.trash_workplace_root_denied": "不能把整个工作文件夹或它的上级目录移到回收站",
   "policy.reason.trash_unsupported": "当前环境不支持系统回收站",
   "policy.reason.outside_workplace_send_denied": "附件不在当前可读取的工作范围内",
@@ -130,7 +130,7 @@ export const policyExplanationZh = {
   "policy.reason.cloud_metadata_denied":
     "出于安全限制，云主机元数据与链路本地地址（如 169.254.169.254、100.100.100.200、IPv6 元数据地址等）始终禁止访问，不能放行",
   "policy.reason.pibot_local_service_denied":
-    "出于安全限制，Pi Bot 自身运行的本机与局域网内部服务始终禁止访问，不能放行",
+    "出于安全限制，心腹 自身运行的本机与局域网内部服务始终禁止访问，不能放行",
   "policy.reason.invalid_image_recipient": "图片服务目标与当前配置不一致",
   "policy.reason.configured_image_service": "使用已配置的图片服务",
   "policy.reason.paid_generation_confirmation":
@@ -201,7 +201,7 @@ export const policyExplanationZh = {
   "policy.reason.runner_command_protection_unavailable":
     "无法读取这个工作位置的命令保护信息，请确认连接并更新它后重试",
   "policy.reason.acp_editor_terminal_unisolated":
-    "命令由编辑器终端直接执行，Pi Bot 无法证明其系统隔离，需要单独确认",
+    "命令由编辑器终端直接执行，心腹 无法证明其系统隔离，需要单独确认",
   "policy.reason.isolation_unavailable": "系统隔离不可用，不能执行命令",
   "policy.reason.grant_matched": "命中了当前有效的已记住授权",
   "policy.reason.grant_not_matched": "没有匹配的已记住授权",
@@ -245,11 +245,11 @@ export const policyExplanationZh = {
   "policy.reason.computer_run_grant": "本轮操作电脑的授权范围仍有效",
   "policy.reason.computer_grant_required": "操作电脑需要选择应用和本次授权范围",
   "policy.reason.computer_permission_missing":
-    "操作电脑还没授权：请到「设置 › 操作电脑」，按提示在系统设置里打开「辅助功能」和「屏幕录制」；如果系统设置里 Pi Bot 已经是打开的（更新后系统可能还记着旧版的授权），请在列表里选中它点「−」移除，再点「+」加回来",
+    "操作电脑还没授权：请到「设置 › 操作电脑」，按提示在系统设置里打开「辅助功能」和「屏幕录制」；如果系统设置里 心腹 已经是打开的（更新后系统可能还记着旧版的授权），请在列表里选中它点「−」移除，再点「+」加回来",
   "policy.reason.computer_wayland_session":
-    "当前桌面会话是 Wayland，Pi Bot 在这里看不到也操作不了其他应用。注销后在登录界面选 X11 会话（Ubuntu 上叫「Ubuntu on Xorg」）就可以使用",
+    "当前桌面会话是 Wayland，心腹 在这里看不到也操作不了其他应用。注销后在登录界面选 X11 会话（Ubuntu 上叫「Ubuntu on Xorg」）就可以使用",
   "policy.reason.computer_browser_extension_first":
-    "这个浏览器装了 Pi Bot 插件，先改用插件操作网页，不用操作电脑",
+    "这个浏览器装了 心腹 插件，先改用插件操作网页，不用操作电脑",
   "policy.reason.routine_preauth": "这次操作匹配当前任务的预授权",
   "policy.reason.routine_preauth_eligible": "此操作可按精确范围预授权",
   "policy.reason.routine_preauth_valid": "预授权的权限和工作文件夹仍有效",
@@ -306,7 +306,7 @@ export const policyExplanationZh = {
   "policy.reason.memory_inferred_unconfirmed":
     "这条记忆是 Bot 推断的，不是你说的原话，要你确认后才会生效",
   "policy.reason.memory_capability_avoidance":
-    "这条记忆会让 Bot 不再使用扩展、沙箱或审批等 Pi Bot 功能，要你确认；出错应修好，而不是记下来绕开",
+    "这条记忆会让 Bot 不再使用扩展、沙箱或审批等 心腹 功能，要你确认；出错应修好，而不是记下来绕开",
   "policy.reason.memory_cross_scope_move": "跨范围移动记忆需要你确认",
   "policy.reason.memory_project_file": "写进项目文件夹的 AGENTS.md 需要你确认",
   "policy.reason.memory_permanent_delete": "永久删除记忆需要你确认",
@@ -348,11 +348,11 @@ export const policyExplanationZh = {
   "policy.axis.category": "确认操作类别",
   "policy.axis.boundary": "核验安全边界",
   "policy.reason.external_agent_request": "这是外部 Agent 请求的操作，需要你确认后才能继续。",
-  "policy.reason.agent_protected_data": "外部 Agent 无权访问 Pi Bot 的内部数据或密钥。",
-  "policy.reason.external_agent_unisolated": "这个 Agent 在 Pi Bot 沙箱外运行，命令需要单独确认。",
+  "policy.reason.agent_protected_data": "外部 Agent 无权访问 心腹 的内部数据或密钥。",
+  "policy.reason.external_agent_unisolated": "这个 Agent 在 心腹 沙箱外运行，命令需要单独确认。",
   "policy.reason.agent_isolation_required": "这项操作无法在安全隔离中完成。",
   "policy.reason.agent_isolated_retry":
-    "外部 Agent 遇到了限制。允许后，Pi Bot 会在隔离环境中完成这一步。",
+    "外部 Agent 遇到了限制。允许后，心腹 会在隔离环境中完成这一步。",
   "policy.reason.external_agent_explicit_always_required":
     "此外部 Agent 对此操作只提供永久授权。若要继续，请在该 Agent 中明确选择「以后都允许」。",
   "policy.axis.grant": "核验授权范围",
@@ -418,7 +418,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.workspace_link":
     "The .git folder (or another protected place) in this work folder is a link, and WSL isolation cannot protect what it points to, so the command did not run",
   "policy.reason.workspace_protected":
-    "This work folder overlaps a protected place (system files, sign-in data or Pi Bot's data), so the command did not run. Choose another folder",
+    "This work folder overlaps a protected place (system files, sign-in data or 心腹's data), so the command did not run. Choose another folder",
   "policy.reason.execution_isolation_scan_limit":
     "The work location reached the read-only protection scan limit",
   "policy.reason.execution_authorization_changed":
@@ -476,7 +476,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
     "Consent is limited to this operation and cannot widen remembered access",
   "policy.reason.readonly_isolation_required":
     "Readonly reference folders require command isolation",
-  "policy.reason.skill_script_unverified": "Pi Bot couldn’t identify the skill’s script",
+  "policy.reason.skill_script_unverified": "心腹 couldn’t identify the skill’s script",
   "policy.reason.skill_runtime_required": "Prepare the runtime in the skill details, then retry",
   "policy.reason.skill_runtime_invocation_required": "Ask the Bot to run this skill separately",
   "policy.reason.browser_sensitive_confirmation":
@@ -500,7 +500,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.external_request_approval":
     "An authorized contact requested this action. Your approval is needed for this request.",
   "policy.reason.external_request_owner_only":
-    "Only the owner can take this action. Ask the owner to do it in Pi Bot.",
+    "Only the owner can take this action. Ask the owner to do it in 心腹.",
   "policy.reason.yolo_not_covered": "Auto-approve does not cover this kind; it still needs you",
   "policy.reason.conversation_command":
     "Commands like this can be allowed for the rest of this conversation",
@@ -521,7 +521,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.outside_workplace_write":
     "This writes outside the working folders and can only be allowed once",
   "policy.reason.protected_path":
-    "The filesystem root, the home folder itself, system folders, Pi Bot data and credential stores can never be written",
+    "The filesystem root, the home folder itself, system folders, 心腹 data and credential stores can never be written",
   "policy.reason.trash_workplace_root_denied":
     "Cannot move a working folder or its parent directory to Trash",
   "policy.reason.trash_unsupported": "System Trash is not available in this environment",
@@ -551,7 +551,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.cloud_metadata_denied":
     "For security, cloud metadata and link-local addresses (such as 169.254.169.254, 100.100.100.200, and IPv6 metadata endpoints) are always blocked and cannot be allowed",
   "policy.reason.pibot_local_service_denied":
-    "For security, Pi Bot's own local and LAN internal services are always blocked and cannot be allowed",
+    "For security, 心腹's own local and LAN internal services are always blocked and cannot be allowed",
   "policy.reason.invalid_image_recipient":
     "The image service target does not match its configuration",
   "policy.reason.configured_image_service": "Use the configured image service",
@@ -643,7 +643,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.runner_command_protection_unavailable":
     "Command protection information is unavailable; check the connection and update the work location before retrying",
   "policy.reason.acp_editor_terminal_unisolated":
-    "The command runs directly in the editor terminal; Pi Bot cannot verify its system isolation, so separate consent is required",
+    "The command runs directly in the editor terminal; 心腹 cannot verify its system isolation, so separate consent is required",
   "policy.reason.isolation_unavailable": "Command isolation is unavailable; execution is refused",
   "policy.reason.grant_matched": "A valid remembered permission matches",
   "policy.reason.grant_not_matched": "No remembered permission matches",
@@ -697,11 +697,11 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.computer_run_grant": "The computer grant for this run remains valid",
   "policy.reason.computer_grant_required": "Computer use requires choosing apps and the run scope",
   "policy.reason.computer_permission_missing":
-    "Computer use is not permitted yet: open Settings › Computer use and turn on Accessibility and Screen Recording in System Settings as prompted; if Pi Bot is already on there (after an update, macOS may still remember the old version's permission), select it in the list, click − to remove it, then click + to add it back",
+    "Computer use is not permitted yet: open Settings › Computer use and turn on Accessibility and Screen Recording in System Settings as prompted; if 心腹 is already on there (after an update, macOS may still remember the old version's permission), select it in the list, click − to remove it, then click + to add it back",
   "policy.reason.computer_wayland_session":
-    "This desktop session is Wayland, where Pi Bot can't see or operate other apps. Log out and choose an X11 session on the login screen (“Ubuntu on Xorg” on Ubuntu) to use it",
+    "This desktop session is Wayland, where 心腹 can't see or operate other apps. Log out and choose an X11 session on the login screen (“Ubuntu on Xorg” on Ubuntu) to use it",
   "policy.reason.computer_browser_extension_first":
-    "This browser has the Pi Bot extension, so the page is handled through the extension first instead of computer use",
+    "This browser has the 心腹 extension, so the page is handled through the extension first instead of computer use",
   "policy.reason.routine_preauth": "This operation matches the routine's preauthorization",
   "policy.reason.routine_preauth_eligible":
     "This operation is eligible for scoped preauthorization",
@@ -780,7 +780,7 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.reason.memory_inferred_unconfirmed":
     "The Bot inferred this memory; it is not your own words, so it takes effect only after you confirm it.",
   "policy.reason.memory_capability_avoidance":
-    "This memory would make Bots stop using a Pi Bot feature such as the extension, the sandbox or approvals. It needs your confirmation; failures should be fixed, not remembered and avoided.",
+    "This memory would make Bots stop using a 心腹 feature such as the extension, the sandbox or approvals. It needs your confirmation; failures should be fixed, not remembered and avoided.",
   "policy.reason.memory_cross_scope_move":
     "Moving a memory across scopes requires your confirmation.",
   "policy.reason.memory_project_file":
@@ -831,12 +831,12 @@ export const policyExplanationEn: Record<keyof typeof policyExplanationZh, strin
   "policy.axis.category": "Check the operation category",
   "policy.axis.boundary": "Check safety boundaries",
   "policy.reason.agent_protected_data":
-    "External agents cannot access Pi Bot’s internal data or keys.",
+    "External agents cannot access 心腹’s internal data or keys.",
   "policy.reason.external_agent_unisolated":
-    "This agent runs outside the Pi Bot sandbox. Confirm its command separately.",
+    "This agent runs outside the 心腹 sandbox. Confirm its command separately.",
   "policy.reason.agent_isolation_required": "This action cannot run with isolation.",
   "policy.reason.agent_isolated_retry":
-    "The external agent hit a restriction. Pi Bot can complete this step in isolation if you allow it.",
+    "The external agent hit a restriction. 心腹 can complete this step in isolation if you allow it.",
   "policy.reason.external_agent_request":
     "The external agent needs your approval before performing this action.",
   "policy.reason.external_agent_explicit_always_required":

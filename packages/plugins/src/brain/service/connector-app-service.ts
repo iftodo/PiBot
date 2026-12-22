@@ -591,7 +591,7 @@ export class ConnectorAppService {
     return { status: completed.status };
   }
 
-  /** 访问令牌: connections whose single token Pi Bot stores; bounded to the first 200. */
+  /** 访问令牌: connections whose single token 心腹 stores; bounded to the first 200. */
   tokens() {
     const items: {
       connectorId: string;

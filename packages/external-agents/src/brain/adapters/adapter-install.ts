@@ -122,7 +122,7 @@ export class AdapterStore {
     return join(this.root, agent, ADAPTER_MANIFESTS[agent].version);
   }
 
-  /** The script Pi Bot's own Node runs. */
+  /** The script 心腹的 own Node runs. */
   entry(agent: AdapterAgent) {
     const manifest: AdapterManifest = ADAPTER_MANIFESTS[agent];
     if (agent === "codex") return join(this.folder(agent), CODEX_PATCHED_ENTRY);
@@ -150,7 +150,7 @@ export class AdapterStore {
       codexAdapterHash(await readFile(entry)) === CODEX_ADAPTER_PATCHED_SHA256
     )
       return true;
-    // Upgrade an existing Pi Bot download without modifying the original verified source.
+    // Upgrade an existing 心腹 download without modifying the original verified source.
     const source = join(folder, "index.mjs");
     if (!(await lstat(source)).isFile()) return false;
     const patched = patchCodexAdapter(await readFile(source));

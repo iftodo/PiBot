@@ -51,7 +51,7 @@ export function customAgentCommandIssue(
   if (platform === "win32" && name === "cmd") return "systemShell";
   if (platform === "win32" && /\.(bat|ps1)$/i.test(program.trim())) return "shellScript";
   // Codex and Claude Code CLIs do not speak ACP directly; spawning them as raw custom agents
-  // fails with "stdin is not a terminal" or rejected flags instead of using Pi Bot's ACP adapter.
+  // fails with "stdin is not a terminal" or rejected flags instead of using 心腹的 ACP adapter.
   if (name === "codex" || name === "claude") return "requiresBuiltinAdapter";
   if (rawAdapterCliAgent(name, args)) return "requiresBuiltinAdapter";
   if (name === "cline" || name === "gemini") {

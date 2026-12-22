@@ -18,7 +18,7 @@ export function registerDiagnosticsRpc(
   handle("diagnostics.snapshot", async (_, { signal }) => {
     signal.throwIfAborted();
     const snapshot = new DiagnosticsRepo(local.deps.db).snapshot();
-    // Read only Pi Bot's own permission view; do not enumerate apps, contacts or calendars.
+    // Read only 心腹的 own permission view; do not enumerate apps, contacts or calendars.
     if (local.deps.host.computer) {
       try {
         const status = await local.deps.host.computer.call(

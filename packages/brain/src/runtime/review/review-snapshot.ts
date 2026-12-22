@@ -82,7 +82,7 @@ export async function captureReview(
   runId: string,
 ): Promise<ReviewSnapshot> {
   const before = await gitMetadata(local, access.root, access.signal);
-  // Pi Bot's own output folder (`.pibot/out`: reports, notes, deliverables) is not the code under
+  // 心腹的 own output folder (`.pibot/out`: reports, notes, deliverables) is not the code under
   // review. Counting it made a review of a turn that also wrote 改动说明.md there report a partial
   // snapshot (docs guide 2026-11-14); it is left out of the subject instead.
   const names = (

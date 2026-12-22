@@ -165,7 +165,7 @@ export function TokensContent({
 }
 
 /**
- * 访问令牌: one dialog for every token Pi Bot keeps for connections and commands.
+ * 访问令牌: one dialog for every token 心腹 keeps for connections and commands.
  */
 export function TokensDialog({
   secrets,

@@ -46,7 +46,7 @@ const ServerEntrySchema = z.strictObject({
     z.ZodOptional<z.ZodUnknown>
   >),
   networkDomains: z.array(z.string().max(260)).max(64).optional(),
-  // Shape checked by the manifest schema; only Pi Bot's own exports carry it.
+  // Shape checked by the manifest schema; only 心腹的 own exports carry it.
   auth: z.unknown().optional(),
   sseFallback: z.boolean().optional(),
   cwd: z.string().min(1).max(4096).optional(),
@@ -170,7 +170,7 @@ function bareServerName(entry: ServerEntry | undefined): string {
   return command;
 }
 
-/** A Pi Bot manifest passes through; anything else must be an MCP configuration. */
+/** A 心腹 manifest passes through; anything else must be an MCP configuration. */
 export function compatibleSource(value: unknown): {
   manifest: unknown;
   ignoredMcpMetadata?: true;

@@ -261,10 +261,10 @@ export function phoneControlTools(ctx: CapabilityContext, service: PhoneControlS
         block === "secret_field"
           ? "Bots never type into password, PIN or code fields; ask the user to type it. / Bot 不在密码、PIN 或验证码输入框里输入，请用户自己输入。"
           : block === "protected_app"
-            ? "Bots never act in Pi Bot itself, permission dialogs or the app installer; ask the user to do this part. / Bot 不在 Pi Bot 自身、权限弹窗或安装器里操作，请用户自己完成。"
+            ? "Bots never act in 心腹 itself, permission dialogs or the app installer; ask the user to do this part. / Bot 不在 心腹 自身、权限弹窗或安装器里操作，请用户自己完成。"
             : "banking, wallet, payment and password apps are off limits to Bots. / 银行、钱包、支付和密码类 App 不允许 Bot 操作。"
       }`,
-      summary: say(context.language, "Pi Bot 拦下了这一步", "Pi Bot refused this step"),
+      summary: say(context.language, "心腹 拦下了这一步", "心腹 refused this step"),
       isError: true,
     };
   };

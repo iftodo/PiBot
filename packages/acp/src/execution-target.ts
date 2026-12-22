@@ -281,7 +281,7 @@ export function createAcpExecutionTarget(options: {
     },
     async runCommand(input) {
       if (!capabilities.terminal) capabilityMissing("command_failed");
-      // The editor terminal is not Pi Bot's sandbox; there is nothing to leave here.
+      // The editor terminal is not 心腹的 sandbox; there is nothing to leave here.
       if (Object.keys(input.secretEnv ?? {}).length || input.docker || input.outsideSandbox)
         unsupported();
       input.signal.throwIfAborted();

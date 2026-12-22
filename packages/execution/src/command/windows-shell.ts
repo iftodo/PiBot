@@ -3,7 +3,7 @@ import { win32 } from "node:path";
 import { gitHardening } from "../git/git-program.ts";
 
 /*
- * Fixed, Pi Bot-authored setup that runs before every Windows agent command (the command text
+ * Fixed, 心腹-authored setup that runs before every Windows agent command (the command text
  * itself is unchanged, and policy, audit and approval cards all see the original command).
  *
  * - UTF-8 in and out: a redirected PowerShell otherwise writes in the OEM code page (936 on a

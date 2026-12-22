@@ -466,7 +466,7 @@ export function discordAdapter(config: DiscordAdapterConfig = {}): ChannelAdapte
             const own = list.data.find(
               (wh) =>
                 wh.token &&
-                (wh.user?.id === botUserId || wh.application_id === appId || wh.name === "Pi Bot"),
+                (wh.user?.id === botUserId || wh.application_id === appId || wh.name === "心腹"),
             );
             if (own?.token) {
               const found = { id: own.id, token: own.token };
@@ -478,7 +478,7 @@ export function discordAdapter(config: DiscordAdapterConfig = {}): ChannelAdapte
             await restCall(
               "POST",
               `/api/v10/channels/${channelId}/webhooks`,
-              { name: "Pi Bot" },
+              { name: "心腹" },
               reqSignal,
             ),
           );

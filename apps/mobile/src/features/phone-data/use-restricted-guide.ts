@@ -14,7 +14,7 @@ export function useRestrictedGuide() {
   const [step, setStep] = useState<"idle" | "steps" | "last">("idle");
   const [returns, setReturns] = useState(0);
   const trip = useRef<"accessibility" | "app_info">(undefined);
-  /** Back in Pi Bot with a fresh status: a trip that left the service off moves the guide on. */
+  /** Back in 心腹 with a fresh status: a trip that left the service off moves the guide on. */
   const returned = useCallback((status: PhoneControlStatus | undefined) => {
     const from = trip.current;
     trip.current = undefined;

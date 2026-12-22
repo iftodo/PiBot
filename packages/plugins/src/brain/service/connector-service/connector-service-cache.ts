@@ -11,7 +11,7 @@ function buildStdioCacheKey(
   effectiveServer: Extract<ConnectorServer, { transport: "stdio" }>,
   definitionVersion?: string,
 ): string {
-  // Omit startupTimeoutSec: changing how long Pi Bot waits for startup cannot change server tools.
+  // Omit startupTimeoutSec: changing how long 心腹 waits for startup cannot change server tools.
   return connectorDigest({
     pluginId: installation.pluginId,
     version: definitionVersion ?? installation.version,

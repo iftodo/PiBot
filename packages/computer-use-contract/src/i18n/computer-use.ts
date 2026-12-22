@@ -42,7 +42,7 @@ export const computerUseZh = {
   "computerUse.result.always": "一直",
   "computerUse.result.denied": "你拒绝了 · 不会操作你的电脑",
   "computerUse.system.cardNote":
-    "还缺系统授权。macOS 要你在系统设置里手动打开，打开后回到这里再允许。如果那里 Pi Bot 已经是打开的（更新后系统可能还记着旧版的授权），请在列表里选中 Pi Bot 点「−」移除，再点「+」加回来。",
+    "还缺系统授权。macOS 要你在系统设置里手动打开，打开后回到这里再允许。如果那里 心腹 已经是打开的（更新后系统可能还记着旧版的授权），请在列表里选中 心腹 点「−」移除，再点「+」加回来。",
 
   "computerUse.permission.accessibility": "辅助功能",
   "computerUse.permission.screen": "屏幕录制",
@@ -54,34 +54,34 @@ export const computerUseZh = {
   "computerUse.permission.open": "去开启",
   "computerUse.permission.openError": "没能打开系统设置，请手动打开「隐私与安全性」。",
   "computerUse.permission.staleHint":
-    "如果系统设置里 Pi Bot 已经是打开的，这里却仍显示未开启（更新后系统可能还记着旧版的授权）：请在系统设置的那个列表里选中 Pi Bot，点「−」移除，再点「+」把它加回来，然后回到这里看看。屏幕录制改好后可能还要重新打开 Pi Bot。",
+    "如果系统设置里 心腹 已经是打开的，这里却仍显示未开启（更新后系统可能还记着旧版的授权）：请在系统设置的那个列表里选中 心腹，点「−」移除，再点「+」把它加回来，然后回到这里看看。屏幕录制改好后可能还要重新打开 心腹。",
   "computerUse.permission.reset": "重置授权",
-  "computerUse.permission.resetConfirmTitle": "重置 Pi Bot 的系统授权？",
+  "computerUse.permission.resetConfirmTitle": "重置 心腹 的系统授权？",
   "computerUse.permission.resetConfirmBody":
-    "这会清除 macOS 里 Pi Bot 自己的「辅助功能」和「屏幕录制」授权记录，并打开系统设置，让系统重新向你询问权限。不影响其他应用。",
+    "这会清除 macOS 里 心腹 自己的「辅助功能」和「屏幕录制」授权记录，并打开系统设置，让系统重新向你询问权限。不影响其他应用。",
   "computerUse.permission.resetConfirm": "确认重置",
   "computerUse.permission.resetting": "正在重置…",
   "computerUse.permission.resetDone":
-    "已重置 Pi Bot 的「辅助功能」和「屏幕录制」授权，并已打开系统设置。macOS 会重新向你询问权限；重新勾选后，可能需要重新打开 Pi Bot 才能生效。",
+    "已重置 心腹 的「辅助功能」和「屏幕录制」授权，并已打开系统设置。macOS 会重新向你询问权限；重新勾选后，可能需要重新打开 心腹 才能生效。",
   "computerUse.permission.resetDoneManualSettings":
-    "已重置 Pi Bot 的「辅助功能」和「屏幕录制」授权，但没能自动打开系统设置。请手动打开「系统设置 › 隐私与安全性」，macOS 会重新向你询问权限；重新勾选后，可能需要重新打开 Pi Bot。",
+    "已重置 心腹 的「辅助功能」和「屏幕录制」授权，但没能自动打开系统设置。请手动打开「系统设置 › 隐私与安全性」，macOS 会重新向你询问权限；重新勾选后，可能需要重新打开 心腹。",
   "computerUse.permission.resetPartial":
-    "已重置「{reset}」，但另一项没能重置。请在「系统设置 › 隐私与安全性」里选中 Pi Bot 点「−」移除再点「+」加回来，然后重新打开 Pi Bot。",
-  "computerUse.permission.resetRestart": "重新打开 Pi Bot",
-  "computerUse.permission.resetRestartFailed": "没能自动重启，请手动退出并重新打开 Pi Bot。",
+    "已重置「{reset}」，但另一项没能重置。请在「系统设置 › 隐私与安全性」里选中 心腹 点「−」移除再点「+」加回来，然后重新打开 心腹。",
+  "computerUse.permission.resetRestart": "重新打开 心腹",
+  "computerUse.permission.resetRestartFailed": "没能自动重启，请手动退出并重新打开 心腹。",
   "computerUse.permission.resetNotNeeded":
     "这个系统不需要重置系统授权；按上面的说明在系统设置里检查权限即可。",
   "computerUse.permission.resetError.dev_bundle_unsupported":
-    "当前是开发模式运行，没有打包好的 Pi Bot 应用标识，无法自动重置。请手动在系统设置里移除再添加，或在安装版应用里操作。",
+    "当前是开发模式运行，没有打包好的 心腹 应用标识，无法自动重置。请手动在系统设置里移除再添加，或在安装版应用里操作。",
   "computerUse.permission.resetError.bundle_id_unavailable":
-    "没能读到当前 Pi Bot 应用的标识，无法自动重置。请打开「系统设置 › 隐私与安全性」，选中 Pi Bot 点「−」移除，再点「+」加回来。",
+    "没能读到当前 心腹 应用的标识，无法自动重置。请打开「系统设置 › 隐私与安全性」，选中 心腹 点「−」移除，再点「+」加回来。",
   "computerUse.permission.resetError.timed_out":
-    "等待 macOS 响应超时，授权没有重置。你可以重试，或手动打开「系统设置 › 隐私与安全性」移除再添加 Pi Bot。",
+    "等待 macOS 响应超时，授权没有重置。你可以重试，或手动打开「系统设置 › 隐私与安全性」移除再添加 心腹。",
   "computerUse.permission.resetError.tccutil_failed":
-    "macOS 没能完成重置。请打开「系统设置 › 隐私与安全性」，在辅助功能和屏幕录制列表里选中 Pi Bot 点「−」移除，再点「+」加回来。",
+    "macOS 没能完成重置。请打开「系统设置 › 隐私与安全性」，在辅助功能和屏幕录制列表里选中 心腹 点「−」移除，再点「+」加回来。",
   "computerUse.permission.resetError.unsupported_platform": "这个系统不支持重置 macOS 系统授权。",
   "computerUse.permission.resetError.generic":
-    "没能重置系统授权，请重试，或手动在「系统设置 › 隐私与安全性」里移除再添加 Pi Bot。",
+    "没能重置系统授权，请重试，或手动在「系统设置 › 隐私与安全性」里移除再添加 心腹。",
   "audit.computerPermissions.reset": "已重置操作电脑的系统授权",
   "audit.computerPermissions.resetFailed": "重置操作电脑的系统授权失败",
   "computerUse.permissionStatus.granted": "已开启",
@@ -97,11 +97,11 @@ export const computerUseZh = {
   "computerUse.unavailable.non_interactive_session": "当前会话没有桌面，不能操作电脑。",
   "computerUse.unavailable.wayland_limited":
     "当前桌面会话是 Wayland，Bot 在这里看不到也操作不了其他应用。注销后在登录界面选 X11 会话（Ubuntu 上叫「Ubuntu on Xorg」）就可以使用。",
-  "computerUse.unavailable.driver_missing": "操作电脑的组件没有装好，请重新安装 Pi Bot。",
+  "computerUse.unavailable.driver_missing": "操作电脑的组件没有装好，请重新安装 心腹。",
   "computerUse.unavailable.helper_unavailable": "读取应用列表所需的系统组件暂时无法启动。",
   "computerUse.unavailable.permission_missing": "请在系统设置中开启辅助功能和屏幕录制权限。",
   "computerUse.unavailable.permission_missing_desktop":
-    "系统没有提供操作电脑需要的显示或输入权限。请确认这个会话有桌面、Pi Bot 可以截屏和模拟输入，然后重新打开 Pi Bot。",
+    "系统没有提供操作电脑需要的显示或输入权限。请确认这个会话有桌面、心腹 可以截屏和模拟输入，然后重新打开 心腹。",
   "computerUse.unavailable.runner": "这个工作位置不支持操作电脑，或需要升级。",
 
   "computerUse.tool.screenshot": "截图",
@@ -140,17 +140,17 @@ export const computerUseZh = {
   "computerUse.foreground.title": "要用一下你的鼠标和键盘",
   "computerUse.foreground.ask": "在「{app}」里{action}，大约 10 秒。期间你一动鼠标，它就停下等你。",
   "computerUse.foreground.allow": "允许",
-  "computerUse.foreground.bringAsk": "「{app}」的窗口现在不在屏幕上。让 Pi Bot 把它拉到前面吗？",
+  "computerUse.foreground.bringAsk": "「{app}」的窗口现在不在屏幕上。让 心腹 把它拉到前面吗？",
   "computerUse.foreground.bringAsk.window_minimized":
-    "「{app}」的窗口已最小化。让 Pi Bot 把它拉到前面吗？",
+    "「{app}」的窗口已最小化。让 心腹 把它拉到前面吗？",
   "computerUse.foreground.bringAsk.window_hidden":
-    "「{app}」的窗口现在没有显示。让 Pi Bot 把它拉到前面吗？",
+    "「{app}」的窗口现在没有显示。让 心腹 把它拉到前面吗？",
   "computerUse.foreground.bringAsk.window_on_other_space.darwin":
-    "「{app}」的窗口现在不在屏幕上（可能在台前调度侧边、另一个桌面或全屏应用里）。让 Pi Bot 把它拉到前面吗？",
+    "「{app}」的窗口现在不在屏幕上（可能在台前调度侧边、另一个桌面或全屏应用里）。让 心腹 把它拉到前面吗？",
   "computerUse.foreground.bringAsk.window_on_other_space.win32":
-    "「{app}」的窗口现在不在屏幕上（可能在另一个虚拟桌面，或被全屏应用挡住）。让 Pi Bot 把它拉到前面吗？",
+    "「{app}」的窗口现在不在屏幕上（可能在另一个虚拟桌面，或被全屏应用挡住）。让 心腹 把它拉到前面吗？",
   "computerUse.foreground.bringAsk.window_on_other_space.linux":
-    "「{app}」的窗口现在不在屏幕上（可能在另一个工作区，或被全屏应用挡住）。让 Pi Bot 把它拉到前面吗？",
+    "「{app}」的窗口现在不在屏幕上（可能在另一个工作区，或被全屏应用挡住）。让 心腹 把它拉到前面吗？",
   "computerUse.foreground.bringAllow": "拉到前面并继续",
   "computerUse.stepReason.window_on_other_space": "窗口不在当前屏幕上（另一个桌面 / 全屏）",
   "computerUse.stepReason.window_minimized": "窗口已最小化",
@@ -285,7 +285,7 @@ export const computerUseEn: { [K in keyof typeof computerUseZh]: string } = {
   "computerUse.result.always": "Always",
   "computerUse.result.denied": "You denied this · The Bot won't use your computer",
   "computerUse.system.cardNote":
-    "A system permission is missing. macOS requires you to turn it on in System Settings, then come back here to allow. If Pi Bot is already on there (after an update, macOS may still remember the old version's permission), select Pi Bot in the list, click − to remove it, then click + to add it back.",
+    "A system permission is missing. macOS requires you to turn it on in System Settings, then come back here to allow. If 心腹 is already on there (after an update, macOS may still remember the old version's permission), select 心腹 in the list, click − to remove it, then click + to add it back.",
 
   "computerUse.permission.accessibility": "Accessibility",
   "computerUse.permission.screen": "Screen Recording",
@@ -299,36 +299,36 @@ export const computerUseEn: { [K in keyof typeof computerUseZh]: string } = {
   "computerUse.permission.openError":
     "Couldn't open System Settings. Open Privacy & Security yourself.",
   "computerUse.permission.staleHint":
-    "If Pi Bot is already on in System Settings but still shows Off here (after an update, macOS may still remember the old version's permission), select Pi Bot in that list, click − to remove it, click + to add it back, then come back here. For Screen Recording you may also need to reopen Pi Bot.",
+    "If 心腹 is already on in System Settings but still shows Off here (after an update, macOS may still remember the old version's permission), select 心腹 in that list, click − to remove it, click + to add it back, then come back here. For Screen Recording you may also need to reopen 心腹.",
   "computerUse.permission.reset": "Reset permission",
-  "computerUse.permission.resetConfirmTitle": "Reset Pi Bot's system permissions?",
+  "computerUse.permission.resetConfirmTitle": "Reset 心腹的 system permissions?",
   "computerUse.permission.resetConfirmBody":
-    "This clears macOS's Accessibility and Screen Recording entries for Pi Bot only, then opens System Settings so macOS can ask you again. Other apps aren't affected.",
+    "This clears macOS's Accessibility and Screen Recording entries for 心腹 only, then opens System Settings so macOS can ask you again. Other apps aren't affected.",
   "computerUse.permission.resetConfirm": "Reset now",
   "computerUse.permission.resetting": "Resetting…",
   "computerUse.permission.resetDone":
-    "Cleared Pi Bot's Accessibility and Screen Recording permissions and opened System Settings. macOS will ask you for access again; after turning them back on, you may need to reopen Pi Bot.",
+    "Cleared 心腹的 Accessibility and Screen Recording permissions and opened System Settings. macOS will ask you for access again; after turning them back on, you may need to reopen 心腹.",
   "computerUse.permission.resetDoneManualSettings":
-    "Cleared Pi Bot's Accessibility and Screen Recording permissions, but couldn't open System Settings automatically. Open System Settings › Privacy & Security to turn them back on; you may also need to reopen Pi Bot.",
+    "Cleared 心腹的 Accessibility and Screen Recording permissions, but couldn't open System Settings automatically. Open System Settings › Privacy & Security to turn them back on; you may also need to reopen 心腹.",
   "computerUse.permission.resetPartial":
-    "Cleared {reset}, but the other permission couldn't be reset. In System Settings › Privacy & Security, select Pi Bot, click − to remove it, click + to add it back, then reopen Pi Bot.",
-  "computerUse.permission.resetRestart": "Reopen Pi Bot",
+    "Cleared {reset}, but the other permission couldn't be reset. In System Settings › Privacy & Security, select 心腹, click − to remove it, click + to add it back, then reopen 心腹.",
+  "computerUse.permission.resetRestart": "Reopen 心腹",
   "computerUse.permission.resetRestartFailed":
-    "Couldn't restart automatically. Please quit and reopen Pi Bot yourself.",
+    "Couldn't restart automatically. Please quit and reopen 心腹 yourself.",
   "computerUse.permission.resetNotNeeded":
     "Resetting permissions isn't needed on this system. Check the system settings steps above if access is blocked.",
   "computerUse.permission.resetError.dev_bundle_unsupported":
-    "This is a development run without a packaged Pi Bot app bundle, so permissions can't be reset automatically. Update them in System Settings manually or use the installed app.",
+    "This is a development run without a packaged 心腹 app bundle, so permissions can't be reset automatically. Update them in System Settings manually or use the installed app.",
   "computerUse.permission.resetError.bundle_id_unavailable":
-    "Couldn't read Pi Bot's app identifier to reset permissions. Open System Settings › Privacy & Security, select Pi Bot, click − to remove it, then click + to add it back.",
+    "Couldn't read 心腹的 app identifier to reset permissions. Open System Settings › Privacy & Security, select 心腹, click − to remove it, then click + to add it back.",
   "computerUse.permission.resetError.timed_out":
-    "macOS took too long to respond and didn't finish resetting permissions. Try again, or remove (−) and add (+) Pi Bot in System Settings › Privacy & Security.",
+    "macOS took too long to respond and didn't finish resetting permissions. Try again, or remove (−) and add (+) 心腹 in System Settings › Privacy & Security.",
   "computerUse.permission.resetError.tccutil_failed":
-    "macOS couldn't reset the permissions. Open System Settings › Privacy & Security, select Pi Bot in Accessibility and Screen Recording, click − to remove it, then click + to add it back.",
+    "macOS couldn't reset the permissions. Open System Settings › Privacy & Security, select 心腹 in Accessibility and Screen Recording, click − to remove it, then click + to add it back.",
   "computerUse.permission.resetError.unsupported_platform":
     "Resetting macOS system permissions isn't available on this system.",
   "computerUse.permission.resetError.generic":
-    "Couldn't reset permissions. Try again, or remove (−) and add (+) Pi Bot in System Settings › Privacy & Security.",
+    "Couldn't reset permissions. Try again, or remove (−) and add (+) 心腹 in System Settings › Privacy & Security.",
   "audit.computerPermissions.reset": "Reset computer-control system permissions",
   "audit.computerPermissions.resetFailed": "Failed to reset computer-control system permissions",
   "computerUse.permissionStatus.granted": "On",
@@ -349,11 +349,11 @@ export const computerUseEn: { [K in keyof typeof computerUseZh]: string } = {
   "computerUse.unavailable.wayland_limited":
     "This desktop session is Wayland, where Bots can't see or operate other apps. Log out and choose an X11 session on the login screen (“Ubuntu on Xorg” on Ubuntu) to use it.",
   "computerUse.unavailable.driver_missing":
-    "The computer control component is missing. Reinstall Pi Bot.",
+    "The computer control component is missing. Reinstall 心腹.",
   "computerUse.unavailable.permission_missing":
     "Enable Accessibility and Screen Recording in system settings.",
   "computerUse.unavailable.permission_missing_desktop":
-    "The system is not granting the display or input access computer control needs. Make sure this session has a desktop and that Pi Bot may take screenshots and simulate input, then reopen Pi Bot.",
+    "The system is not granting the display or input access computer control needs. Make sure this session has a desktop and that 心腹 may take screenshots and simulate input, then reopen 心腹.",
   "computerUse.unavailable.runner":
     "This work location does not support computer control or needs to be upgraded.",
 
@@ -395,17 +395,17 @@ export const computerUseEn: { [K in keyof typeof computerUseZh]: string } = {
     "In {app}: {action} (~10 s). Move your mouse anytime and it pauses for you.",
   "computerUse.foreground.allow": "Allow",
   "computerUse.foreground.bringAsk":
-    "The window of {app} is not on screen. Let Pi Bot bring it to the front?",
+    "The window of {app} is not on screen. Let 心腹 bring it to the front?",
   "computerUse.foreground.bringAsk.window_minimized":
-    "The window of {app} is minimized. Let Pi Bot bring it to the front?",
+    "The window of {app} is minimized. Let 心腹 bring it to the front?",
   "computerUse.foreground.bringAsk.window_hidden":
-    "The window of {app} is not showing. Let Pi Bot bring it to the front?",
+    "The window of {app} is not showing. Let 心腹 bring it to the front?",
   "computerUse.foreground.bringAsk.window_on_other_space.darwin":
-    "The window of {app} is not on screen (it may be in Stage Manager, on another desktop, or in a full-screen app). Let Pi Bot bring it to the front?",
+    "The window of {app} is not on screen (it may be in Stage Manager, on another desktop, or in a full-screen app). Let 心腹 bring it to the front?",
   "computerUse.foreground.bringAsk.window_on_other_space.win32":
-    "The window of {app} is not on screen (it may be on another virtual desktop or behind a full-screen app). Let Pi Bot bring it to the front?",
+    "The window of {app} is not on screen (it may be on another virtual desktop or behind a full-screen app). Let 心腹 bring it to the front?",
   "computerUse.foreground.bringAsk.window_on_other_space.linux":
-    "The window of {app} is not on screen (it may be on another workspace or behind a full-screen app). Let Pi Bot bring it to the front?",
+    "The window of {app} is not on screen (it may be on another workspace or behind a full-screen app). Let 心腹 bring it to the front?",
   "computerUse.foreground.bringAllow": "Bring to front and continue",
   "computerUse.stepReason.window_on_other_space":
     "Window not on the current screen (another desktop / full screen)",

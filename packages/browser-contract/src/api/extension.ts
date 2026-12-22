@@ -20,7 +20,7 @@ const extensionMethodNames = [
 /**
  * Methods added in extension 0.0.4.0 that use `chrome.debugger`. They are new names rather than
  * new parameters of existing methods: an older extension parses each method's parameters
- * strictly and silently drops a method it does not know, so Pi Bot sends these (and `keys`,
+ * strictly and silently drops a method it does not know, so 心腹 sends these (and `keys`,
  * `upload`) only after the extension's hello reported a version that has them.
  */
 const trustedMethodNames = ["fill", "waitRequest", "uploadChunk"] as const;
@@ -51,7 +51,7 @@ export const EXTENSION_EDITOR_INPUT_VERSION = "0.0.4.3";
  */
 export const EXTENSION_AGENT_OVERLAY_VERSION = "0.0.4.4";
 /**
- * The first extension version (0.0.4.5) that takes an upload's file contents from Pi Bot (`uploadChunk`,
+ * The first extension version (0.0.4.5) that takes an upload's file contents from 心腹 (`uploadChunk`,
  * then `upload` with `staged`). A store install has no access to file URLs by default, and
  * Chrome then refuses to hand local paths to a page through the debugger; the contents still go.
  * It also finds the hidden file input behind an "Upload" button.
@@ -60,7 +60,7 @@ export const EXTENSION_UPLOAD_DATA_VERSION = "0.0.4.5";
 /**
  * The first extension version (0.0.4.6) in which the person cannot operate the Bot's tab while
  * the Bot works there, can take it over from the pill and hand it back (`takeover` events), the
- * pill speaks Pi Bot's language (`agent` with `lang`), a Bot step never opens the system file
+ * pill speaks 心腹的 language (`agent` with `lang`), a Bot step never opens the system file
  * picker (`browser_file_chooser`) and `reveal` brings the Bot's window forward.
  */
 export const EXTENSION_TAKEOVER_VERSION = "0.0.4.6";
@@ -181,7 +181,7 @@ const extensionMethods = {
   },
   /**
    * A run starts or ends working in the user's browser. The extension draws the overlay only in
-   * between, so an older Pi Bot that never says "done" never leaves one behind.
+   * between, so an older 心腹 that never says "done" never leaves one behind.
    */
   agent: {
     params: z.strictObject({
@@ -189,7 +189,7 @@ const extensionMethods = {
       groupId: IdSchema.optional(),
       botName: z.string().min(1).max(200).optional(),
       state: z.enum(["working", "done"]),
-      /** Pi Bot's language for the pill (0.0.4.6 and later); otherwise the browser's. */
+      /** 心腹的 language for the pill (0.0.4.6 and later); otherwise the browser's. */
       lang: z.enum(["zh", "en"]).optional(),
     }),
     result: z.null(),

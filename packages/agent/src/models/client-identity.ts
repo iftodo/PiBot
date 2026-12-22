@@ -93,7 +93,7 @@ function identity(current?: ClientIdentity): ClientIdentity {
   // Attribution describes this app's existing provider requests; it enables no reporting.
   return {
     ...current,
-    attribution: { name: "Pi Bot", url: "https://pibot.space" },
+    attribution: { name: "心腹", url: "https://xinfu.mofa.work" },
   };
 }
 

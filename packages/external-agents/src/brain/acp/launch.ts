@@ -36,7 +36,7 @@ export interface LaunchDeps {
   aliasFileSystem?: AliasFileSystem;
   proxy?: () => NetworkProxy | undefined;
   redactor: BrainRedactor;
-  /** Pi Bot's MCP bridge endpoint, once listening; the sandbox lets the agent reach it. */
+  /** 心腹的 MCP bridge endpoint, once listening; the sandbox lets the agent reach it. */
   bridge?: () => AgentBridgeEndpoint | undefined;
   /** Recheck consent at spawn, after asynchronous path and agent discovery. */
   authorizeUnisolated?(input: LaunchInput): void;
@@ -70,7 +70,7 @@ const WINDOWS_ENV = [
 
 const OPENCODE_PERMISSION = JSON.stringify({
   "*": "ask",
-  // OpenCode's own default for reads, kept: secrets files still ask (Pi Bot judges the read).
+  // OpenCode's own default for reads, kept: secrets files still ask (心腹 judges the read).
   read: { "*": "allow", "*.env": "ask", "*.env.*": "ask", "*.env.example": "allow" },
   glob: "allow",
   grep: "allow",
@@ -111,9 +111,9 @@ export function agentEnvironment(
 
 /**
  * DeepSeek Harness reads these at start (its `dsh-base` profile). Its usage telemetry and the
- * collector it reports to stay off. Inside Pi Bot's sandbox its own one cannot start (macOS
+ * collector it reports to stay off. Inside 心腹的 sandbox its own one cannot start (macOS
  * cannot nest Seatbelt; bubblewrap cannot nest in SRT), so every command would fail: full access
- * hands the boundary to Pi Bot's sandbox, whose refusals Pi Bot then offers to run with approval.
+ * hands the boundary to 心腹的 sandbox, whose refusals 心腹 then offers to run with approval.
  * Windows has no outer sandbox, so there it keeps its own (workspace writes, asking for more).
  */
 function dshEnvironment(isolation: LaunchInput["isolation"]): Record<string, string> {
@@ -126,27 +126,27 @@ function dshEnvironment(isolation: LaunchInput["isolation"]): Record<string, str
 
 export interface LaunchInput {
   agent: { id: ExternalAgentId; custom: CustomAgent | null };
-  /** `program`: the user's installed agent; `adapter`: a pinned script run by Pi Bot's Node. */
+  /** `program`: the user's installed agent; `adapter`: a pinned script run by 心腹的 Node. */
   target:
     | {
         kind: "program";
         path: string;
         args: readonly string[];
-        /** Read-only folders in Pi Bot's data the program reads (DeepSeek Harness's overlay). */
+        /** Read-only folders in 心腹的 data the program reads (DeepSeek Harness's overlay). */
         readRoots?: readonly string[];
       }
     | {
         kind: "adapter";
         entry: string;
         folder: string;
-        /** Further read-only folders in Pi Bot's data the adapter needs (Codex's launcher). */
+        /** Further read-only folders in 心腹的 data the adapter needs (Codex's launcher). */
         readRoots?: readonly string[];
       };
   cwd: string;
   writeRoots: readonly string[];
-  /** The agent Bot: its own default folder in Pi Bot's data may be a write root. */
+  /** The agent Bot: its own default folder in 心腹的 data may be a write root. */
   botId?: string;
-  /** A group plan step: the group's default folder in Pi Bot's data may be a write root. */
+  /** A group plan step: the group's default folder in 心腹的 data may be a write root. */
   groupId?: string;
   isolation: "sandbox" | "unisolated";
   /** Detection runs `--version` with no network at all. */
@@ -184,7 +184,7 @@ export async function launchAgent(
     : input.target.kind === "program" &&
       nodePackage &&
       (await agentNodeVersion(input.target.path, nodePackage, deps.platform)) !== undefined;
-  // Detection (offline) never talks to Pi Bot; Windows and WSL have no local bridge socket.
+  // Detection (offline) never talks to 心腹; Windows and WSL have no local bridge socket.
   const bridge = input.offline || input.wsl ? undefined : deps.bridge?.();
   const kimiShell =
     !input.wsl && deps.platform === "win32" && input.agent.id === "kimi"

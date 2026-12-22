@@ -80,7 +80,7 @@ export async function listFiles(root: string, signal: AbortSignal) {
         throw error;
       }
       for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name, "en"))) {
-        // Pi Bot's own atomic-write temp files are never deliverables.
+        // 心腹的 own atomic-write temp files are never deliverables.
         if (entry.name.startsWith(".pibot-")) continue;
         const path = join(dir, entry.name);
         if (entry.isFile()) found.push(path);

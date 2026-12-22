@@ -1,4 +1,4 @@
-// Builds the pi runtime using Pi Bot configuration and credential ports.
+// Builds the pi runtime using 心腹 configuration and credential ports.
 import { resolve } from "node:path";
 import type { Provider } from "@earendil-works/pi-ai";
 import type { ModelRuntime } from "@earendil-works/pi-coding-agent";
@@ -330,7 +330,7 @@ export function createRuntimeContext(deps: AgentRuntimeDeps) {
       });
     }
     // Built from pi's own ChatGPT-backend provider as captured before its retired id was replaced
-    // above, so the plan gets Pi Bot's wrappers once through registerNativeProvider. A closed
+    // above, so the plan gets 心腹的 wrappers once through registerNativeProvider. A closed
     // release registers no plan provider.
     const chatgpt = chatGPTSignIn(CHATGPT_PLAN_PROVIDER, deps.auth);
     const codex = providers.find((provider) => provider.id === "openai-codex");

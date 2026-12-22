@@ -74,7 +74,7 @@ export async function listWslAgentDistros(
 }
 
 /**
- * Returns the name of the WSL2 distro currently selected as Pi Bot's isolation sandbox, reading
+ * Returns the name of the WSL2 distro currently selected as 心腹的 isolation sandbox, reading
  * only local state and the Windows registry (never wakes any distro).
  */
 export async function wslSelectedSandboxDistro(

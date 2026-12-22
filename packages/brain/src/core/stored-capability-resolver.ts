@@ -176,7 +176,7 @@ export class StoredCapabilityResolver implements CapabilityResolver {
   }
 
   /**
-   * Per mapped capability, use Pi Bot's own trusted native app first, otherwise the first in
+   * Per mapped capability, use 心腹的 own trusted native app first, otherwise the first in
    * discovery order. One connection per capability keeps the model from seeing duplicate
    * implementations.
    */

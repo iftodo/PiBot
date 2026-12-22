@@ -88,7 +88,7 @@ export interface UserBrowser {
    * wait (`browser_takeover`) until they hand it back, as in the Bot browser.
    */
   takenOver?(botId: string): boolean;
-  /** Pi Bot's own language, for the pill in the user's browser. */
+  /** 心腹的 own language, for the pill in the user's browser. */
   language?(): "zh" | "en";
   /** Brings the window with the Bot's tab to the front; false when no extension can. */
   reveal?(botId: string, signal?: AbortSignal): Promise<boolean>;

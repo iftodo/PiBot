@@ -192,7 +192,7 @@ export class MemoryService {
   }
 
   /**
-   * Reads external edits from the Pi Bot section of a project's AGENTS.md back into SQLite as
+   * Reads external edits from the 心腹 section of a project's AGENTS.md back into SQLite as
    * explicit project notes. Idempotent across repeated calls and bounded by section hash.
    */
   syncProjectFile(botId: string, projectPath: string): number {

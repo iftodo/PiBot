@@ -205,7 +205,7 @@ export interface GroupWorktreesPort {
   endPlan(primaryPath: string, planKey: string): Promise<void>;
   /** Workspaces not yet merged or removed (bounded), for the cleanup sweep. */
   openWorkspaces(): GroupMemberWorkspace[];
-  /** Plan keys of Pi Bot's folder repositories present in a local folder (restart cleanup). */
+  /** Plan keys of 心腹的 folder repositories present in a local folder (restart cleanup). */
   managedPlanKeys(primaryPath: string): Promise<string[]>;
   workplace(
     context: ToolRunContext,

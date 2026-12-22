@@ -3,8 +3,8 @@ import { ComputerError } from "../core/errors.ts";
 import type { WindowInfo } from "../core/types.ts";
 
 /**
- * Restores and activates a specific Windows HWND. After the user clicks Allow in Pi Bot's window,
- * Pi Bot holds Windows' foreground lock, so a plain SetForegroundWindow from a helper process is
+ * Restores and activates a specific Windows HWND. After the user clicks Allow in 心腹的 window,
+ * 心腹 holds Windows' foreground lock, so a plain SetForegroundWindow from a helper process is
  * ignored. Attaching briefly to the current foreground thread (and retrying once with a transient
  * HWND_TOPMOST/HWND_NOTOPMOST toggle) lets AllowSetForegroundWindow + SetForegroundWindow succeed
  * without injecting synthetic keys.

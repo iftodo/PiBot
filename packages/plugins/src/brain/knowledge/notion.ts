@@ -10,7 +10,7 @@ import { READ_TOOLS, SEARCH_TOOLS } from "../../store/notion-tools.ts";
 export { ACCOUNT_TOOL, READ_TOOLS, SEARCH_TOOLS, WRITE_TOOLS } from "../../store/notion-tools.ts";
 
 // A Notion workspace is reached through the person's own remote MCP connection, never
-// through a Notion token Pi Bot keeps. Search and read therefore go through the connector call
+// through a Notion token 心腹 keeps. Search and read therefore go through the connector call
 // channel, where access, tool policy, confirmation mode and the OAuth credential are all decided;
 // this module only picks the two tools by name and folds their answers into the same entry shape
 // Obsidian returns, so the knowledge tools can merge both kinds without branching.

@@ -11,11 +11,11 @@ export function resolveDataDir({ platform, env, homedir, dev }: DataDirOptions):
   if (env.PIBOT_DATA_DIR) return env.PIBOT_DATA_DIR;
   switch (platform) {
     case "darwin":
-      return posix.join(homedir, "Library", "Application Support", dev ? "Pi Bot Dev" : "Pi Bot");
+      return posix.join(homedir, "Library", "Application Support", dev ? "心腹 Dev" : "心腹");
     case "win32":
       return win32.join(
         env.APPDATA || win32.join(homedir, "AppData", "Roaming"),
-        dev ? "Pi Bot Dev" : "Pi Bot",
+        dev ? "心腹 Dev" : "心腹",
       );
     case "linux":
       return posix.join(

@@ -2,7 +2,7 @@ import type { CapabilityToolGroup, CapabilityToolSpec } from "@pibot/protocol-ba
 import { z } from "zod";
 
 /**
- * A Pi Bot Bot hands one piece of work to an external agent Bot. Loaded
+ * A 心腹 Bot hands one piece of work to an external agent Bot. Loaded
  * on demand through tool_discover, so the always-on catalog and its prompt cache do not change.
  */
 export const agentDelegationToolGroup = {

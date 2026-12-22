@@ -81,7 +81,7 @@ import { wslIsolationZh } from "./sections/wsl-isolation.ts";
 import { yoloZh } from "./sections/yolo.ts";
 
 const common = {
-  "app.name": "Pi Bot",
+  "app.name": "心腹",
   "common.back": "上一步",
   "common.continue": "继续",
   "common.getStarted": "开始使用",
@@ -172,7 +172,7 @@ const common = {
   "welcome.stage.pairReadyBubble": "Pi 和{name}都就位了 ✨",
   "welcome.stage.pairWithHelperBubble": "{agent}和{helper}一起加入！",
   "welcome.stage.pairChatBubble": "都准备好了！先找谁聊都行 🙌",
-  "welcome.privacy.intro": "聊天、文件和 Key 都留在这台电脑上。Pi Bot 不收集任何使用数据。",
+  "welcome.privacy.intro": "聊天、文件和 Key 都留在这台电脑上。心腹 不收集任何使用数据。",
   "credentialStore.darwin": "系统钥匙串",
   "credentialStore.win32": "Windows 凭据存储",
   "credentialStore.linux": "系统密钥环",
@@ -201,7 +201,7 @@ const common = {
   "welcome.model.agentInstallingAdapter": "正在下载并校验 {name} 的适配器…",
   "welcome.helper.externalTitle": "邀请这台电脑上已有的外部 Agent",
   "welcome.helper.externalSubtitle":
-    "使用你现有的账号与额度，不额外收费；在 Pi Bot 沙箱中运行，不读取你的令牌。",
+    "使用你现有的账号与额度，不额外收费；在 心腹 沙箱中运行，不读取你的令牌。",
   "welcome.helper.agentBillingNote": "使用你现有的 {vendor} 账号，不额外收费",
   "welcome.external.stepTitle": "挑一位这台电脑上的外部 Agent",
   "welcome.external.stepSubtitle":
@@ -337,12 +337,12 @@ const common = {
   "welcome.computer.autoCheckSuffix": "，不用点刷新。系统设置里已经开着、这里却没变？",
   "welcome.computer.howToFix": "这样修",
   "welcome.computer.allReadyTitle": "都开好了",
-  "welcome.computer.allReadyRestart": "屏幕录制刚开启，要重新打开一次 Pi Bot 才生效。",
+  "welcome.computer.allReadyRestart": "屏幕录制刚开启，要重新打开一次 心腹 才生效。",
   "welcome.computer.reopenNow": "现在重新打开",
   "welcome.computer.reopenReturns": "（会回到这一步）",
-  "welcome.computer.restartHint": "开启屏幕录制后，如果仍未生效，请重启 Pi Bot。",
-  "welcome.computer.restart": "重启 Pi Bot",
-  "welcome.computer.restartFailed": "没能重启 Pi Bot，请完全退出后重新打开。",
+  "welcome.computer.restartHint": "开启屏幕录制后，如果仍未生效，请重启 心腹。",
+  "welcome.computer.restart": "重启 心腹",
+  "welcome.computer.restartFailed": "没能重启 心腹，请完全退出后重新打开。",
   "welcome.computer.granted": "已开启",
   "welcome.pi.title": "Pi 准备好了",
   "welcome.pi.titleWithHelper": "Pi 和{name}准备好了",
@@ -375,20 +375,20 @@ const common = {
     "帮我整理「{folder}」这个文件夹：先看看里面都有什么，按类型和用途给出整理方案（建哪些子文件夹、每类文件放哪、哪些像是重复或过期的）。先把方案列给我，等我同意后再移动；不要删除任何文件，看起来可以清理的只列出来，由我决定。",
   "welcomeCards.browser.title": "用我的浏览器帮我办件事",
   "welcomeCards.browser.detail": "用你已登录的网站，比如看看当前打开的网页",
-  "welcomeCards.browser.detailSetup": "先连上 Pi Bot 浏览器扩展，一分钟装好",
+  "welcomeCards.browser.detailSetup": "先连上 心腹 浏览器扩展，一分钟装好",
   "welcomeCards.browser.prompt":
     "用我自己的浏览器看一下我当前打开的网页，总结要点，再告诉我你能接着帮我做什么。",
   "welcomeCards.browser.optedOutTitle": "你选了让 Bot 用它自己的浏览器",
   "welcomeCards.browser.optedOutBody":
     "想让 Bot 用你的浏览器和已登录的网站，在 设置 › 浏览器 里切换过来。",
-  "welcomeCards.browser.unsupportedTitle": "你的默认浏览器还装不了 Pi Bot 扩展",
+  "welcomeCards.browser.unsupportedTitle": "你的默认浏览器还装不了 心腹 扩展",
   "welcomeCards.browser.unsupportedBody":
     "扩展支持 Chrome、Edge、Brave 和 Firefox，在 设置 › 浏览器 里可以看怎么连接；在这之前，Bot 会用它自己的浏览器。",
   "welcomeCards.browser.failed": "暂时读不到浏览器扩展的状态。",
   "welcomeCards.browser.settings": "打开浏览器设置",
   "welcomeCards.team.title": "一键拉起一支小队",
   "welcomeCards.team.detail": "两三个 Bot 组成一个群，分工合作",
-  "welcomeCards.team.agentTitle": "把你的 {agent} 和 Pi Bot 的审查、测试拉进一个群",
+  "welcomeCards.team.agentTitle": "把你的 {agent} 和 心腹 的审查、测试拉进一个群",
   "welcomeCards.team.agentDetail": "{agent} 写代码，审查和测试把关",
   "welcomeCards.team.pickTitle": "选一支小队",
   "welcomeCards.team.pickBody": "点一支看看成员和分工，确认后才会创建。",
@@ -433,10 +433,10 @@ const common = {
   "startup.readonly": "连接完成前无法发送、审批或修改设置。缓存不代表已发送。",
   "startup.clearFailed": "界面缓存未能清除，旧预览可能仍在磁盘上。请重试；运行历史尚未清理。",
   "startup.installIncomplete":
-    "Pi Bot 的安装不完整，缺了一部分程序文件（常见原因是更新时安装被打断）。重新下载安装包覆盖安装就能恢复，聊天、Bot 和设置都在，不会丢。",
+    "心腹 的安装不完整，缺了一部分程序文件（常见原因是更新时安装被打断）。重新下载安装包覆盖安装就能恢复，聊天、Bot 和设置都在，不会丢。",
   "startup.installDownload": "下载安装包",
   "startup.newerData":
-    "此数据由更新版本的 Pi Bot 创建，当前版本无法打开。请升级 Pi Bot 后重试；不要删除数据。",
+    "此数据由更新版本的 心腹 创建，当前版本无法打开。请升级 心腹 后重试；不要删除数据。",
   "startup.clear": "清除启动快速预览",
   "startup.clearNote":
     "仅清除下次打开软件时的侧栏和最近消息快速预览缓存，不会删除任何聊天记录或数据。",
@@ -493,7 +493,7 @@ const common = {
   "settings.browserSection": "浏览器",
   "settings.browserDefault": "默认浏览器",
   "settings.browserUnknown": "未知",
-  "settings.browserExtension": "Pi Bot 浏览器扩展",
+  "settings.browserExtension": "心腹 浏览器扩展",
   "settings.browserExtensionNeedsApproval":
     "浏览器更新了扩展，需要你在扩展页面点「重新启用」同意新权限",
   "settings.browserExtensionStatus.connected": "已连接",
@@ -502,31 +502,31 @@ const common = {
   "settings.browserExtensionStatus.not_installed": "尚未检测到扩展",
   "settings.browserExtensionStatus.unsupported": "使用 Bot 浏览器",
   "settings.browserExtensionStatus.separate_data_dir":
-    "这是用单独数据目录运行的 Pi Bot（例如测试版），不会连接浏览器扩展。要用扩展，请打开正式安装的 Pi Bot。",
+    "这是用单独数据目录运行的 心腹（例如测试版），不会连接浏览器扩展。要用扩展，请打开正式安装的 心腹。",
   "settings.browserExtensionStatus.other_instance":
-    "浏览器扩展已连接到另一个 Pi Bot。点「在这里连接」可改为连接这里。",
+    "浏览器扩展已连接到另一个 心腹。点「在这里连接」可改为连接这里。",
   "settings.browserExtensionInstall": "打开商店页",
   "settings.browserExtensionCheck": "检查连接",
   "settings.browserExtensionRetry": "再试一次连接",
   "settings.browserExtensionEdgeHelp":
     "可从 Chrome 网上应用店安装。Edge 如有提示，请选择允许来自其他商店的扩展。",
   "settings.browserExtensionSafariHelp":
-    "Safari 没有 Pi Bot 扩展。Bot 会自动用 Bot 浏览器。如果想用你已有的登录状态，可以在 Chrome 或 Firefox 中安装扩展。",
+    "Safari 没有 心腹 扩展。Bot 会自动用 Bot 浏览器。如果想用你已有的登录状态，可以在 Chrome 或 Firefox 中安装扩展。",
   "settings.browserExtensionStoreHelp":
-    "如果 Chrome 网上应用店打不开，请检查浏览器的网络或代理设置。也可以在 Firefox 中安装 Pi Bot 浏览器扩展，或继续用 Bot 浏览器。",
-  "settings.browserExtensionCheckHelp": "在浏览器工具栏打开 Pi Bot 扩展，再点「检查连接」。",
+    "如果 Chrome 网上应用店打不开，请检查浏览器的网络或代理设置。也可以在 Firefox 中安装 心腹 浏览器扩展，或继续用 Bot 浏览器。",
+  "settings.browserExtensionCheckHelp": "在浏览器工具栏打开 心腹 扩展，再点「检查连接」。",
   "settings.browserExtensionStatus.registration_failed":
-    "Pi Bot 没能设置与浏览器的连接。请点「再试一次连接」。",
+    "心腹 没能设置与浏览器的连接。请点「再试一次连接」。",
   "settings.browserExtensionConnectHere": "在这里连接",
   "settings.browserPreference": "使用方式",
   "settings.browserPreferenceUser": "优先用你的浏览器（用你的登录）",
   "settings.browserPreferenceBot": "只用 Bot 浏览器",
   "settings.startup": "启动",
   "settings.openAtLogin": "登录时启动",
-  "settings.openAtLoginNote": "登录这台电脑后自动启动 Pi Bot。",
+  "settings.openAtLoginNote": "登录这台电脑后自动启动 心腹。",
   "settings.showTrayIcon": "显示托盘图标",
   "settings.showTrayIconNote":
-    "关闭窗口后 Pi Bot 继续在后台运行，可以从托盘或菜单栏打开；要完全退出，用托盘菜单里的「完全退出」。",
+    "关闭窗口后 心腹 继续在后台运行，可以从托盘或菜单栏打开；要完全退出，用托盘菜单里的「完全退出」。",
   "settings.about": "关于",
   "settings.exportLogs": "导出日志",
   "settings.exportLogsNote":
@@ -560,7 +560,7 @@ const common = {
     "没有找到可清理的 {days} 天前的任务记录或临时文件。清理时仍会清空启动预览。",
   "settings.runCleanupEstimateError": "暂时无法估算可清理大小，你可以重试估算，或直接继续清理。",
   "settings.runCleanupEstimateIncomplete":
-    "目前只估算了 Pi Bot 能检查的文件。可以重试，获取更完整的估算。",
+    "目前只估算了 心腹 能检查的文件。可以重试，获取更完整的估算。",
   "settings.runCleanupEstimateRetry": "重新估算",
   "settings.runCleanupDays": "天数",
   "settings.backgroundCommands": "后台命令",
@@ -587,7 +587,7 @@ const common = {
   "errors.import_format_claude": "无法识别 Claude 导出文件的格式。",
   "errors.no_model": "还没有可用的模型。请先在设置里配置厂商并为这个 Bot 选择模型。",
   "errors.secrets_unavailable":
-    "暂时无法读取系统密钥库里的凭据（更新应用后可能需要重新授权）。请重试并在系统弹窗中选择允许；如仍失败，请完全退出 Pi Bot 后重新打开。",
+    "暂时无法读取系统密钥库里的凭据（更新应用后可能需要重新授权）。请重试并在系统弹窗中选择允许；如仍失败，请完全退出 心腹 后重新打开。",
   "errors.subscription_unsupported": "订阅登录暂不支持，请改用 API Key。",
   "errors.claude_subscription_unsupported": "Claude 订阅登录已停止支持，请改用 API Key。",
   "errors.chatgpt_reconnect_required": "订阅登录暂不支持，请改用 API Key。",
@@ -607,12 +607,12 @@ const common = {
     "模型厂商拒绝了这次请求（模型名或参数不被支持）。直接重试不会成功，请换一个模型或检查模型设置。",
   "errors.aborted": "回复已停止，已生成的内容会保留。",
   "errors.internal": "出现了内部错误。请重试；如果仍然失败，请导出日志联系开发者。",
-  "tray.open": "打开 Pi Bot",
+  "tray.open": "打开 心腹",
   "tray.quit": "退出",
-  "tray.backgroundTitle": "Pi Bot 仍在后台运行",
-  "tray.backgroundBody": "可以从托盘打开 Pi Bot。要完全退出，请使用托盘菜单中的「完全退出」。",
+  "tray.backgroundTitle": "心腹 仍在后台运行",
+  "tray.backgroundBody": "可以从托盘打开 心腹。要完全退出，请使用托盘菜单中的「完全退出」。",
   "tray.backgroundBodyLinux":
-    "可以从顶栏的 Pi Bot 图标打开它。看不到图标（GNOME 要装 AppIndicator 扩展）时，从应用列表再次打开 Pi Bot 就能回到窗口。",
+    "可以从顶栏的 心腹 图标打开它。看不到图标（GNOME 要装 AppIndicator 扩展）时，从应用列表再次打开 心腹 就能回到窗口。",
 } as const;
 
 export const zhSections = {

@@ -1,8 +1,8 @@
-// An external agent has none of Pi Bot's tools, so "ask X to review" from the changes
-// pane must not reach it as a message it would act on itself. Its run starts Pi Bot's own
+// An external agent has none of 心腹的 tools, so "ask X to review" from the changes
+// pane must not reach it as a message it would act on itself. Its run starts 心腹的 own
 // independent review instead: the same review_start path (frozen snapshot, read-only child task
 // in the author's scope) with the chosen reviewer Bot's model and persona. When that child ends,
-// Pi Bot's summary continuation is answered here too, from the review record, never by the agent.
+// 心腹的 summary continuation is answered here too, from the review record, never by the agent.
 import {
   type ChatReplies,
   type ChatRun,
@@ -21,7 +21,7 @@ const text = {
     zh: (name: string) =>
       `已请${name}做独立只读审查。审查不在我这里运行，结果和发现会出现在改动面板的「审查与交付证据」里。`,
     en: (name: string) =>
-      `${name} is doing an independent read-only review. It runs in Pi Bot, not in this agent; the result and findings appear under Review and delivery evidence in the changes panel.`,
+      `${name} is doing an independent read-only review. It runs in 心腹, not in this agent; the result and findings appear under Review and delivery evidence in the changes panel.`,
   },
   noReviewer: {
     zh: () =>

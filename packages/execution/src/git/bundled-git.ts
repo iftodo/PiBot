@@ -9,7 +9,7 @@ import { unzipInto } from "./bundled-git-unzip.ts";
  * Windows builds ship MinGit as one verified zip (resources/bin/mingit), not as an unpacked tree:
  * the ~190 executables and DLLs of the tree made the installer write and Defender scan each one,
  * which took a Windows install from 47 s to 108–143 s. The zip is unpacked once, on first need,
- * into Pi Bot's own per-user cache: %LOCALAPPDATA%\Pi Bot\runtimes\mingit\<version>-<digest>.
+ * into 心腹的 own per-user cache: %LOCALAPPDATA%\心腹\runtimes\mingit\<version>-<digest>.
  * Local, not the roaming data folder, so ~100 MB of binaries never travel with a roaming profile;
  * and keyed by digest, so every installed version and data folder shares one copy.
  */
@@ -64,7 +64,7 @@ export function bundledGit(
   }
   const home = win32.join(
     local,
-    "Pi Bot",
+    "心腹",
     "runtimes",
     "mingit",
     `${manifest.version}-${manifest.sha256.slice(0, 12)}`,

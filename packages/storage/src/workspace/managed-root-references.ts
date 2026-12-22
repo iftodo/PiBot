@@ -9,7 +9,7 @@ export function actualRootReferences(
   dataDir: string,
   managedSource?: string,
   /**
-   * Maintainers 2026-11-14: a plan step's tree is Pi Bot's own metadata under its folder's `.pibot/wt`;
+   * Maintainers 2026-11-14: a plan step's tree is 心腹的 own metadata under its folder's `.pibot/wt`;
    * a workspace that merely contains that folder (a Bot's home project, say) does not retain it.
    */
   containersAllowed = false,

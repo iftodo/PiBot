@@ -482,7 +482,7 @@ export class WorkplaceService {
             gone.push({ id: folder.id, name: folder.name });
             continue;
           }
-          // A folder deleted or moved outside Pi Bot is a state the person can fix (pick another
+          // A folder deleted or moved outside 心腹 is a state the person can fix (pick another
           // folder), not a program error: "internal" left the chat showing only "couldn't load".
           throw new RpcError(-32602, "workplace_folder_missing");
         }

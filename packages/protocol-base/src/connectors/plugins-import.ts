@@ -82,7 +82,7 @@ export const ClaudePluginBundleSchema = z.strictObject({
   version: safeText,
   versionDeclared: z.boolean().optional(),
   description: safeText,
-  /** A Pi Bot application package is shown in Applications in addition to its runtime connection. */
+  /** A 心腹 application package is shown in Applications in addition to its runtime connection. */
   application: z.boolean().default(false),
   applicationId: z
     .string()

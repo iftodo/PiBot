@@ -103,16 +103,16 @@ const RUNNER_UNAVAILABLE =
 const IDENTITY_UNAVAILABLE =
   "未能确认已安装应用的身份，尚未生成审批；请使用应用列表中的名称或 ID，不是用户拒绝或审批通道不可用 / No approval was created because the installed app identity could not be verified. Use a name or ID from the app list; this is not a user refusal or an unavailable approval channel";
 /**
- * macOS permissions missing (often after an update changed Pi Bot's signature): no app can be
+ * macOS permissions missing (often after an update changed 心腹的 signature): no app can be
  * listed or resolved, so without this the model was told to try other names and every try failed.
  */
 const PERMISSION_MISSING =
-  "这台电脑还没给 Pi Bot 打开「辅助功能」和「屏幕录制」权限，所以不能操作电脑。不要换应用名重试；请告诉用户到「设置 › 操作电脑」按提示在系统设置里打开这两项，打开后再继续；如果系统设置里 Pi Bot 已经是打开的（更新后系统可能还记着旧版的授权），请用户在那个列表里选中 Pi Bot 点「−」移除，再点「+」加回来，回来再试（屏幕录制可能还要重新打开 Pi Bot） / " +
-  "Pi Bot does not have Accessibility and Screen Recording permission on this computer, so it cannot operate apps. Do not retry with other app names; ask the user to open Settings › Computer use and turn both on in System Settings as prompted, then continue. If Pi Bot is already on there (after an update macOS may still remember the old version's permission), ask them to select Pi Bot in that list, click − to remove it, click + to add it back, then try again (Screen Recording may also need Pi Bot reopened)";
+  "这台电脑还没给 心腹 打开「辅助功能」和「屏幕录制」权限，所以不能操作电脑。不要换应用名重试；请告诉用户到「设置 › 操作电脑」按提示在系统设置里打开这两项，打开后再继续；如果系统设置里 心腹 已经是打开的（更新后系统可能还记着旧版的授权），请用户在那个列表里选中 心腹 点「−」移除，再点「+」加回来，回来再试（屏幕录制可能还要重新打开 心腹） / " +
+  "心腹 does not have Accessibility and Screen Recording permission on this computer, so it cannot operate apps. Do not retry with other app names; ask the user to open Settings › Computer use and turn both on in System Settings as prompted, then continue. If 心腹 is already on there (after an update macOS may still remember the old version's permission), ask them to select 心腹 in that list, click − to remove it, click + to add it back, then try again (Screen Recording may also need 心腹 reopened)";
 /** Linux Wayland: no app can be listed or reached, so other names would fail the same way. */
 const WAYLAND_SESSION =
-  "这台电脑当前的桌面会话是 Wayland，Pi Bot 在这里看不到也操作不了其他应用。不要换应用名重试；请告诉用户：注销后，在登录界面把会话改成 X11（Ubuntu 上叫「Ubuntu on Xorg」）再登录，就可以使用 / " +
-  'This computer\'s desktop session is Wayland, where Pi Bot cannot see or operate other apps. Do not retry with other app names; tell the user to log out and choose an X11 session on the login screen ("Ubuntu on Xorg" on Ubuntu), then it works';
+  "这台电脑当前的桌面会话是 Wayland，心腹 在这里看不到也操作不了其他应用。不要换应用名重试；请告诉用户：注销后，在登录界面把会话改成 X11（Ubuntu 上叫「Ubuntu on Xorg」）再登录，就可以使用 / " +
+  'This computer\'s desktop session is Wayland, where 心腹 cannot see or operate other apps. Do not retry with other app names; tell the user to log out and choose an X11 session on the login screen ("Ubuntu on Xorg" on Ubuntu), then it works';
 const BLOCKED =
   "该应用在不能操作的应用名单里，请换办法 / This app is on the do-not-operate list; use another approach";
 const IDENTITY_LIST_LOADING =

@@ -81,7 +81,7 @@ export class SandboxBlockRegistry {
 
   /** True when the block can be offered a run outside the sandbox. */
   record(call: { command: string; cwd?: string }, resolvedCwd: string, block: SandboxBlock) {
-    // Pi Bot's data, browser profiles and other protected locations stay closed even outside.
+    // 心腹的 data, browser profiles and other protected locations stay closed even outside.
     if (
       block.kinds.includes("protected_path") ||
       block.kinds.includes("protected_read") ||

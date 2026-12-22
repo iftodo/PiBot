@@ -1,10 +1,10 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: host temp directories, global caches and environment switches removed; files and redaction go through Pi Bot ports.
+// Modified by 心腹: host temp directories, global caches and environment switches removed; files and redaction go through 心腹 ports.
 // Upstream file: utils.ts
 // Cut: JSONC parsing (brain-side import contract owns manifest parsing), TUI/CLI entry
 // helpers, OS open/exec helpers, `!command` secret execution and `${ENV}` interpolation
-// (Pi Bot resolves secrets via SecretStore and never inherits the host environment),
+// (心腹 resolves secrets via SecretStore and never inherits the host environment),
 // bearer/OAuth token resolution, TUI status formatting, UI stream mode extraction.
 import type { McpToolAnnotations } from "./types.ts";
 

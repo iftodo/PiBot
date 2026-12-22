@@ -379,7 +379,7 @@ export function createManagedGit(options: ExecOptions) {
         throw new ExecError("file_conflict");
       args = [
         ...(operation.allowMerge
-          ? ["-c", "user.name=Pi Bot", "-c", "user.email=pibot@localhost"]
+          ? ["-c", "user.name=心腹", "-c", "user.email=pibot@localhost"]
           : []),
         "merge",
         ...(operation.allowMerge ? ["--ff"] : ["--ff-only"]),
@@ -607,7 +607,7 @@ export function createManagedGit(options: ExecOptions) {
   /**
    * Removes `pibot/worktrees/<id>` after its worktree is gone, so finished plans do not leave a
    * branch per step in the person's repository. `update-ref -d <ref> <head>` deletes only if the
-   * ref still names the head that was verified merged, and the name is Pi Bot's own namespace,
+   * ref still names the head that was verified merged, and the name is 心腹的 own namespace,
    * never a branch the person made.
    */
   async function dropStepBranch(

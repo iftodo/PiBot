@@ -141,7 +141,7 @@ export function describeProgram(program: string, args: readonly string[] = []): 
   if (known) return { known: true, ...known };
   return {
     known: false,
-    zh: `运行一个 Pi Bot 不认识的程序 ${leaf || program}`,
-    en: `Run a program Pi Bot does not recognize (${leaf || program})`,
+    zh: `运行一个 心腹 不认识的程序 ${leaf || program}`,
+    en: `Run a program 心腹 does not recognize (${leaf || program})`,
   };
 }

@@ -212,7 +212,7 @@ export function createWinNativeRuntime(options: WinNativeRuntimeOptions) {
       inspection.reason !== "win_sandbox_seclogon_disabled" &&
       inspection.reason !== "win_sandbox_wfp_inactive" &&
       inspection.reason !== "win_sandbox_stage_failed";
-    // Only count as active when Pi Bot's own persisted opt-in is enabled AND the live
+    // Only count as active when 心腹的 own persisted opt-in is enabled AND the live
     // srt-sandbox account + WFP check passes (or the user previously installed and enabled it).
     const active = usable && state.enabled === true;
     const status: WinNativeSandboxStatus = {

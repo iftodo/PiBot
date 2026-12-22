@@ -14,15 +14,15 @@ export const computerHandoffZh = {
   "computerHandoff.more": "更多",
   "computerHandoff.expiresMinutes": "{minutes} 分钟内没处理，这一步先跳过。",
   "computerHandoff.expiresHours": "{hours} 小时内没处理，这一步先跳过。",
-  "computerHandoff.subtitle.accessibility.darwin": "macOS 没给 Pi Bot 辅助功能权限",
-  "computerHandoff.subtitle.accessibility.win32": "Windows 没让 Pi Bot 操作电脑",
-  "computerHandoff.subtitle.accessibility.linux": "系统没让 Pi Bot 使用辅助功能",
-  "computerHandoff.subtitle.screen_recording.darwin": "macOS 没给 Pi Bot 屏幕录制权限",
-  "computerHandoff.subtitle.screen_recording.win32": "Windows 没让 Pi Bot 截取屏幕",
-  "computerHandoff.subtitle.screen_recording.linux": "系统没让 Pi Bot 截取屏幕",
+  "computerHandoff.subtitle.accessibility.darwin": "macOS 没给 心腹 辅助功能权限",
+  "computerHandoff.subtitle.accessibility.win32": "Windows 没让 心腹 操作电脑",
+  "computerHandoff.subtitle.accessibility.linux": "系统没让 心腹 使用辅助功能",
+  "computerHandoff.subtitle.screen_recording.darwin": "macOS 没给 心腹 屏幕录制权限",
+  "computerHandoff.subtitle.screen_recording.win32": "Windows 没让 心腹 截取屏幕",
+  "computerHandoff.subtitle.screen_recording.linux": "系统没让 心腹 截取屏幕",
   "computerHandoff.subtitle.screen_recording_not_effective.darwin": "macOS 屏幕录制权限未生效",
   "computerHandoff.step.open": "点「打开设置」，会直接打开对应页面",
-  "computerHandoff.step.enable": "把「Pi Bot」打开",
+  "computerHandoff.step.enable": "把「心腹」打开",
   "computerHandoff.step.continue": "回来点「好了，继续」",
   "computerHandoff.islandTitle.window_minimized": "「{app}」被最小化了，{name} 看不到它",
   "computerHandoff.islandBody.window_minimized":
@@ -51,15 +51,15 @@ export const computerHandoffZh = {
   "computerHandoff.result.timeout": "超时，没有处理",
   "computerHandoff.result.cancelled": "运行已停止，这张卡片已取消",
   "computerHandoff.say.accessibility.darwin":
-    "请在系统设置 › 隐私与安全性 › 辅助功能里打开 Pi Bot。如果它已经是打开的（更新后系统可能还记着旧版的授权），请选中 Pi Bot 点「−」移除，再点「+」加回来。",
-  "computerHandoff.say.accessibility.win32": "请在设置 › 隐私和安全性里允许 Pi Bot 操作电脑。",
-  "computerHandoff.say.accessibility.linux": "请在系统设置里允许 Pi Bot 使用辅助功能。",
+    "请在系统设置 › 隐私与安全性 › 辅助功能里打开 心腹。如果它已经是打开的（更新后系统可能还记着旧版的授权），请选中 心腹 点「−」移除，再点「+」加回来。",
+  "computerHandoff.say.accessibility.win32": "请在设置 › 隐私和安全性里允许 心腹 操作电脑。",
+  "computerHandoff.say.accessibility.linux": "请在系统设置里允许 心腹 使用辅助功能。",
   "computerHandoff.say.screen_recording.darwin":
-    "请在系统设置 › 隐私与安全性 › 屏幕录制里打开 Pi Bot。如果它已经是打开的（更新后系统可能还记着旧版的授权），请选中 Pi Bot 点「−」移除，再点「+」加回来，然后重新打开 Pi Bot。",
-  "computerHandoff.say.screen_recording.win32": "请在设置 › 隐私和安全性里允许 Pi Bot 截取屏幕。",
-  "computerHandoff.say.screen_recording.linux": "请在系统设置里允许 Pi Bot 截取屏幕。",
+    "请在系统设置 › 隐私与安全性 › 屏幕录制里打开 心腹。如果它已经是打开的（更新后系统可能还记着旧版的授权），请选中 心腹 点「−」移除，再点「+」加回来，然后重新打开 心腹。",
+  "computerHandoff.say.screen_recording.win32": "请在设置 › 隐私和安全性里允许 心腹 截取屏幕。",
+  "computerHandoff.say.screen_recording.linux": "请在系统设置里允许 心腹 截取屏幕。",
   "computerHandoff.say.screen_recording_not_effective.darwin":
-    "屏幕录制权限看起来没生效（更新后系统可能还记着旧版的授权）：请在系统设置 › 隐私与安全性 › 屏幕录制里选中 Pi Bot，点「−」移除，再点「+」加回来，然后完全退出并重新打开 Pi Bot。",
+    "屏幕录制权限看起来没生效（更新后系统可能还记着旧版的授权）：请在系统设置 › 隐私与安全性 › 屏幕录制里选中 心腹，点「−」移除，再点「+」加回来，然后完全退出并重新打开 心腹。",
   "computerHandoff.say.open_window": "请打开「{app}」的一个窗口。",
   "computerHandoff.say.window_minimized.darwin": "请把「{app}」的窗口从程序坞里恢复出来。",
   "computerHandoff.say.window_minimized.win32": "请把「{app}」的窗口从任务栏里恢复出来。",
@@ -102,17 +102,17 @@ export const computerHandoffEn: Record<keyof typeof computerHandoffZh, string> =
     "If unhandled within {minutes} minutes, this step will be skipped.",
   "computerHandoff.expiresHours": "If unhandled within {hours} hours, this step will be skipped.",
   "computerHandoff.subtitle.accessibility.darwin":
-    "macOS hasn't granted Pi Bot Accessibility access",
-  "computerHandoff.subtitle.accessibility.win32": "Windows hasn't allowed Pi Bot computer access",
+    "macOS hasn't granted 心腹 Accessibility access",
+  "computerHandoff.subtitle.accessibility.win32": "Windows hasn't allowed 心腹 computer access",
   "computerHandoff.subtitle.accessibility.linux": "Your system hasn't allowed Accessibility access",
   "computerHandoff.subtitle.screen_recording.darwin":
-    "macOS hasn't granted Pi Bot Screen Recording access",
-  "computerHandoff.subtitle.screen_recording.win32": "Windows hasn't allowed Pi Bot screen capture",
+    "macOS hasn't granted 心腹 Screen Recording access",
+  "computerHandoff.subtitle.screen_recording.win32": "Windows hasn't allowed 心腹 screen capture",
   "computerHandoff.subtitle.screen_recording.linux": "Your system hasn't allowed screen capture",
   "computerHandoff.subtitle.screen_recording_not_effective.darwin":
     "macOS Screen Recording permission isn't taking effect",
   "computerHandoff.step.open": "Click “Open settings” to jump to the right page",
-  "computerHandoff.step.enable": "Turn on “Pi Bot”",
+  "computerHandoff.step.enable": "Turn on “心腹”",
   "computerHandoff.step.continue": "Come back and click “Done, continue”",
   "computerHandoff.islandTitle.window_minimized": "“{app}” is minimized, so {name} can't see it",
   "computerHandoff.islandBody.window_minimized":
@@ -143,19 +143,19 @@ export const computerHandoffEn: Record<keyof typeof computerHandoffZh, string> =
   "computerHandoff.result.timeout": "Timed out, not handled",
   "computerHandoff.result.cancelled": "The run stopped, so this card was cancelled",
   "computerHandoff.say.accessibility.darwin":
-    "Please turn on Pi Bot in System Settings › Privacy & Security › Accessibility. If it's already on (after an update, macOS may still remember the old version's permission), select Pi Bot, click − to remove it, then click + to add it back.",
+    "Please turn on 心腹 in System Settings › Privacy & Security › Accessibility. If it's already on (after an update, macOS may still remember the old version's permission), select 心腹, click − to remove it, then click + to add it back.",
   "computerHandoff.say.accessibility.win32":
-    "Please allow Pi Bot to operate the computer in Settings › Privacy & security.",
+    "Please allow 心腹 to operate the computer in Settings › Privacy & security.",
   "computerHandoff.say.accessibility.linux":
-    "Please allow Pi Bot to use accessibility in your system settings.",
+    "Please allow 心腹 to use accessibility in your system settings.",
   "computerHandoff.say.screen_recording.darwin":
-    "Please turn on Pi Bot in System Settings › Privacy & Security › Screen Recording. If it's already on (after an update, macOS may still remember the old version's permission), select Pi Bot, click − to remove it, click + to add it back, then reopen Pi Bot.",
+    "Please turn on 心腹 in System Settings › Privacy & Security › Screen Recording. If it's already on (after an update, macOS may still remember the old version's permission), select 心腹, click − to remove it, click + to add it back, then reopen 心腹.",
   "computerHandoff.say.screen_recording.win32":
-    "Please allow Pi Bot to capture the screen in Settings › Privacy & security.",
+    "Please allow 心腹 to capture the screen in Settings › Privacy & security.",
   "computerHandoff.say.screen_recording.linux":
-    "Please allow Pi Bot to capture the screen in your system settings.",
+    "Please allow 心腹 to capture the screen in your system settings.",
   "computerHandoff.say.screen_recording_not_effective.darwin":
-    "Screen Recording doesn't seem to be in effect (after an update, macOS may still remember the old version's permission): in System Settings › Privacy & Security › Screen Recording, select Pi Bot, click − to remove it, click + to add it back, then quit Pi Bot completely and reopen it.",
+    "Screen Recording doesn't seem to be in effect (after an update, macOS may still remember the old version's permission): in System Settings › Privacy & Security › Screen Recording, select 心腹, click − to remove it, click + to add it back, then quit 心腹 completely and reopen it.",
   "computerHandoff.say.open_window": "Please open a window of “{app}”.",
   "computerHandoff.say.window_minimized.darwin": "Please restore the “{app}” window from the Dock.",
   "computerHandoff.say.window_minimized.win32":

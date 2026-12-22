@@ -15,7 +15,7 @@ export const remoteEn = {
   "remote.locations.trust": "Trust this fingerprint",
   "remote.locations.instructions": "Open instructions",
   "remote.locations.last": "Last connected: {time}",
-  "remote.locations.removeFiles": "Also delete the files Pi Bot installed on this device",
+  "remote.locations.removeFiles": "Also delete the files 心腹 installed on this device",
   "remote.locations.remove": "Remove",
   "remote.locations.disconnect": "Disconnect",
   "remote.locations.reconnect": "Reconnect",
@@ -40,10 +40,10 @@ export const remoteEn = {
     "Couldn’t connect to this work location. Check its connection and try again.",
   "remote.locations.failure.unsupported": "This operating system or processor isn’t supported yet.",
   "remote.locations.failure.asset_unavailable":
-    "The work location files for this version of Pi Bot are unavailable. Check your connection or update Pi Bot, then try again.",
+    "The work location files for this version of 心腹 are unavailable. Check your connection or update 心腹, then try again.",
   "remote.locations.failure.install_failed":
     "Couldn’t finish installation. Check that your home folder is writable and has room, then try again.",
-  "remote.locations.failure.local_only": "Set up work locations in Pi Bot on this computer.",
+  "remote.locations.failure.local_only": "Set up work locations in 心腹 on this computer.",
   "remote.locations.failure.busy": "This work location is busy. Try again in a moment.",
   "remote.locations.failure.capacity":
     "You have 16 work locations. Remove one before adding another.",
@@ -139,11 +139,11 @@ export const remoteEn = {
   "remote.error.runnerPairStartFailed":
     "Could not create a code for the other computer. Check that device connections are on, then try again.",
   "remote.runner.role": "Let your Bots work on another computer or server.",
-  "remote.runner.download": "Download, install and open Pi Bot Runner on the other device.",
+  "remote.runner.download": "Download, install and open 心腹 Runner on the other device.",
   "remote.runner.openTray":
-    "On Mac or Windows, choose Pair… from the Pi Bot Runner icon in the menu bar or taskbar.",
+    "On Mac or Windows, choose Pair… from the 心腹 Runner icon in the menu bar or taskbar.",
   "remote.runner.pasteCode":
-    "Copy the code below and paste it into Pi Bot Runner on the other device.",
+    "Copy the code below and paste it into 心腹 Runner on the other device.",
   "remote.runner.creating": "Creating a pairing code…",
   "remote.privacyDetails": "Privacy details",
   "remote.disclosureDetails":
@@ -163,11 +163,11 @@ export const remoteEn = {
   "remote.error.pairUnavailable":
     "Device connections are still getting ready. Wait a moment, then try again.",
   "remote.error.pairFailed":
-    "Pairing did not finish. Keep Pi Bot Runner open on the other computer and try a fresh code.",
+    "Pairing did not finish. Keep 心腹 Runner open on the other computer and try a fresh code.",
   "remote.error.phonePairFailed":
     "Could not create a phone pairing code. Check that this computer can reach the internet, then try again.",
   "remote.error.pairRelayMismatch":
-    "The other computer is using a different connection service. Generate a code here and paste it into Pi Bot Runner on the other device.",
+    "The other computer is using a different connection service. Generate a code here and paste it into 心腹 Runner on the other device.",
   "remote.error.pairInvalid":
     "Invalid pairing code. Copy the complete code displayed by the work location again.",
   "remote.error.revocationPending":
@@ -236,7 +236,7 @@ export const remoteEn = {
     "This phone is blocked locally. Relay credential revocation is incomplete. Retry revoking it or choose Remove anyway.",
   "remote.removeAnyway": "Remove anyway",
   "remote.removeAnywayConfirm.runner":
-    "This computer has already blocked the other device. Removing it stops further attempts to tell it and clears this computer’s pairing details. The other device may still show the old pairing. On that device, choose Unpair… in the Pi Bot Runner menu. On Linux, follow the unpairing steps in the device’s setup guide.",
+    "This computer has already blocked the other device. Removing it stops further attempts to tell it and clears this computer’s pairing details. The other device may still show the old pairing. On that device, choose Unpair… in the 心腹 Runner menu. On Linux, follow the unpairing steps in the device’s setup guide.",
   "remote.removeAnywayConfirm.phone":
     "Relay credential revocation is incomplete. This stops revocation retries, retires the local room, and deletes local pairing credentials. Audit records are kept. The phone may still keep this pairing; unpair on the phone to clear it. Desktop trust is already revoked, so it can no longer connect to this computer. Remove anyway?",
   "audit.actor.phone": "Phone",
@@ -246,7 +246,7 @@ export const remoteEn = {
     "Chat, follow tasks and approve on a paired phone; a work location is another computer your Bots work on. This computer must be online.",
   "remote.enabled": "Allow paired devices to connect",
   "remote.disclosure":
-    "When enabled, Pi Bot can link paired devices over the internet. Your devices encrypt what they send so the connection service cannot read the contents.",
+    "When enabled, 心腹 can link paired devices over the internet. Your devices encrypt what they send so the connection service cannot read the contents.",
   "remote.consent": "I understand what is sent and who receives it",
   "remote.relay": "Relay service",
   "remote.officialAddress":
@@ -258,7 +258,7 @@ export const remoteEn = {
   "remote.direct.lan": "Same network only",
   "remote.direct.stun": "Across networks (automatic)",
   "remote.direct.scope":
-    "Pi Bot tries a direct connection automatically. Choose whether this can also happen when your devices use different networks.",
+    "心腹 tries a direct connection automatically. Choose whether this can also happen when your devices use different networks.",
   "remote.stun.address": "Public address lookup (STUN)",
   "remote.stun.disclosure":
     "Before hole punching, devices ask a public STUN service for their public address. Auto asks both Cloudflare and Bilibili and uses whichever is faster on the current network; choosing one service or a custom address asks only that one. Test speed runs only when you press it, with one lookup per service. Lookup services see only your public address, never chats or files.",
@@ -271,9 +271,9 @@ export const remoteEn = {
   "remote.stun.ms": "{ms} ms",
   "remote.stun.noAnswer": "No answer",
   "remote.stun.unansweredProxy":
-    "Neither lookup service answered just now. A proxy or VPN in TUN mode is on, and it most likely does not pass these packets, so direct connections across networks are unavailable for now. Your phone still connects through the relay and everything works, perhaps a little slower. To connect directly, let the proxy pass UDP or send Pi Bot around it, or put both devices on the same network.",
+    "Neither lookup service answered just now. A proxy or VPN in TUN mode is on, and it most likely does not pass these packets, so direct connections across networks are unavailable for now. Your phone still connects through the relay and everything works, perhaps a little slower. To connect directly, let the proxy pass UDP or send 心腹 around it, or put both devices on the same network.",
   "remote.stun.unansweredNetwork":
-    "Neither lookup service answered just now. Usually the computer has just woken and its network is not ready yet, or this network blocks these packets. Pi Bot will try again shortly; until then your phone connects through the relay and everything works.",
+    "Neither lookup service answered just now. Usually the computer has just woken and its network is not ready yet, or this network blocks these packets. 心腹 will try again shortly; until then your phone connects through the relay and everything works.",
   "remote.stun.invalid": "Enter stun:host[:port] without credentials, paths or query parameters.",
   "remote.stun.privacy": "Privacy ledger · Outbound connections",
   "remote.stun.inventory":
@@ -337,9 +337,9 @@ export const remoteEn = {
   "remote.relayReason.detail.lan_only":
     "Direct connection is set to same network only, so cross-network direct isn't attempted. Allowing hole punching looks up your public address via STUN (without carrying chats or files) and retries direct automatically.",
   "remote.relayReason.detail.local_tun_proxy":
-    "A local VPN or proxy tunnel was detected on this computer and may be blocking direct connections. You can exempt Pi Bot in your proxy or VPN settings; encrypted traffic continues over the relay.",
+    "A local VPN or proxy tunnel was detected on this computer and may be blocking direct connections. You can exempt 心腹 in your proxy or VPN settings; encrypted traffic continues over the relay.",
   "remote.relayReason.detail.peer_vpn_active":
-    "A VPN or proxy is active on the phone and may be blocking direct connections. Bypass Pi Bot or local networks in the phone's VPN; encrypted traffic continues over the relay.",
+    "A VPN or proxy is active on the phone and may be blocking direct connections. Bypass 心腹 or local networks in the phone's VPN; encrypted traffic continues over the relay.",
   "remote.relayReason.detail.stun_failed":
     "Unable to determine a public address. Your network may be blocking discovery. Devices continue working normally over the relay, and direct connection will keep retrying automatically.",
   "remote.relayReason.detail.different_subnet":
@@ -347,7 +347,7 @@ export const remoteEn = {
   "remote.relayReason.detail.local_mdns_only":
     "A device only exposed hidden local addresses, so a direct LAN connection couldn't be established. Encrypted traffic continues over the relay.",
   "remote.relayReason.detail.path_mtu":
-    "The direct path dropped larger packets (often due to VPN or proxy tunnel limits), so Pi Bot is staying on the encrypted relay for stability.",
+    "The direct path dropped larger packets (often due to VPN or proxy tunnel limits), so 心腹 is staying on the encrypted relay for stability.",
   "remote.relayReason.action.allowHolePunching": "Allow hole punching",
   "remote.relayReason.action.openProxySettings": "Proxy settings",
   "remote.phoneData": "The phone shares with this computer: {list}",
@@ -363,7 +363,7 @@ export const remoteEn = {
   "remote.revokeConfirm": "This device will no longer be able to connect. Revoke pairing?",
   "remote.confirmRevoke": "Confirm revocation",
   "remote.cancel": "Cancel",
-  "remote.scan": "Scan with Pi Bot on your phone",
+  "remote.scan": "Scan with 心腹 on your phone",
   "remote.expires": "Expires in {seconds} seconds",
   "remote.securityCode": "Safety code: {code}. Compare it with the one on your phone.",
   "remote.pairEnded": "Pairing ended. Add the phone again.",
@@ -416,26 +416,26 @@ export const remoteEn = {
   "remote.phoneControl.allow": "Let Bots operate this phone",
   "remote.phoneControl.allowNamed": "Let Bots operate: {name}",
   "remote.phoneControl.viaConnectionTool": "Connected through this computer",
-  "remote.phoneControl.viaApp": "Pi Bot phone app",
-  "remote.phoneControl.iosUnsupported": "The Pi Bot phone app cannot operate an iPhone",
+  "remote.phoneControl.viaApp": "心腹 phone app",
+  "remote.phoneControl.iosUnsupported": "The 心腹 phone app cannot operate an iPhone",
   "remote.phoneControl.offline": "Offline",
-  "remote.phoneControl.noteCode.offline": "Offline \u2014 open Pi Bot on the phone",
+  "remote.phoneControl.noteCode.offline": "Offline \u2014 open 心腹 on the phone",
   "remote.phoneControl.noteCode.build_unsupported":
-    "This phone's Pi Bot version cannot be operated",
+    "This phone's 心腹 version cannot be operated",
   "remote.phoneControl.noteCode.switch_off":
-    "Turn on \u201cLet Bots operate this phone\u201d in Pi Bot on the phone",
+    "Turn on \u201cLet Bots operate this phone\u201d in 心腹 on the phone",
   "remote.phoneControl.noteCode.accessibility_off":
-    "Turn on Pi Bot in the phone's Accessibility settings",
-  "remote.phoneControl.noteCode.ios_unsupported": "The Pi Bot phone app cannot operate an iPhone",
+    "Turn on 心腹 in the phone's Accessibility settings",
+  "remote.phoneControl.noteCode.ios_unsupported": "The 心腹 phone app cannot operate an iPhone",
   "remote.phoneControl.lastUsed": "Last used: {time}",
   "remote.phoneControl.empty": "No phones Bots can operate yet.",
   "remote.phoneControl.connectionTool": "Phone connection tool on this computer",
   "remote.phoneControl.connectionToolDescription":
     "Phones connected through this computer (iPhone or Android via USB)",
   "remote.phoneControl.connectionToolConsent":
-    "When a Bot first uses a phone, Pi Bot starts this third-party tool under your account, outside Pi Bot's sandbox. It uses the tool only to read the screen, tap, type, swipe and open apps. The tool may ask again about payments in its own window, where you answer it yourself. Keep its default safety setting for payments and let Pi Bot ask about other actions. The tool collects anonymous usage statistics by default. You can turn them off in its own settings. You can stop a round in the tool’s own window. To revoke access, return here and turn off the phone connection tool.",
+    "When a Bot first uses a phone, 心腹 starts this third-party tool under your account, outside 心腹的 sandbox. It uses the tool only to read the screen, tap, type, swipe and open apps. The tool may ask again about payments in its own window, where you answer it yourself. Keep its default safety setting for payments and let 心腹 ask about other actions. The tool collects anonymous usage statistics by default. You can turn them off in its own settings. You can stop a round in the tool’s own window. To revoke access, return here and turn off the phone connection tool.",
   "remote.phoneControl.setupPair":
-    "Install the Pi Bot Android app from the website and pair it using Add device above.",
+    "Install the 心腹 Android app from the website and pair it using Add device above.",
   "remote.phoneControl.setupPairLink": "Add device",
   "remote.phoneControl.setupEnable": "On the phone, turn on “Let Bots operate this phone.”",
   "remote.phoneControl.setupPaired": "{name} is paired",
@@ -446,7 +446,7 @@ export const remoteEn = {
     "You can operate the iPhone screen when a phone connection tool is installed on your computer. Fixed actions such as sending a message or setting an alarm use Shortcuts; add them on the phone under Devices › Capabilities.",
   "remote.phoneControl.confirmTitle": "Let Bots operate \u201c{name}\u201d?",
   "remote.phoneControl.confirmBody":
-    "What they can do: see the phone's current screen (notifications and dialogs included), tap, type, swipe, go back and open apps.\nAlways asked first: sending, paying, deleting, ordering, calling, installing, opening links that leave the app and changing settings.\nNever touched: banking, wallet, payment and password-manager apps, and password or code fields.\nHow to stop: stop the round in Pi Bot; you can also press Stop on the phone or touch the phone to pause it until you tap Continue.\nWhere to undo: Settings \u2192 Remote access \u2192 Bots operating phones, turn this switch off.",
+    "What they can do: see the phone's current screen (notifications and dialogs included), tap, type, swipe, go back and open apps.\nAlways asked first: sending, paying, deleting, ordering, calling, installing, opening links that leave the app and changing settings.\nNever touched: banking, wallet, payment and password-manager apps, and password or code fields.\nHow to stop: stop the round in 心腹; you can also press Stop on the phone or touch the phone to pause it until you tap Continue.\nWhere to undo: Settings \u2192 Remote access \u2192 Bots operating phones, turn this switch off.",
   "remote.phoneControl.confirmAllow": "Allow",
   "remote.phoneControl.cancel": "Cancel",
   "remote.phoneControl.card.screen":
@@ -458,7 +458,7 @@ export const remoteEn = {
   "remote.phoneControl.card.lead":
     "Allows only the step above; the Bot sees what is on this phone's screen. Sending, paying, deleting and similar steps still ask you separately.",
   "remote.phoneControl.card.riskLead":
-    "This step will {risks}, which always needs your confirmation. Check the target against the screenshot; after you allow it Pi Bot reads the screen again and does nothing if it changed.",
+    "This step will {risks}, which always needs your confirmation. Check the target against the screenshot; after you allow it 心腹 reads the screen again and does nothing if it changed.",
   "remote.phoneControl.card.connectionTool":
     "This phone uses the phone connection tool on this computer. The third-party tool may ask again about payments in its own window, where you answer it yourself.",
   "remote.phoneControl.card.phone": "Phone",
@@ -502,7 +502,7 @@ export const remoteEn = {
   "policy.reason.phone_finance_app":
     "Banking, wallet, payment and password apps are off limits to Bots",
   "policy.reason.phone_protected_app":
-    "Bots never act in Pi Bot itself, permission dialogs or the app installer",
+    "Bots never act in 心腹 itself, permission dialogs or the app installer",
   "policy.reason.phone_secret_field": "Bots never type into password, PIN or code fields",
   "policy.reason.phone_unsafe_link": "Bots never open this kind of link",
   "policy.reason.phone_not_allowed": "You have not let Bots operate this phone",
@@ -517,7 +517,7 @@ export const remoteEn = {
     "{bot} wants to run a shortcut on iPhone \u201c{phone}\u201d: {action}",
   "remote.phoneShortcut.card.riskyTitle": "{bot} wants to {action} on iPhone \u201c{phone}\u201d",
   "remote.phoneShortcut.card.lead":
-    "Runs one fixed action through Apple Shortcuts on your iPhone, with no screen reading or arbitrary taps. You can turn this off in Pi Bot on iPhone or delete the shortcut anytime.",
+    "Runs one fixed action through Apple Shortcuts on your iPhone, with no screen reading or arbitrary taps. You can turn this off in 心腹 on iPhone or delete the shortcut anytime.",
   "remote.phoneShortcut.card.riskLead":
     "Sending messages always asks you here, and iPhone asks you to confirm once more before sending.",
   "remote.phoneShortcut.card.phone": "iPhone",

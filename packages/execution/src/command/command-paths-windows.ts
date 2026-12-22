@@ -14,7 +14,7 @@ export async function readWindowsCommandPath(
     "v1.0",
     "powershell.exe",
   );
-  // The machine and current-user registry values reflect installs after Pi Bot was launched.
+  // The machine and current-user registry values reflect installs after 心腹 was launched.
   const script = [
     "$ErrorActionPreference = 'Stop'",
     "[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)",

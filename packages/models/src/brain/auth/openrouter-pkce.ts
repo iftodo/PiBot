@@ -132,10 +132,10 @@ function listenOn(server: Server, host: string, port: number): Promise<number> {
 const ENGLISH_PAGE: OpenRouterPageText = {
   lang: "en",
   connectedTitle: "Connected to OpenRouter",
-  connectedBody: "Your API key is saved encrypted in Pi Bot. You can close this tab.",
+  connectedBody: "Your API key is saved encrypted in 心腹. You can close this tab.",
   failedTitle: "Authorization not completed",
   cancelled: "You cancelled the authorization in OpenRouter. You can close this tab.",
-  invalid: "Pi Bot could not confirm this authorization. Go back to Pi Bot and connect again.",
+  invalid: "心腹 could not confirm this authorization. Go back to 心腹 and connect again.",
 };
 
 export type OpenRouterPkceErrorCode = "cancelled" | "timeout" | "network" | "auth_failed";
@@ -152,7 +152,7 @@ export class OpenRouterPkceError extends Error {
  * 1. Binds an ephemeral loopback callback server (`http://localhost:<port>/openrouter/callback`)
  *    on 127.0.0.1 (and best-effort ::1 on the same port so browser localhost resolution works
  *    consistently across macOS, Windows, and Linux).
- * 2. Opens `https://openrouter.ai/auth` with mandatory S256 PKCE + CSRF `state` + `key_label=Pi Bot`.
+ * 2. Opens `https://openrouter.ai/auth` with mandatory S256 PKCE + CSRF `state` + `key_label=心腹`.
  * 3. Accepts either the browser loopback redirect or a manual paste fallback, then exchanges the
  *    one-time code + `code_verifier` at `https://openrouter.ai/api/v1/auth/keys` for a user-owned
  *    OpenRouter API key.
@@ -325,7 +325,7 @@ export class OpenRouterPkceFlow implements InteractiveLoginFlow {
       authUrl.searchParams.set("callback_url", callbackUrl);
       authUrl.searchParams.set("code_challenge", this.codeChallenge);
       authUrl.searchParams.set("code_challenge_method", "S256");
-      authUrl.searchParams.set("key_label", "Pi Bot");
+      authUrl.searchParams.set("key_label", "心腹");
       authUrl.searchParams.set("state", this.state);
       this.redactor.add(authUrl.href);
 

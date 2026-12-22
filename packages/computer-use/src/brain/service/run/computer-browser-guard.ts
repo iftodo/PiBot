@@ -24,11 +24,11 @@ function inputStep(input: ComputerInput) {
 }
 
 const REFUSAL =
-  "这个浏览器装了 Pi Bot 插件：请先用 browser_open 加 userBrowser:true 在用户自己的浏览器里打开页面，再用 browser_* 操作（用户的登录都在）。插件做不了的步骤再用电脑工具，这次提醒只出现一次 / This browser has the Pi Bot extension: first call browser_open with userBrowser:true to open the page in the user's own browser, then use browser_* tools there (the user's logins are kept). Use computer tools only for steps the extension cannot do; this reminder appears once.";
+  "这个浏览器装了 心腹 插件：请先用 browser_open 加 userBrowser:true 在用户自己的浏览器里打开页面，再用 browser_* 操作（用户的登录都在）。插件做不了的步骤再用电脑工具，这次提醒只出现一次 / This browser has the 心腹 extension: first call browser_open with userBrowser:true to open the page in the user's own browser, then use browser_* tools there (the user's logins are kept). Use computer tools only for steps the extension cannot do; this reminder appears once.";
 
 /**
  * Once per run, the first input step on Chrome, Edge, Firefox or another Chromium browser is
- * refused while the Pi Bot extension is connected there and the run never tried it: the
+ * refused while the 心腹 extension is connected there and the run never tried it: the
  * extension reads and fills pages far more reliably than clicks on pixels. Afterwards (or when
  * the extension is not connected, or its answer is late) computer use goes ahead as usual.
  */

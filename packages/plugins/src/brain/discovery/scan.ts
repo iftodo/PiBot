@@ -199,7 +199,7 @@ interface McpListing {
   skippedPlugins?: boolean;
 }
 
-/** Every server one config file declares, in file order; an entry Pi Bot cannot read is undefined. */
+/** Every server one config file declares, in file order; an entry 心腹 cannot read is undefined. */
 export async function readMcpFile(
   source: DiscoverySourceId,
   path: string,

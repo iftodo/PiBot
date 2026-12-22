@@ -74,7 +74,7 @@ export const botBrowserZh = {
   "botBrowser.loadFailed":
     "这个页面没有打开（{error}），画面是空白的出错页。检查网络或代理设置后重新加载。",
   "botBrowser.loadBlocked":
-    "这个页面被 Pi Bot 拦下了（{error}），画面是空白的出错页。重新加载试试；还不行就检查联网设置。",
+    "这个页面被 心腹 拦下了（{error}），画面是空白的出错页。重新加载试试；还不行就检查联网设置。",
   "botBrowser.reloadPage": "重新加载",
   "botBrowser.paused": "画面已暂停",
   "botBrowser.unavailable": "这台电脑上暂时不能显示浏览器画面。",
@@ -127,9 +127,9 @@ export const botBrowserZh = {
   "browserExtension.install.title": "让 Bot 用你的 {browser}？",
   "browserExtension.unsupported.title": "这次用了 Bot 浏览器",
   "browserExtension.unsupported.description":
-    "{browser} 装不了 Pi Bot 扩展，所以没法用你在 {browser} 里的登录。",
+    "{browser} 装不了 心腹 扩展，所以没法用你在 {browser} 里的登录。",
   "browserExtension.unsupported.descriptionUnknown":
-    "你当前的默认浏览器装不了 Pi Bot 扩展，所以这次改用了 Bot 浏览器。",
+    "你当前的默认浏览器装不了 心腹 扩展，所以这次改用了 Bot 浏览器。",
   "browserExtension.unsupported.recommend":
     "你还装了 {browser}：装上扩展后，Bot 能用你在 {browser} 里的登录。",
   "browserExtension.unsupported.installIn": "在 {browser} 里装扩展",
@@ -137,29 +137,29 @@ export const botBrowserZh = {
     "扩展支持 Chrome、Firefox、Edge 和 Brave；装好后 Bot 就能用你的登录。",
   // Grey line when the extension cannot do one step. The model may switch to computer use, or
   // may not (the person can forbid it), so the line only says what is possible.
-  "browserExtension.update.required": "Pi Bot 浏览器扩展需要更新才能做刚才这一步。",
+  "browserExtension.update.required": "心腹 浏览器扩展需要更新才能做刚才这一步。",
   "browserExtension.update.how": "去更新",
   "browserExtension.update.needsApproval":
-    "浏览器更新了 Pi Bot 扩展，需要在扩展页面点「重新启用」同意新权限。",
+    "浏览器更新了 心腹 扩展，需要在扩展页面点「重新启用」同意新权限。",
   "browserExtension.update.openPage": "去扩展页面",
   // Grey line when the extension stopped answering and reconnecting by itself did not work.
-  "browserExtension.notResponding.line": "你浏览器里的 Pi Bot 扩展没响应，刚才那一步没做成。",
+  "browserExtension.notResponding.line": "你浏览器里的 心腹 扩展没响应，刚才那一步没做成。",
   "browserExtension.notResponding.lineNamed":
-    "{browser} 里的 Pi Bot 扩展没响应，刚才那一步没做成。",
+    "{browser} 里的 心腹 扩展没响应，刚才那一步没做成。",
   "browserExtension.notResponding.reconnect": "重新连接并再试一次",
   "browserExtension.notResponding.connecting": "正在重新连接…",
   "browserExtension.notResponding.connected": "已重新连上，正在再试一次。",
   "browserExtension.notResponding.connectedManual": "已重新连上，可以让 Bot 再试一次。",
   "browserExtension.notResponding.failed":
-    "还是没连上：请确认浏览器开着、Pi Bot 扩展已启用，再点一次。",
+    "还是没连上：请确认浏览器开着、心腹 扩展已启用，再点一次。",
   // Grey line when a dialog in the user's browser (a file picker, say) holds the Bot's tabs.
   "browserExtension.dialogOpen.line": "浏览器里有个对话框挡住了 Bot 的标签页，关掉它才能继续。",
   "browserExtension.dialogOpen.show": "显示那个窗口并再试一次",
   "browserExtension.dialogOpen.shown": "已调到前面，关掉对话框后就能继续。",
   "browserExtension.dialogOpen.failed": "没能调出那个窗口，请在浏览器里找到它并关掉对话框。",
   "browserExtension.install.description":
-    "装好后，Bot 可以在你的浏览器里用你已有的登录状态。它在自己的「Pi Bot」标签组里操作，提交表单时遵循你设置的权限。当前任务继续使用 Bot 浏览器。",
-  "browserExtension.install.step.open": "在 {browser} 里打开 Pi Bot Browser 的商店页",
+    "装好后，Bot 可以在你的浏览器里用你已有的登录状态。它在自己的「心腹」标签组里操作，提交表单时遵循你设置的权限。当前任务继续使用 Bot 浏览器。",
+  "browserExtension.install.step.open": "在 {browser} 里打开 心腹 Browser 的商店页",
   "browserExtension.install.step.add": "在商店页点「添加扩展」",
   "browserExtension.install.step.addFirefox": "点「添加到 Firefox」，再在扩展按钮里允许访问网站",
   "browserExtension.install.step.connect": "装好后会自动连上，之后的任务就用你的浏览器",
@@ -182,7 +182,7 @@ export const botBrowserZh = {
   // Page shown inside the Bot browser instead of a blank one ({host}, {error} are plain).
   "botBrowser.page.privateTitle": "已拦截：没有获准的本机或内网地址",
   "botBrowser.page.privateBody":
-    "{host} 指向这台电脑、内网地址或局域网里的设备。Bot 要打开内网页面（包括解析到内网 IP 的内部域名、路由器管理页等）时会先请你确认（可仅本次允许，或记住并随时撤销）；云元数据地址、Pi Bot 自身内部服务、未确认的内网地址和接管时手动输入的本机地址都不会打开。",
+    "{host} 指向这台电脑、内网地址或局域网里的设备。Bot 要打开内网页面（包括解析到内网 IP 的内部域名、路由器管理页等）时会先请你确认（可仅本次允许，或记住并随时撤销）；云元数据地址、心腹 自身内部服务、未确认的内网地址和接管时手动输入的本机地址都不会打开。",
   "botBrowser.page.notListedTitle": "已拦截：这个网站不在只允许访问的列表里",
   "botBrowser.page.notListedBody":
     "联网设置只允许访问列表里的网站，{host} 不在其中。需要的话，在设置 · 权限 · 联网里把它加进去。",
@@ -251,7 +251,7 @@ export const botBrowserEn: { [K in keyof typeof botBrowserZh]: string } = {
   "botBrowser.googleSigninRefused":
     "Google doesn't allow signing in from the Bot browser. Turn on Google compatibility mode to try again, or use the official Google connection.",
   "botBrowser.googleSigninRefusedCompatOn":
-    "Google still declined sign-in with compatibility mode on. Use Pi Bot's official Google connection for Google services, or sign in with another option.",
+    "Google still declined sign-in with compatibility mode on. Use 心腹的 official Google connection for Google services, or sign in with another option.",
   "botBrowser.takeoverStatus": "You're in control · {time} · Sign-ins stay in {name}'s browser",
   "botBrowser.statusWorking": "{name} is using the browser",
   "botBrowser.statusIdle": "{name} is done with the browser · Pages close after 10 minutes unused",
@@ -267,7 +267,7 @@ export const botBrowserEn: { [K in keyof typeof botBrowserZh]: string } = {
   "botBrowser.loadFailed":
     "This page didn't load ({error}), so the view shows a blank error page. Check the network or proxy settings, then reload.",
   "botBrowser.loadBlocked":
-    "Pi Bot stopped this page ({error}), so the view shows a blank error page. Try reloading; if that doesn't help, check the network settings.",
+    "心腹 stopped this page ({error}), so the view shows a blank error page. Try reloading; if that doesn't help, check the network settings.",
   "botBrowser.reloadPage": "Reload",
   "botBrowser.paused": "View paused",
   "botBrowser.unavailable": "The browser view isn't available on this computer yet.",
@@ -319,30 +319,30 @@ export const botBrowserEn: { [K in keyof typeof botBrowserZh]: string } = {
   "browserExtension.install.title": "Let the Bot use your {browser}?",
   "browserExtension.unsupported.title": "Used the Bot browser this time",
   "browserExtension.unsupported.description":
-    "{browser} can't install the Pi Bot extension, so your {browser} sign-ins weren't available.",
+    "{browser} can't install the 心腹 extension, so your {browser} sign-ins weren't available.",
   "browserExtension.unsupported.descriptionUnknown":
-    "Your default browser can't install the Pi Bot extension, so the Bot browser was used instead.",
+    "Your default browser can't install the 心腹 extension, so the Bot browser was used instead.",
   "browserExtension.unsupported.recommend":
     "You also have {browser}: install the extension so Bots can use your {browser} sign-ins.",
   "browserExtension.unsupported.installIn": "Install extension in {browser}",
   "browserExtension.unsupported.noOther":
     "The extension supports Chrome, Firefox, Edge, and Brave.",
-  "browserExtension.update.required": "The Pi Bot extension needs an update to complete that step.",
+  "browserExtension.update.required": "The 心腹 extension needs an update to complete that step.",
   "browserExtension.update.how": "Update",
   "browserExtension.update.needsApproval":
-    "Your browser updated the Pi Bot extension. Choose “Re-enable” on the extensions page to accept the new permission.",
+    "Your browser updated the 心腹 extension. Choose “Re-enable” on the extensions page to accept the new permission.",
   "browserExtension.update.openPage": "Open extensions page",
   "browserExtension.notResponding.line":
-    "The Pi Bot extension in your browser didn't respond, so that step didn't finish.",
+    "The 心腹 extension in your browser didn't respond, so that step didn't finish.",
   "browserExtension.notResponding.lineNamed":
-    "The Pi Bot extension in {browser} didn't respond, so that step didn't finish.",
+    "The 心腹 extension in {browser} didn't respond, so that step didn't finish.",
   "browserExtension.notResponding.reconnect": "Reconnect and try again",
   "browserExtension.notResponding.connecting": "Reconnecting…",
   "browserExtension.notResponding.connected": "Reconnected. Trying again.",
   "browserExtension.notResponding.connectedManual":
     "Reconnected. You can ask the Bot to try again.",
   "browserExtension.notResponding.failed":
-    "Still not connected: check that the browser is open and the Pi Bot extension is enabled, then try again.",
+    "Still not connected: check that the browser is open and the 心腹 extension is enabled, then try again.",
   "browserExtension.dialogOpen.line":
     "A dialog in your browser is blocking the Bot's tab. Close it to continue.",
   "browserExtension.dialogOpen.show": "Show that window and try again",
@@ -350,8 +350,8 @@ export const botBrowserEn: { [K in keyof typeof botBrowserZh]: string } = {
   "browserExtension.dialogOpen.failed":
     "Couldn't bring that window forward. Find it in your browser and close the dialog.",
   "browserExtension.install.description":
-    "With the extension, Bots can use your existing sign-ins in your browser. They work in their own Pi Bot tab group and follow your permissions when submitting forms. This task continues in the Bot browser.",
-  "browserExtension.install.step.open": "Open Pi Bot Browser’s store page in {browser}",
+    "With the extension, Bots can use your existing sign-ins in your browser. They work in their own 心腹 tab group and follow your permissions when submitting forms. This task continues in the Bot browser.",
+  "browserExtension.install.step.open": "Open 心腹 Browser’s store page in {browser}",
   "browserExtension.install.step.add": "Choose the store’s add or install button",
   "browserExtension.install.step.addFirefox":
     "Choose “Add to Firefox”, then allow website access from the extension button",
@@ -364,7 +364,7 @@ export const botBrowserEn: { [K in keyof typeof botBrowserZh]: string } = {
     "The store page is open in {browser}. This changes to connected once the extension is added.",
   "browserExtension.install.success": "Your {browser} is connected",
   "browserExtension.install.successNote":
-    "Pi Bot will use it from now on. Change this in Settings › Browser.",
+    "心腹 will use it from now on. Change this in Settings › Browser.",
   "browserExtension.install.failed": "The extension hasn’t connected yet",
   "browserExtension.install.failedNote":
     "If you added it, check that its toolbar button says Connected, or open the store page again. This task continues in the Bot browser.",
@@ -376,7 +376,7 @@ export const botBrowserEn: { [K in keyof typeof botBrowserZh]: string } = {
   "botBrowser.notice.someone": "the Bot",
   "botBrowser.page.privateTitle": "Blocked: a local or private address that wasn't allowed",
   "botBrowser.page.privateBody":
-    "{host} points to this computer, an intranet address, or a device on your local network. Before the Bot opens a private-network page (including internal domains that resolve to a private IP or a router admin page), it asks for your approval (allow for this task or remember and revoke anytime). Cloud metadata endpoints, Pi Bot's own internal services, unapproved private addresses, and local addresses typed during a takeover remain blocked.",
+    "{host} points to this computer, an intranet address, or a device on your local network. Before the Bot opens a private-network page (including internal domains that resolve to a private IP or a router admin page), it asks for your approval (allow for this task or remember and revoke anytime). Cloud metadata endpoints, 心腹的 own internal services, unapproved private addresses, and local addresses typed during a takeover remain blocked.",
   "botBrowser.page.notListedTitle": "Blocked: this website isn't on the allowed list",
   "botBrowser.page.notListedBody":
     "Network settings only allow the websites on the list, and {host} isn't one of them. You can add it in Settings · Permissions · Network.",

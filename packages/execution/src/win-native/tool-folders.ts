@@ -54,7 +54,7 @@ async function programTree(path: string): Promise<string> {
 
 /**
  * Which folders of installed programs the sandbox account cannot read although commands look for
- * programs there: those inside the user's profile (Pi Bot's own Git and Node, Python's default
+ * programs there: those inside the user's profile (心腹的 own Git and Node, Python's default
  * location, npm's global folder, nvm, …). Everything outside it is readable for every account.
  */
 export async function closedToolFolders(options: {

@@ -9,7 +9,7 @@ export function wordReview(
   offset: number,
   limit: number,
 ): WordReviewPage {
-  const d = new WordDocument(pkg, "Pi Bot", "");
+  const d = new WordDocument(pkg, "心腹", "");
   const main = pkg.xml(d.main),
     items: { xml: XmlPart; node: Element }[] = [];
   const comments = d.related("comments"),

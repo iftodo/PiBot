@@ -37,7 +37,7 @@ export const DiscoveredItemSchema = z.strictObject({
   description: text(1024),
   /**
    * Keys this item uses, by name only. stored: the configuration has the value written in, and
-   * bringing it over saves it in Pi Bot's keychain; needed: the configuration reads it from the
+   * bringing it over saves it in 心腹的 keychain; needed: the configuration reads it from the
    * environment. A saved key with the same name can be selected during setup.
    */
   secrets: z
@@ -50,7 +50,7 @@ export const DiscoveredItemSchema = z.strictObject({
     )
     .max(64),
   /**
-   * same_name: Pi Bot already has something with this name (bringing it over saves a "name 2");
+   * same_name: 心腹 already has something with this name (bringing it over saves a "name 2");
    * imported: this exact item was brought over before.
    */
   conflict: z.enum(["none", "same_name", "imported"]),
@@ -63,8 +63,8 @@ export const DiscoveredItemSchema = z.strictObject({
   needsSetup: z.boolean().optional(),
   /**
    * Known up front that it cannot come over, so it is shown greyed and never ticked. internal:
-   * the source tool's own service that only runs inside it; empty: nothing Pi Bot can use in it;
-   * invalid: settings Pi Bot cannot read (the import's own conversion refuses them, or an earlier
+   * the source tool's own service that only runs inside it; empty: nothing 心腹 can use in it;
+   * invalid: settings 心腹 cannot read (the import's own conversion refuses them, or an earlier
    * bring-over was refused for them; offered again once the file changes).
    */
   unavailable: z.enum(["internal", "empty", "invalid", "executable"]).optional(),
@@ -100,7 +100,7 @@ export const BringOverReasonSchema = z.enum([
   "changed",
   /** This kind cannot be brought over from that tool, or the host cannot read it here. */
   "unsupported",
-  /** The configuration or package failed Pi Bot's import validation. */
+  /** The configuration or package failed 心腹的 import validation. */
   "invalid",
   /** The source tool's own internal service; it only runs inside that tool. */
   "internal",

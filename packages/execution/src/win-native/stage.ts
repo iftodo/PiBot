@@ -267,7 +267,7 @@ async function pruneOldStageFolders(stageRoot: string, keepName: string): Promis
   for (const entry of entries) {
     if (entry.name.toLowerCase() === keepLower) continue;
     await rm(win32.join(stageRoot, entry.name), { recursive: true, force: true }).catch(() => {
-      // Another running Pi Bot process may still hold an older version open; clean on next start.
+      // Another running 心腹 process may still hold an older version open; clean on next start.
     });
   }
 }
@@ -283,7 +283,7 @@ function serialize<T>(work: () => Promise<T>): Promise<T> {
 
 /**
  * Stages `srt-win.exe` and its bundled VC++ runtime DLLs into a hardened directory under
- * `%ProgramData%\Pi Bot\srt-win\<arch>-<sha256Prefix>\` when the bundled binary sits inside
+ * `%ProgramData%\心腹\srt-win\<arch>-<sha256Prefix>\` when the bundled binary sits inside
  * `%USERPROFILE%` (per-user NSIS installs where `CreateProcessWithLogonW(srt-sandbox)` cannot
  * traverse `%USERPROFILE%`).
  *
@@ -318,7 +318,7 @@ export async function ensureVerifiedStagedSrtWin(options: {
     const exeSpec = expected.get("srt-win.exe");
     if (!exeSpec) throw new SrtWinStageError("missing_file");
 
-    const piBotRoot = win32.join(programData, "Pi Bot");
+    const piBotRoot = win32.join(programData, "心腹");
     const stageRoot = win32.join(piBotRoot, "srt-win");
     const versionTag = `${options.arch}-${exeSpec.sha256.slice(0, 16)}`;
     const targetDir = win32.join(stageRoot, versionTag);

@@ -762,7 +762,7 @@ export class GroupService implements CollaborationPort {
         : {}),
       ...(selection?.thinkingLevel ? { thinkingLevel: selection.thinkingLevel } : {}),
     };
-    // An external agent Bot thinks in its own program and account; it has no Pi Bot model.
+    // An external agent Bot thinks in its own program and account; it has no 心腹 model.
     if (bot && !bot.archivedAt && bot.kind === "agent")
       return {
         bot,

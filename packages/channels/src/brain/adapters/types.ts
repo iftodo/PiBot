@@ -221,7 +221,7 @@ export interface ChannelConnection {
   ): Promise<string>;
   /**
    * Uploads one image or file and returns the platform message id. Absent when the adapter cannot
-   * upload; the reply then says the file stays in Pi Bot.
+   * upload; the reply then says the file stays in 心腹.
    */
   sendFile?(chatId: string, file: OutboundFile, signal: AbortSignal): Promise<string>;
   /** Largest upload a bot may send on this platform, in bytes. */

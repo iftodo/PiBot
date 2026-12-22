@@ -103,7 +103,7 @@ export const quietAuditRules: readonly QuietAuditRule[] = [
   { kind: "external_agent.prewarmed" },
   // The finished row reports the turn; a start only matters when the agent ran outside the sandbox.
   { kind: "external_agent.started", not: { "externalAgent.isolation": ["unisolated"] } },
-  // Asks Pi Bot answered by doing the work itself (a bridge tool, a command or write it ran for
+  // Asks 心腹 answered by doing the work itself (a bridge tool, a command or write it ran for
   // the agent): that work has its own approval and command records, so this one only repeats it.
   {
     kind: "external_agent.permission",
@@ -117,10 +117,10 @@ export const quietAuditRules: readonly QuietAuditRule[] = [
       ],
     },
   },
-  // Allowed asks Pi Bot's own gate decided (a policy allow, YOLO, allow-this-round or a card):
+  // Allowed asks 心腹的 own gate decided (a policy allow, YOLO, allow-this-round or a card):
   // each wrote its own approval record naming the file or command, so this generic line only
   // repeats it. Refusals stay visible, and so do allows decided elsewhere without an approval
-  // record of their own (a blocked command Pi Bot reran for the agent). A new allow path in
+  // record of their own (a blocked command 心腹 reran for the agent). A new allow path in
   // permission-bridge.ts that writes no approval record must add its reason code here.
   {
     kind: "external_agent.permission",

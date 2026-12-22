@@ -4,7 +4,7 @@ import type { RemoteService } from "../../runtime/service.ts";
 import { createPairedAppDriver, type PairedPhoneSummary } from "./driver.ts";
 
 /**
- * Registers the paired Pi Bot phone app as a phone-control driver through the shared
+ * Registers the paired 心腹 phone app as a phone-control driver through the shared
  * `phone-control.drivers` port. Returns an unregister handle for capability teardown.
  */
 export function registerPairedAppPhoneControl(ctx: CapabilityContext, service: RemoteService) {

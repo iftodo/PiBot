@@ -163,7 +163,7 @@ export function ReleaseNotesPanel({
           disabled={!peer}
           onClick={() => {
             setLinkFailed(false);
-            void openWebsite(peer, "https://pibot.space").catch(() => setLinkFailed(true));
+            void openWebsite(peer, "https://xinfu.mofa.work").catch(() => setLinkFailed(true));
           }}
         >
           {t("appMenu.releaseNotesFooter")}

@@ -1,9 +1,9 @@
 // Linux / SRT: an external agent's sandbox denies hook, plugin and Git names in its folders
 // (external-agent-denies.ts, SRT's own dangerous names); bubblewrap leaves an empty placeholder
-// for each missing one, and Pi Bot creates the agent folders those names sit in (.claude, .codex,
-// .cursor, .opencode) before launch. Owner rule (2026-11-11, same as for Pi Bot's own commands):
+// for each missing one, and 心腹 creates the agent folders those names sit in (.claude, .codex,
+// .cursor, .opencode) before launch. Owner rule (2026-11-11, same as for 心腹的 own commands):
 // none of it may stay in the user's folder. What was absent before launch is recorded (also in a
-// ledger in Pi Bot's data, for a crash); after the agent stops, and at the next start, each
+// ledger in 心腹的 data, for a crash); after the agent stops, and at the next start, each
 // recorded path that is still an empty file or an empty folder is removed. Anything with content
 // is the agent's or the user's and is left alone.
 import { appendFile, lstat, readdir, readFile, rename, rmdir, unlink } from "node:fs/promises";

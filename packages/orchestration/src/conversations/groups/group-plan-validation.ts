@@ -100,12 +100,12 @@ export function validateGroupPlan(
         message: `第 ${index + 1} 步的负责人是现在不能运行的外部 Agent（Windows 上需要用户先确认，或这台电脑不能隔离运行它）：交给其他成员 / ${`step ${index + 1}`} owner is an external agent that cannot run here yet (on Windows the user must confirm it first, or it cannot be isolated on this computer): give it to another member`,
       });
     else if (bot.kind === "agent" && "method" in step && step.method)
-      // Pi Bot skill workflows run inside Pi Bot's model loop, which an external agent does not use.
+      // 心腹 skill workflows run inside 心腹的 model loop, which an external agent does not use.
       issues.push({
         code: "plan_agent_member_method",
         path: ["steps", index, "method"],
         expected: "no method for an external agent's step",
-        message: `第 ${index + 1} 步交给外部 Agent 时不能指定方法（Pi Bot 技能工作流只在 Pi Bot 的模型里运行）：去掉 method / ${`step ${index + 1}`} is owned by an external agent, which cannot run a Pi Bot skill method: drop the method`,
+        message: `第 ${index + 1} 步交给外部 Agent 时不能指定方法（心腹 技能工作流只在 心腹 的模型里运行）：去掉 method / ${`step ${index + 1}`} is owned by an external agent, which cannot run a 心腹 skill method: drop the method`,
       });
     else owners.push({ stepId: step.id, botId: bot.id });
   });

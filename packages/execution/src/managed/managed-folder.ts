@@ -24,7 +24,7 @@ import {
 } from "./cow-copy.ts";
 
 /**
- * Group plans on a folder that is not a usable Git repository (maintainers 2026-11-14): Pi Bot keeps
+ * Group plans on a folder that is not a usable Git repository (maintainers 2026-11-14): 心腹 keeps
  * its own repository under `<folder>/.pibot/managed-git/<id>` so plan steps can branch managed
  * worktrees from it. Git only lists source files when the folder is already a Git working tree.
  * Files move between the folder and this repository by bounded copies checked against a manifest of
@@ -48,7 +48,7 @@ const HASH_CONCURRENCY = 16;
 const MAX_FILE_BYTES = 20 * 1024 * 1024;
 const GIT_CONTENT_FLAGS = ["--cached", "--others", "--exclude-standard"];
 const ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
-/** Never copied: Pi Bot's own metadata, other repositories, dependency trees and secrets. */
+/** Never copied: 心腹的 own metadata, other repositories, dependency trees and secrets. */
 const SKIP_DIRS = new Set([
   ".pibot",
   ".git",
@@ -273,7 +273,7 @@ export function createManagedFolders(
         "-c",
         "init.defaultBranch=main",
         "-c",
-        "user.name=Pi Bot",
+        "user.name=心腹",
         "-c",
         "user.email=pibot@localhost",
         ...(options.platform === "win32" ? ["-c", `safe.directory=${repository}`] : []),
@@ -294,7 +294,7 @@ export function createManagedFolders(
   const windowsVolumeCache = new Map<string, boolean>();
   const shadowExcludePatterns = [".pibot", ...CLONABLE_DEPENDENCY_DIRS.map((dir) => `${dir}/`)];
   /**
-   * Keeps `.pibot` and CoW-cloned dependency trees ignored in Pi Bot's shadow repository so member
+   * Keeps `.pibot` and CoW-cloned dependency trees ignored in 心腹的 shadow repository so member
    * worktrees can use cloned `node_modules`/`.venv` without polluting `git status` or commits.
    */
   async function ensureShadowExclude(repository: string) {

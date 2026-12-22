@@ -2,7 +2,7 @@ import { z } from "zod";
 import { PhoneShortcutWireParamsSchema, PhoneShortcutWireResultSchema } from "./phone-shortcuts.ts";
 
 // Operating a phone: one set of tools (phone_screen / phone_act / phone_run) over interchangeable
-// drivers. The paired Pi Bot phone app and a locally running Pinky each implement
+// drivers. The paired 心腹 phone app and a locally running Pinky each implement
 // `PhoneControlDriver`; the brain's common layer above them does risk recognition, the finance and
 // password-app block, re-reading after approval and the audit, so both drivers behave alike.
 
@@ -294,7 +294,7 @@ export interface PhoneControlDriver {
 
 /**
  * A driver could not read or act (`status` says why; `detail` is driver text for the model, never
- * shown as Pi Bot's own words). Thrown by `list`/`screen`; `act` reports through its result.
+ * shown as 心腹的 own words). Thrown by `list`/`screen`; `act` reports through its result.
  */
 export class PhoneControlError extends Error {
   readonly status: Exclude<PhoneActStatus, "done">;

@@ -362,7 +362,7 @@ export class SearchService {
       headers["X-API-Key"] = key ?? "";
       headers["Content-Type"] = "application/json";
       // Only this app name goes out; no user or device information.
-      headers["X-Keenable-Title"] = "Pi Bot";
+      headers["X-Keenable-Title"] = "心腹";
       // Optional, Keenable only; trimmed, capped, left out when blank. Never logged.
       const goal = objective?.trim().slice(0, KEENABLE_OBJECTIVE_MAX).trim();
       body = JSON.stringify({

@@ -89,6 +89,7 @@ object PhoneControlGuard {
    * and settings), the system permission dialog and the package installer.
    */
   private val PROTECTED_PACKAGE_IDS = setOf(
+    "work.mofa.xinfu",
     "space.pibot.mobile",
     "space.pibot.app",
     "com.google.android.permissioncontroller",
@@ -96,7 +97,7 @@ object PhoneControlGuard {
     "com.google.android.packageinstaller",
     "com.android.packageinstaller",
   )
-  private val PROTECTED_NAME = Regex("^pi ?bot$", RegexOption.IGNORE_CASE)
+  private val PROTECTED_NAME = Regex("^(?:pi ?bot|心腹)$", RegexOption.IGNORE_CASE)
 
   /**
    * Settings screens that hand out lasting power (accessibility services, device admin, install

@@ -6,7 +6,7 @@ import { useColors } from "../../theme/use-theme.ts";
 import { useToast } from "../../ui/toast.tsx";
 
 /**
- * `pibot-mobile://shortcut-result?token=…&status=ok|error|cancel`, opened by Apple Shortcuts
+ * `xinfu://shortcut-result?token=…&status=ok|error|cancel`, opened by Apple Shortcuts
  * via x-callback-url: validates the one-time token, delivers the outcome to the waiting request,
  * and returns straight to the previous screen (or to the Shortcuts add page when missing).
  */

@@ -82,7 +82,7 @@ export const AppUpdateResultSchema = z.discriminatedUnion("status", [
  */
 export const PHONE_COMPAT_LEVEL = 2;
 /** The official site, where both the desktop installers and the phone app are offered. */
-export const PIBOT_WEBSITE_URL = "https://pibot.space";
+export const PIBOT_WEBSITE_URL = "https://xinfu.mofa.work";
 export const AppAboutSchema = z.strictObject({
   version: z.string().min(1).max(60),
   phoneCompat: z.number().int().min(0).max(1_000_000),

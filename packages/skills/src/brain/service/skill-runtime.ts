@@ -42,7 +42,7 @@ import { ensurePrivateDir, SkillUv, SkillUvError, UV_VERSION } from "./skill-run
 /**
  * The skill's own virtual environment.
  *
- * Pi Bot does not run scripts shipped with the skill. Package builds can execute third-party
+ * 心腹 does not run scripts shipped with the skill. Package builds can execute third-party
  * code; the local execution target confines writes and network access.
  */
 export interface SkillRuntimeTarget {

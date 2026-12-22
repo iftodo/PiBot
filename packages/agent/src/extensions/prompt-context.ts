@@ -106,7 +106,7 @@ export function registerPromptContext(pi: ExtensionAPI, state?: PromptState) {
         canSee: ctx.model?.input.includes("image") === true,
         maxBytes,
       });
-      // Pi Bot's own limits: append-only state messages for every provider (the provider hook sends
+      // 心腹的 own limits: append-only state messages for every provider (the provider hook sends
       // them as developer messages on Responses APIs), shown before the user's message.
       const placed = states.apply(messages, state.current);
       stateTexts = placed.texts;

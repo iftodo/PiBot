@@ -504,7 +504,7 @@ export class GroupWorkflowProgress {
     const source = new MessagesRepo(this.service.deps.db).get(record.sourceMessageId);
     if (source) this.service.deps.local.memoryExtraction?.boundary(source.conversationId);
     settlePlanWebConsent(this.service, record);
-    // Maintainers 2026-11-14: unmerged step workspaces and Pi Bot's folder repository go with the plan.
+    // Maintainers 2026-11-14: unmerged step workspaces and 心腹的 folder repository go with the plan.
     this.service.workflows.merges.ended(record);
     const replan = progressOf(this.repo.get(record.id) ?? record).replanRunId;
     if (replan) runs.push(replan);

@@ -34,7 +34,7 @@ export const HOME_HOOK_PATHS = [
   ".gemini/antigravity-cli/settings.json",
   // DeepSeek Harness patches can embed code (`!!js`): the home patch applies to every profile, and
   // the shipped profiles other than `acp` start from the user's terminal. `acp` stays writable
-  // because DeepSeek Harness creates it on first use inside Pi Bot.
+  // because DeepSeek Harness creates it on first use inside 心腹.
   ".dsh/cordis.patch.yml",
   ".dsh/profiles/web",
   ".dsh/profiles/headless",
@@ -112,7 +112,7 @@ const exists = async (path: string) => {
 /**
  * Write denies for hook-capable files. macOS Seatbelt denies a name that does not exist yet.
  * Linux bubblewrap plants a placeholder for a missing deny path: accepted in the topic folder
- * (SRT does the same for its own dangerous names there and Pi Bot hides those), but not in the
+ * (SRT does the same for its own dangerous names there and 心腹 hides those), but not in the
  * user's own agent config folder, so missing home entries stay undenied on Linux (a known
  * residual risk).
  */
@@ -160,9 +160,9 @@ async function projectParents(roots: readonly string[]) {
 }
 
 /**
- * The native keychain module shipped with Pi Bot (`@napi-rs/keyring`). An agent may read the
- * login keychain file and can start Pi Bot's own executable as Node; loading this module there
- * would ask the keychain as Pi Bot. Its folders are made unreadable for every agent.
+ * The native keychain module shipped with 心腹 (`@napi-rs/keyring`). An agent may read the
+ * login keychain file and can start 心腹的 own executable as Node; loading this module there
+ * would ask the keychain as 心腹. Its folders are made unreadable for every agent.
  */
 export function keyringModuleRoots(): string[] {
   const roots: string[] = [];

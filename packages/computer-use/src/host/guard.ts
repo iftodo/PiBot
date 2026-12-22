@@ -36,7 +36,7 @@ const MAX_QUEUED_ACTIONS = 50;
 const AUTOMATION_TIMEOUT_MS = 120_000;
 const ESCAPE_SHORTCUT = "Escape";
 // One harmless Apple Event ("get name") to an already running app, so macOS attributes the
-// Automation consent to Pi Bot while the user is at the screen. Not running → skipped:
+// Automation consent to 心腹 while the user is at the screen. Not running → skipped:
 // sending the event would launch the app. The app ID is an argv value, never script text.
 const AUTOMATION_SCRIPT =
   "function run(argv){var app=Application(argv[0]);if(!app.running())return 'not_running';app.name();return 'ok';}";

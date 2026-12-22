@@ -127,7 +127,7 @@ export async function ignorePlanOutputs(
     }
     return false;
   }
-  // Only Pi Bot's own managed linked worktrees have a verified owning-repository exclusion.
+  // Only 心腹的 own managed linked worktrees have a verified owning-repository exclusion.
   if (gitEntry.isFile() && !gitEntry.isSymbolicLink() && managedWorktree) return true;
   const root = await managedIdentity(rootPath);
   const pinned = identities?.find(

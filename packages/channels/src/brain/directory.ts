@@ -208,7 +208,7 @@ export class ChannelDirectory {
     return scored.slice(0, 50).map((s) => s.item);
   }
 
-  /** Finds an existing Pi Bot group with the exact same unordered member Bot ID set. */
+  /** Finds an existing 心腹 group with the exact same unordered member Bot ID set. */
   async findGroupByMembers(
     botIds: string[],
     signal: AbortSignal,

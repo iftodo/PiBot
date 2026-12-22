@@ -31,7 +31,7 @@ export function targetSupportsTool(target: ExecutionTarget, tool: string): boole
  *
  * Offered on purpose, because the target serves them: list_dir/read_file/write_file/edit_file
  * (remote-target.ts fileCall), office_* (BinaryToolRun → readBinary/writeBinary), image_result
- * (reads the managed cache under Pi Bot's data dir), check_command_propose (only adds a card).
+ * (reads the managed cache under 心腹的 data dir), check_command_propose (only adds a card).
  * Tools that never touch the workplace (web_fetch, web_search, memory, todo, ask_user, ...) stay
  * offered as well: they run on the desktop brain even when the folder lives on a runner.
  */

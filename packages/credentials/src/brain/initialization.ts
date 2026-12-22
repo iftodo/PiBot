@@ -10,7 +10,7 @@ export function credentialInitialization(
 ) {
   let complete = false;
   /**
-   * Claude review 2026-11-12: before this gate a failed or locked keyring left Pi Bot usable (only
+   * Claude review 2026-11-12: before this gate a failed or locked keyring left 心腹 usable (only
    * the
    * secret-dependent tool gates stayed locked). Content waits for the first attempt only; after it
    * failed, waiters are released as before instead of every request failing after 30 s.

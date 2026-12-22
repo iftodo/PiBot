@@ -75,7 +75,7 @@ export function createCommitDrafter(deps: CommitDrafterDeps) {
   return (service: ChangesService) =>
     async (scope: ChangesScope, paths: string[], signal: AbortSignal) => {
       const bot = new BotsRepo(deps.db).get(scope.botId);
-      // An external agent's changes never go to Pi Bot's own model for a draft.
+      // An external agent's changes never go to 心腹的 own model for a draft.
       if (bot?.kind === "agent") throw changesError("changes_draft_unavailable");
       const settings = new SettingsRepo(deps.db).get();
       const available = await abortable(deps.agent.listModels({ availableOnly: true }), signal);

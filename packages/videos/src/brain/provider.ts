@@ -253,7 +253,7 @@ export function providerHeaders(api: VideoApi, key: string): Record<string, stri
     return {
       Authorization: `Bearer ${key}`,
       "HTTP-Referer": "https://pibot.space",
-      "X-Title": "Pi Bot",
+      "X-Title": "心腹",
     };
   if (api !== "kling") return { Authorization: `Bearer ${key}` };
   const [ak, sk, extra] = key.split(":");

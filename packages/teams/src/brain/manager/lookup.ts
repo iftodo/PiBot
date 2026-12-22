@@ -62,7 +62,7 @@ export function groupCreation(db: DatabaseSync, refs: readonly string[] = [], re
 }
 
 export function groupCoordinatorRequired(language: Language) {
-  return say(language, "请选一位能统筹的 Pi Bot 成员。", "Choose a Pi Bot member to coordinate.");
+  return say(language, "请选一位能统筹的 心腹 成员。", "Choose a 心腹 member to coordinate.");
 }
 
 export function allGroups(db: DatabaseSync, includeArchived: boolean): Group[] {

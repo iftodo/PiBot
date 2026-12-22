@@ -122,7 +122,7 @@ export const SkillToolPlanSchema = z.strictObject({
   /** Windows: the package's own setup code would run unisolated; asks a second time. */
   requiresScriptsConfirmation: z.literal(true).optional(),
   networkDomains: z.array(DomainSchema).max(16),
-  /** Pi Bot's folder for this program, for the 「高级」 details only. */
+  /** 心腹的 folder for this program, for the 「高级」 details only. */
   folder: z.string().max(4096).nullable(),
   /** The exact install command, for the 「高级」 details only. */
   command: z.string().max(2000).nullable(),
@@ -610,7 +610,7 @@ export const SkillMethods = {
     }),
     result: SkillToolPlanSchema,
   },
-  /** Installs exactly the plan the card showed into Pi Bot's own folder. */
+  /** Installs exactly the plan the card showed into 心腹的 own folder. */
   "skills.tools.install": {
     timeoutMs: 15 * 60_000,
     params: z.strictObject({
@@ -633,7 +633,7 @@ export const SkillMethods = {
     params: z.strictObject({ program: toolProgram }),
     result: z.strictObject({ status: z.enum(["found", "missing", "unknown"]) }),
   },
-  /** Programs Pi Bot installed that no saved skill uses any more (offered for removal). */
+  /** Programs 心腹 installed that no saved skill uses any more (offered for removal). */
   "skills.tools.unused": {
     timeoutMs: 60_000,
     params: z.strictObject({}),

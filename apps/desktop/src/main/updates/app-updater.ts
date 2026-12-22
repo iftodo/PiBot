@@ -22,8 +22,8 @@ type CancellationToken = InstanceType<UpdaterModule["CancellationToken"]>;
  * random cache-busting query, the version and platform in the User-Agent and no identifiers;
  * nothing else is sent. HTTPS only.
  */
-export const UPDATE_FEED_URL = "https://pibot.space/updates/";
-export const RC_UPDATE_FEED_URL = "https://pibot.space/updates/rc/";
+export const UPDATE_FEED_URL = "https://xinfu.mofa.work/updates/";
+export const RC_UPDATE_FEED_URL = "https://xinfu.mofa.work/updates/rc/";
 export type UpdateChannel = "stable" | "rc";
 /**
  * Maintainers 2026-10-22: the app checks on its own shortly after startup and then every few hours

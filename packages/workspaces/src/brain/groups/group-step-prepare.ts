@@ -55,7 +55,7 @@ export function prepareFailureCode(error: unknown) {
 
 /**
  * Where a writing plan step works (maintainers 2026-11-14): a clean Git repository gets an ordinary
- * managed worktree; any other folder on this desktop gets one branched from Pi Bot's own
+ * managed worktree; any other folder on this desktop gets one branched from 心腹的 own
  * repository for the plan inside that folder; a runner folder needs the runner's managed Git.
  * Whatever cannot have a workspace takes turns in the shared folder, with a fixed reason.
  */
@@ -146,7 +146,7 @@ export async function prepareStepWorktree(
     repository.common.path === repository.git.path;
   let place = baseline;
   if (!usable) {
-    // Pi Bot's own repository is a desktop facility; a runner folder must already be Git.
+    // 心腹的 own repository is a desktop facility; a runner folder must already be Git.
     if (remote) return turns(repository ? "runner_folder_dirty" : "runner_folder_not_git");
     const managed = managedFolderRepository(primary, step.planKey);
     try {
@@ -239,7 +239,7 @@ export async function prepareStepWorktree(
 /**
  * The safety net for a workspace that could not be set up (a Git or process failure while
  * creating it): the step takes turns in the shared folder instead of ending as an internal error.
- * Only records change here. A half-created tree stays for the existing cleanup: inside Pi Bot's
+ * Only records change here. A half-created tree stays for the existing cleanup: inside 心腹的
  * folder repository it goes with the repository when the plan ends, and a tree whose cleanup
  * is uncertain keeps its lock until a restart (that folder then reports cleanup pending).
  */

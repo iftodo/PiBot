@@ -99,7 +99,7 @@ export interface RequestFacts {
   publishCommand?: string;
   /** Windows system-TLS tool that cannot complete HTTPS inside srt-win; asks once outside sandbox. */
   windowsTlsTool?: string;
-  /** The command names Pi Bot's own data; it may only run inside the sandbox, which hides it. */
+  /** The command names 心腹的 own data; it may only run inside the sandbox, which hides it. */
   namesPiBotData?: boolean;
   /** Target was explicitly shared by the person in this task (read or backed-up edit). */
   userReferenced?: boolean;
@@ -785,7 +785,7 @@ async function webRequestFacts(
     result.facts.push({ kind: "network", value: parsed.href });
     return { result: deny(result, reason, trace), incomplete: false };
   };
-  // Cloud metadata endpoints and Pi Bot's own services are always hard-denied (never approvable).
+  // Cloud metadata endpoints and 心腹的 own services are always hard-denied (never approvable).
   if (isCloudMetadataHost(host)) return hardDeny("cloud_metadata_denied");
   if (matchesPibotServiceEndpoint(host, port, input.pibotServiceEndpoints))
     return hardDeny("pibot_local_service_denied");
@@ -1223,7 +1223,7 @@ async function readScripts(paths: readonly string[], context: PathContext) {
   return scripts;
 }
 /**
- * A run outside the sandbox has nothing left that hides Pi Bot's keys, database and the other
+ * A run outside the sandbox has nothing left that hides 心腹的 keys, database and the other
  * Bots' files, so a rule the person wrote (`head *`) or a card must not open them either. Every
  * literal word counts, not only the reads analysis knows: `sqlite3 <db>` names the file too.
  */

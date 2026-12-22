@@ -60,7 +60,7 @@ function serverFromPreset(preset: PiBotServerPreset, credentialName?: string): C
   return ConnectorServerSchema.parse({
     id: preset.id,
     transport: "stdio",
-    // The separately signed helper Node, never Pi Bot's own executable.
+    // The separately signed helper Node, never 心腹的 own executable.
     command: childNodeRuntime().executable,
     args: [unpackedPath(fixedServicePath(preset.fixedService))],
     env,
@@ -104,7 +104,7 @@ export function parseDeclarativePlugin(
 ): Plugin {
   const builtin = options.builtin !== false;
   const claude = parseClaudePluginManifest(input.pluginJson);
-  if (!input.pibotJson) throw new TypeError("Pi Bot metadata is required for builtin plugins");
+  if (!input.pibotJson) throw new TypeError("心腹 metadata is required for builtin plugins");
   const manifest = PiBotPluginManifestSchema.parse(input.pibotJson);
   if (!builtin && manifest.mcp?.trusted?.stdio?.outsideSandbox === "always")
     throw new TypeError("outside_sandbox_always_builtin_only");

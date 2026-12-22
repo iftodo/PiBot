@@ -49,7 +49,7 @@ function escapeXml(text: string) {
  * SEC: skills copied from a plugin, a skill file / archive / folder or a team file were authored
  * outside this app. Their names and descriptions stay listed (the model needs them to pick one),
  * but in a fenced block of their own that says what they are, so a crafted description cannot
- * read as part of Pi Bot's instructions.
+ * read as part of 心腹的 instructions.
  */
 function importedBlock(entries: readonly SkillPromptEntry[], language: "zh" | "en") {
   const intro = skillsPromptPrompts.importedBlock.intro[language];
@@ -61,7 +61,7 @@ function importedBlock(entries: readonly SkillPromptEntry[], language: "zh" | "e
 }
 
 /**
- * pi 1.1.0 renders its skill list only when a tool named `read`/`bash` is enabled, so Pi Bot
+ * pi 1.1.0 renders its skill list only when a tool named `read`/`bash` is enabled, so 心腹
  * keeps `getSkills()` empty and appends pi's own formatter output with `read_file` guidance.
  * Bodies are never inlined: the model reads SKILL.md through the policy gate when it needs one.
  * Built-in and own skills use pi's list (own ones labelled); imported ones get their own fence.

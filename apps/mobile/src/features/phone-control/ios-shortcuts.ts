@@ -102,7 +102,7 @@ export function serializeShortcutInput(request: PhoneShortcutWireParams): string
       return JSON.stringify({
         hour: String(request.params.hour).padStart(2, "0"),
         minute: String(request.params.minute).padStart(2, "0"),
-        label: request.params.label ?? "Pi Bot",
+        label: request.params.label ?? "心腹",
       });
     default:
       return JSON.stringify(request.params);
@@ -115,13 +115,13 @@ export function buildShortcutCallbackUrl(
   token: string,
 ): string {
   const cb = (status: "ok" | "error" | "cancel") =>
-    `pibot-mobile://shortcut-result?token=${encodeURIComponent(token)}&status=${status}`;
+    `xinfu://shortcut-result?token=${encodeURIComponent(token)}&status=${status}`;
   return (
     `shortcuts://x-callback-url/run-shortcut` +
     `?name=${encodeURIComponent(shortcutName)}` +
     `&input=text` +
     `&text=${encodeURIComponent(jsonInput)}` +
-    `&x-source=${encodeURIComponent("Pi Bot")}` +
+    `&x-source=${encodeURIComponent("心腹")}` +
     `&x-success=${encodeURIComponent(cb("ok"))}` +
     `&x-error=${encodeURIComponent(cb("error"))}` +
     `&x-cancel=${encodeURIComponent(cb("cancel"))}`
@@ -294,7 +294,7 @@ export class IosShortcutsBridge {
   }
 
   /**
-   * Handles `pibot-mobile://shortcut-result?token=...&status=ok|error|cancel`.
+   * Handles `xinfu://shortcut-result?token=...&status=ok|error|cancel`.
    * Rejects any missing, malformed, wrong, expired, or replayed token without touching state.
    */
   async deliverCallback(rawParams: Record<string, unknown>): Promise<IosShortcutCallbackOutcome> {

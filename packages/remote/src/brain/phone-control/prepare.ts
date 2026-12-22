@@ -82,7 +82,7 @@ function choiceRefusal(choice: Exclude<PhoneChoice, { driver: unknown }>): Polic
     case "none":
       return refuse(
         "phone_offline",
-        `No phone Bots may operate is online now. Ask the user to open Pi Bot on the phone, or open the phone connection tool on this computer if installed and connect the phone. / 现在没有可操作的手机在线：请用户打开手机上的 Pi Bot，或在这台电脑上打开已安装的手机连接工具并连好手机。\nPhones:\n${list}`,
+        `No phone Bots may operate is online now. Ask the user to open 心腹 on the phone, or open the phone connection tool on this computer if installed and connect the phone. / 现在没有可操作的手机在线：请用户打开手机上的 心腹，或在这台电脑上打开已安装的手机连接工具并连好手机。\nPhones:\n${list}`,
       );
     default:
       return refuse(
@@ -96,7 +96,7 @@ const blockText: Record<PhoneBlock, string> = {
   finance_app:
     "Not done: banking, wallet, payment and password apps are off limits to Bots. Ask the user to do this part themselves. / 没有执行：银行、钱包、支付和密码类 App 不允许 Bot 操作，请用户自己完成这一步。",
   protected_app:
-    "Not done: Bots never act in Pi Bot itself, permission dialogs or the app installer. Ask the user to do this part themselves. / 没有执行：Bot 不在 Pi Bot 自身、权限弹窗或安装器里操作，请用户自己完成这一步。",
+    "Not done: Bots never act in 心腹 itself, permission dialogs or the app installer. Ask the user to do this part themselves. / 没有执行：Bot 不在 心腹 自身、权限弹窗或安装器里操作，请用户自己完成这一步。",
   secret_field:
     "Not done: Bots never type into password, PIN or verification-code fields. Ask the user to type it on the phone. / 没有执行：Bot 不在密码、PIN 或验证码输入框里输入，请用户在手机上自己输入。",
   unsafe_link:

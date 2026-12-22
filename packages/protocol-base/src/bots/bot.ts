@@ -64,7 +64,7 @@ export const BotSchema = z.strictObject({
   autoReview: z.boolean().optional(),
   /**
    * An external coding agent (Codex, Claude Agent, …) driven over ACP. It thinks with its own
-   * account and model; absent for Pi Bot's own Bots. Set once at creation, never changed.
+   * account and model; absent for 心腹的 own Bots. Set once at creation, never changed.
    */
   kind: z.literal("agent").optional(),
 });

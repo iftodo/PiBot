@@ -94,7 +94,7 @@ export const PluginSummarySchema = z.strictObject({
   enabled: z.boolean(),
   /** Json = an MCP configuration, directory = a plugin package (the page's two tabs). */
   sourceKind: z.enum(["builtin", "json", "directory"]).optional(),
-  /** Pi Bot application package; shown in Applications while retaining connector permissions. */
+  /** 心腹 application package; shown in Applications while retaining connector permissions. */
   application: z.boolean().default(false),
   managedByKnowledge: z.literal(true).optional(),
   applicationPlatforms: z.array(z.enum(["darwin", "win32", "linux"])).default([]),
@@ -235,7 +235,7 @@ export const ConnectorMethods = {
           components: z.array(ClaudePluginComponentSchema).max(300),
           config: z.array(ClaudePluginConfigFieldSchema).max(100),
           skillCount: count,
-          /** A Pi Bot application package's card: its 准备工作 help and documentation link. */
+          /** A 心腹 application package's card: its 准备工作 help and documentation link. */
           application: ClaudePluginBundleSchema.shape.applicationCard,
         })
         .optional(),

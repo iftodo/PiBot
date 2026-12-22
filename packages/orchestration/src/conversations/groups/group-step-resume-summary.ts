@@ -11,7 +11,7 @@ const COMMAND_CHARS = 120;
 const PATH_CHARS = 200;
 const SCAN_MS = 3_000;
 const SCAN_ENTRIES = 20_000;
-/** Pi Bot's own state, git internals and installed packages are never someone's edit. */
+/** 心腹的 own state, git internals and installed packages are never someone's edit. */
 const NOT_SCANNED = new Set([".pibot", ".git", "node_modules"]);
 /** A command whose record ended this close to the run's end was cut off by the pause. */
 const STOP_SLACK_MS = 10_000;
@@ -30,7 +30,7 @@ interface Listed {
   total: number;
 }
 /**
- * Maintainers 2026-11-21: what Pi Bot's own records say about the run the group's pause stopped,
+ * Maintainers 2026-11-21: what 心腹的 own records say about the run the group's pause stopped,
  * for its rerun's brief (a new conversation that does not see that run). No model call.
  */
 export interface ResumeSummary {

@@ -3,18 +3,18 @@ import type { LocalData } from "../../storage/types.ts";
 
 /**
  * iPhone lets no app read messages. A Shortcuts automation the owner sets up once ("when a
- * message contains 验证码 / code") runs the Pi Bot shortcut, which opens
- * `pibot-mobile://sms-code?code=…&sender=…`. Only the code and the sender's last four digits are
+ * message contains 验证码 / code") runs the 心腹 shortcut, which opens
+ * `xinfu://sms-code?code=…&sender=…`. Only the code and the sender's last four digits are
  * kept, in memory, and only a Bot waiting in phone_sms_code (or starting to wait within the
  * look-back window, as Android's inbox look-back does) receives them. Nothing is ever stored.
  */
-export const SMS_SHORTCUT_NAME = "Pi Bot SMS Code";
+export const SMS_SHORTCUT_NAME = "心腹 SMS Code";
 /**
  * The signed shortcut on the website. Source: assets/shortcuts/pi-bot-sms-code.shortcut.plist,
  * signed on a Mac with `shortcuts sign --mode anyone`. Shortcuts names an imported shortcut after
  * its file, so the file keeps SMS_SHORTCUT_NAME (the test button runs the shortcut by that name).
  */
-export const SMS_SHORTCUT_URL = "https://pibot.space/shortcuts/Pi%20Bot%20SMS%20Code.shortcut";
+export const SMS_SHORTCUT_URL = "https://xinfu.mofa.work/shortcuts/Pi%20Bot%20SMS%20Code.shortcut";
 /** Same window as Android: the page may send the SMS before the Bot starts waiting. */
 export const SMS_SHORTCUT_LOOK_BACK_MS = 300_000;
 const TEST_MS = 120_000;

@@ -629,8 +629,8 @@ export class ApprovalService {
                 ? scope.domain
                 : scope.kind === "private_origin"
                   ? zh
-                    ? `仅此 Bot 浏览器访问内网地址 ${scope.origin}（云元数据与 Pi Bot 自身服务始终禁止，可随时在权限里撤销）`
-                    : `This Bot browser accessing private address ${scope.origin} (cloud metadata and Pi Bot's own services stay blocked; revocable anytime in Permissions)`
+                    ? `仅此 Bot 浏览器访问内网地址 ${scope.origin}（云元数据与 心腹 自身服务始终禁止，可随时在权限里撤销）`
+                    : `This Bot browser accessing private address ${scope.origin} (cloud metadata and 心腹的 own services stay blocked; revocable anytime in Permissions)`
                   : scope.kind === "folder"
                     ? scope.path
                     : scope.kind === "apps"

@@ -2,7 +2,7 @@
 // this computer (magpie, Ollama, LM Studio). The agent's sandbox otherwise reaches only its
 // vendor's own service, so an agent set up this way could not answer at all. Read from the
 // agent's own config each time it starts, outside the sandbox, without asking the person to type
-// an address: what they configured in that agent is what Pi Bot opens, and nothing else.
+// an address: what they configured in that agent is what 心腹 opens, and nothing else.
 import { readFile } from "node:fs/promises";
 import { isIP } from "node:net";
 import { join } from "node:path";

@@ -2,13 +2,13 @@ import type { WindowInfo } from "../core/types.ts";
 
 /**
  * Apps that can never be operated or captured, whatever a grant says (the first list):
- * Pi Bot itself, keychains and password managers, and terminals (commands go through
+ * 心腹 itself, keychains and password managers, and terminals (commands go through
  * run_command). The removable defaults (chat apps, mail) are user data owned by brain and
  * arrive through the service's `blocked` port. Matching is case-insensitive on the OS app id
  * (bundle id / exe name / app name) or the display name.
  */
 const NEVER = [
-  // Pi Bot
+  // 心腹
   "app.pibot.desktop",
   "pi bot",
   "pi bot.exe",

@@ -127,11 +127,11 @@ export class RoutineHostService {
         await this.service.deps.host
           .notify?.(
             {
-              title: "Pi Bot",
+              title: "心腹",
               botId,
               body:
                 this.service.noticeLanguage() === "zh"
-                  ? "你 7 天没打开 Pi Bot，例行任务已暂停。"
+                  ? "你 7 天没打开 心腹，例行任务已暂停。"
                   : "Routines paused after 7 days away.",
             },
             this.service.signal(),

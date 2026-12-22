@@ -22,13 +22,13 @@ export function isIsolationSetupAudit(entry: Pick<AuditEntry, "detail">): boolea
   return /^(?:wsl|win_sandbox)\./.test(entry.detail.toolName ?? "");
 }
 
-/** Pi Bot starts these on its own; they are stored with the person as actor. */
+/** 心腹 starts these on its own; they are stored with the person as actor. */
 const automaticWslTools = new Set(["wsl.self_test", "wsl.initialize"]);
 
 /**
  * Who acted, as recorded. Program-install rows written before they stored an actor: the
  * confirmation, refusal and removal are clicks on the person's own card (ACP is refused), the
- * offer and the install itself are Pi Bot's own work.
+ * offer and the install itself are 心腹的 own work.
  */
 export function auditActor(entry: Row): AuditDetail["actor"] {
   const detail = entry.detail;
@@ -42,7 +42,7 @@ export function auditActor(entry: Row): AuditDetail["actor"] {
 export function isSystemAudit(entry: Row): boolean {
   if (entry.kind === "runtime.drain_failed")
     return entry.detail.reasonCode === "interactive_drain_failed";
-  // Pi Bot's own skill work (built-in sync, a program install it ran), not the Bot's.
+  // 心腹的 own skill work (built-in sync, a program install it ran), not the Bot's.
   return (
     automaticWslTools.has(entry.detail.toolName ?? "") ||
     ((entry.kind === "skill.changed" || entry.kind === "skill.tool.installed") &&

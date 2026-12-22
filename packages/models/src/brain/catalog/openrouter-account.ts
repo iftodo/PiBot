@@ -51,7 +51,7 @@ export async function probeOpenRouterTier(
   return { tier: free ? "free" : "paid" };
 }
 
-// Families that handle Pi Bot's tool calls well, best first. A preference order, not a list of
+// Families that handle 心腹的 tool calls well, best first. A preference order, not a list of
 // ids: OpenRouter's free models come and go, so whatever the live catalog offers is ranked.
 const FAMILIES = ["deepseek", "qwen", "moonshotai", "z-ai", "openai", "google", "meta-llama"];
 

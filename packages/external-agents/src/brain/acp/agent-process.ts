@@ -86,7 +86,7 @@ export class AgentSession {
   turn?: TurnListener;
   /**
    * Reserved from open until release: a turn is opening or running. At most one session of a
-   * process is active, because Pi Bot does not know whether an agent runs prompts of two
+   * process is active, because 心腹 does not know whether an agent runs prompts of two
    * sessions at once safely; a second topic that needs the agent meanwhile gets its own process.
    */
   active = false;

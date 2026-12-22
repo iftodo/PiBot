@@ -81,7 +81,7 @@ const inputTotal = (r: RunReceipt) =>
   r.inputs.phone.total;
 /**
  * Mac acceptance 2026-11-20: files attached to the user's own chat were counted as "sent out".
- * Only what left Pi Bot (sent drafts) is "sent out"; attachments are files delivered to the user.
+ * Only what left 心腹 (sent drafts) is "sent out"; attachments are files delivered to the user.
  */
 const sentTotal = (r: RunReceipt) => r.actions.sentDrafts;
 /** Items a person should look at before trusting the result. */

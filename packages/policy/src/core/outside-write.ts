@@ -5,7 +5,7 @@ import type { EvaluationInput, PathContext, PolicyResult, ResolvedPath } from ".
 
 /** A write outside every workplace, asked once for this call only. */
 export { OUTSIDE_WRITE_REASON };
-/** Root, home itself, system folders, Pi Bot's data and credential stores. */
+/** Root, home itself, system folders, 心腹的 data and credential stores. */
 export const PROTECTED_PATH_REASON = "protected_path";
 /** The earlier hard refusal, kept for runners and callers that cannot show the card. */
 export const OUTSIDE_WRITE_DENIED_REASON = "outside_workplace_write_denied";

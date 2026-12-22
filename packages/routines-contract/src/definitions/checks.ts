@@ -209,7 +209,7 @@ export const RoutineCheckNowResultSchema = z.strictObject({
 
 /**
  * What saving a check needs: nothing, the access card (local-network origin and/or background
- * reading of an "ask" site), or a refusal no card can lift (cloud metadata, Pi Bot's own
+ * reading of an "ask" site), or a refusal no card can lift (cloud metadata, 心腹的 own
  * services, loopback or mixed local/public answers).
  */
 export const RoutineCheckAccessNeedsSchema = z.discriminatedUnion("status", [

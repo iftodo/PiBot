@@ -159,7 +159,7 @@ export async function createMemberWorktree(
           try {
             const found = await findDependencyDirs(sourceRoot, { signal });
             if (found.length) {
-              // Only clone dependency dirs that Git ignores in the source repo; Pi Bot's shadow
+              // Only clone dependency dirs that Git ignores in the source repo; 心腹的 shadow
               // repo always excludes clonable dependency directories via `.git/info/exclude`.
               const eligible = isManagedFolderRepository(sourceRoot, original)
                 ? found

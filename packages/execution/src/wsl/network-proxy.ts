@@ -345,9 +345,9 @@ async function testDirectReachable(
 }
 
 /**
- * Probes whether the selected WSL2 distro can bridge `bwrap --unshare-net` traffic to Pi Bot's
+ * Probes whether the selected WSL2 distro can bridge `bwrap --unshare-net` traffic to 心腹的
  * host per-domain proxy:
- * 1. Requires `/usr/bin/socat` inside the distro (installed in Pi Bot's managed Alpine). A distro
+ * 1. Requires `/usr/bin/socat` inside the distro (installed in 心腹的 managed Alpine). A distro
  *    that did not answer is reported as such and never remembered: a slow start used to be cached
  *    as "socat missing", which refused every command for the next minute.
  * 2. Prefers Direct TCP to `127.0.0.1` (WSL2 mirrored mode) or the `vEthernet (WSL)` IPv4

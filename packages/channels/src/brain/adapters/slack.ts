@@ -22,7 +22,7 @@ const DEFAULT_API = "https://slack.com";
 const REQUEST_TIMEOUT_MS = 20_000;
 const UPLOAD_TIMEOUT_MS = 120_000;
 // Slack accepts files up to 1 GB; past this a reply's file would hold a delivery for minutes, so the
-// person gets the "stays in Pi Bot" notice instead.
+// person gets the "stays in 心腹" notice instead.
 const MAX_UPLOAD_BYTES = 100 * 1024 * 1024;
 const CONNECT_WS_TIMEOUT_MS = 15_000;
 const DEFAULT_BACKOFF_MS = 1000;
@@ -409,7 +409,7 @@ function buildModalView(meta: z.infer<typeof ModalMetaSchema>, initialText?: str
     type: "modal",
     callback_id: MODAL_CALLBACK_ID,
     private_metadata: JSON.stringify(meta),
-    title: { type: "plain_text", text: "Pi Bot" },
+    title: { type: "plain_text", text: "心腹" },
     submit: { type: "plain_text", text: "Send" },
     close: { type: "plain_text", text: "Cancel" },
     blocks: [

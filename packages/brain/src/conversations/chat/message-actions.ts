@@ -125,7 +125,7 @@ export class MessageActions {
     if (existing) return existing;
     if (this.translations.size >= 4) throw new RpcError(-32011, "translation_busy");
     const bot = selected.botId ? new BotsRepo(db).get(selected.botId) : undefined;
-    // An external agent's chat never goes to Pi Bot's own model (no default fallback).
+    // An external agent's chat never goes to 心腹的 own model (no default fallback).
     if (bot?.kind === "agent") throw new RpcError(-32602, "no_model");
     const model =
       bot?.category !== "image" && bot?.modelProvider && bot.modelId

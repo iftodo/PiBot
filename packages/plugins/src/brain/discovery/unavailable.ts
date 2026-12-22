@@ -6,7 +6,7 @@ export type Unavailable = "internal" | "empty" | "invalid" | "executable";
 /**
  * What marks a configuration as the source tool's own internal service, which can only start
  * inside that tool. Structural, not a list of item names:
- * - variables the tool sets for its bundled services at run time (Pi Bot has no value for them,
+ * - variables the tool sets for its bundled services at run time (心腹 has no value for them,
  *   and asking the person to type one in would be meaningless);
  * - a command inside the tool's application bundle (its own helper binary).
  * A server that merely runs the tool's CLI (`codex mcp-server`) works wherever it is installed and

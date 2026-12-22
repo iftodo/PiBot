@@ -45,7 +45,7 @@ export function settleExtraction(
   const accepted = counts.applied + counts.proposed;
   audit(deps, row, source.messageCount, accepted);
   // Repeating a waiting/undone card, skipping session-only notes, dropping ephemeral project
-  // progress, or refusing inferred sensitive content or rules against Pi Bot's own capabilities
+  // progress, or refusing inferred sensitive content or rules against 心腹的 own capabilities
   // are deliberate skips, not worker faults.
   const failed =
     counts.raw &&

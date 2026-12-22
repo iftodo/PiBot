@@ -6,7 +6,7 @@ import { IdSchema } from "@pibot/protocol-base";
 import { AuditRepo, SettingsRepo } from "@pibot/storage";
 import type { LocalDependencies } from "../../core/local-types.ts";
 
-/** Only Pi Bot's UUID log files are owned; active runs/jobs and replaced paths are never deleted. */
+/** Only 心腹的 UUID log files are owned; active runs/jobs and replaced paths are never deleted. */
 export async function pruneCommandLogs(
   deps: LocalDependencies,
   botId: string,

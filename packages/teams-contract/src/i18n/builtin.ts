@@ -11,7 +11,7 @@ export const builtinZh = {
   "builtin.cloud.offline": "无法连接角色库，请联网后重试。",
   "builtin.cloud.server": "角色库服务器暂时不可用，请稍后重试。",
   "builtin.cloud.integrity": "角色库内容校验失败，未安装下载内容。请刷新角色库后重试。",
-  "builtin.cloud.appTooOld": "请先更新 Pi Bot，再安装此内容。",
+  "builtin.cloud.appTooOld": "请先更新 心腹，再安装此内容。",
   "builtin.cloud.failed": "无法完成角色库操作，请刷新角色库后重试。",
   "builtin.cloud.uncertain": "还无法确认安装结果。请刷新角色库查看后再试。",
   "builtin.cloud.targetMissing": "角色库里还没有这个版本",
@@ -54,7 +54,7 @@ export const builtinZh = {
     "说说它要做什么，或者从下面挑一个角色——角色自带工作规范、技能和默认权限。下面已帮你标出最接近的",
   "builtin.role.search": "搜索角色",
   "builtin.role.custom": "通用（自己描述）",
-  "builtin.role.customHint": "和以前一样：写一段工作描述，Pi Bot 帮你生成名字和人设。",
+  "builtin.role.customHint": "和以前一样：写一段工作描述，心腹 帮你生成名字和人设。",
   "builtin.role.none": "没有找到和「{name}」相关的角色",
   "builtin.role.unavailable":
     "暂不能创建：还没有能生图的模型。先在设置 · 模型与密钥里配置一个生图模型。",
@@ -320,7 +320,7 @@ export const builtinEn: Record<keyof typeof builtinZh, string> = {
   "builtin.cloud.server": "The role library server is unavailable. Try again later.",
   "builtin.cloud.integrity":
     "Role library verification failed. Downloaded content was not installed. Refresh and try again.",
-  "builtin.cloud.appTooOld": "Update Pi Bot before installing this content.",
+  "builtin.cloud.appTooOld": "Update 心腹 before installing this content.",
   "builtin.cloud.failed": "The role library operation could not finish. Refresh and try again.",
   "builtin.cloud.uncertain":
     "The installation result is not confirmed yet. Refresh the role library before trying again.",
@@ -372,7 +372,7 @@ export const builtinEn: Record<keyof typeof builtinZh, string> = {
   "builtin.role.search": "Search roles",
   "builtin.role.custom": "General (describe it yourself)",
   "builtin.role.customHint":
-    "As before: write a job description and Pi Bot generates a name and persona.",
+    "As before: write a job description and 心腹 generates a name and persona.",
   "builtin.role.none": "No role matches “{name}”",
   "builtin.role.unavailable":
     "Not available yet: there is no image generation model. Add one in Settings · Models & API keys first.",

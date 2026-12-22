@@ -315,7 +315,7 @@ export class RoutineCheckScheduler {
     await abortable(
       this.service.deps.host.notify(
         {
-          title: "Pi Bot",
+          title: "心腹",
           body,
           botId: routine.botId,
           conversationId: routine.topicConversationId,

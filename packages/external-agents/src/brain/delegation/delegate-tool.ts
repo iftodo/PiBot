@@ -1,4 +1,4 @@
-// `delegate_to_agent`. A Pi Bot Bot hands one piece of work to an
+// `delegate_to_agent`. A 心腹 Bot hands one piece of work to an
 // external agent Bot: the work runs as that agent, in a new topic of its own and the delegating
 // topic's working folder, under the agent's own sandbox and permissions. The delegating tool call
 // waits for the agent's turn and returns its reply. Policy already decided the hand-off itself
@@ -160,8 +160,8 @@ function handOver(ctx: CapabilityContext, context: ToolRunContext, handoff: Hand
   const { from, agent } = handoff;
   const lead = say(
     context.language,
-    `这是 Pi Bot 里的「${from.name}」交给你的一项工作：${args.title}。在当前文件夹里完成它；做完后用一段话说明结果和改了哪些文件，这段话会交回给「${from.name}」。`,
-    `"${from.name}" in Pi Bot handed you this piece of work: ${args.title}. Do it in the current folder; when you are done, reply with the result and the files you changed. That reply goes back to "${from.name}".`,
+    `这是 心腹 里的「${from.name}」交给你的一项工作：${args.title}。在当前文件夹里完成它；做完后用一段话说明结果和改了哪些文件，这段话会交回给「${from.name}」。`,
+    `"${from.name}" in 心腹 handed you this piece of work: ${args.title}. Do it in the current folder; when you are done, reply with the result and the files you changed. That reply goes back to "${from.name}".`,
   );
   const shown = ctx.redactor.redact(args.prompt);
   // The title goes first: the agent's new topic is named from its first line.

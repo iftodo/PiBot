@@ -1,5 +1,5 @@
 // Launches an external ACP agent installed inside a WSL2 distribution via wsl.exe.
-// When the target distro is Pi Bot's verified WSL2 isolation distro, the agent runs inside
+// When the target distro is 心腹的 verified WSL2 isolation distro, the agent runs inside
 // bubblewrap (--unshare-all --unshare-net) with the host per-domain HTTP/CONNECT proxy;
 // otherwise it runs unisolated inside that distro only after explicit user confirmation.
 import { type ChildProcess, type ChildProcessWithoutNullStreams, spawn } from "node:child_process";
@@ -539,7 +539,7 @@ export async function startWslExternalAgent(
     });
   }
 
-  // Sandboxed WSL distro: must match Pi Bot's verified WSL2 isolation distro; never falls back.
+  // Sandboxed WSL distro: must match 心腹的 verified WSL2 isolation distro; never falls back.
   await verifySandboxDistro(
     host,
     options.sandbox.dataDir,
@@ -549,7 +549,7 @@ export async function startWslExternalAgent(
     options.signal,
   );
 
-  // Enforce Pi Bot data-dir isolation for writeRoots (only this Bot's or group's own home).
+  // Enforce 心腹 data-dir isolation for writeRoots (only this Bot's or group's own home).
   const dataDir = await realpath(resolve(options.sandbox.dataDir));
   const ownHomes: string[] = [];
   if (options.sandbox.botId !== undefined) {

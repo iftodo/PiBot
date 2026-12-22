@@ -75,12 +75,12 @@ export function approvalNotification({
 }): Pick<KernelHostParams["host.notify"], "title" | "body" | "answerable"> {
   const zh = language === "zh";
   return {
-    title: zh ? "Pi Bot · 等你处理" : "Pi Bot · Needs your attention",
+    title: zh ? "心腹 · 等你处理" : "心腹 · Needs your attention",
     body: answerable
       ? (approval.localized?.[language].title ?? approval.title)
       : zh
-        ? "打开 Pi Bot 查看请求。"
-        : "Open Pi Bot to review the request.",
+        ? "打开 心腹 查看请求。"
+        : "Open 心腹 to review the request.",
     ...(answerable ? { answerable: true } : {}),
   };
 }

@@ -268,7 +268,7 @@ export class ChatNoticesRepo {
     return updated;
   }
 
-  /** How Pi Bot's own run of the blocked command ended; the caller matched the command/cwd. */
+  /** How 心腹的 own run of the blocked command ended; the caller matched the command/cwd. */
   markSandboxRerun(
     id: string,
     runId: string,

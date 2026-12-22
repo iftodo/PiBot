@@ -38,7 +38,7 @@ import { relaySocket } from "./relay-socket.ts";
 import { createRunnerRtcFactory } from "./rtc-peer.ts";
 import type { RunnerConnection } from "./state.ts";
 
-export const OFFICIAL_RUNNER_RELAY = "wss://relay.pibot.space";
+export const OFFICIAL_RUNNER_RELAY = "wss://relay.mofa.work";
 export function validateRunnerRelay(value: string) {
   return relayAddress(value, true);
 }

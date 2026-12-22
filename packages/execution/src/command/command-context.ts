@@ -309,7 +309,7 @@ export async function commandIsolation(
       (readonlyRoots && !unisolatedWorktree))
   )
     throw new ExecError("isolation_unavailable");
-  // An unisolated command sees Pi Bot's proxy only through environment variables, and a proxy's
+  // An unisolated command sees 心腹的 proxy only through environment variables, and a proxy's
   // username and password never go into a command's environment.
   if (!input.docker && !isolation.available && proxyCredentials(options.proxy?.()))
     throw new ExecError("isolation_unavailable", "windows_proxy_credentials");
@@ -404,7 +404,7 @@ export async function commandResources(
       env.LOCALAPPDATA = join(commandHome, "AppData", "Local");
     }
   }
-  // Programs Pi Bot installed for this Bot's skills. npm launchers start `node`, so the bundled
+  // Programs 心腹 installed for this Bot's skills. npm launchers start `node`, so the bundled
   // child Node goes with them. Both come after the ordinary PATH: a package that also ships a
   // `git` or `ls` must not stand in for the system's (the program itself is missing there by
   // definition). A prepared skill runtime below still takes precedence over everything.
@@ -437,7 +437,7 @@ export async function commandResources(
       .filter((part) => part !== undefined && part !== "")
       .join(options.platform === "win32" ? ";" : ":");
   }
-  // Maintainers 2026-11-19: Windows commands run unisolated, so Pi Bot's proxy reaches them through
+  // Maintainers 2026-11-19: Windows commands run unisolated, so 心腹的 proxy reaches them through
   // the variables tools read instead of the sandbox's network host. Local addresses stay direct.
   if (options.platform === "win32" && !input.docker)
     windowsProxyEnvironment(env, options.proxy?.());

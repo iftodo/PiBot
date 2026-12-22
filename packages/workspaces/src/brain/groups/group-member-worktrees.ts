@@ -60,7 +60,7 @@ export class GroupMemberWorktrees {
   readonly git;
   readonly localHost: WorktreeHost;
   readonly reader;
-  /** Pi Bot's own repositories for plan folders that are not usable Git repositories. */
+  /** 心腹的 own repositories for plan folders that are not usable Git repositories. */
   readonly folders;
   private readonly stop = new AbortController();
   readonly active = new Map<string, Active>();
@@ -188,7 +188,7 @@ export class GroupMemberWorktrees {
     const primary = group.folders?.find((f) => f.id === group.primaryFolderId);
     if (
       !primary ||
-      // A plan step on a non-Git folder integrates into Pi Bot's repository inside that folder.
+      // A plan step on a non-Git folder integrates into 心腹的 repository inside that folder.
       (primary.path !== member.integrationPath &&
         !isManagedFolderRepository(primary.path, member.integrationPath)) ||
       (group.workspaceRevision ?? 0) !== member.workspaceRevision
@@ -516,7 +516,7 @@ export class GroupMemberWorktrees {
       tree.path,
       local.deps.platform,
       local.deps.dataDir,
-      // Pi Bot's folder repository is never a workspace itself; the folder holding it is.
+      // 心腹的 folder repository is never a workspace itself; the folder holding it is.
       stepWorkspaceRoot(this, member)?.primary ?? tree.sourcePath,
       planStep,
     );

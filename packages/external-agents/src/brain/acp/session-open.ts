@@ -21,7 +21,7 @@ export interface SessionOpenInput {
   preferences: AgentPreferences;
   /** Agent-specific `_meta` for session/new and session/load (Claude: its own sandbox off). */
   sessionMeta?: Record<string, unknown>;
-  /** Pi Bot's default mode when the user picked none (Claude: "default", which asks). */
+  /** 心腹的 default mode when the user picked none (Claude: "default", which asks). */
   defaultMode?: string;
   /** The model to use when the user picked none, if the agent lists it (DeepSeek Harness). */
   defaultModel?: string;
@@ -71,7 +71,7 @@ export async function openSession(
         );
       } catch (error) {
         if (error instanceof AcpRemoteError && error.code === AUTH_REQUIRED) throw error;
-        // A lost or expired session starts fresh; the topic's history stays in Pi Bot.
+        // A lost or expired session starts fresh; the topic's history stays in 心腹.
         note({ event: "agent_resume_failed", method, agentId: input.agentId });
         session.sessionId = "";
         state = undefined;

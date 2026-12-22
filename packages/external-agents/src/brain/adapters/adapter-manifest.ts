@@ -8,7 +8,7 @@ export type AdapterTarball = readonly [install: string, url: string, bytes: numb
 
 export interface AdapterManifest {
   version: string;
-  /** How Pi Bot runs it: one script file, or the package's entry inside its node_modules tree. */
+  /** How 心腹 runs it: one script file, or the package's entry inside its node_modules tree. */
   layout: { kind: "single"; file: string } | { kind: "tree"; entry: string };
   tarballs: readonly AdapterTarball[];
 }

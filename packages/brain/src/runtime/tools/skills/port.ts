@@ -114,14 +114,14 @@ export interface SkillsPort {
         skillId: string;
         name: string;
         groupId?: string;
-        /** Pi Bot can install this program for the person from a card (never by itself). */
+        /** 心腹 can install this program for the person from a card (never by itself). */
         offer?: import("@pibot/protocol-base").SkillToolOffer;
       }
     | undefined
   >;
 
   /**
-   * Programs Pi Bot installed that this Bot's enabled skills use; their folders go on the command
+   * Programs 心腹 installed that this Bot's enabled skills use; their folders go on the command
    * PATH for this Bot only. Local targets only.
    */
   toolIds?(botId: string, groupId: string | undefined, signal: AbortSignal): Promise<string[]>;

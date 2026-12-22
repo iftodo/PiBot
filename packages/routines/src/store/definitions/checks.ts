@@ -390,7 +390,7 @@ export class RoutineCheckStateRepo {
   /**
    * Resolves the active 3-in-a-row noise suggestion: either adds its line rule(s) as user-ignored
    * and re-fingerprints the stored snapshot so the next check stays quiet, or marks them kept so
-   * Pi Bot continues watching them without suggesting again.
+   * 心腹 continues watching them without suggesting again.
    */
   resolveNoiseSuggestion(
     routineId: string,

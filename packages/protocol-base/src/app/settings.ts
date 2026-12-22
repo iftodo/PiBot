@@ -73,7 +73,7 @@ export const SettingsSchema = z.strictObject({
   liveIsland: z.boolean().optional(),
   liveIslandContent: LiveIslandContentSchema.optional(),
   /**
-   * Ignored: the island now shows only while Pi Bot is not in front. Kept so a row written by a
+   * Ignored: the island now shows only while 心腹 is not in front. Kept so a row written by a
    * development build that still offered "always" parses.
    */
   liveIslandWhen: z.enum(["always", "background"]).optional(),

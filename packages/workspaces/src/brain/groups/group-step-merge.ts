@@ -140,7 +140,7 @@ export async function mergeStep(
           },
           beforeMerge: managed
             ? async (inner) => {
-                // The user's own edits since the last step enter Pi Bot's repository first, so a
+                // The user's own edits since the last step enter 心腹的 repository first, so a
                 // clash with them is a Git conflict and nothing reaches the folder half applied.
                 const synced = await owner.folders.sync({
                   folder: primary,

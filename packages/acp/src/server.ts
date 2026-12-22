@@ -1,5 +1,5 @@
 /*
- * ACP v1 translator. The SDK owns framing; Pi Bot's zod schemas (see `schemas.ts`) remain the
+ * ACP v1 translator. The SDK owns framing; 心腹的 zod schemas (see `schemas.ts`) remain the
  * input boundary. This file owns the connection: sessions, modes, the model option and the
  * lifetime; one turn's streaming lives in `prompt-turn.ts` and the permission card in
  * `approval.ts`.
@@ -50,7 +50,7 @@ import type { AcpClientPort, AcpTarget } from "./types.ts";
 
 export type { AcpAgentOptions } from "./state.ts";
 
-/** ACP v1 translator. The SDK owns framing; Pi Bot's zod schemas above remain the input boundary. */
+/** ACP v1 translator. The SDK owns framing; 心腹的 zod schemas above remain the input boundary. */
 export function createAcpAgent(options: AcpAgentOptions): {
   app: AgentApp;
   dispose(): Promise<void>;
@@ -135,13 +135,13 @@ export function createAcpAgent(options: AcpAgentOptions): {
       .map((bot) => ({
         id: bot.id,
         name: bot.name,
-        description: bot.isMain ? "Pi Bot" : undefined,
+        description: bot.isMain ? "心腹" : undefined,
       }))
       .concat(
         groups.map((group) => ({
           id: `group:${group.id}`,
           name: group.name,
-          description: "Pi Bot group",
+          description: "心腹 group",
           _meta: {
             "pibot/target": {
               kind: "group",
@@ -215,14 +215,14 @@ export function createAcpAgent(options: AcpAgentOptions): {
     remember(state);
   };
 
-  const app = agent({ name: "Pi Bot" });
+  const app = agent({ name: "心腹" });
   app.onRequest(methods.agent.initialize, async ({ params, signal, client }) => {
     if (closing) throw new Error("ACP agent is closing");
     await interactive(options.runtime.ready(signal));
     const settings = await interactive(options.runtime.settings(signal));
     locale = language(settings.language);
     await interactive(refreshTargets(signal));
-    if (!bots.length) throw new Error("Pi Bot has no active Bot");
+    if (!bots.length) throw new Error("心腹 has no active Bot");
     const caps = params.clientCapabilities;
     clientPort = {
       elicitation: caps?.elicitation?.form != null,
@@ -280,7 +280,7 @@ export function createAcpAgent(options: AcpAgentOptions): {
     });
     return {
       protocolVersion: Math.min(params.protocolVersion, PROTOCOL_VERSION),
-      agentInfo: { name: "Pi Bot", version: options.version },
+      agentInfo: { name: "心腹", version: options.version },
       _meta: {
         "pibot/groups":
           groupAvailable &&
@@ -459,7 +459,7 @@ export function createAcpAgent(options: AcpAgentOptions): {
   );
 
   // Continue an ACP-created session on a new connection; no MCP import and no history replay
-  // (the topic keeps its history in Pi Bot itself). Other folders rebind the session's topics:
+  // (the topic keeps its history in 心腹 itself). Other folders rebind the session's topics:
   // maintainers 2026-11-04 keeps one topic per milestone while each task works in its own worktree.
   // Trust is the same as session/new, which registers whatever folders the client names.
   app.onRequest(methods.agent.session.load, ({ params, signal }) =>
@@ -545,7 +545,7 @@ export function createAcpAgent(options: AcpAgentOptions): {
   );
 
   // Maintainers 2026-11-05: pibot-dev tidies the topics of finished task sessions. Deleting archives the
-  // session's topics in Pi Bot (they stay under 已归档; nothing is erased) and forgets the record.
+  // session's topics in 心腹 (they stay under 已归档; nothing is erased) and forgets the record.
   // Only an ACP-created session that no connection holds; repeating it is harmless.
   app.onRequest(methods.agent.session.delete, ({ params, signal }) =>
     sessionRequest(signal, async (signal) => {

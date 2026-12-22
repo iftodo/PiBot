@@ -194,7 +194,7 @@ export interface RunCommandOptions {
     windowsConfirmed?: true;
   };
   /**
-   * Programs Pi Bot installed for skills this Bot uses, resolved by brain from its skill
+   * Programs 心腹 installed for skills this Bot uses, resolved by brain from its skill
    * assignment; their launcher folders go first on PATH and are readable, never writable.
    */
   skillToolIds?: readonly string[];
@@ -285,7 +285,7 @@ export type SandboxBlockKind =
   | "protected_path"
   /** A CLI's own login/config store (~/.aws, ~/.config/gh, …) was unreadable. */
   | "credential_read"
-  /** Another protected location (browser data, Pi Bot data, …) was unreadable. */
+  /** Another protected location (browser data, 心腹 data, …) was unreadable. */
   | "protected_read"
   | "other";
 export interface SandboxBlockItem {
@@ -503,7 +503,7 @@ export class ExecError extends Error {
       | "isolation_start_failed"
       /** The WSL distribution did not answer in time (it can be starting from cold). */
       | "wsl_unresponsive"
-      /** The distribution lacks the helper (socat) that joins a command to Pi Bot's proxy. */
+      /** The distribution lacks the helper (socat) that joins a command to 心腹的 proxy. */
       | "wsl_network_helper_missing"
       /** `.git` or another protected place in the work folder is a link, so it cannot be protected. */
       | "workspace_link"

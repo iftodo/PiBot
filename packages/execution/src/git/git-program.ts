@@ -91,7 +91,7 @@ export function gitPrograms(
       .concat(
         // Packaged Windows builds ship MinGit (most Windows computers have no Git). It is last so
         // the user's own Git, with their credential manager and LFS, wins. It is unpacked from
-        // the install's verified zip into Pi Bot's own cache (bundled-git.ts), a per-user folder
+        // the install's verified zip into 心腹的 own cache (bundled-git.ts), a per-user folder
         // like the LOCALAPPDATA Git above. Dev runs have none.
         bundledGit(platform, env, resourcesDir)?.program ?? [],
       );

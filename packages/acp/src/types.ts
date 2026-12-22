@@ -214,7 +214,7 @@ export interface AcpRuntimePort {
     input: { botId: string; topicId: string; cwd: string; additionalDirectories: string[] },
     signal: AbortSignal,
   ): Promise<void>;
-  /** Models Pi Bot can run now, for the session's "model" config option. */
+  /** Models 心腹 can run now, for the session's "model" config option. */
   models(signal: AbortSignal): Promise<AcpModel[]>;
   providers(signal: AbortSignal): Promise<{ id: string; name: string }[]>;
   /** Changes only the Bot's model (the settings-panel switch). */

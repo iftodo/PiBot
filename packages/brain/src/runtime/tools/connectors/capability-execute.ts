@@ -94,7 +94,7 @@ export async function executeCapabilityConnector(
   if (!capabilitySelectionMatches(run.context, capability.capabilityId, approved.connector.id))
     throw new ConnectorToolError("capability_served_elsewhere");
   if (input.tool === "web_fetch") {
-    // Pi Bot's own fetcher refuses private and loopback targets in exec; an MCP fetch server
+    // 心腹的 own fetcher refuses private and loopback targets in exec; an MCP fetch server
     // would not, so the same check runs before it is asked.
     await assertPublicWebTarget(prepared.result.url ?? input.args.url, signal);
     const allowed = await run.allowPage(prepared.call, signal);

@@ -48,7 +48,7 @@ const CreatedGroupSchema = z.object({ id: z.string(), name: z.string() });
 
 /**
  * Owner DM interactive cards for:
- * 1. Pending IM group onboarding (bind to a new or existing Pi Bot group + confirm directors).
+ * 1. Pending IM group onboarding (bind to a new or existing 心腹 group + confirm directors).
  * 2. Unauthorized stranger DM pairing requests (throttled to 1/hour per stranger).
  */
 export class OnboardingCards {

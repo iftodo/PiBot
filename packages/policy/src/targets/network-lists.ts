@@ -298,7 +298,7 @@ export function describeWebsite(host: string): WebsiteLabel {
     return {
       known: true,
       kind: "registry",
-      zh: "Pi Bot 内置信任的软件包或工具下载站",
+      zh: "心腹 内置信任的软件包或工具下载站",
       en: "Built-in trusted package or toolchain download site",
     };
   }
@@ -327,7 +327,7 @@ export function describeWebsite(host: string): WebsiteLabel {
   return {
     known: false,
     kind: "unknown",
-    zh: "一个 Pi Bot 不认识的网站",
-    en: "A website Pi Bot does not recognize",
+    zh: "一个 心腹 不认识的网站",
+    en: "A website 心腹 does not recognize",
   };
 }

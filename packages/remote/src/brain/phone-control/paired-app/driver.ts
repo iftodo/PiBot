@@ -30,15 +30,15 @@ const RECONNECT_REST_MS = 60_000;
 const ACTIVE_MS = 2 * 60_000;
 
 const IOS_UNSUPPORTED_DETAIL =
-  "iPhone cannot be operated through the Pi Bot phone app; an installed phone connection tool on the computer can operate the iPhone screen. / iPhone 不支持经 Pi Bot 手机 App 操作，电脑上装有手机连接工具时，可以通过电脑操作 iPhone。";
+  "iPhone cannot be operated through the 心腹 phone app; an installed phone connection tool on the computer can operate the iPhone screen. / iPhone 不支持经 心腹 手机 App 操作，电脑上装有手机连接工具时，可以通过电脑操作 iPhone。";
 const OFFLINE_DETAIL =
-  "This phone is offline or Pi Bot is not running on it. Ask the user to open Pi Bot on the phone. / 这台手机不在线，或 Pi Bot 未在手机上运行。请让用户打开手机上的 Pi Bot。";
+  "This phone is offline or 心腹 is not running on it. Ask the user to open 心腹 on the phone. / 这台手机不在线，或 心腹 未在手机上运行。请让用户打开手机上的 心腹。";
 const APP_UNSUPPORTED_DETAIL =
-  "This phone build does not support phone control. Update Pi Bot on the Android phone (sideload build). / 这台手机的当前版本不支持 Bot 操作手机，请更新安卓手机上的 Pi Bot。";
+  "This phone build does not support phone control. Update 心腹 on the Android phone (sideload build). / 这台手机的当前版本不支持 Bot 操作手机，请更新安卓手机上的 心腹。";
 const SWITCH_OFF_DETAIL =
-  "The phone's own switch “Let Bots operate this phone” is off. Ask the user to turn it on in Pi Bot on the phone (Devices → Phone data). / 手机本地的「让 Bot 操作这台手机」开关未打开，请用户在手机 Pi Bot 的 设备 › 手机数据 里开启。";
+  "The phone's own switch “Let Bots operate this phone” is off. Ask the user to turn it on in 心腹 on the phone (Devices → Phone data). / 手机本地的「让 Bot 操作这台手机」开关未打开，请用户在手机 心腹 的 设备 › 手机数据 里开启。";
 const ACCESSIBILITY_OFF_DETAIL =
-  "Pi Bot's Accessibility service is not enabled on this Android phone. Ask the user to enable it in Android Accessibility settings. / 这台安卓手机还没有在系统无障碍设置里开启 Pi Bot，请用户先在安卓无障碍设置里开启。";
+  "心腹的 Accessibility service is not enabled on this Android phone. Ask the user to enable it in Android Accessibility settings. / 这台安卓手机还没有在系统无障碍设置里开启 心腹，请用户先在安卓无障碍设置里开启。";
 const UNCERTAIN_DETAIL =
   "The phone may or may not have done this step (the answer was lost, late or too large). Read the screen with phone_screen before doing anything else; do not repeat the step blindly. / 手机可能已经执行、也可能没有执行这一步（回复丢失、超时或过大）。请先用 phone_screen 看屏幕，不要盲目重复。";
 /** Codes the phone answers before it touches anything: the step certainly did not happen. */
@@ -59,11 +59,11 @@ const SCREENSHOT_CONSENT_NOTE =
   "(screenshot unavailable: screen capture consent was not granted on the phone; showing accessibility tree only / 未附截图：手机端未开启截屏授权，仅返回无障碍元素树)";
 
 const NOTES = {
-  offline: "Offline: ask the user to open Pi Bot on the phone",
-  build_unsupported: "This phone's Pi Bot version cannot be operated",
-  switch_off: "Ask the user to turn on “Let Bots operate this phone” in Pi Bot on the phone",
-  accessibility_off: "Ask the user to turn on Pi Bot in the phone's Accessibility settings",
-  ios_unsupported: "This phone cannot be operated through the Pi Bot phone app",
+  offline: "Offline: ask the user to open 心腹 on the phone",
+  build_unsupported: "This phone's 心腹 version cannot be operated",
+  switch_off: "Ask the user to turn on “Let Bots operate this phone” in 心腹 on the phone",
+  accessibility_off: "Ask the user to turn on 心腹 in the phone's Accessibility settings",
+  ios_unsupported: "This phone cannot be operated through the 心腹 phone app",
 } as const;
 
 /** The phone ends a pause by itself after ten minutes; this is the backstop. */
@@ -171,7 +171,7 @@ function runTimeoutMs(steps: readonly PhoneAction[]): number {
 }
 
 /**
- * Operates a paired Android phone over its existing end-to-end encrypted Pi Bot session.
+ * Operates a paired Android phone over its existing end-to-end encrypted 心腹 session.
  * iOS phones report `unsupported` plainly; banking, wallet, payment and password guards run both
  * in the common brain layer above this driver and independently inside the Android module.
  */
@@ -272,7 +272,7 @@ export function createPairedAppDriver(deps: PairedAppDriverDeps): PhoneControlDr
 
   const deviceIdOf = (phone: string): string => {
     if (!phone.startsWith(PREFIX) || phone.length <= PREFIX.length)
-      throw new PhoneControlError("unsupported", "Not a paired Pi Bot phone id.");
+      throw new PhoneControlError("unsupported", "Not a paired 心腹 phone id.");
     return phone.slice(PREFIX.length);
   };
 

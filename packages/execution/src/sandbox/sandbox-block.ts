@@ -103,7 +103,7 @@ function classifyPath(
       target: path,
     };
   if (!allowWrite.some((root) => within(root, path))) {
-    // Pi Bot's own temp folders sit in the system temp folder (pibot-a<uid> holds every external
+    // 心腹的 own temp folders sit in the system temp folder (pibot-a<uid> holds every external
     // agent's private TMPDIR, pibot-run-/pibot-job-/office-convert- every command's and every
     // conversion's). This command's own folder is
     // in allowWrite above; anything else there belongs to other runs, so opening it on a card would
@@ -322,7 +322,7 @@ export function classifySandboxBlock(input: {
 }
 
 /**
- * A write into a temp folder shared with other runs (the system temp folder or Pi Bot's own temp
+ * A write into a temp folder shared with other runs (the system temp folder or 心腹的 own temp
  * namespaces). It is never turned into a path a card opens: the only root to open would be the
  * shared folder itself.
  */

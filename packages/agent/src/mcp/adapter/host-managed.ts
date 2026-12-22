@@ -1,6 +1,6 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: rewritten: one catalog across servers that refuses colliding tool names, and a shutdown that waits for pending connects and keeps ownership when close fails.
+// Modified by 心腹: rewritten: one catalog across servers that refuses colliding tool names, and a shutdown that waits for pending connects and keeps ownership when close fails.
 // Upstream file: host-managed.ts
 // host-managed.ts - MCP calls for an embedding application that owns the
 // transport, credentials, approval, dispatch record, and instance lifetime.
@@ -9,16 +9,16 @@
 // touches OAuth or the keyring, registers no commands, UI, or proxy tools, and
 // never reconnects, recovers a session, or resends a tools/call request.
 //
-// Pi Bot modifications (vs upstream 5.3.1):
-// - Approval is owned by the Pi Bot policy layer, which permits before calling;
+// 心腹 modifications (vs upstream 5.3.1):
+// - Approval is owned by the 心腹 policy layer, which permits before calling;
 //   upstream's pi-events approval broker (requestBrokerApproval) is cut.
 // - The catalog is dynamic and aggregated across servers: tools/list_changed
 //   re-lists and republishes the merged catalog through onCatalogChanged
 //   instead of retiring tools and demanding a new session. Cross-server name
 //   collisions are re-validated on every publication; a collision keeps the
-//   previously published catalog. Pi Bot's pool gates admission per
+//   previously published catalog. 心腹的 pool gates admission per
 //   connection generation.
-// - close() drops upstream's 5-second Promise.race: the Pi Bot pool awaits the
+// - close() drops upstream's 5-second Promise.race: the 心腹 pool awaits the
 //   real in-flight drain and keeps its stopping state until close settles.
 //   Transport factories that resolve late are tracked and closed before close
 //   reports completion, and a failed transport close is reported (fixed
@@ -68,7 +68,7 @@ export interface HostManagedMcpToolCall {
   readonly server: string;
   /** MCP tool name. */
   readonly tool: string;
-  /** Pi Bot tool name the model called. */
+  /** 心腹 tool name the model called. */
   readonly toolName: string;
   readonly toolCallId: string;
   /** Opaque identity of the connection this call is bound to. */
@@ -89,7 +89,7 @@ export interface HostManagedMcpToolCall {
 export interface HostManagedMcpAdapterOptions {
   servers: Record<string, HostManagedMcpServer>;
   /**
-   * Runs after the Pi Bot policy permit for every tool call. Record the call,
+   * Runs after the 心腹 policy permit for every tool call. Record the call,
    * invoke `call.dispatch()` at most once, and return the result to present to
    * the model through the normal output guard.
    */
@@ -547,7 +547,7 @@ export function createHostManagedMcpAdapter(
       const published = publishCatalog();
       if (!published.ok) {
         throw new Error(
-          `Host-managed MCP tools "${published.owner.server}/${published.owner.definition.name}" and "${published.duplicate.server}/${published.duplicate.definition.name}" both map to Pi Bot tool "${published.owner.toolName}"`,
+          `Host-managed MCP tools "${published.owner.server}/${published.owner.definition.name}" and "${published.duplicate.server}/${published.duplicate.definition.name}" both map to 心腹 tool "${published.owner.toolName}"`,
         );
       }
       if (closed) throw new Error("Host-managed MCP adapter closed before it was ready");
@@ -692,7 +692,7 @@ export function createHostManagedMcpAdapter(
     // Release every pending factory decision so trackers can finish owning
     // any transport a factory delivers after this point.
     for (const tracked of pendingFactories) tracked.release();
-    // The Pi Bot pool owns the drain deadline; await the real in-flight set
+    // The 心腹 pool owns the drain deadline; await the real in-flight set
     // instead of upstream's 5-second race so a result is never silently dropped.
     await Promise.allSettled([...inFlight]);
     // A transport factory that has not settled yet keeps close() waiting: close

@@ -306,7 +306,7 @@ async function fetchOpenRouterImageCatalog(
 export function withOpenRouterCatalog(provider: Provider, snapshot?: CatalogSnapshot): Provider {
   if (provider.id !== "openrouter" || !snapshot) return provider;
   const known = new Map(provider.getModels().map((model) => [model.id, model]));
-  // The tool flag is Pi Bot's own catalog metadata, not a pi model field.
+  // The tool flag is 心腹的 own catalog metadata, not a pi model field.
   const models: Model<Api>[] = snapshot.models.map(({ tools: _tools, ...model }) => ({
     // Keep SDK-specific compatibility and thinking mappings for already known model IDs.
     ...known.get(model.id),

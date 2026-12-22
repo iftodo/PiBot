@@ -33,7 +33,7 @@ export function sourceLayouts(
 ): SourceLayout[] {
   const claude = env.CLAUDE_CONFIG_DIR || join(home, ".claude");
   const codex = env.CODEX_HOME || join(home, ".codex");
-  // Not PI_CODING_AGENT_DIR: the desktop points it at Pi Bot's own pi folder before starting the
+  // Not PI_CODING_AGENT_DIR: the desktop points it at 心腹的 own pi folder before starting the
   // brain, and this read is about the person's own pi skills.
   const pi = join(home, ".pi", "agent");
   const dsh = join(home, ".dsh");

@@ -437,7 +437,7 @@ export class ComputerRuns {
     grant: RunGrant,
     request: ComputerForeground,
     signal: AbortSignal,
-    /** Clicking Allow inside desktop Pi Bot resets the HID idle clock; do not mistake it for user input in the target app. */
+    /** Clicking Allow inside desktop 心腹 resets the HID idle clock; do not mistake it for user input in the target app. */
     skipIdleWait = false,
   ): Promise<boolean> {
     run.context.executionClock?.pause("computer_user_activity");

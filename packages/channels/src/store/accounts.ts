@@ -118,7 +118,7 @@ export class ChannelAccountsRepo {
   setCursor(id: string, cursor: string | null) {
     this.db.prepare("UPDATE channel_accounts SET cursor = ? WHERE id = ?").run(cursor, id);
   }
-  /** Cascades to people, pairings and chat mappings; Pi Bot conversations are not touched. */
+  /** Cascades to people, pairings and chat mappings; 心腹 conversations are not touched. */
   remove(id: string) {
     this.db.prepare("DELETE FROM channel_accounts WHERE id = ?").run(id);
   }

@@ -21,13 +21,13 @@ export interface ExternalAgentLaunch {
   isolation: "sandbox" | "unisolated";
   /**
    * `program`: the user's installed agent (absolute path). `node`: a pinned adapter script run by
-   * Pi Bot's own runtime (Electron as Node), so the user needs no Node installation.
+   * 心腹的 own runtime (Electron as Node), so the user needs no Node installation.
    */
   program:
     | { kind: "program"; path: string; args: readonly string[] }
     | { kind: "node"; script: string; args: readonly string[] };
   cwd: string;
-  /** Explicit environment built by the caller; never Pi Bot's own keys. */
+  /** Explicit environment built by the caller; never 心腹的 own keys. */
   env: NodeJS.ProcessEnv;
   sandbox: Omit<ExternalAgentSandboxInput, "signal" | "platform">;
   tempDir: string;
@@ -87,7 +87,7 @@ export async function startExternalAgent(
   const canonicalRoots = await Promise.all(roots.map((root) => checkedRoot(resolve(root))));
   if (!canonicalRoots.some((root) => within(root, cwd))) throw new ExecError("outside_workplace");
   // Linux leaves empty placeholders for denied names; note what is absent before the sandbox
-  // (and Pi Bot's agent folders) exist, and remove what is still empty once the agent stops.
+  // (and 心腹的 agent folders) exist, and remove what is still empty once the agent stops.
   const placeholders =
     options.platform === "linux"
       ? await recordAgentPlaceholders(canonicalRoots, options.placeholderLedger)

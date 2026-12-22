@@ -163,7 +163,7 @@ async function runApprovalAction(
         await updateApprovalNotice({
           computerId,
           approvalId,
-          title: "Pi Bot",
+          title: "心腹",
           body: t("approvalNotifyNeedsUnlock"),
           danger: true,
         });
@@ -176,7 +176,7 @@ async function runApprovalAction(
           await updateApprovalNotice({
             computerId,
             approvalId,
-            title: "Pi Bot",
+            title: "心腹",
             body: t("approvalNotifyNeedsUnlock"),
             danger: true,
           });
@@ -218,7 +218,7 @@ async function runApprovalAction(
         identifier: input.notificationId,
         computerId,
         approvalId,
-        title: "Pi Bot",
+        title: "心腹",
         body: t(offline ? "approvalNotifyOffline" : "approvalNotifyFailed"),
       }).catch(() => undefined);
     }

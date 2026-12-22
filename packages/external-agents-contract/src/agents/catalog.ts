@@ -1,5 +1,5 @@
 /*
- * The external agents Pi Bot knows how to run and what each one needs from
+ * The external agents 心腹 knows how to run and what each one needs from
  * the sandbox. The allowances were measured with each agent running in the sandbox;
  * execution re-checks every entry against its own fixed exception list, so this table can narrow
  * the boundary for an agent but never open a path execution does not already allow it to open.
@@ -67,7 +67,7 @@ export interface AgentDescriptor {
   /**
    * A Node program published as this npm package (`bin` relative to the package folder). Detection
    * accepts only that package's own entry, never another program of the same command name, and it
-   * runs on Pi Bot's own Node: an app started from the Dock has no Node on PATH, and the user's own
+   * runs on 心腹的 own Node: an app started from the Dock has no Node on PATH, and the user's own
    * may be older than the program needs.
    */
   nodePackage?: { name: string; bin: string; standalone?: boolean };
@@ -78,7 +78,7 @@ export interface AgentDescriptor {
     | { kind: "native"; args: readonly string[] }
     | { kind: "adapter"; adapter: AdapterPackage };
   installUrl: string;
-  /** The terminal command the user runs to sign in; Pi Bot never runs or proxies it. */
+  /** The terminal command the user runs to sign in; 心腹 never runs or proxies it. */
   loginCommand: string;
   /** First supported version of the executable. Omit when a floor has not been established. */
   minimumVersion?: string;
@@ -91,7 +91,7 @@ export interface AgentDescriptor {
   /** ACP permission mode for a topic without a saved choice. */
   defaultMode?: string;
   allowances: Partial<Record<"darwin" | "linux" | "win32", AgentAllowances>>;
-  /** macOS / Linux: Pi Bot explains which commands reach its approval gate. */
+  /** macOS / Linux: 心腹 explains which commands reach its approval gate. */
   codexCommandApprovals?: boolean;
   /**
    * Protected folders (home-relative) the agent lists at every turn without needing them: their
@@ -114,7 +114,7 @@ const cursorNetwork = ["api2.cursor.sh", "*.cursor.sh", "cursor.com", "*.cursor.
 /**
  * OpenCode reaches whichever provider the user configured. Its own service and model list, plus
  * the providers the owner uses with it (2026-11-14: OpenRouter, DeepSeek). Another provider needs
- * a custom agent command with its domains, until Pi Bot reads OpenCode's provider settings.
+ * a custom agent command with its domains, until 心腹 reads OpenCode's provider settings.
  */
 const opencodeNetwork = [
   "opencode.ai",
@@ -259,7 +259,7 @@ export const AGENTS: readonly AgentDescriptor[] = [
     // Only the unambiguous name: a bare `agent` on PATH may be any program (security review S5).
     commands: ["cursor-agent"],
     // It updates itself in the background into ~/.local/share/cursor-agent, which the sandbox
-    // keeps read-only; the user updates it outside Pi Bot instead (2026-11-14).
+    // keeps read-only; the user updates it outside 心腹 instead (2026-11-14).
     launch: { kind: "native", args: ["--sandbox", "disabled", "--disable-auto-update", "acp"] },
     installUrl: "https://cursor.com/cli",
     loginCommand: "cursor-agent login",
@@ -383,7 +383,7 @@ export const AGENTS: readonly AgentDescriptor[] = [
     nodePackage: { name: "@deepseek-ai/dsh", bin: "lib/bin.js" },
     preview: true,
     // Its built-in `acp` profile serves ACP on stdio; the launch environment turns off its own
-    // sandbox inside Pi Bot's and its usage telemetry (acp/launch.ts).
+    // sandbox inside 心腹的 and its usage telemetry (acp/launch.ts).
     launch: { kind: "native", args: ["--profile", "acp"] },
     installUrl: "https://github.com/deepseek-ai/deepseek-harness#readme",
     // Its web app asks for the DeepSeek API key on first start and saves it in ~/.dsh.

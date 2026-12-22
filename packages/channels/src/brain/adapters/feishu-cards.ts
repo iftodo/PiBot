@@ -32,7 +32,7 @@ function buttonType(button: OutboundButton): "primary" | "danger" | "default" {
 
 /**
  * Builds a Feishu interactive card payload for replies, approvals, notices, and pickers.
- * Keeps Bot identity in the card header and maps Pi Bot action buttons to card callbacks.
+ * Keeps Bot identity in the card header and maps 心腹 action buttons to card callbacks.
  */
 export function buildFeishuCard(
   message: OutboundMessage,

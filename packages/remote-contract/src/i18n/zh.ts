@@ -15,7 +15,7 @@ export const remoteZh = {
   "remote.locations.trust": "信任此指纹",
   "remote.locations.instructions": "打开说明",
   "remote.locations.last": "上次连接：{time}",
-  "remote.locations.removeFiles": "同时从工作位置删除 Pi Bot 安装的文件",
+  "remote.locations.removeFiles": "同时从工作位置删除 心腹 安装的文件",
   "remote.locations.remove": "移除",
   "remote.locations.disconnect": "断开",
   "remote.locations.reconnect": "重新连接",
@@ -37,10 +37,10 @@ export const remoteZh = {
   "remote.locations.failure.offline": "没能连上这个工作位置。检查网络和设备状态后再试。",
   "remote.locations.failure.unsupported": "这台设备的系统或处理器还不支持。",
   "remote.locations.failure.asset_unavailable":
-    "没有找到与这版 Pi Bot 匹配的工作位置安装文件。请检查网络，或更新 Pi Bot 后再试。",
+    "没有找到与这版 心腹 匹配的工作位置安装文件。请检查网络，或更新 心腹 后再试。",
   "remote.locations.failure.install_failed":
     "安装没完成。请检查设备的用户目录能否写入、磁盘空间是否足够，再重试。",
-  "remote.locations.failure.local_only": "请在这台电脑上的 Pi Bot 里设置工作位置。",
+  "remote.locations.failure.local_only": "请在这台电脑上的 心腹 里设置工作位置。",
   "remote.locations.failure.busy": "这个工作位置正在处理中，请稍后重试。",
   "remote.locations.failure.capacity": "已经添加了 16 个工作位置。移除一个后就能再添加。",
   "remote.resident.usePhone": "未检测到交互式终端。请用手机配对并在手机上设置主机。",
@@ -128,10 +128,10 @@ export const remoteZh = {
   "remote.error.runnerPairStartFailed":
     "没能生成另一台电脑的配对码。请确认设备连接已开启，再试一次。",
   "remote.runner.role": "让 Bot 在另一台电脑或服务器上工作。",
-  "remote.runner.download": "在另一台设备上安装并打开 Pi Bot Runner。",
+  "remote.runner.download": "在另一台设备上安装并打开 心腹 Runner。",
   "remote.runner.openTray":
-    "在 Mac 菜单栏或 Windows 任务栏的 Pi Bot Runner 图标菜单里选「配对…」。",
-  "remote.runner.pasteCode": "复制下面的配对码，再粘贴到另一台设备上的 Pi Bot Runner。",
+    "在 Mac 菜单栏或 Windows 任务栏的 心腹 Runner 图标菜单里选「配对…」。",
+  "remote.runner.pasteCode": "复制下面的配对码，再粘贴到另一台设备上的 心腹 Runner。",
   "remote.runner.creating": "正在生成配对码…",
   "remote.privacyDetails": "隐私详情",
   "remote.disclosureDetails":
@@ -148,10 +148,10 @@ export const remoteZh = {
   "remote.runner.drainFailed": "工作位置连接尚未安全关闭，正在重试清理",
   "remote.error.pairUnavailable": "设备连接还在准备中。请稍候，再试一次。",
   "remote.error.pairFailed":
-    "配对未完成。请保持另一台电脑上的 Pi Bot Runner 开启，再用新的配对码试一次。",
+    "配对未完成。请保持另一台电脑上的 心腹 Runner 开启，再用新的配对码试一次。",
   "remote.error.phonePairFailed": "没能生成手机配对码。请检查这台电脑能否上网，再试一次。",
   "remote.error.pairRelayMismatch":
-    "另一台电脑使用了不同的转发服务。请在这里生成配对码，再粘贴到另一台设备上的 Pi Bot Runner。",
+    "另一台电脑使用了不同的转发服务。请在这里生成配对码，再粘贴到另一台设备上的 心腹 Runner。",
   "remote.error.pairInvalid": "配对码格式不正确。请重新复制工作位置显示的完整配对码。",
   "remote.error.revocationPending": "本机已拒绝此设备连接，中继撤销尚未完成。请重试撤销。",
   "remote.error.revocationPending.runner":
@@ -214,7 +214,7 @@ export const remoteZh = {
     "本机已拒绝此手机连接，中继凭证撤销尚未完成。可重试撤销，或选择「仍然移除」。",
   "remote.removeAnyway": "仍然移除",
   "remote.removeAnywayConfirm.runner":
-    "本机已拒绝另一台设备连接。移除后，本机会停止尝试通知它，并清除本机的配对信息。对方设备可能仍显示旧配对，可在它的 Pi Bot Runner 菜单里点「解除配对…」。Linux 上可按设备设置指南解除配对。",
+    "本机已拒绝另一台设备连接。移除后，本机会停止尝试通知它，并清除本机的配对信息。对方设备可能仍显示旧配对，可在它的 心腹 Runner 菜单里点「解除配对…」。Linux 上可按设备设置指南解除配对。",
   "remote.removeAnywayConfirm.phone":
     "中继凭证撤销尚未完成。移除后将停止重试撤销、停用本机房间并删除本机配对凭据，保留审计记录。手机可能仍保留此配对，请在手机上解除配对。本机信任已撤销，它无法再连接此电脑。仍然移除？",
   "audit.actor.phone": "手机",
@@ -224,7 +224,7 @@ export const remoteZh = {
     "在配对的手机上对话、查看任务和处理审批；工作位置是让 Bot 去干活的另一台电脑。电脑需要在线。",
   "remote.enabled": "允许已配对设备连接",
   "remote.disclosure":
-    "开启后，Pi Bot 可以通过互联网连接已配对的设备。设备发送的内容经过加密，转发服务读不到其中的内容。",
+    "开启后，心腹 可以通过互联网连接已配对的设备。设备发送的内容经过加密，转发服务读不到其中的内容。",
   "remote.consent": "我了解发送的数据和接收方",
   "remote.relay": "中继服务",
   "remote.officialAddress": "官方中继：{url}（运行在 Cloudflare；内容端到端加密，中继看不到）",
@@ -234,7 +234,7 @@ export const remoteZh = {
   "remote.direct.mode": "直连方式",
   "remote.direct.lan": "仅同一网络直连",
   "remote.direct.stun": "跨网络直连（自动）",
-  "remote.direct.scope": "Pi Bot 会自动尝试直连。你可以选择是否在设备使用不同网络时也尝试直连。",
+  "remote.direct.scope": "心腹 会自动尝试直连。你可以选择是否在设备使用不同网络时也尝试直连。",
   "remote.stun.address": "公网地址查询服务（STUN）",
   "remote.stun.disclosure":
     "打洞直连前，要向公开的 STUN 服务查询本机的公网地址。「自动」会同时问 Cloudflare 和哔哩哔哩，用当前网络下更快的那个；选了某一家或自定义地址就只问它。点「测速」才会测，每家各查询一次。查询服务只能看到你的公网地址，不经手聊天或文件。",
@@ -247,9 +247,9 @@ export const remoteZh = {
   "remote.stun.ms": "{ms} 毫秒",
   "remote.stun.noAnswer": "没有响应",
   "remote.stun.unansweredProxy":
-    "刚才两家查询服务都没有回应。这台电脑开着代理或 VPN（TUN 模式），它多半没有转发这类网络包，跨网络直连暂时用不了。手机和电脑仍经中继连接，功能都能用，只是可能慢一点。想直连的话，在代理里放行 UDP 或让 Pi Bot 直连，或者让两台设备连同一个网络。",
+    "刚才两家查询服务都没有回应。这台电脑开着代理或 VPN（TUN 模式），它多半没有转发这类网络包，跨网络直连暂时用不了。手机和电脑仍经中继连接，功能都能用，只是可能慢一点。想直连的话，在代理里放行 UDP 或让 心腹 直连，或者让两台设备连同一个网络。",
   "remote.stun.unansweredNetwork":
-    "刚才两家查询服务都没有回应，常见原因是电脑刚唤醒、网络还没就绪，或当前网络拦了这类网络包。Pi Bot 稍后会自动再试；在这之前手机和电脑经中继连接，功能都能用。",
+    "刚才两家查询服务都没有回应，常见原因是电脑刚唤醒、网络还没就绪，或当前网络拦了这类网络包。心腹 稍后会自动再试；在这之前手机和电脑经中继连接，功能都能用。",
   "remote.stun.invalid": "请输入 stun:主机[:端口]，不含用户名、密码、路径或查询参数。",
   "remote.stun.privacy": "隐私账本 · 外连清单",
   "remote.stun.inventory":
@@ -311,9 +311,9 @@ export const remoteZh = {
   "remote.relayReason.detail.lan_only":
     "当前直连方式设为「仅同一网络直连」，跨网络时不会尝试直连。允许打洞后会向公网地址查询服务（STUN）查询公网地址（不经手聊天或文件），并自动重试直连。",
   "remote.relayReason.detail.local_tun_proxy":
-    "检测到这台电脑开启了本地代理或 VPN（虚拟网卡），可能拦截了设备直连。可在代理或 VPN 中将 Pi Bot 设为直连或绕过，目前仍通过加密中继正常使用。",
+    "检测到这台电脑开启了本地代理或 VPN（虚拟网卡），可能拦截了设备直连。可在代理或 VPN 中将 心腹 设为直连或绕过，目前仍通过加密中继正常使用。",
   "remote.relayReason.detail.peer_vpn_active":
-    "手机端开启了 VPN 或代理，可能拦截了设备直连。可在手机的 VPN 中绕过 Pi Bot 或局域网，目前仍通过加密中继正常使用。",
+    "手机端开启了 VPN 或代理，可能拦截了设备直连。可在手机的 VPN 中绕过 心腹 或局域网，目前仍通过加密中继正常使用。",
   "remote.relayReason.detail.stun_failed":
     "未能获取公网地址，当前网络可能拦截了地址发现。设备仍可照常使用，直连会自动继续重试。",
   "remote.relayReason.detail.different_subnet":
@@ -337,7 +337,7 @@ export const remoteZh = {
   "remote.revokeConfirm": "撤销后这台设备将无法连接。确认撤销？",
   "remote.confirmRevoke": "确认撤销",
   "remote.cancel": "取消",
-  "remote.scan": "用手机 Pi Bot 扫描二维码",
+  "remote.scan": "用手机 心腹 扫描二维码",
   "remote.expires": "剩余 {seconds} 秒",
   "remote.securityCode": "安全码 {code}，请与手机上的数字核对。",
   "remote.pairEnded": "配对已结束，请重新添加。",
@@ -385,22 +385,22 @@ export const remoteZh = {
   "remote.phoneControl.allow": "允许 Bot 操作这台手机",
   "remote.phoneControl.allowNamed": "允许 Bot 操作：{name}",
   "remote.phoneControl.viaConnectionTool": "经电脑连接",
-  "remote.phoneControl.viaApp": "Pi Bot 手机 App",
-  "remote.phoneControl.iosUnsupported": "iPhone 无法通过 Pi Bot 手机 App 操作",
+  "remote.phoneControl.viaApp": "心腹 手机 App",
+  "remote.phoneControl.iosUnsupported": "iPhone 无法通过 心腹 手机 App 操作",
   "remote.phoneControl.offline": "不在线",
-  "remote.phoneControl.noteCode.offline": "不在线，请打开手机上的 Pi Bot",
-  "remote.phoneControl.noteCode.build_unsupported": "这台手机上的 Pi Bot 版本不支持被操作",
-  "remote.phoneControl.noteCode.switch_off": "请在手机 Pi Bot 里打开「让 Bot 操作这台手机」",
-  "remote.phoneControl.noteCode.accessibility_off": "请在手机的无障碍设置里开启 Pi Bot",
-  "remote.phoneControl.noteCode.ios_unsupported": "iPhone 无法通过 Pi Bot 手机 App 操作",
+  "remote.phoneControl.noteCode.offline": "不在线，请打开手机上的 心腹",
+  "remote.phoneControl.noteCode.build_unsupported": "这台手机上的 心腹 版本不支持被操作",
+  "remote.phoneControl.noteCode.switch_off": "请在手机 心腹 里打开「让 Bot 操作这台手机」",
+  "remote.phoneControl.noteCode.accessibility_off": "请在手机的无障碍设置里开启 心腹",
+  "remote.phoneControl.noteCode.ios_unsupported": "iPhone 无法通过 心腹 手机 App 操作",
   "remote.phoneControl.lastUsed": "最近使用：{time}",
   "remote.phoneControl.empty": "还没有可操作的手机。",
   "remote.phoneControl.connectionTool": "电脑上的手机连接工具",
   "remote.phoneControl.connectionToolDescription": "用电脑连接的手机（iPhone / USB 连接的安卓）",
   "remote.phoneControl.connectionToolConsent":
-    "Bot 第一次用手机时，Pi Bot 会在自己的沙箱外用你的电脑账号启动这个第三方工具，只用它读屏、点按、输入、滑动和打开 App。付款时，它可能在自己的窗口里再问一次，需要你亲自确认。请保留工具默认的「只拦付款」，其余仍由 Pi Bot 的确认卡来问。工具默认开启匿名使用统计，可在它自己的设置里关闭。也可以在工具自己的窗口里停止。要撤回，回到这里关掉「电脑上的手机连接工具」。",
+    "Bot 第一次用手机时，心腹 会在自己的沙箱外用你的电脑账号启动这个第三方工具，只用它读屏、点按、输入、滑动和打开 App。付款时，它可能在自己的窗口里再问一次，需要你亲自确认。请保留工具默认的「只拦付款」，其余仍由 心腹 的确认卡来问。工具默认开启匿名使用统计，可在它自己的设置里关闭。也可以在工具自己的窗口里停止。要撤回，回到这里关掉「电脑上的手机连接工具」。",
   "remote.phoneControl.setupPair":
-    "安装 Pi Bot 安卓 App（官网版），并在本页上方点「添加设备」配对。",
+    "安装 心腹 安卓 App（官网版），并在本页上方点「添加设备」配对。",
   "remote.phoneControl.setupPairLink": "添加设备",
   "remote.phoneControl.setupEnable": "在手机上打开「让 Bot 操作这台手机」。",
   "remote.phoneControl.setupPaired": "已配对 {name}",
@@ -411,7 +411,7 @@ export const remoteZh = {
     "电脑上装有手机连接工具时，可以操作 iPhone 屏幕。发信息、设闹钟等固定动作用快捷指令完成，在手机「设备」页的「能力」里添加。",
   "remote.phoneControl.confirmTitle": "允许 Bot 操作「{name}」？",
   "remote.phoneControl.confirmBody":
-    "能做什么：看这台手机当前的屏幕（包括通知和弹窗），点按、输入、滑动、返回、打开 App。\n每次都会问你：发送、付款、删除、下单、打电话、安装、打开外部链接、改设置。\n永远不碰：银行、钱包、支付、密码管理类 App，以及密码和验证码输入框。\n怎么停：在 Pi Bot 里停止这一轮；也可以在手机上按停止，或直接触摸手机让它先暂停，点「继续」再接着做。\n在哪撤回：设置 › 远程访问 › Bot 操作手机，关掉这个开关。",
+    "能做什么：看这台手机当前的屏幕（包括通知和弹窗），点按、输入、滑动、返回、打开 App。\n每次都会问你：发送、付款、删除、下单、打电话、安装、打开外部链接、改设置。\n永远不碰：银行、钱包、支付、密码管理类 App，以及密码和验证码输入框。\n怎么停：在 心腹 里停止这一轮；也可以在手机上按停止，或直接触摸手机让它先暂停，点「继续」再接着做。\n在哪撤回：设置 › 远程访问 › Bot 操作手机，关掉这个开关。",
   "remote.phoneControl.confirmAllow": "允许",
   "remote.phoneControl.cancel": "取消",
   "remote.phoneControl.card.screen": "{bot} 想查看手机「{phone}」的屏幕",
@@ -421,7 +421,7 @@ export const remoteZh = {
   "remote.phoneControl.card.lead":
     "只允许上面这一步，Bot 会看到这台手机屏幕上的内容；发送、付款、删除这类步骤还会单独问你。",
   "remote.phoneControl.card.riskLead":
-    "这一步会{risks}，每次都要你确认。请对照截图看清目标；批准后 Pi Bot 会重新读屏，屏幕变了就不执行。",
+    "这一步会{risks}，每次都要你确认。请对照截图看清目标；批准后 心腹 会重新读屏，屏幕变了就不执行。",
   "remote.phoneControl.card.connectionTool":
     "这台手机由电脑上的手机连接工具操作。付款时，这个第三方工具可能在自己的窗口里再问一次，需要你亲自确认。",
   "remote.phoneControl.card.phone": "手机",
@@ -463,7 +463,7 @@ export const remoteZh = {
   "policy.reason.phone_commit_confirmation":
     "这一步会发送、付款、删除或做出其他承诺，每次都要你确认",
   "policy.reason.phone_finance_app": "银行、钱包、支付和密码类 App 不允许 Bot 操作",
-  "policy.reason.phone_protected_app": "Bot 不在 Pi Bot 自身、权限弹窗或安装器里操作",
+  "policy.reason.phone_protected_app": "Bot 不在 心腹 自身、权限弹窗或安装器里操作",
   "policy.reason.phone_secret_field": "Bot 不在密码、PIN 或验证码输入框里输入",
   "policy.reason.phone_unsafe_link": "这类链接 Bot 一律不打开",
   "policy.reason.phone_not_allowed": "你还没有允许 Bot 操作这台手机",
@@ -476,7 +476,7 @@ export const remoteZh = {
   "remote.phoneShortcut.card.title": "{bot} 想在 iPhone「{phone}」上运行快捷指令：{action}",
   "remote.phoneShortcut.card.riskyTitle": "{bot} 想在 iPhone「{phone}」上{action}",
   "remote.phoneShortcut.card.lead":
-    "通过 iPhone 上的固定快捷指令执行，不读屏、不任意点击。可在 iPhone 的 Pi Bot 中关闭或随时在「快捷指令」App 中删除。",
+    "通过 iPhone 上的固定快捷指令执行，不读屏、不任意点击。可在 iPhone 的 心腹 中关闭或随时在「快捷指令」App 中删除。",
   "remote.phoneShortcut.card.riskLead":
     "发信息每次都要你确认，批准后还会在 iPhone 上再确认一次才会发出。",
   "remote.phoneShortcut.card.phone": "iPhone",

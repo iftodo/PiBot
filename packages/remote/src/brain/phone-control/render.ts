@@ -92,7 +92,7 @@ function protectedText(screen: PhoneScreen) {
     return "The phone is asking for a permission. Only the user may answer it: ask them to choose on the phone, then read the screen again. Do not go home. / 手机弹出了权限请求，只能由用户自己选：请用户在手机上选择后再读屏幕，不要回到主屏幕。";
   if (id.endsWith("packageinstaller"))
     return "The app installer is in front. Only the user may install or remove apps: ask them to finish it on the phone, then read the screen again. / 前台是安装器，安装或卸载只能由用户自己完成：请用户在手机上处理后再读屏幕。";
-  return "Pi Bot itself is in front, and Bots do not act in it. Open the app you need with open_app. / 前台是 Pi Bot 自己，Bot 不在里面操作：用 open_app 打开需要的 App。";
+  return "心腹 itself is in front, and Bots do not act in it. Open the app you need with open_app. / 前台是 心腹 自己，Bot 不在里面操作：用 open_app 打开需要的 App。";
 }
 
 /** The screen as text for the model: one line per element, then loose text. */
@@ -107,7 +107,7 @@ export function screenText(screen: PhoneScreen, phone: ControlledPhone) {
   ].join(" · ");
   if (screen.blocked && isProtectedPhoneApp(screen.app)) return `${head}\n${protectedText(screen)}`;
   if (screen.blocked)
-    return `${head}\nThe app in front is a banking, wallet, payment or password app. Pi Bot hides it from Bots and will not act in it: go home, or ask the user to do this part themselves. / 前台是银行、钱包、支付或密码类 App：Pi Bot 对 Bot 隐藏它，也不会在里面操作。请回到主屏幕，或请用户自己完成这一步。`;
+    return `${head}\nThe app in front is a banking, wallet, payment or password app. 心腹 hides it from Bots and will not act in it: go home, or ask the user to do this part themselves. / 前台是银行、钱包、支付或密码类 App：心腹 对 Bot 隐藏它，也不会在里面操作。请回到主屏幕，或请用户自己完成这一步。`;
   const lines = screen.elements.map(
     (element) =>
       `[${element.id}] ${element.role} ${quote(element.text)}${element.at ? ` @${element.at.x},${element.at.y}` : ""}${element.states.length ? ` ${element.states.join(" ")}` : ""}`,
@@ -136,7 +136,7 @@ function toolPhoneId(phone: ControlledPhone) {
 }
 
 function phoneRoute(phone: ControlledPhone) {
-  return phone.driver === "pinky" ? "phone connection tool on this computer" : "Pi Bot phone app";
+  return phone.driver === "pinky" ? "phone connection tool on this computer" : "心腹 phone app";
 }
 
 /** Phones a call could mean, for the model to pick one by id. */

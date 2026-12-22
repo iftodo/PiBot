@@ -1,9 +1,9 @@
 // Derived from nicobailon/pi-mcp-adapter@5.3.1 (commit efe943e637e503e10af382d0ace1aec834989c69), MIT.
 // Copyright (c) 2026 Nico Bailon. Full license: packages/agent/src/mcp/adapter/LICENSE.
-// Modified by Pi Bot: reduced to combineAbortSignals; host lifecycle callbacks and raw console error output removed.
+// Modified by 心腹: reduced to combineAbortSignals; host lifecycle callbacks and raw console error output removed.
 // Upstream file: runtime-owner.ts
 // Cut: createMcpRuntimeOwner and isAbortError — the pi runtime owner (and its
-// console.error reporting of raw cleanup errors) has no Pi Bot caller; the
+// console.error reporting of raw cleanup errors) has no 心腹 caller; the
 // brain pool owns lifetimes and reports through structured logging.
 
 export function combineAbortSignals(

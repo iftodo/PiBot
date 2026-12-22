@@ -4,7 +4,7 @@ import { abortable } from "../../core/abort.ts";
 import { LEGACY_OUTPUT_ROOTS, OUTPUT_ROOT_SEGMENTS } from "./workflow-folder.ts";
 
 /**
- * Outputs moved from `<primary>/Pi Bot 产出` (and the
+ * Outputs moved from `<primary>/心腹 产出` (and the
  * older English spellings) to `<primary>/.pibot/out`. The first time a folder is used after the
  * upgrade, each entry is renamed into the new root. Only renames on the same file system: nothing
  * is copied, an existing name in the new root is left where it was, and any symbolic link or

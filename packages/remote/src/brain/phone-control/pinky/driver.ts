@@ -10,8 +10,8 @@ import {
 import type { PinkyClient } from "./client.ts";
 import { type PinkyReply, pinkyScreen, pinkyStatus } from "./parse.ts";
 
-/** Shown to the person in Pinky as the task of every lease Pi Bot holds. */
-const TASK = "Pi Bot";
+/** Shown to the person in Pinky as the task of every lease 心腹 holds. */
+const TASK = "心腹";
 /** Pinky picks the phone itself: the one online, when exactly one is. */
 export const PINKY_ANY_PHONE = "pinky:*";
 const prefix = "pinky:";
@@ -75,7 +75,7 @@ function pinkyStep(step: PhoneAction): { tool: string; args: Record<string, unkn
 
 /**
  * Operates phones through a locally running Pinky (docs/mcp.md). Pinky's own gateway still
- * applies its rules (payments ask in Pinky's window, which no tool can answer); Pi Bot's common
+ * applies its rules (payments ask in Pinky's window, which no tool can answer); 心腹的 common
  * layer has already judged and asked before a step reaches this driver.
  */
 export function pinkyDriver(deps: PinkyDriverDeps): {
@@ -100,7 +100,7 @@ export function pinkyDriver(deps: PinkyDriverDeps): {
     return phone === PINKY_ANY_PHONE ? undefined : phone.slice(prefix.length);
   };
 
-  /** Leases the phone for Pi Bot's task; returns its device name and the connect reply. */
+  /** Leases the phone for 心腹的 task; returns its device name and the connect reply. */
   async function lease(phone: string, signal: AbortSignal) {
     const name = device(phone);
     if (name && leased.has(name)) return { name, reply: undefined };
@@ -118,7 +118,7 @@ export function pinkyDriver(deps: PinkyDriverDeps): {
       connectApproval = reply.fields.approval_id;
       throw new PhoneControlError(
         "needs_person",
-        `The phone connection tool is asking to let Pi Bot connect. Ask the user to click Allow in the tool's own window, then try again. / 电脑上的手机连接工具正在请求允许 Pi Bot 连接。请用户在工具自己的窗口里点击「允许」，再试一次。\n${unbranded(reply.text)}`,
+        `The phone connection tool is asking to let 心腹 connect. Ask the user to click Allow in the tool's own window, then try again. / 电脑上的手机连接工具正在请求允许 心腹 连接。请用户在工具自己的窗口里点击「允许」，再试一次。\n${unbranded(reply.text)}`,
       );
     }
     connectApproval = undefined;
@@ -242,7 +242,7 @@ export function pinkyDriver(deps: PinkyDriverDeps): {
     driver,
     async release() {
       for (const name of leased)
-        await client.releaseCall({ outcome: "done", summary: "Pi Bot finished", device: name });
+        await client.releaseCall({ outcome: "done", summary: "心腹 finished", device: name });
     },
   };
 }

@@ -6,7 +6,7 @@ import { type AliasFileSystem, ExecError, type RunCommandOptions } from "../core
 import { scanCommandAliases } from "./alias-scan.ts";
 
 /**
- * Identity proof for a directory Pi Bot itself manages (a Bot's attachments folder), for reads
+ * Identity proof for a directory 心腹 itself manages (a Bot's attachments folder), for reads
  * that have no policy-approved workspace boundary to take root identities from.
  */
 export async function directoryIdentity(path: string) {

@@ -155,8 +155,8 @@ function UpdateStatus({
           onClick: () => {
             const url =
               toBuiltinLanguage(language) === "zh"
-                ? "https://pibot.space/cn/download/"
-                : "https://pibot.space/en/download/";
+                ? "https://xinfu.mofa.work/cn/download/"
+                : "https://xinfu.mofa.work/en/download/";
             window.open(url, "_blank", "noopener,noreferrer");
           },
         };

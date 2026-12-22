@@ -52,7 +52,7 @@ export interface ConnectorToolPage {
   nextCursor?: string;
 }
 
-/** Request `_meta` entry carrying Pi Bot's idempotency key of one intended operation. */
+/** Request `_meta` entry carrying 心腹的 idempotency key of one intended operation. */
 export const IDEMPOTENCY_KEY_META = "pibot/idempotencyKey";
 /** Trusted built-in stdio services only: asks the owning connector to enter needs_auth. */
 export const CONNECTOR_AUTH_REQUIRED_META = "pibot/authRequired";
@@ -124,7 +124,7 @@ export interface ConnectorConnection {
     args: Record<string, unknown>;
     signal: AbortSignal;
     /**
-     * Pi Bot's idempotency key of this operation, sent as request `_meta`
+     * 心腹的 idempotency key of this operation, sent as request `_meta`
      * (`IDEMPOTENCY_KEY_META`) where the transport supports it; the same key means the same
      * intended operation.
      */
@@ -259,7 +259,7 @@ export class ConnectorCallError extends Error {
   }
 }
 
-/** Host-authored explanation from Pi Bot's network filter, separate from service output. */
+/** Host-authored explanation from 心腹的 network filter, separate from service output. */
 export class ConnectorNetworkBlockedError extends ConnectorCallError {
   readonly displayMessage: string;
 

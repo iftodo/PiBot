@@ -163,7 +163,7 @@ export async function startSandboxedServer(
     const checkedGrants = await Promise.all(grantedRoots.map((root) => checkedRoot(resolve(root))));
     if (checkedGrants.length && !checkedGrants.some((root) => within(root, serverCwd as string)))
       throw new ExecError("outside_workplace");
-    // Granted roots always sit inside the denied Pi Bot data tree (checked in the config) and the
+    // Granted roots always sit inside the denied 心腹 data tree (checked in the config) and the
     // sandbox re-allows exactly them, so a deny that is a strict ancestor of the grant holding the
     // cwd is the expected shape. Any other deny covering the cwd (a protected tree, or a deny at
     // or inside the grant) still refuses to start.

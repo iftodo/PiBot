@@ -79,7 +79,7 @@ function unconfirmedMode(agentId: ExternalAgentId, preferences: AgentPreferences
 
 /**
  * The preferences a session opens with: without an unconfirmed no-ask mode, and without a Codex
- * mode saved before Pi Bot hid the ones that cannot run in its sandbox.
+ * mode saved before 心腹 hid the ones that cannot run in its sandbox.
  */
 function workingPreferences(
   agentId: ExternalAgentId,
@@ -119,7 +119,7 @@ export class ExternalAgentsService {
   readonly sessions: AgentSessions;
   /** Work other Bots handed to an agent Bot, by the agent run doing it. */
   readonly delegations = new AgentDelegations();
-  /** Pi Bot's own MCP server for the agents' sessions. */
+  /** 心腹的 own MCP server for the agents' sessions. */
   readonly bridge: PibotBridge;
   private readonly accountStatuses = new Map<
     string,
@@ -445,7 +445,7 @@ export class ExternalAgentsService {
   private detecting?: Promise<AgentDetection>;
 
   /**
-   * The last result at once (memory, else the copy kept in Pi Bot's data) and a background
+   * The last result at once (memory, else the copy kept in 心腹的 data) and a background
    * refresh; `onChange` hears a refresh that differs. Without any earlier result it waits.
    */
   async detection(onChange: (result: AgentDetection) => void, refresh = false) {
@@ -717,7 +717,7 @@ export class ExternalAgentsService {
         modelId: null,
         thinkingLevel: "off",
         permissionOverrides: {},
-        // Optional extraction uses Pi Bot chat records, so requires separate user consent.
+        // Optional extraction uses 心腹 chat records, so requires separate user consent.
         memoryMode: "ask",
         memoryExtraction: false,
       });
@@ -898,7 +898,7 @@ export class ExternalAgentsService {
 
   private nativeArgs(agentId: ExternalAgentId, args: readonly string[], posixGuest = false) {
     if (this.deps.platform === "win32" && !posixGuest) return args;
-    // These flags were injected by Pi Bot to avoid nesting the vendor's protection.
+    // These flags were injected by 心腹 to avoid nesting the vendor's protection.
     if (agentId === "cursor")
       return args.filter((arg) => arg !== "--sandbox" && arg !== "disabled");
     if (agentId === "qwen")
@@ -953,7 +953,7 @@ export class ExternalAgentsService {
         ),
         ...(record.agentId === "claude"
           ? {
-              // Claude's own sandbox cannot nest in Pi Bot's; bypass mode stays unavailable.
+              // Claude's own sandbox cannot nest in 心腹的; bypass mode stays unavailable.
               sessionMeta: {
                 claudeCode: {
                   options:
@@ -962,7 +962,7 @@ export class ExternalAgentsService {
                       : CLAUDE_NATIVE_SESSION_OPTIONS,
                 },
               },
-              // "default" asks before edits and commands, so Pi Bot's policy decides them.
+              // "default" asks before edits and commands, so 心腹的 policy decides them.
               ...(input.isolation === "sandbox" ? { defaultMode: "default" } : {}),
             }
           : {}),
@@ -973,7 +973,7 @@ export class ExternalAgentsService {
       return this.sessions.open(options);
     };
     // No retry without Codex's profile: its default mode would start Codex's own sandbox, which
-    // cannot nest in Pi Bot's, and its full-access mode never asks. Failing is the honest result.
+    // cannot nest in 心腹的, and its full-access mode never asks. Failing is the honest result.
     const process = await open();
     this.sessionsRepo.save(key.botId, key.conversationId, {
       sessionId: process.sessionId,
@@ -1068,7 +1068,7 @@ export class ExternalAgentsService {
     return this.optionRefreshes.has(botId);
   }
 
-  /** No prompt or bridge token: discovery cannot execute a delegated Pi Bot action. */
+  /** No prompt or bridge token: discovery cannot execute a delegated 心腹 action. */
   refreshDefaultOptions(record: AgentBotRecord) {
     const options = this.bots.defaults(record.botId).options;
     if (
@@ -1215,7 +1215,7 @@ export class ExternalAgentsService {
     );
   }
 
-  /** A no-ask mode saved without a confirmation (before 0.1.3 asked), which Pi Bot does not apply. */
+  /** A no-ask mode saved without a confirmation (before 0.1.3 asked), which 心腹 does not apply. */
   modeNeedsConfirmation(botId: string, conversationId?: string): boolean {
     const agentId = this.bots.get(botId)?.agentId;
     if (!agentId) return false;
@@ -1227,9 +1227,9 @@ export class ExternalAgentsService {
   }
 
   /**
-   * Codex under Pi Bot's sandbox (macOS / Linux): its own sandboxed modes (Read-only, Workspace
-   * access, Auto review) fail every command, because Codex's sandbox cannot nest in Pi Bot's
-   * (`sandbox_apply: Operation not permitted`). Pi Bot offers its own permission
+   * Codex under 心腹的 sandbox (macOS / Linux): its own sandboxed modes (Read-only, Workspace
+   * access, Auto review) fail every command, because Codex's sandbox cannot nest in 心腹的
+   * (`sandbox_apply: Operation not permitted`). 心腹 offers its own permission
    * profile under a readable name.
    */
   private present(botId: string, options: AgentSessionOptions): AgentSessionOptions {
@@ -1240,7 +1240,7 @@ export class ExternalAgentsService {
         settings: options.settings.filter(({ configId }) => configId !== "auto_approve"),
       };
     if (agentId !== "codex") return options;
-    // Native review does not accept per-turn policy overrides. Pi Bot's own review remains available.
+    // Native review does not accept per-turn policy overrides. 心腹的 own review remains available.
     const presented = {
       ...options,
       commands: options.commands.filter(({ name }) => !/^review(?:-branch|-commit)?$/.test(name)),
@@ -1257,7 +1257,7 @@ export class ExternalAgentsService {
         options: [
           {
             ...profile,
-            name: zh ? "Pi Bot 沙箱（命令审批）" : "Pi Bot sandbox (command approvals)",
+            name: zh ? "心腹 沙箱（命令审批）" : "心腹 sandbox (command approvals)",
           },
         ],
       },

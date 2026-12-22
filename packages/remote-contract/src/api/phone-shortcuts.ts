@@ -35,7 +35,7 @@ export const PhoneShortcutMediaCommandSchema = z.enum([
 export type PhoneShortcutMediaCommand = z.infer<typeof PhoneShortcutMediaCommandSchema>;
 
 /** Where the signed .shortcut files live for one-tap install on iPhone. */
-export const PHONE_SHORTCUT_INSTALL_BASE_URL = "https://pibot.space/shortcuts";
+export const PHONE_SHORTCUT_INSTALL_BASE_URL = "https://xinfu.mofa.work/shortcuts";
 
 export interface PhoneShortcutSpec {
   action: PhoneShortcutAction;
@@ -52,56 +52,56 @@ export interface PhoneShortcutSpec {
 export const PHONE_SHORTCUT_SPECS: Readonly<Record<PhoneShortcutAction, PhoneShortcutSpec>> = {
   send_message: {
     action: "send_message",
-    shortcutName: "Pi Bot Send Message",
+    shortcutName: "心腹 Send Message",
     plistFile: "pi-bot-send-message.shortcut.plist",
     risks: ["send"],
     confirmsOnPhone: true,
   },
   open_app: {
     action: "open_app",
-    shortcutName: "Pi Bot Open App",
+    shortcutName: "心腹 Open App",
     plistFile: "pi-bot-open-app.shortcut.plist",
     risks: [],
   },
   create_reminder: {
     action: "create_reminder",
-    shortcutName: "Pi Bot Add Reminder",
+    shortcutName: "心腹 Add Reminder",
     plistFile: "pi-bot-add-reminder.shortcut.plist",
     risks: [],
   },
   create_calendar_event: {
     action: "create_calendar_event",
-    shortcutName: "Pi Bot Add Event",
+    shortcutName: "心腹 Add Event",
     plistFile: "pi-bot-add-event.shortcut.plist",
     risks: [],
   },
   media_playback: {
     action: "media_playback",
-    shortcutName: "Pi Bot Music",
+    shortcutName: "心腹 Music",
     plistFile: "pi-bot-music.shortcut.plist",
     risks: [],
   },
   open_url: {
     action: "open_url",
-    shortcutName: "Pi Bot Open URL",
+    shortcutName: "心腹 Open URL",
     plistFile: "pi-bot-open-url.shortcut.plist",
     risks: [],
   },
   set_alarm: {
     action: "set_alarm",
-    shortcutName: "Pi Bot Set Alarm",
+    shortcutName: "心腹 Set Alarm",
     plistFile: "pi-bot-set-alarm.shortcut.plist",
     risks: [],
   },
   set_timer: {
     action: "set_timer",
-    shortcutName: "Pi Bot Set Timer",
+    shortcutName: "心腹 Set Timer",
     plistFile: "pi-bot-set-timer.shortcut.plist",
     risks: [],
   },
   set_dnd: {
     action: "set_dnd",
-    shortcutName: "Pi Bot Do Not Disturb",
+    shortcutName: "心腹 Do Not Disturb",
     plistFile: "pi-bot-set-dnd.shortcut.plist",
     risks: [],
   },

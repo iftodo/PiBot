@@ -1,11 +1,11 @@
 /**
- * On chat-completions APIs Pi Bot's runtime state travels as a user-side message after the
+ * On chat-completions APIs 心腹的 runtime state travels as a user-side message after the
  * user's own one (`RunStates`), and a text-transforming Bot can take it for more input: a
- * translator Bot on OpenRouter DeepSeek Flash translated "[Pi Bot runtime state #1 …]" with its
+ * translator Bot on OpenRouter DeepSeek Flash translated "[心腹 runtime state #1 …]" with its
  * execution rules and plan data and sent it as part of the reply (maintainers, 2026-11-18). The state
  * header asks the model not to do that; this filter is the program-side guarantee.
  *
- * It drops everything from an echoed state header — "[Pi Bot runtime state #<n>" or its Chinese
+ * It drops everything from an echoed state header — "[心腹 runtime state #<n>" or its Chinese
  * forms, as the state text or a translation renders them — to the end of the assistant message,
  * where such an echo lands. A digit after "#" is required, so prose or code that names the marker
  * stays. While streaming, a trailing "[…" that could still become a header is held back until it

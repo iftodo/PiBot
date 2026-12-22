@@ -264,7 +264,7 @@ export async function detectWsl(
         (!failure || failure === "wsl_feature_disabled") &&
         lacksDistribution(probe)
       ) {
-        // A fresh install right after the restart: Pi Bot brings its own distribution, and turning
+        // A fresh install right after the restart: 心腹 brings its own distribution, and turning
         // isolation on still runs the self-test, so only the VM platform has to be there.
         if ((await probeVirtualization(root, run, signal)) === "unavailable")
           return unavailable("wsl_virtualization_unavailable");

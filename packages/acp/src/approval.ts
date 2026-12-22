@@ -1,5 +1,5 @@
 /*
- * The ACP approval bridge: Pi Bot's approval request becomes the editor's permission card, and the
+ * The ACP approval bridge: 心腹的 approval request becomes the editor's permission card, and the
  * editor's answer (only the options this card offered) becomes the approval decision. Kept apart
  * from the turn bookkeeping because it is the one place a person's choice enters the run.
  */
@@ -19,7 +19,7 @@ export interface ApprovalBridge {
 }
 
 /**
- * Pi Bot ends its own card (answered elsewhere, expired, stopped) and that withdraws the editor's.
+ * 心腹 ends its own card (answered elsewhere, expired, stopped) and that withdraws the editor's.
  * This is only the longest a card can stay open; a shorter limit here failed the whole turn while
  * an external agent's request was still waiting for the person.
  */
@@ -30,7 +30,7 @@ export function pibotConfirmationUpdate(toolCallId: string, locale: "zh" | "en")
     sessionUpdate: "tool_call_update",
     toolCallId,
     status: "in_progress",
-    title: locale === "zh" ? "等待在 Pi Bot 内确认" : "Waiting for confirmation in Pi Bot",
+    title: locale === "zh" ? "等待在 心腹 内确认" : "Waiting for confirmation in 心腹",
   };
 }
 

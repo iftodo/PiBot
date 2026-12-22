@@ -62,7 +62,7 @@ export async function listBotCommands(
     const bot = bots.get(id);
     if (!bot || bot.archivedAt || bot.category === "image") continue;
     // The group composer excludes external agents from its skills/connection menu. In a direct
-    // chat the agent's own commands come first, so a same-name Pi Bot entry yields to them.
+    // chat the agent's own commands come first, so a same-name 心腹 entry yields to them.
     if (bot.kind === "agent") {
       if (groupId) continue;
       const options = AgentOptions.parse(

@@ -28,12 +28,12 @@ export interface PhoneControlStatus {
 
 export interface PhoneControlNative {
   status(signal?: AbortSignal): Promise<PhoneControlStatus>;
-  /** Android's App info page of Pi Bot. */
+  /** Android's App info page of 心腹. */
   openAppDetails(): Promise<void>;
   openAccessibilitySettings(): Promise<void>;
   /**
    * `explain`: the person just turned the service on in Android Settings; say why it goes off
-   * again and open this page of Pi Bot over Settings.
+   * again and open this page of 心腹 over Settings.
    */
   disableAccessibilityService(explain?: { page: string }): Promise<void>;
   requestScreenCapture(): Promise<boolean>;
@@ -52,7 +52,7 @@ export interface PhoneControlNative {
   /** "Continue" on the phone: lifts the person's Stop so the same Bot run may go on. */
   resume(): Promise<void>;
   /**
-   * Brings Pi Bot to the front on this approval (also from the background, where navigation alone
+   * Brings 心腹 to the front on this approval (also from the background, where navigation alone
    * shows nothing); the app the Bot was operating comes back before its next step.
    */
   showApproval(id: string): Promise<boolean>;
@@ -246,7 +246,7 @@ export function createNativePhoneControl(
     async showApproval(id) {
       if (!phoneControlShowApproval) return false;
       return (
-        (await phoneControlShowApproval(`pibot-mobile://approval/${encodeURIComponent(id)}`).catch(
+        (await phoneControlShowApproval(`xinfu://approval/${encodeURIComponent(id)}`).catch(
           () => false,
         )) === true
       );

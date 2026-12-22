@@ -11,7 +11,7 @@ export const MANAGED_WSL_DISTRIBUTION = "pibot-sandbox";
 
 const MANAGED_WSL_NAME_PATTERN = /^pibot-sandbox(?:-[a-z0-9]{1,16})?$/i;
 
-/** Matches Pi Bot's default managed distro name and per-dataDir / fallback managed variants. */
+/** Matches 心腹的 default managed distro name and per-dataDir / fallback managed variants. */
 export function isManagedWslDistributionName(name: string): boolean {
   return MANAGED_WSL_NAME_PATTERN.test(name.trim());
 }
@@ -215,7 +215,7 @@ export function wslHost(systemRoot: string, run: WslProcess): WslHost {
   return { program: win32.join(systemRoot, "System32", "wsl.exe"), systemRoot, run };
 }
 
-/** The WSL VM uses the host CPU, which can be Arm64 even when Pi Bot runs as an x64 process. */
+/** The WSL VM uses the host CPU, which can be Arm64 even when 心腹 runs as an x64 process. */
 export async function wslNativeArchitecture(host: WslHost, signal: AbortSignal) {
   const result = await host.run(
     windowsPowerShell(host.systemRoot),

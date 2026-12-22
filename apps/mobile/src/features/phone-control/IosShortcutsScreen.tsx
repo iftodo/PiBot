@@ -60,8 +60,8 @@ const ACTION_DESC: Record<PhoneShortcutAction, MobileKey> = {
 
 /** Safe local test inputs for shortcuts that can be verified without messaging anyone. */
 const SAFE_TEST_PARAMS: Partial<Record<PhoneShortcutAction, PhoneShortcutWireParams>> = {
-  open_url: { action: "open_url", params: { url: "https://pibot.space" } },
-  create_reminder: { action: "create_reminder", params: { title: "Pi Bot test reminder" } },
+  open_url: { action: "open_url", params: { url: "https://xinfu.mofa.work" } },
+  create_reminder: { action: "create_reminder", params: { title: "心腹 test reminder" } },
   media_playback: { action: "media_playback", params: { command: "toggle" } },
 };
 

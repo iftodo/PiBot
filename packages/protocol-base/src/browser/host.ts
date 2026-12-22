@@ -122,7 +122,7 @@ export const BrowserRulesSchema = z.strictObject({
     .max(64)
     .optional(),
   /**
-   * Pi Bot's own active LAN service endpoints (host + port), which stay hard-denied even if an
+   * 心腹的 own active LAN service endpoints (host + port), which stay hard-denied even if an
    * approved private domain or redirect resolves to them.
    */
   pibotServiceEndpoints: z
@@ -203,7 +203,7 @@ export const BrowserExtensionStatusSchema = z.strictObject({
   preference: z.enum(["user", "bot"]),
   /**
    * Why this instance did not register the extension's native host: it runs on a separate data
-   * folder, the manifests belong to another Pi Bot, or the operating system rejected setup.
+   * folder, the manifests belong to another 心腹, or the operating system rejected setup.
    */
   registration: z.enum(["separate_data_dir", "other_instance", "registration_failed"]).optional(),
   /**
@@ -350,7 +350,7 @@ export const BrowserHostMethods = {
       enabled: z.boolean(),
       /** The user turned it on in this instance; a separate data folder registers only then. */
       explicit: z.boolean().optional(),
-      /** The user confirmed taking the manifests over from another Pi Bot. */
+      /** The user confirmed taking the manifests over from another 心腹. */
       takeOver: z.boolean().optional(),
     }),
     result: z.null(),

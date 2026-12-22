@@ -171,7 +171,7 @@ export async function authorizeStep(
     // An external agent has no tool_discover: its listing is fixed, so pointing it there loops.
     const reason =
       this.context.auditSource === "external_agent"
-        ? "这一轮不能用这个 Pi Bot 工具（Bot / 群权限或当前任务不允许）；请告诉用户，不要换别的办法绕过。 / This Pi Bot tool is not available in this turn (Bot/group permissions or the current task do not allow it); tell the user instead of working around it."
+        ? "这一轮不能用这个 心腹 工具（Bot / 群权限或当前任务不允许）；请告诉用户，不要换别的办法绕过。 / This 心腹 tool is not available in this turn (Bot/group permissions or the current task do not allow it); tell the user instead of working around it."
         : "当前未加载此工具：先用 tool_discover 查找；确实不可用时请在 Bot / 群权限与连接详情中核对启用和访问范围。 / Tool not loaded: use tool_discover first; if unavailable, check Bot/group permissions and the connection’s enabled tools and access.";
     const denied = refuse("tool_not_loaded", reason);
     this.blocked(call, reason);
@@ -266,7 +266,7 @@ export async function authorizeStep(
     if (error instanceof RpcError && error.message === "runner_path_unavailable")
       return refuse(
         "protected_path",
-        "执行端拒绝了这个位置：它在执行端设备上受保护或不可用（凭据、Pi Bot 数据目录、盘符根目录、其他设备的共享，或工作位置之外）。请改用工作文件夹里的具体子路径，或请用户自己处理 / The execution target refused this location: on that device it is protected or unavailable (credentials, Pi Bot's data folder, a drive root, another device's share, or outside the workplace). Use a specific path inside the working folder, or ask the user to handle it",
+        "执行端拒绝了这个位置：它在执行端设备上受保护或不可用（凭据、心腹 数据目录、盘符根目录、其他设备的共享，或工作位置之外）。请改用工作文件夹里的具体子路径，或请用户自己处理 / The execution target refused this location: on that device it is protected or unavailable (credentials, 心腹的 data folder, a drive root, another device's share, or outside the workplace). Use a specific path inside the working folder, or ask the user to handle it",
       );
     if (error instanceof GroupToolError)
       return refuse("tool_authorization_refused", this.local.deps.redactor.redact(error.message));
@@ -418,7 +418,7 @@ export async function authorizeStep(
     )
       noteDependency(this.local, this.context, isolation.reason);
     // Windows and an ACP editor terminal are explicit execution targets that cannot attest to
-    // Pi Bot's local sandbox. Both stay on the unisolated approval path; an arbitrary local
+    // 心腹的 local sandbox. Both stay on the unisolated approval path; an arbitrary local
     // sandbox failure is still a hard stop that no approval or YOLO may bypass.
     // A run outside the sandbox needs a working sandbox that blocked this very call
     // first, so it never reaches this branch.

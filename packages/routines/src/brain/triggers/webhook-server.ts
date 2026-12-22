@@ -176,7 +176,7 @@ export class RoutineWebhookServer {
     try {
       srv = await tryListen(PREFERRED_PORT);
     } catch {
-      // Preferred port may be held by another Pi Bot instance or local service; fall back cleanly.
+      // Preferred port may be held by another 心腹 instance or local service; fall back cleanly.
       srv = await tryListen(0);
     }
     const addr = srv.address() as AddressInfo | null;

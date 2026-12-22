@@ -51,7 +51,7 @@ const fixed: Record<AcpFailureCode, { code: number; message: string }> = {
   folder_unavailable: { code: -32602, message: "Working folder is unavailable" },
   folder_capacity: { code: -32602, message: "Too many working folders" },
   workspace_conflict: { code: -32602, message: "Working folders conflict" },
-  interactive_client_unavailable: { code: -32603, message: "Pi Bot has no interactive client" },
+  interactive_client_unavailable: { code: -32603, message: "心腹 has no interactive client" },
 };
 
 const of = (name: AcpFailureCode) =>
@@ -138,7 +138,7 @@ const isAbort = (error: unknown) => (error as { name?: unknown } | null)?.name =
 export function acpFailure(error: unknown): RequestError {
   if (error instanceof RequestError) return error;
   const code = (error as { code?: unknown } | null)?.code;
-  // rpc code -32001: Pi Bot's brain has no attached GUI, so interactive work is refused rather
+  // rpc code -32001: 心腹的 brain has no attached GUI, so interactive work is refused rather
   // than broken. The caller waits for a window instead of failing the task.
   if (code === -32001) return of(acpFailureCode.interactiveClientUnavailable);
   if (isAbort(error)) return of(acpFailureCode.cancelled);

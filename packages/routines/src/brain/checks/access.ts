@@ -31,7 +31,7 @@ const portOf = (url: URL) => Number(url.port || (url.protocol === "https:" ? 443
 /**
  * The same local-network classification the Bot browser's private-origin card uses: private
  * (RFC 1918, CGNAT/Tailscale, IPv6 ULA) and `.local` targets can be confirmed; cloud metadata,
- * link-local, loopback and Pi Bot's own service endpoints never can, and a name answering with
+ * link-local, loopback and 心腹的 own service endpoints never can, and a name answering with
  * both public and private addresses is refused. `local` is undefined for an ordinary public site.
  */
 export function classifyAddresses(

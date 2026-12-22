@@ -127,7 +127,7 @@ export interface BrowserEnvironment {
   googleCompat: { enabled(scope: { botId: string } | { groupId: string }): boolean };
   /** Private/intranet origins a person allowed for one run. */
   privateNetwork: { origins(runId: string): string[] };
-  /** Pi Bot's own active LAN service endpoints that stay hard-denied in the browser host. */
+  /** 心腹的 own active LAN service endpoints that stay hard-denied in the browser host. */
   pibotServiceEndpoints?(): readonly { host: string; port: number }[];
   /** The user's setting "use my own browser first" (absent = yes). */
   userBrowser: { preferred(): boolean };

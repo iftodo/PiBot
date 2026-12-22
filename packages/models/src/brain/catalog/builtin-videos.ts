@@ -130,7 +130,7 @@ type OpenRouterVideoEntry = z.infer<typeof openRouterModels>["data"][number];
 /**
  * Keeps the catalog's accepted values so a request is fitted to the model before the paid card.
  * Entries the schema would refuse are dropped one by one, never the whole model; `-1` (the
- * provider's "automatic" length) is not a length Pi Bot can quote.
+ * provider's "automatic" length) is not a length 心腹 can quote.
  */
 function openRouterSupport(raw: OpenRouterVideoEntry): VideoModelSupport | undefined {
   const list = <T>(values: readonly T[] | null | undefined, schema: z.ZodType<T>) => {
@@ -291,7 +291,7 @@ export async function discoverBuiltinVideos(
   else headers.set("Authorization", `Bearer ${key}`);
   if (provider.id === "openrouter") {
     headers.set("HTTP-Referer", "https://pibot.space");
-    headers.set("X-Title", "Pi Bot");
+    headers.set("X-Title", "心腹");
   }
   const read = async () =>
     readCatalogJson(

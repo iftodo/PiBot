@@ -2,8 +2,8 @@ import type { ExternalAgentId } from "./catalog.ts";
 
 /**
  * Modes in which an agent edits files or runs commands without sending a permission request, so
- * Pi Bot's policy and approval cards no longer see those actions. Choosing one needs the user's
- * confirmation. Claude's bypass mode is not listed: Pi Bot starts Claude with
+ * 心腹的 policy and approval cards no longer see those actions. Choosing one needs the user's
+ * confirmation. Claude's bypass mode is not listed: 心腹 starts Claude with
  * `allowDangerouslySkipPermissions: false`, so it is never offered.
  */
 const KNOWN: Partial<Record<ExternalAgentId, readonly string[]>> = {

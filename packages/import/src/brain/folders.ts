@@ -56,7 +56,7 @@ export function sameName(left: string, right: string) {
   return !!left && key(left) === key(right);
 }
 
-/** Refuses folders inside credential, system, AI-config or Pi Bot data trees. */
+/** Refuses folders inside credential, system, AI-config or 心腹 data trees. */
 export async function assertFolderAllowed(deps: Deps, path: string, signal: AbortSignal) {
   signal.throwIfAborted();
   const { platform, userHome, env, dataDir } = deps;

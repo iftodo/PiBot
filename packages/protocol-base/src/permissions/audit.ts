@@ -121,7 +121,7 @@ export const AuditKindSchema = z.enum([
   "group.workflow.step_passed",
   "group.workflow.step_failed",
   "group.workflow.step_blocked",
-  // Maintainers 2026-11-14: Pi Bot merged a plan step's own workspace into the group folder.
+  // Maintainers 2026-11-14: 心腹 merged a plan step's own workspace into the group folder.
   "group.workflow.step_merged",
   "group.workflow.disposition",
   "group.workflow.completed",
@@ -141,10 +141,10 @@ export const AuditKindSchema = z.enum([
   "skill.downloaded",
   // A skill runtime approval or outcome. The command and its output stay in the environment log.
   "skill.runtime.prepared",
-  // A command-line program a skill needs: offered, confirmed or declined, installed into Pi Bot's
+  // A command-line program a skill needs: offered, confirmed or declined, installed into 心腹的
   // own folder, failed or removed. Package, version and source only; never the installer output.
   "skill.tool.installed",
-  // The user asked Pi Bot to install Git system-wide (started, then how it ended); the command
+  // The user asked 心腹 to install Git system-wide (started, then how it ended); the command
   // text and outcome only, never the installer's output.
   "git.install",
   "memory.changed",
@@ -219,7 +219,7 @@ export const AuditKindSchema = z.enum([
   "run.retention.cleaned",
   "command.logs.prune",
   // An external coding agent (Codex, Claude Agent, …) started or ended a turn, or asked
-  // for a permission that Pi Bot answered. Agent id, isolation and counts only, never content.
+  // for a permission that 心腹 answered. Agent id, isolation and counts only, never content.
   "external_agent.started",
   "external_agent.prewarmed",
   "external_agent.permission",
@@ -494,7 +494,7 @@ export const AuditDetailSchema = z.strictObject({
   preauthId: IdSchema.optional(),
   blockedStepId: IdSchema.optional(),
   autoApprove: z.boolean().optional(),
-  // "external_agent" marks what an external agent did through Pi Bot.
+  // "external_agent" marks what an external agent did through 心腹.
   source: z.enum(["chat", "routine", "trial", "external_agent", "acp"]).optional(),
   answeredVia: z.enum(["acp", "system_notification"]).optional(),
   answerDevice: z.literal("local").optional(),

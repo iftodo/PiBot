@@ -26,7 +26,7 @@ export interface QueueInput {
   /** Group workflow cost caps fail closed when a member model has no known price. */
   enforceBudgetCost?: boolean;
   /**
-   * This run resumes an interrupted one (user's 「继续」). `note` is Pi Bot's trusted
+   * This run resumes an interrupted one (user's 「继续」). `note` is 心腹的 trusted
    * runtime note (interrupted, which calls have an unknown outcome); never from RPC or tool input.
    */
   resume?: { fromRunId: string; note: string };

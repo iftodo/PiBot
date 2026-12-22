@@ -36,8 +36,8 @@ import { useRemoteSettings } from "./use-remote.ts";
 import { ManagedWorkLocation, WorkLocationDialog } from "./WorkLocations.tsx";
 
 const RUNNER_DOWNLOAD = {
-  zh: "https://pibot.space/cn/download/",
-  en: "https://pibot.space/en/download/",
+  zh: "https://xinfu.mofa.work/cn/download/",
+  en: "https://xinfu.mofa.work/en/download/",
 } as const;
 
 export function RemoteSettingsPage({ initialPage }: { initialPage?: "privacy" | "advanced" } = {}) {

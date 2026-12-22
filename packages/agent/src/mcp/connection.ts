@@ -1,4 +1,4 @@
-// Pi Bot glue between the derived host-managed adapter and the protocol
+// 心腹 glue between the derived host-managed adapter and the protocol
 // ConnectorConnection contract. One factory instance per brain pool; each
 // connect() owns exactly one SDK Client so two runtimes never share a wire.
 // Brain resolves credentials and approvals; this module never reads secrets.

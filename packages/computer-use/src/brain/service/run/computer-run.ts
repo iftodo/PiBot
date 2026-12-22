@@ -256,7 +256,7 @@ async function executeWith(
         };
       }
       attemptedForeground = true;
-      // After clicking Allow in Pi Bot, Pi Bot holds the foreground; explicitly bring the target
+      // After clicking Allow in 心腹, 心腹 holds the foreground; explicitly bring the target
       // window to the front before sending foreground input so assertFrontmost succeeds.
       const brought = await host.call(
         "host.computer.bringToFront",

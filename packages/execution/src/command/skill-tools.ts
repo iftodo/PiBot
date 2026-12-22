@@ -3,7 +3,7 @@ import { ExecError, type RunCommandOptions } from "../core/types.ts";
 import { SKILL_NODE_DOMAINS, SKILL_PYTHON_DOMAINS } from "./skill-python.ts";
 
 /**
- * Command-line programs a skill needs, installed by Pi Bot after a person confirmed the exact
+ * Command-line programs a skill needs, installed by 心腹 after a person confirmed the exact
  * package and version. Each lives in its own folder under the data directory; nothing is written
  * to global npm, ~/.local/bin or any other user or system location.
  */

@@ -14,7 +14,7 @@ import { phoneControlTools } from "./tools.ts";
 /**
  * Bots operating phones: the common layer (which phones, the person's switches, judging and
  * re-checking every step), the Pinky driver, the tools and the settings page's two methods.
- * Other drivers (the Pi Bot phone app) register through the `phone-control.drivers` port.
+ * Other drivers (the 心腹 phone app) register through the `phone-control.drivers` port.
  */
 export function registerPhoneControl(ctx: CapabilityContext) {
   const settings = new PhoneControlSettingsRepo(ctx.db);

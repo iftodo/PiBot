@@ -136,7 +136,7 @@ export interface ChatRun {
     approvalWaitMs: number;
     sessionFile: string;
     summary?: string;
-    /** The owner's ledger facts for this run (trusted, Pi Bot's own records). */
+    /** The owner's ledger facts for this run (trusted, 心腹的 own records). */
     ledger?: string;
     resumeFacts?: string;
     resumeDecision?: ToolRunContext["routineResume"];
@@ -268,7 +268,7 @@ export async function generateRun(
       ? { ...reviewedBot, thinkingLevel: thinking }
       : reviewedBot;
   // An external agent thinks with its own account and model; the capability runs the turn.
-  // A review of its code by another Bot is that Bot's thinking in Pi Bot's own runtime.
+  // A review of its code by another Bot is that Bot's thinking in 心腹的 own runtime.
   if (storedBot.kind === "agent" && !reviewer) {
     if (run.externalRequest) return failAgentRun(deps, run, "agent_external_request");
     if (deps.local?.externalAgentProvider)
@@ -795,7 +795,7 @@ export async function generateRun(
     }
     run.signal.throwIfAborted();
     tools = local?.run(toolContext, userCommand);
-    // A picked Pi Bot skill still means "use this skill", the same request the old menu
+    // A picked 心腹 skill still means "use this skill", the same request the old menu
     // wrote out in the draft. Keep it in this turn's context, after the cached system prefix.
     const skillCommand =
       !tools?.connectionInstruction() && userCommand?.startsWith("/")

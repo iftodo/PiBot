@@ -222,7 +222,7 @@ export class RoutineExecution {
     const draft = routine ?? record.trialDraft;
     if (!draft) throw new RpcError(-32602, "Missing routine draft");
     const bot = new BotsRepo(this.deps.db).get(record.botId);
-    // An external agent Bot thinks with its own program and account, so it has no Pi Bot
+    // An external agent Bot thinks with its own program and account, so it has no 心腹
     // model or provider credentials; it must be able to start here instead (Windows: confirmed).
     const agent = bot?.kind === "agent";
     if (!bot || bot.archivedAt || (!agent && (!bot.modelId || !bot.modelProvider))) {
@@ -232,7 +232,7 @@ export class RoutineExecution {
     if (agent) {
       const readiness =
         this.deps.local.externalAgentProvider?.stepReadiness?.(bot.id) ?? "unavailable";
-      // A bound workflow skill runs inside Pi Bot's model loop, which an agent does not use.
+      // A bound workflow skill runs inside 心腹的 model loop, which an agent does not use.
       if (readiness !== "ok" || draft.workflow || verification) {
         this.finish(
           record.id,

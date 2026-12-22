@@ -155,7 +155,7 @@ export function phoneControlHandler(deps: PhoneControlServeDeps) {
     if (block === "finance_app")
       return "Blocked on device: banking, wallet, payment and password apps are off limits.";
     if (block === "protected_app")
-      return "Blocked on device: Bots never act in Pi Bot itself, permission dialogs or the installer.";
+      return "Blocked on device: Bots never act in 心腹 itself, permission dialogs or the installer.";
     return undefined;
   }
 

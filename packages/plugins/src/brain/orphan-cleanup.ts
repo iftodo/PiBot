@@ -37,7 +37,7 @@ async function nextBatch(signal: AbortSignal): Promise<void> {
 
 /**
  * Materialization precedes the database transaction, so a hard process exit can strand private
- * directories. Only generated UUID/stage names under Pi Bot's managed plugin root are considered;
+ * directories. Only generated UUID/stage names under 心腹的 managed plugin root are considered;
  * unknown entries and live database installations are never touched.
  */
 export async function cleanupOrphanPluginDirectories(

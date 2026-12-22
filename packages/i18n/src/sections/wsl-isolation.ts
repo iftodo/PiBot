@@ -18,9 +18,9 @@ export const wslIsolationZh = {
   "permissions.wsl.unavailableObserved":
     "未能确认 WSL 状态：系统中的 WSL 可能尚未安装、未启动，或暂时没有响应。你可以尝试开启 WSL，或查看帮助后重新检测。",
   "permissions.wsl.firstTitle": "给 Bot 的命令开启隔离？",
-  "permissions.wsl.managedTitle": "使用 Pi Bot 自己的发行版",
+  "permissions.wsl.managedTitle": "使用 心腹 自己的发行版",
   "permissions.wsl.download":
-    "从 {origin} 下载 Alpine {version}、隔离组件和常用工具（Python、Node、npm、Git、curl），共约 {size} MB，校验后放进 Pi Bot 专用的发行版。装好后约占 130 MB。",
+    "从 {origin} 下载 Alpine {version}、隔离组件和常用工具（Python、Node、npm、Git、curl），共约 {size} MB，校验后放进 心腹 专用的发行版。装好后约占 130 MB。",
   "permissions.wsl.turnOffWhere": "可以随时在「设置 → 权限」关闭隔离或更换发行版。",
   "permissions.wsl.consent": "启用隔离",
   "permissions.wsl.enableTitle": "开启 WSL，让命令可以隔离运行",
@@ -48,15 +48,15 @@ export const wslIsolationZh = {
   "permissions.wsl.choosePlaceholder": "选一个发行版…",
   "permissions.wsl.nativeCommandSummary": "运行命令（PowerShell / .exe）",
   "permissions.wsl.disable": "关闭隔离",
-  "permissions.wsl.managed": "Pi Bot 自己的发行版",
+  "permissions.wsl.managed": "心腹 自己的发行版",
   "permissions.wsl.none": "未选择",
   "permissions.wsl.wsl1": "{name} · WSL1 不支持",
   "permissions.wsl.existingTitle": "用 {name} 做隔离？",
   "permissions.wsl.existingNote":
-    "需要时，Pi Bot 会用这个发行版的包管理器以 root 身份安装 bubblewrap。它的 wsl.conf 保持原样。",
+    "需要时，心腹 会用这个发行版的包管理器以 root 身份安装 bubblewrap。它的 wsl.conf 保持原样。",
   "permissions.wsl.verifyNote": "所有实测通过后才启用隔离。",
   "permissions.wsl.confirmChoice": "确认并实测",
-  "permissions.wsl.useManaged": "换回 Pi Bot 自己的",
+  "permissions.wsl.useManaged": "换回 心腹 自己的",
   "permissions.wsl.loadFailed": "暂时读不到 WSL 设置，请重新检测。",
   "permissions.wsl.requestFailed": "操作未完成，请重新检测。",
   "permissions.wsl.failedChecks": "未通过的检查",
@@ -72,7 +72,7 @@ export const wslIsolationZh = {
   "permissions.wsl.reason.wsl_unavailable": "未能确认 WSL 状态，可能尚未安装或暂时无响应。",
   "permissions.wsl.reason.wsl_unresponsive":
     "WSL 太久没有响应，可能电脑正忙。请稍后重试，已经装好的部分会保留。",
-  "permissions.wsl.reason.wsl_arch_unsupported": "Pi Bot 没有适合此电脑的发行版。",
+  "permissions.wsl.reason.wsl_arch_unsupported": "心腹 没有适合此电脑的发行版。",
   "permissions.wsl.reason.wsl_busy": "另一项 WSL 操作正在进行，请稍后重试。",
   "permissions.wsl.reason.wsl_cancelled": "已取消这次隔离设置。",
   "permissions.wsl.reason.wsl_confirmation_required": "请先确认此操作。",
@@ -83,7 +83,7 @@ export const wslIsolationZh = {
   "permissions.wsl.reason.wsl_distribution_not_initialized":
     "这个发行版还没有准备好，请重新选择并实测。",
   "permissions.wsl.reason.wsl_distribution_unsupported":
-    "Pi Bot 不支持为这个发行版安装 bubblewrap。",
+    "心腹 不支持为这个发行版安装 bubblewrap。",
   "permissions.wsl.reason.wsl_download_failed": "下载失败，请检查网络后重试。",
   "permissions.wsl.reason.wsl_checksum_mismatch": "下载的文件校验失败，请重试。",
   "permissions.wsl.reason.wsl_import_failed": "导入发行版失败，请重新检测。",
@@ -120,7 +120,7 @@ export const wslIsolationZh = {
   "permissions.wsl.noSandboxChip": "未隔离",
   "permissions.wsl.noSandboxTitle": "这台电脑不能隔离命令",
   "permissions.wsl.noSandboxLead":
-    "这台电脑不能隔离命令。Pi Bot 照样能用，只是运行命令前会多问几次。",
+    "这台电脑不能隔离命令。心腹 照样能用，只是运行命令前会多问几次。",
   "permissions.wsl.noSandboxWaysTitle": "少问几次的三种方式",
   "permissions.wsl.noSandboxWayTrust":
     "信任项目文件夹：在 Bot 权限或弹窗里信任工作文件夹后，文件夹内常规命令不再逐条问你。",
@@ -133,7 +133,7 @@ export const wslIsolationZh = {
   "permissions.wsl.nativeReason.win_sandbox_platform_unsupported":
     "此系统不支持 Windows 原生沙箱。",
   "permissions.wsl.nativeReason.win_sandbox_binary_missing":
-    "未找到 Windows 沙箱组件，请重新安装 Pi Bot。",
+    "未找到 Windows 沙箱组件，请重新安装 心腹。",
   "permissions.wsl.nativeReason.win_sandbox_runtime_missing":
     "系统缺少 Visual C++ 运行库，暂时无法启动 Windows 原生沙箱。安装 Microsoft Visual C++ Redistributable 后重新检测，或直接按下方方式继续使用。",
   "permissions.wsl.nativeReason.win_sandbox_not_installed": "尚未安装 Windows 原生沙箱。",
@@ -183,9 +183,9 @@ export const wslIsolationEn: Record<keyof typeof wslIsolationZh, string> = {
   "permissions.wsl.unavailableObserved":
     "WSL did not respond normally. It may not be installed, started, or ready yet. You can try enabling WSL, or check the help guide and test again.",
   "permissions.wsl.firstTitle": "Isolate the Bot’s commands?",
-  "permissions.wsl.managedTitle": "Use Pi Bot’s distribution",
+  "permissions.wsl.managedTitle": "Use 心腹’s distribution",
   "permissions.wsl.download":
-    "Download Alpine {version}, the isolation packages and common tools (Python, Node, npm, Git, curl) from {origin}, about {size} MB in total. Pi Bot verifies them and keeps them in its own distribution, which takes about 130 MB.",
+    "Download Alpine {version}, the isolation packages and common tools (Python, Node, npm, Git, curl) from {origin}, about {size} MB in total. 心腹 verifies them and keeps them in its own distribution, which takes about 130 MB.",
   "permissions.wsl.turnOffWhere":
     "You can turn isolation off or change distributions in Settings → Permissions.",
   "permissions.wsl.consent": "Turn on isolation",
@@ -219,15 +219,15 @@ export const wslIsolationEn: Record<keyof typeof wslIsolationZh, string> = {
   "permissions.wsl.choosePlaceholder": "Choose a distribution…",
   "permissions.wsl.nativeCommandSummary": "Run commands (PowerShell / .exe)",
   "permissions.wsl.disable": "Turn off isolation",
-  "permissions.wsl.managed": "Pi Bot’s distribution",
+  "permissions.wsl.managed": "心腹’s distribution",
   "permissions.wsl.none": "None selected",
   "permissions.wsl.wsl1": "{name} · WSL1 unsupported",
   "permissions.wsl.existingTitle": "Use {name} for isolation?",
   "permissions.wsl.existingNote":
-    "Pi Bot installs bubblewrap as root using this distribution’s package manager if needed. Its wsl.conf stays as it is.",
+    "心腹 installs bubblewrap as root using this distribution’s package manager if needed. Its wsl.conf stays as it is.",
   "permissions.wsl.verifyNote": "Isolation turns on after all checks pass.",
   "permissions.wsl.confirmChoice": "Confirm and verify",
-  "permissions.wsl.useManaged": "Use Pi Bot’s distribution",
+  "permissions.wsl.useManaged": "Use 心腹’s distribution",
   "permissions.wsl.loadFailed": "WSL settings could not be read. Check again.",
   "permissions.wsl.requestFailed": "The operation did not complete. Check again.",
   "permissions.wsl.failedChecks": "Checks that failed",
@@ -246,7 +246,7 @@ export const wslIsolationEn: Record<keyof typeof wslIsolationZh, string> = {
   "permissions.wsl.reason.wsl_unavailable":
     "Could not verify WSL status; it may not be installed or responding yet.",
   "permissions.wsl.reason.wsl_arch_unsupported":
-    "Pi Bot has no managed distribution for this computer.",
+    "心腹 has no managed distribution for this computer.",
   "permissions.wsl.reason.wsl_busy": "Another WSL operation is in progress. Try again shortly.",
   "permissions.wsl.reason.wsl_cancelled": "Isolation setup was cancelled.",
   "permissions.wsl.reason.wsl_confirmation_required": "Confirm this action first.",
@@ -260,7 +260,7 @@ export const wslIsolationEn: Record<keyof typeof wslIsolationZh, string> = {
   "permissions.wsl.reason.wsl_distribution_not_initialized":
     "This distribution needs setup. Select it again to verify it.",
   "permissions.wsl.reason.wsl_distribution_unsupported":
-    "Pi Bot cannot install bubblewrap for this distribution.",
+    "心腹 cannot install bubblewrap for this distribution.",
   "permissions.wsl.reason.wsl_download_failed":
     "The download failed. Check the connection and try again.",
   "permissions.wsl.reason.wsl_checksum_mismatch":
@@ -303,7 +303,7 @@ export const wslIsolationEn: Record<keyof typeof wslIsolationZh, string> = {
   "permissions.wsl.noSandboxChip": "Not isolated",
   "permissions.wsl.noSandboxTitle": "This computer can’t isolate commands",
   "permissions.wsl.noSandboxLead":
-    "This computer can’t isolate commands. Pi Bot still works normally — it will just ask before running commands.",
+    "This computer can’t isolate commands. 心腹 still works normally — it will just ask before running commands.",
   "permissions.wsl.noSandboxWaysTitle": "Three ways to get fewer prompts",
   "permissions.wsl.noSandboxWayTrust":
     "Trust a project folder: trust a Bot’s working folder in its permissions or on a prompt so routine commands inside it stop asking.",
@@ -316,7 +316,7 @@ export const wslIsolationEn: Record<keyof typeof wslIsolationZh, string> = {
   "permissions.wsl.nativeReason.win_sandbox_platform_unsupported":
     "Windows native sandbox is not supported on this system.",
   "permissions.wsl.nativeReason.win_sandbox_binary_missing":
-    "The Windows sandbox helper is missing. Reinstall Pi Bot.",
+    "The Windows sandbox helper is missing. Reinstall 心腹.",
   "permissions.wsl.nativeReason.win_sandbox_runtime_missing":
     "The Microsoft Visual C++ Runtime is missing on this computer, so the Windows native sandbox cannot start yet. Install the Visual C++ Redistributable and check again, or continue with the options below.",
   "permissions.wsl.nativeReason.win_sandbox_not_installed":

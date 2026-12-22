@@ -85,7 +85,7 @@ const blockText: Record<PhoneBlock, string> = {
   finance_app:
     "Not done: banking, wallet, payment and password apps are off limits to Bots. Ask the user to open it themselves. / 没有执行：银行、钱包、支付和密码类 App 不允许 Bot 打开，请用户自己打开。",
   protected_app:
-    "Not done: Bots never open Pi Bot itself, permission dialogs or installers through this tool. / 没有执行：Bot 不通过此工具打开 Pi Bot 自身、权限弹窗或安装器。",
+    "Not done: Bots never open 心腹 itself, permission dialogs or installers through this tool. / 没有执行：Bot 不通过此工具打开 心腹 自身、权限弹窗或安装器。",
   secret_field:
     "Not done: Bots never enter passwords, PINs or verification codes. / 没有执行：Bot 不输入密码、PIN 或验证码。",
   unsafe_link:
@@ -157,13 +157,13 @@ function mapRpcFailure(
     if (code === "phone_offline" || error.code === RpcErrorCodes.closed) {
       return {
         outcome: "phone_offline",
-        text: "The iPhone went offline before the shortcut finished. Ask the user to open Pi Bot on their iPhone and try again. / iPhone 离线了，快捷指令未能完成。请让用户打开 iPhone 上的 Pi Bot 后再试。",
+        text: "The iPhone went offline before the shortcut finished. Ask the user to open 心腹 on their iPhone and try again. / iPhone 离线了，快捷指令未能完成。请让用户打开 iPhone 上的 心腹 后再试。",
       };
     }
     if (code === "phone_category_off" || code === "capability_off") {
       return {
         outcome: "switch_off",
-        text: "Fixed Shortcuts actions are turned off on this iPhone. Ask the user to open Pi Bot on iPhone → Devices → Phone data and turn on “Fixed actions through Shortcuts”. / 这台 iPhone 还没有打开「快捷指令固定动作」开关。请用户在 iPhone 的 Pi Bot 中进入「设备 › 手机数据」开启，开启前不要重试。",
+        text: "Fixed Shortcuts actions are turned off on this iPhone. Ask the user to open 心腹 on iPhone → Devices → Phone data and turn on “Fixed actions through Shortcuts”. / 这台 iPhone 还没有打开「快捷指令固定动作」开关。请用户在 iPhone 的 心腹 中进入「设备 › 手机数据」开启，开启前不要重试。",
       };
     }
     if (code === "phone_busy") {
@@ -185,12 +185,12 @@ function mapRpcFailure(
     ) {
       return {
         outcome: "unsupported",
-        text: `This phone does not support iPhone Shortcuts actions (update Pi Bot on iPhone). / 这台手机当前不支持 iPhone 快捷指令固定动作（请更新 iPhone 上的 Pi Bot）。`,
+        text: `This phone does not support iPhone Shortcuts actions (update 心腹 on iPhone). / 这台手机当前不支持 iPhone 快捷指令固定动作（请更新 iPhone 上的 心腹）。`,
       };
     }
     return {
       outcome: code,
-      text: `The iPhone could not run “${shortcutName}” (${code}). If the shortcut is not added yet, add it in Pi Bot on iPhone (${installUrl}). / iPhone 未能运行快捷指令「${shortcutName}」（${code}）。如果还没添加，请在 iPhone 的 Pi Bot 中添加（${installUrl}）。`,
+      text: `The iPhone could not run “${shortcutName}” (${code}). If the shortcut is not added yet, add it in 心腹 on iPhone (${installUrl}). / iPhone 未能运行快捷指令「${shortcutName}」（${code}）。如果还没添加，请在 iPhone 的 心腹 中添加（${installUrl}）。`,
     };
   }
   return {
@@ -317,7 +317,7 @@ export function registerPhoneShortcuts(ctx: CapabilityContext, service: RemoteSe
       if (chosen.problem === "none") {
         return refuse(
           "phone_offline",
-          "No paired iPhone is online right now. Ask the user to open Pi Bot on their iPhone. / 现在没有已配对的 iPhone 在线，请让用户打开 iPhone 上的 Pi Bot。",
+          "No paired iPhone is online right now. Ask the user to open 心腹 on their iPhone. / 现在没有已配对的 iPhone 在线，请让用户打开 iPhone 上的 心腹。",
         );
       }
       if (chosen.problem === "ambiguous") {
@@ -389,7 +389,7 @@ export function registerPhoneShortcuts(ctx: CapabilityContext, service: RemoteSe
       if (!live) {
         recordAudit(context, action, "phone_offline", prepared.risks);
         return {
-          text: `The iPhone “${prepared.phoneName}” went offline before running “${prepared.shortcutName}”. Ask the user to open Pi Bot on their iPhone. / iPhone「${prepared.phoneName}」离线了，请让用户打开 iPhone 上的 Pi Bot 后再试。`,
+          text: `The iPhone “${prepared.phoneName}” went offline before running “${prepared.shortcutName}”. Ask the user to open 心腹 on their iPhone. / iPhone「${prepared.phoneName}」离线了，请让用户打开 iPhone 上的 心腹 后再试。`,
           summary: actionLabel,
         };
       }
@@ -420,7 +420,7 @@ export function registerPhoneShortcuts(ctx: CapabilityContext, service: RemoteSe
         if (wire.status === "missing_shortcut") {
           const installUrl = phoneShortcutInstallUrl(action);
           return {
-            text: `The shortcut “${wire.shortcutName}” is not added on iPhone “${prepared.phoneName}” (or was deleted). Pi Bot on iPhone has opened the add page — ask the user to tap “Add to Shortcuts” on their iPhone (or open Pi Bot on iPhone → Devices → Phone data → Shortcuts, or ${installUrl}). Do not retry until they confirm it is added. / iPhone「${prepared.phoneName}」上还没有添加快捷指令「${wire.shortcutName}」（或已被删除）。iPhone 上的 Pi Bot 已打开添加页，请让用户在 iPhone 上点「添加到快捷指令」（也可在 iPhone 的 Pi Bot 中进入「设备 › 手机数据 › 快捷指令」添加，或打开 ${installUrl}）。在用户添加前不要重试。`,
+            text: `The shortcut “${wire.shortcutName}” is not added on iPhone “${prepared.phoneName}” (or was deleted). 心腹 on iPhone has opened the add page — ask the user to tap “Add to Shortcuts” on their iPhone (or open 心腹 on iPhone → Devices → Phone data → Shortcuts, or ${installUrl}). Do not retry until they confirm it is added. / iPhone「${prepared.phoneName}」上还没有添加快捷指令「${wire.shortcutName}」（或已被删除）。iPhone 上的 心腹 已打开添加页，请让用户在 iPhone 上点「添加到快捷指令」（也可在 iPhone 的 心腹 中进入「设备 › 手机数据 › 快捷指令」添加，或打开 ${installUrl}）。在用户添加前不要重试。`,
             summary: text(context.language, "remote.phoneShortcut.missing", {
               shortcut: wire.shortcutName,
             }),

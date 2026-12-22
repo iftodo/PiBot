@@ -309,7 +309,7 @@ export class RoutineService {
       await abortable(
         this.deps.host.notify(
           {
-            title: "Pi Bot",
+            title: "心腹",
             body: attention
               ? zh
                 ? "例行任务需要你查看。"

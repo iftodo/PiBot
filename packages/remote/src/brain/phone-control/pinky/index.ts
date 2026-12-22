@@ -40,7 +40,7 @@ export interface PinkyOptions {
  * Pinky (github.com/DIYgod/pinky) as a phone driver. Its `mcp` command is a thin pipe to the
  * Pinky app's gateway over a socket only this user can open, so it runs as the person, outside
  * the sandbox: the settings switch that turns it on says so, and it is started and stopped
- * through packages/execution like every other program Pi Bot runs. Pi Bot never downloads,
+ * through packages/execution like every other program 心腹 runs. 心腹 never downloads,
  * installs or updates Pinky.
  */
 export function createPinky(ctx: CapabilityContext, options: PinkyOptions) {

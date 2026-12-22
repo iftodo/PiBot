@@ -140,10 +140,10 @@ export async function checkProxyTarget(url: URL, signal: AbortSignal): Promise<v
 }
 
 /**
- * A URL another fetcher will request on Pi Bot's behalf (an MCP fetch server picked as the
+ * A URL another fetcher will request on 心腹的 behalf (an MCP fetch server picked as the
  * web.fetch implementation) gets the same target check as fetchPage's first hop: no private or
  * loopback literal, no hostname resolving to one. DNS failures do not block, as behind a proxy.
- * The other fetcher's own redirects are outside Pi Bot's control.
+ * The other fetcher's own redirects are outside 心腹的 control.
  */
 export async function assertPublicWebTarget(input: string, signal: AbortSignal): Promise<void> {
   await checkProxyTarget(checkedUrl(input), signal);

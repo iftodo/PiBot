@@ -28,7 +28,7 @@ export interface PreparedHostSsh {
   knownHosts: string;
   /**
    * Effective connect wait: the smaller of the configuration's ConnectTimeout and the intent's
-   * (default 15). A longer value in the user's config must not outlive Pi Bot's own timeout.
+   * (default 15). A longer value in the user's config must not outlive 心腹的 own timeout.
    */
   connectTimeout: number;
   files: HostSshFile[];

@@ -196,7 +196,7 @@ export function wrapSession(
       let assistant: AssistantMessage | undefined;
       // Per assistant message: DeepSeek's DSML tool-call markup never reaches the reply text.
       let markup = new LeakedToolMarkupFilter();
-      // …nor does an echo of Pi Bot's runtime state (a translator Bot translated it, 2026-11-18).
+      // …nor does an echo of 心腹的 runtime state (a translator Bot translated it, 2026-11-18).
       let stateEcho = new LeakedStateEchoFilter();
       // Which text part the last delta belonged to, and whether it ended a line.
       let textPart: { index: number; endsLine: boolean } | undefined;

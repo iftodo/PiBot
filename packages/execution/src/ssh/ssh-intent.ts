@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import type { HostSshIntent, HostSshOptions } from "./ssh-types.ts";
 
 /*
- * Options a model naturally adds that cannot widen the fixed recipe: Pi Bot already forces batch
+ * Options a model naturally adds that cannot widen the fixed recipe: 心腹 already forces batch
  * mode, strict host keys and no TTY / stdin, and the remaining two only shorten the connect wait
  * or quieten diagnostics. Anything else (identity, proxy, forwarding, config) keeps the command
  * out of this recipe. The same rules are mirrored in policy/core/host-ssh-policy.ts, whose digest

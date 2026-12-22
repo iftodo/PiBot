@@ -17,7 +17,7 @@ const CODEX_REDIRECT = "http://localhost:1455/auth/callback";
 /**
  * One interactive Sign in with ChatGPT attempt. The brain-side checks are independent of the
  * agent's: only OpenAI's authorize endpoint is opened, only a 127.0.0.1 loopback callback with
- * this attempt's state is accepted, and the registration request names Pi Bot.
+ * this attempt's state is accepted, and the registration request names 心腹.
  */
 export class LoginFlow {
   readonly controller = new AbortController();
@@ -130,9 +130,9 @@ export class LoginFlow {
         (url.pathname !== "/api/accounts/authorize" ||
           !state ||
           !clientId ||
-          // A first registration introduces Pi Bot; a re-sign-in uses the issued ID without a hint.
+          // A first registration introduces 心腹; a re-sign-in uses the issued ID without a hint.
           (firstRegistration
-            ? url.searchParams.get("agent_name_hint") !== "Pi Bot"
+            ? url.searchParams.get("agent_name_hint") !== "心腹"
             : url.searchParams.has("agent_name_hint")) ||
           callback.protocol !== "http:" ||
           callback.hostname !== "127.0.0.1" ||

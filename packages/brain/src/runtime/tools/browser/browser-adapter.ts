@@ -315,7 +315,7 @@ async function authorizeBlocked(
     return { approved: true };
   }
   // A link or redirect into a private/intranet address (including internal domains resolving to
-  // private IPs) or a hard-denied target (cloud metadata, Pi Bot's own services): always evaluate
+  // private IPs) or a hard-denied target (cloud metadata, 心腹的 own services): always evaluate
   // through policy so approvable targets show the card and hard-denied targets explain & audit.
   if (entry.kind === "private" && /^https?:/i.test(entry.url)) {
     const answer = await approveDerived(

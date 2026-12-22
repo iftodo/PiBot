@@ -6,7 +6,7 @@
  * The rule is deliberately narrow so it stays explainable: a step publishes only when text or
  * files the Bot put on this site are waiting to go out, and the step is
  * - a click on a control named like a publish button (Post, Comment, Reply, Send, 发布, 评论…),
- *   or on a control Pi Bot cannot name (a screenshot point or an unknown ref);
+ *   or on a control 心腹 cannot name (a screenshot point or an unknown ref);
  * - Cmd/Ctrl+Enter;
  * - Enter (or type with submit) in a field named like a composer (comment, reply, message…).
  * A search box never publishes.
@@ -20,7 +20,7 @@ export interface BrowserPublishElement {
 
 export interface BrowserPublishStep {
   action: "click" | "type_submit" | "keys";
-  /** The element the step acts on; undefined when Pi Bot cannot tell which one it is. */
+  /** The element the step acts on; undefined when 心腹 cannot tell which one it is. */
   element?: BrowserPublishElement;
   /** Whether the step names an element at all (keys may act on the focused one). */
   targeted: boolean;
@@ -96,7 +96,7 @@ export function browserPublishTarget(step: BrowserPublishStep): string | undefin
   const role = plain(step.element?.role);
   const name = step.element?.name?.replace(/\s+/g, " ").trim().slice(0, 120) ?? "";
   if (step.action === "click") {
-    // A point or a ref Pi Bot never saw: it cannot tell a publish button from anything else.
+    // A point or a ref 心腹 never saw: it cannot tell a publish button from anything else.
     if (!step.element) return "";
     if (TEXT_ENTRY.has(role)) return undefined;
     return publishControlName(name) ? name : undefined;

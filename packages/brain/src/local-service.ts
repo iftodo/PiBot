@@ -446,14 +446,14 @@ export class LocalService {
   /** What each Bot browser typed on a site and has not sent yet (publish cards). */
   readonly browserComposer = new BrowserComposer();
   private readonly pibotServiceSources = new Set<() => readonly { host: string; port: number }[]>();
-  /** Registers a provider of Pi Bot's own active local/LAN service endpoints (hard-denied in browser). */
+  /** Registers a provider of 心腹的 own active local/LAN service endpoints (hard-denied in browser). */
   registerPibotServiceSource(source: () => readonly { host: string; port: number }[]) {
     this.pibotServiceSources.add(source);
     return () => {
       this.pibotServiceSources.delete(source);
     };
   }
-  /** Active Pi Bot own local/LAN service endpoints across registered capabilities. */
+  /** Active 心腹 own local/LAN service endpoints across registered capabilities. */
   pibotServiceEndpoints(): { host: string; port: number }[] {
     const seen = new Set<string>();
     const endpoints: { host: string; port: number }[] = [];

@@ -72,7 +72,7 @@ const portOf = (url: URL) =>
 
 /**
  * A private/intranet origin the user allowed (for this run or via a remembered grant), spelled as
- * `scheme://host:port`; ws(s) belong to the page's http(s) origin. Cloud metadata and Pi Bot's own
+ * `scheme://host:port`; ws(s) belong to the page's http(s) origin. Cloud metadata and 心腹的 own
  * services are never allowed even if listed.
  */
 export function approvedPrivateOrigin(rules: BrowserRules | undefined, url: URL): boolean {

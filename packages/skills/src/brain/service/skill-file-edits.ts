@@ -89,7 +89,7 @@ async function readUpload(path: string, from: "file" | "folder", signal: AbortSi
     if (error instanceof RpcError) throw error;
     if (error instanceof PackageError) importError(error);
     signal.throwIfAborted();
-    // A vanished, linked or unreadable pick is the user's file problem, not a Pi Bot bug.
+    // A vanished, linked or unreadable pick is the user's file problem, not a 心腹 bug.
     throw invalid("skill_import_unreadable");
   }
 }

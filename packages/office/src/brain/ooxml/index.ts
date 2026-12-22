@@ -134,7 +134,7 @@ export async function editOoxml(
   format: OfficeFormat,
   operations: OfficeOperation[],
   acceptValidationErrors: boolean,
-  author = "Pi Bot",
+  author = "心腹",
   date = new Date().toISOString(),
   images: Record<string, Uint8Array> = {},
 ) {

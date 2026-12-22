@@ -5,7 +5,7 @@ import type { GroupService } from "./group-service.ts";
 /*
  * A verdict step judges work it did not watch. Its reviewer reported FAIL because the members'
  * `git status` output and exit codes were nowhere in the delivery records (acceptance on Windows
- * and Mac). Pi Bot already records every run_command a member ran (tool calls and the run's log);
+ * and Mac). 心腹 already records every run_command a member ran (tool calls and the run's log);
  * the git and verification commands among them go into the verifier's brief: the command, the
  * exit code and a bounded, redacted tail of the output. No model call, no new command.
  */

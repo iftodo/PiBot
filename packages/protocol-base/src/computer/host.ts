@@ -253,7 +253,7 @@ export const HostComputerMethods = {
     params: z.strictObject({ pane: z.enum(["accessibility", "screenRecording", "automation"]) }),
     result: z.null(),
   },
-  // macOS only: clears Pi Bot's own TCC Accessibility & Screen Recording entries and opens Settings.
+  // macOS only: clears 心腹的 own TCC Accessibility & Screen Recording entries and opens Settings.
   "host.computer.resetPermissions": {
     params: z.strictObject({
       pane: z.enum(["accessibility", "screenRecording"]).optional(),

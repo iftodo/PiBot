@@ -60,7 +60,7 @@ function GroupOverview({
   const { group, data } = state;
   const names = new Map(data?.bots.map((bot) => [bot.id, bot]));
   const execution = data?.execution;
-  // Coordinators need Pi Bot's group planning tools.
+  // Coordinators need 心腹's group planning tools.
   const coordinators =
     group?.members.filter(({ botId }) => {
       const bot = names.get(botId);

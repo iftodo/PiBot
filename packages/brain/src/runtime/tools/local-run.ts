@@ -1060,7 +1060,7 @@ export class LocalRun implements ToolRuntime {
           runPermissionScope(this.local, this.context),
         );
   }
-  /** Programs Pi Bot installed for this Bot's skills; best-effort, never blocks the command. */
+  /** Programs 心腹 installed for this Bot's skills; best-effort, never blocks the command. */
   async commandSkillToolIds(signal: AbortSignal) {
     if (this.remote || !this.local.skills?.toolIds) return undefined;
     try {
@@ -1104,7 +1104,7 @@ export class LocalRun implements ToolRuntime {
     return runPermissionScope(this.local, this.context);
   }
   commandPrivateHosts() {
-    // Windows and runners have no Pi Bot sandbox proxy here; policy never asks for them either.
+    // Windows and runners have no 心腹 sandbox proxy here; policy never asks for them either.
     if (this.remote || this.local.deps.platform === "win32") return [];
     return this.local.privateNetwork.hosts(this.context.runId);
   }
@@ -1881,7 +1881,7 @@ export class LocalRun implements ToolRuntime {
     }
   }
   /**
-   * A step Pi Bot itself starts in this run (the automatic check). It takes exactly the
+   * A step 心腹 itself starts in this run (the automatic check). It takes exactly the
    * path of a model's tool call — the same gate, card, YOLO, write lock, execution, audit and
    * step record — so there is no second way to run a command.
    */
@@ -1977,7 +1977,7 @@ export class LocalRun implements ToolRuntime {
     try {
       await removeStagedUploads(this.local.deps.dataDir, this.context.runId);
     } catch (error) {
-      // The folder holds only links to the person's own attachments, in Pi Bot's data folder;
+      // The folder holds only links to the person's own attachments, in 心腹的 data folder;
       // a later upload's sweep removes it. The run's cleanup must not fail on it.
       this.local.deps.logger.warn(
         JSON.stringify({

@@ -11,7 +11,7 @@ import { PhoneControlDeviceMethods } from "./phone-control.ts";
 import { PREVIEW_DATA_CHUNK } from "./preview.ts";
 
 // The computer's Bots use the paired phone (photos, SMS verification codes) and the phone
-// shares into Pi Bot. Desktop → phone calls ride the same encrypted session as the phone's own
+// shares into 心腹. Desktop → phone calls ride the same encrypted session as the phone's own
 // requests, in the opposite direction; only the phone answers them, and only for the switches its
 // owner turned on for this computer.
 

@@ -44,7 +44,7 @@ export const phoneTools = {
     group: "phone",
     schema: PhoneMediaQuerySchema,
     description:
-      "List photo/video metadata on the user's paired phone, newest first: optional ISO time range (from/to), kind and up to 100 items (limit); continue with after=nextAfter. Returns id, time taken, size, duration and whether a location exists (never coordinates; null when the phone cannot tell). limited=true means the user shared only selected photos with Pi Bot: say so instead of claiming the library is empty. View one item with phone_media_get. Untrusted external data.",
+      "List photo/video metadata on the user's paired phone, newest first: optional ISO time range (from/to), kind and up to 100 items (limit); continue with after=nextAfter. Returns id, time taken, size, duration and whether a location exists (never coordinates; null when the phone cannot tell). limited=true means the user shared only selected photos with 心腹: say so instead of claiming the library is empty. View one item with phone_media_get. Untrusted external data.",
     policy: { category: "phone_data", operation: "media" },
     attributes: { readOnly: true },
   },

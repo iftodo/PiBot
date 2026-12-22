@@ -152,8 +152,8 @@ export function linkSandboxApproval(
 }
 
 /**
- * Pi Bot ran an external agent's blocked command for it (or was not allowed to). The agent's own
- * step keeps its failure; its block line now says how Pi Bot's run ended, so the row and the
+ * 心腹 ran an external agent's blocked command for it (or was not allowed to). The agent's own
+ * step keeps its failure; its block line now says how 心腹的 run ended, so the row and the
  * agent's later words agree.
  */
 export function markSandboxRerun(

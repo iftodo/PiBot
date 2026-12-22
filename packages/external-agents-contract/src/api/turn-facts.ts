@@ -8,7 +8,7 @@ const money = z.object({
 
 /**
  * What an agent turn's reply carries in `usage.externalAgent` (written by the brain's agent run):
- * only what the agent itself reported, plus Pi Bot's own timing and approval counts. Fields the
+ * only what the agent itself reported, plus 心腹的 own timing and approval counts. Fields the
  * agent did not report are named in `notReported`, so a view says so instead of showing zero.
  * Unknown fields are ignored: older replies parse with what they have.
  */

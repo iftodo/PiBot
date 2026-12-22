@@ -54,11 +54,11 @@ const iosAppGroup = process.env.EXPO_PUBLIC_IOS_APP_GROUP || "group.space.pibot.
 const iosPush = process.env.PIBOT_IOS_PUSH === "1";
 
 export default {
-  name: "Pi Bot",
-  slug: "pi-bot-mobile",
+  name: "心腹",
+  slug: "xinfu-mobile",
   ...(expoOwner ? { owner: expoOwner } : {}),
   version,
-  scheme: "pibot-mobile",
+  scheme: "xinfu",
   // Generated from the desktop logo source: apps/desktop/scripts/icons/gen-mobile-icons.ts.
   icon: "./assets/icon.png",
   userInterfaceStyle: "automatic",
@@ -114,7 +114,7 @@ export default {
         microphonePermission: false,
       },
     ],
-    // Share to Pi Bot: images, files, links and text; unsupported types are refused in-app.
+    // Share to 心腹: images, files, links and text; unsupported types are refused in-app.
     [
       "expo-share-intent",
       {
@@ -142,7 +142,7 @@ export default {
     supportsTablet: true,
     // Not space.pibot.mobile like Android: an early free-account test build registered that ID to
     // a Personal Team, which cannot release it.
-    bundleIdentifier: "space.pibot.app",
+    bundleIdentifier: "work.mofa.xinfu",
     ...(appleTeamId ? { appleTeamId } : {}),
     buildNumber: iosBuildNumber,
     // No ITSAppUsesNonExemptEncryption on purpose. The phone link implements standard
@@ -192,7 +192,7 @@ export default {
     // from its dialog's, so BackHandler, sheets and the stack keep working; without the flag Expo
     // writes an explicit opt-out into the manifest.
     predictiveBackGestureEnabled: true,
-    package: "space.pibot.mobile",
+    package: "work.mofa.xinfu",
     allowBackup: false,
     adaptiveIcon: { foregroundImage: "./assets/adaptive-icon.png", backgroundColor: "#9159FE" },
     ...(googleServicesFile ? { googleServicesFile } : {}),

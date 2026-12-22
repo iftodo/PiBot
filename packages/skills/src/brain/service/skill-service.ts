@@ -101,7 +101,7 @@ type SkillDeps = Pick<
         Pick<CapabilityContext["local"]["deps"], "env" | "userHome" | "tempDir" | "resourcesDir">
       >;
   };
-  /** Programs Pi Bot installed count as found, and installable ones are offered on the card. */
+  /** Programs 心腹 installed count as found, and installable ones are offered on the card. */
   tools?: SkillToolLookup;
   roleSkillLabels?: (botId: string, name: string, description: string) => SkillLabels | undefined;
   builtinMethods?: (
@@ -930,7 +930,7 @@ export class SkillService {
                 this.updateScope,
                 created.id,
                 {
-                  // Source versions may be semantic strings; Pi Bot's workflow counter is separate.
+                  // Source versions may be semantic strings; 心腹的 workflow counter is separate.
                   sourceVersion:
                     packageDocument.sourceVersion ??
                     (packageDocument.version === undefined

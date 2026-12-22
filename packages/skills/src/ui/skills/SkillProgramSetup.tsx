@@ -78,9 +78,9 @@ type Stage =
   | { at: "manual"; manual: string | null };
 
 /**
- * 「Pi Bot 替你装」 for one program a skill needs. A package from npm or PyPI that the skill names
- * gets a card with the exact version and source, and installs into Pi Bot's own folder only after
- * the person confirms. A system program only gets the commands to copy and a re-check; Pi Bot never
+ * 「心腹 替你装」 for one program a skill needs. A package from npm or PyPI that the skill names
+ * gets a card with the exact version and source, and installs into 心腹的 own folder only after
+ * the person confirms. A system program only gets the commands to copy and a re-check; 心腹 never
  * runs those. Used by the skill details, the import and bring-over previews and the chat step.
  */
 export function SkillProgramSetup({
@@ -251,7 +251,7 @@ export function SkillProgramSetup({
     </p>
   );
 
-  // System program (or a skill-only install line Pi Bot does not run): copy and check again.
+  // System program (or a skill-only install line 心腹 does not run): copy and check again.
   if (!program.offer) {
     const commands = program.systemCommands?.length
       ? program.systemCommands
@@ -449,7 +449,7 @@ export function SkillProgramSetup({
 }
 
 /**
- * After a skill is removed: programs Pi Bot installed that no saved skill uses any more are
+ * After a skill is removed: programs 心腹 installed that no saved skill uses any more are
  * offered for removal in plain words. Keeping them is fine; nothing is removed without a click.
  */
 export function UnusedProgramsNotice() {

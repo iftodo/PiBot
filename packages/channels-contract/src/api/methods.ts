@@ -39,7 +39,7 @@ export const ChannelMethods = {
     params: z.strictObject({ id: IdSchema, enabled: z.boolean() }),
     result: ChannelAccountSchema,
   },
-  /** Forgets the account, its credentials, people and chat mappings (Pi Bot conversations stay). */
+  /** Forgets the account, its credentials, people and chat mappings (心腹 conversations stay). */
   "channels.remove": {
     params: z.strictObject({ id: IdSchema }),
     result: z.null(),

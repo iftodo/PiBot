@@ -1,20 +1,20 @@
-// Which Pi Bot tools an external agent gets through the `pibot` bridge, with the exact
-// names, descriptions and schemas Pi Bot's own Bots see.
+// Which 心腹 tools an external agent gets through the `pibot` bridge, with the exact
+// names, descriptions and schemas 心腹的 own Bots see.
 import type { LocalService } from "@pibot/brain/kit";
 
 /**
  * What an ordinary Bot can do that the agent cannot do itself (owner 2026-12-02: "the same as other
  * Bots, without Pi's"). Without routines, an agent asked for a daily reminder set one in its own
- * runtime, which Pi Bot never sees, restarts lose and no policy covers, and said it was done.
+ * runtime, which 心腹 never sees, restarts lose and no policy covers, and said it was done.
  *
  * Not offered:
  * - what the agent does natively: files, commands, code search, web fetch and search, asking the
  *   user, its own plan list;
- * - Pi Bot's run machinery: tasks, group plans and steps, reviews, delegation, workplace and
+ * - 心腹的 run machinery: tasks, group plans and steps, reviews, delegation, workplace and
  *   runner choice, tool loading;
  * - Pi's manager tools (`mainBotOnly`), routine-run bookkeeping (`unattendedOnly`) and role tools;
  * - the browser's credential tools (browser_network, browser_request, browser_secret,
- *   browser_login): they hand out secret handles or saved passwords that only Pi Bot's own command
+ *   browser_login): they hand out secret handles or saved passwords that only 心腹的 own command
  *   and request paths can consume.
  */
 export const BRIDGE_TOOLS: ReadonlySet<string> = new Set([
@@ -99,7 +99,7 @@ export interface BridgeToolListing {
 }
 
 /**
- * The listing an agent caches for its whole session, so it does not depend on one turn: Pi Bot's
+ * The listing an agent caches for its whole session, so it does not depend on one turn: 心腹的
  * catalog filtered to the bridge set and to what this host can do. Whether a call may run is
  * decided per call by the turn's own tool gate (Bot levels, images, policy, approvals).
  */

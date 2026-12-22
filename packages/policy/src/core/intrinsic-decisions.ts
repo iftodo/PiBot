@@ -28,7 +28,7 @@ export function intrinsicDecision(
       "intrinsic",
     );
   // Maintainers 2026-11-14: reading the computer's own interfaces, routes, neighbours, Wi-Fi and DNS
-  // is fixed read-only programs Pi Bot runs itself; it reaches no other host and changes nothing.
+  // is fixed read-only programs 心腹 runs itself; it reaches no other host and changes nothing.
   if (input.request.category === "local_network" && input.request.operation === "info")
     return trace.result(
       {

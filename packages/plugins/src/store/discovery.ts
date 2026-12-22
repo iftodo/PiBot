@@ -4,7 +4,7 @@ import { RpcError, RpcErrorCodes } from "@pibot/plugins-contract/full";
 const CONSENT_KEY = "connections.discoverConsent";
 
 /**
- * Whether the person agreed that Pi Bot may look at other AI tools' skills and
+ * Whether the person agreed that 心腹 may look at other AI tools' skills and
  * MCP settings. Kept in the app settings table under its own key (default: not agreed).
  */
 export class DiscoveryConsentRepo {

@@ -301,7 +301,7 @@ async function prepareToolCurrent(
       ? verifiedPolicyWorkspacePaths(context, resolved)
       : undefined;
   // An external agent's request is judged with the HOME the agent really uses, so `~` on
-  // its approval card names the user's folder, not the Bot's home inside Pi Bot's data.
+  // its approval card names the user's folder, not the Bot's home inside 心腹的 data.
   const workplace = context.delegatedHome ? { ...resolved, home: context.delegatedHome } : resolved;
   const localCommandHome =
     input.tool === "run_command" &&
@@ -678,7 +678,7 @@ async function prepareToolCurrent(
           ...(local.skills?.roots?.(context.botId, runPermissionScope(local, context)) ?? []),
         ],
       };
-  // The message names the file Pi Bot itself saved for this Bot, so reading it back needs
+  // The message names the file 心腹 itself saved for this Bot, so reading it back needs
   // no card. A remote workplace reads another device's disk, where this desktop path means nothing.
   const attachmentsRoot = remote
     ? undefined
@@ -790,7 +790,7 @@ async function prepareToolCurrent(
     )
       return result;
 
-    // Route network-enabled WSL2 commands through Pi Bot's host per-domain proxy when the
+    // Route network-enabled WSL2 commands through 心腹的 host per-domain proxy when the
     // selected distro has socat and a working proxy bridge; otherwise fall back to native
     // Windows approval with a plain-language explanation.
     const proxyAvailable =
@@ -1210,7 +1210,7 @@ async function prepareToolCurrent(
       if (runtime === "disabled") reason = "docker_permission_required";
       else if (!requested) reason = "docker_explicit_required";
       else if (input.args.background || context.routineRunId) reason = "docker_unsupported";
-      // An outside-write card opens one folder in Pi Bot's own sandbox; the Docker channel has
+      // An outside-write card opens one folder in 心腹的 own sandbox; the Docker channel has
       // none to open.
       else if (result.outsideWriteRoots?.length) reason = "docker_unsupported";
       else if (!settings.network.allowAll) reason = "docker_network_unsupported";
@@ -1411,7 +1411,7 @@ async function prepareToolCurrent(
       if (attachment && item.reason === "bot_attachment" && item.path?.exists) {
         sendPaths.push(item.path.path);
         uploadFiles.push(item.path.path);
-        // The person knows the file by the name they sent, not by Pi Bot's stored name.
+        // The person knows the file by the name they sent, not by 心腹的 stored name.
         item.facts = [{ kind: "read", value: attachment.name }];
       } else if (!item.path?.root || !item.path.exists || item.decision === "deny") {
         // The first item is result itself; capture its reason before changing the shared decision.
@@ -1745,8 +1745,8 @@ async function prepareToolCurrent(
     roots: workplace.roots,
     cwd,
     // The Bot's own home, even for an external agent's request: `~` above was judged with the
-    // home the agent uses, but a command Pi Bot runs for it (after allow) still runs as the Bot,
-    // and execution refuses any home outside Pi Bot's data (it failed with invalid_input).
+    // home the agent uses, but a command 心腹 runs for it (after allow) still runs as the Bot,
+    // and execution refuses any home outside 心腹的 data (it failed with invalid_input).
     home: resolved.home,
     authorization,
     boundary: workplace.boundary,

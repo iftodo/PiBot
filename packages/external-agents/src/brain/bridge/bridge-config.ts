@@ -1,4 +1,4 @@
-// The `pibot` entry of an agent session's ACP `mcpServers`: the relay script on Pi Bot's
+// The `pibot` entry of an agent session's ACP `mcpServers`: the relay script on 心腹的
 // helper Node, told where the brain listens and given the session's token in its environment
 // (never on the command line, where other processes could read it).
 import { existsSync } from "node:fs";
@@ -24,7 +24,7 @@ export function relayProgram(): { node: string; script: string } | undefined {
   try {
     return { node: childNodeRuntime().executable, script };
   } catch {
-    // No helper Node (a broken package): the agent runs without Pi Bot's tools, as before the
+    // No helper Node (a broken package): the agent runs without 心腹的 tools, as before the
     // bridge existed.
     return undefined;
   }

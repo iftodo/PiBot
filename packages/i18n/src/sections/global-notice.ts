@@ -35,7 +35,7 @@ export const globalNoticeZh = {
   "globalNotice.queueFailed": "无法保存待发消息。没有清空输入框。",
   "globalNotice.queueUnavailable": "暂时无法读取本机待发消息。",
   "globalNotice.dismiss": "关闭",
-  "globalNotice.updateReadyOpen": "更新下载好了。打开 Pi Bot 查看。",
+  "globalNotice.updateReadyOpen": "更新下载好了。打开 心腹 查看。",
   "globalNotice.updateBusy": "还有 Bot 在做事",
   "globalNotice.updateBusyNote": "现在重启会中断这些任务。可以等它们做完再更新。",
   "globalNotice.updateWait": "等它们做完再重启",
@@ -69,7 +69,7 @@ export const globalNoticeZh = {
   "quickAsk.hint": "@ 换 Bot · Enter 发送 · Esc 关闭",
   "quickAsk.hintList": "↑↓ 选择 · Enter 确定 · Esc 收起",
   "quickAsk.hintSingle": "Enter 发送 · Esc 关闭",
-  "quickAsk.unavailable": "Pi Bot 还没准备好，请先在主窗口完成初始化。",
+  "quickAsk.unavailable": "心腹 还没准备好，请先在主窗口完成初始化。",
   "quickAsk.sendFailed": "没能发送消息，请稍后再试。",
 } as const;
 
@@ -113,12 +113,12 @@ export const globalNoticeEn = {
   "globalNotice.queueFailed": "Couldn’t save the queued message. Your draft is still here.",
   "globalNotice.queueUnavailable": "Couldn’t access the messages waiting on this computer.",
   "globalNotice.dismiss": "Dismiss",
-  "globalNotice.updateReadyOpen": "The update is ready. Open Pi Bot to review it.",
+  "globalNotice.updateReadyOpen": "The update is ready. Open 心腹 to review it.",
   "globalNotice.updateBusy": "Bots are still working",
   "globalNotice.updateBusyNote":
     "Restarting now interrupts active tasks. You can wait for them to finish.",
   "globalNotice.updateWait": "Wait and restart",
-  "globalNotice.updateWaiting": "Pi Bot will restart and update when tasks finish",
+  "globalNotice.updateWaiting": "心腹 will restart and update when tasks finish",
   "globalNotice.updateNow": "Restart now",
   "globalNotice.updateLater": "Keep the current version",
   "globalNotice.updateBusyUnknown": "Couldn’t check active tasks. Choose when to restart.",
@@ -149,6 +149,6 @@ export const globalNoticeEn = {
   "quickAsk.hint": "@ switch Bot · Enter send · Esc close",
   "quickAsk.hintList": "↑↓ choose · Enter pick · Esc back",
   "quickAsk.hintSingle": "Enter send · Esc close",
-  "quickAsk.unavailable": "Pi Bot isn’t ready yet. Finish setup in the main window first.",
+  "quickAsk.unavailable": "心腹 isn’t ready yet. Finish setup in the main window first.",
   "quickAsk.sendFailed": "Couldn’t send your message. Try again in a moment.",
 } as const;

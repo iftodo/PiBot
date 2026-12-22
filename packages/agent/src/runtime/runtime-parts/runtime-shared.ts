@@ -20,17 +20,17 @@ export function literalAuth(
   headers?: Record<string, string>,
 ): ApiKeyAuth {
   return {
-    name: "Pi Bot credential",
+    name: "心腹 credential",
     async check({ signal }) {
       signal.throwIfAborted();
-      return enabled && (keyless || hasKey()) ? { type: "api_key", source: "Pi Bot" } : undefined;
+      return enabled && (keyless || hasKey()) ? { type: "api_key", source: "心腹" } : undefined;
     },
     async resolve({ credential, signal }) {
       signal.throwIfAborted();
       if (!enabled) return undefined;
       assertSupportedCredential(credential?.key);
       assertSupportedHeaders(headers);
-      if (credential?.key) return { auth: { apiKey: credential.key, headers }, source: "Pi Bot" };
+      if (credential?.key) return { auth: { apiKey: credential.key, headers }, source: "心腹" };
       // pi's HTTP clients require a nonempty apiKey even for Ollama. Header nulls suppress
       // the synthetic token on OpenAI/Anthropic wire requests; user headers take priority.
       return keyless
@@ -39,7 +39,7 @@ export function literalAuth(
               apiKey: "pibot-keyless",
               headers: { authorization: null, "x-api-key": null, ...headers },
             },
-            source: "Pi Bot keyless endpoint",
+            source: "心腹 keyless endpoint",
           }
         : undefined;
     },

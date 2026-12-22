@@ -90,7 +90,7 @@ function commandSearchPath(
   return [...new Set(search)];
 }
 
-/** The search path Pi Bot supplies before any explicitly configured additional directories. */
+/** The search path 心腹 supplies before any explicitly configured additional directories. */
 export function automaticCommandPaths(
   platform: NodeJS.Platform,
   env: Readonly<NodeJS.ProcessEnv>,

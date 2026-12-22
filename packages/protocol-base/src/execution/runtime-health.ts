@@ -6,7 +6,7 @@ const _botId = z.strictObject({ botId: IdSchema });
 const noParams = z.union([z.undefined(), z.strictObject({})]);
 /**
  * A run or the interactive client could not be drained, so the Bot(s) stay busy until
- * Pi Bot restarts. `healthy` and `reason` travel together; `botIds` is empty for a global failure.
+ * 心腹 restarts. `healthy` and `reason` travel together; `botIds` is empty for a global failure.
  */
 export const RuntimeHealthSchema = z
   .strictObject({
@@ -17,7 +17,7 @@ export const RuntimeHealthSchema = z
   .refine((value) => value.healthy === (value.reason === null));
 export type RuntimeHealth = z.infer<typeof RuntimeHealthSchema>;
 /**
- * New commands are paused because Pi Bot could not confirm a previous command stopped:
+ * New commands are paused because 心腹 could not confirm a previous command stopped:
  * `retrying` while automatic checks run, `stuck` once they ran out (check again, or restart).
  * Separate from `RuntimeHealth`, which is sticky until restart; this clears on its own.
  */

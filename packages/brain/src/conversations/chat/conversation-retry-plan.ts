@@ -107,7 +107,7 @@ export function createConversationRetryPlan({
         if (!changes.length && !checkpoints.hasWriteToolEvidence(run.id)) continue;
         if (current.isAddition && run.id === current.run.id)
           throw new RpcError(-32602, "retry_files_unavailable");
-        // Files changed in a folder Pi Bot cannot manage cannot be put back: refuse, as before.
+        // Files changed in a folder 心腹 cannot manage cannot be put back: refuse, as before.
         if (!files.managed) throw new RpcError(-32602, "retry_files_unavailable");
         if (
           !run.finishedAt ||

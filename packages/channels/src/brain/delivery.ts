@@ -246,7 +246,7 @@ export class ReplyDelivery {
         }
       })
       .catch((error: unknown) => {
-        // The reply stays in Pi Bot; a failed IM copy is logged with its fixed code only.
+        // The reply stays in 心腹; a failed IM copy is logged with its fixed code only.
         this.log.warn({
           module: "channels.delivery",
           code: error instanceof ChannelError ? error.failure : "internal",
@@ -257,7 +257,7 @@ export class ReplyDelivery {
   /**
    * After the reply text: the reply's own images and files, one upload each. A file the platform
    * cannot take (no upload support, over its size limit, refused) becomes one short line saying it
-   * stays in Pi Bot, so the person is never left guessing.
+   * stays in 心腹, so the person is never left guessing.
    */
   private sendFiles(delivery: Delivery, botId: string, bubble: Bubble) {
     const load = this.replyFiles;
@@ -347,7 +347,7 @@ export class ReplyDelivery {
         );
       })
       .catch((error: unknown) => {
-        // The files stay in Pi Bot; a failed IM copy is logged with its fixed code only.
+        // The files stay in 心腹; a failed IM copy is logged with its fixed code only.
         this.log.warn({
           module: "channels.delivery",
           code: error instanceof ChannelError ? error.failure : "internal",

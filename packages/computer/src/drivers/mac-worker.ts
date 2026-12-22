@@ -26,7 +26,7 @@ const MAX_LINE = 1024 * 1024;
 
 /**
  * Resident `osascript -l JavaScript` helper (spawning one per call costs 100–200 ms).
- * This is a fixed, Pi Bot-owned helper with a constant argv, not an agent command, so it is
+ * This is a fixed, 心腹-owned helper with a constant argv, not an agent command, so it is
  * spawned here rather than through packages/execution (rule 9 covers commands the model asks for).
  * Ownership: created lazily on the first call; stopped by release(), after `idleMs` without
  * calls, or when a call times out (a hung bridge call cannot be interrupted any other way).

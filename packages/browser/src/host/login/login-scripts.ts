@@ -7,7 +7,7 @@ export const LOGIN_BINDING = "__pibotLoginCapture";
 
 /**
  * Which input is the account field, decided by scoring the page's own element signals rather
- * than by one site's markup. Filling and capturing share this one string, so the box Pi Bot offers
+ * than by one site's markup. Filling and capturing share this one string, so the box 心腹 offers
  * to save for an account is the box it would fill. Only elements and fixed reason codes leave it:
  * text found on the page (a placeholder, a label) never reaches a tool result or a log.
  */

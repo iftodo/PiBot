@@ -1,8 +1,8 @@
 // Every child Node workload (sandbox hosts, the
 // violation-log supervisor, checkpoint scripts, built-in stdio plugin servers, external-agent
-// adapters) runs on a separately signed Node shipped next to the app, never on Pi Bot's own
+// adapters) runs on a separately signed Node shipped next to the app, never on 心腹的 own
 // executable. The packaged app turns Electron's RunAsNode fuse off, so nothing inside any sandbox
-// can start Pi Bot as Node and act with Pi Bot's identity (keychain items, code signature).
+// can start 心腹 as Node and act with 心腹的 identity (keychain items, code signature).
 import { accessSync, constants, statSync } from "node:fs";
 import { delimiter, isAbsolute, join, sep } from "node:path";
 import { ExecError } from "../core/types.ts";

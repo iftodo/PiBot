@@ -109,7 +109,7 @@ const TOOL_EFFECTS: Readonly<Record<string, ToolEffectClass>> = {
   review_start: "local_effect",
   review_finding: "local_effect",
   delivery_evidence: "local_effect",
-  // Collaboration stays inside Pi Bot: other Bots on this machine get work, nothing leaves it.
+  // Collaboration stays inside 心腹: other Bots on this machine get work, nothing leaves it.
   task_spawn: "local_effect",
   task_message: "local_effect",
   task_cancel: "local_effect",

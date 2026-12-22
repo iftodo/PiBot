@@ -16,7 +16,7 @@ import { groupWorktreeOperation } from "./group-worktree-operation.ts";
 
 const DONE = new Set(["integrated", "removed"]);
 
-/** The folder a step workspace mirrors: the primary itself, or the one owning Pi Bot's repo. */
+/** The folder a step workspace mirrors: the primary itself, or the one owning 心腹的 repo. */
 function primaryOf(member: GroupMemberWorkspace) {
   const candidate = path.dirname(path.dirname(path.dirname(member.integrationPath)));
   return isManagedFolderRepository(candidate, member.integrationPath)
@@ -41,7 +41,7 @@ function log(owner: GroupMemberWorktrees, event: string, fields: Record<string, 
 /**
  * Removes a step workspace that will never be merged (a redone attempt, a conflict the plan moved
  * past, an ended plan). Its work is committed to its own branch first, and that branch stays while
- * it holds commits nobody merged (an empty one goes with the worktree); inside Pi Bot's folder
+ * it holds commits nobody merged (an empty one goes with the worktree); inside 心腹的 folder
  * repository the whole repository goes with the plan, so only the records are closed here.
  */
 export async function discardStepWorkspace(
@@ -127,7 +127,7 @@ export async function discardStepWorkspace(
   }
 }
 
-/** Pi Bot's folder repository of a plan, once none of its step workspaces is still running. */
+/** 心腹的 folder repository of a plan, once none of its step workspaces is still running. */
 export async function endPlanWorkspaces(
   owner: GroupMemberWorktrees,
   primaryPath: string,
@@ -170,7 +170,7 @@ export async function managedPlanKeys(primaryPath: string) {
       try {
         return isManagedFolderRepository(primaryPath, managedFolderRepository(primaryPath, name));
       } catch {
-        return false; // Not a name Pi Bot ever creates; it is left alone.
+        return false; // Not a name 心腹 ever creates; it is left alone.
       }
     });
   } catch {

@@ -140,7 +140,7 @@ export class ChannelConversationsRepo {
     return this.get(id);
   }
 
-  /** The Pi Bot conversation a chat (or one topic in it) uses with a target, per person in DMs. */
+  /** The 心腹 conversation a chat (or one topic in it) uses with a target, per person in DMs. */
   thread(conversationId: string, topic: string, target: ChannelTarget): string | undefined {
     const row = this.db
       .prepare(
@@ -181,7 +181,7 @@ export class ChannelConversationsRepo {
         new Date().toISOString(),
       );
   }
-  /** Where replies to a Pi Bot conversation go back to (a conversation can be linked to several chats). */
+  /** Where replies to a 心腹 conversation go back to (a conversation can be linked to several chats). */
   chatsFor(
     pibotConversationId: string,
   ): { conversation: ChannelConversationRecord; topic: string }[] {

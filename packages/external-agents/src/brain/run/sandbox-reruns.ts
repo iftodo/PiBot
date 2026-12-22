@@ -1,4 +1,4 @@
-// A blocked read-only network command can be offered to the person in Pi Bot's sandbox.
+// A blocked read-only network command can be offered to the person in 心腹的 sandbox.
 import { resolve } from "node:path";
 import type { SessionUpdate } from "@pibot/acp-schemas";
 import type { AgentCommandOutcome, SandboxBlock, SandboxBlockItem } from "@pibot/execution";
@@ -27,8 +27,8 @@ export interface SandboxRerunPorts {
   /** The agent session's sandbox: what it refused that this command needed. */
   commandBlock(input: AgentCommandOutcome): Promise<SandboxBlock | undefined>;
   /**
-   * Pi Bot's own rerun of the command, card first (the bridge turn's queue). `offering` runs once
-   * Pi Bot will run it, before the card is answered.
+   * 心腹的 own rerun of the command, card first (the bridge turn's queue). `offering` runs once
+   * 心腹 will run it, before the card is answered.
    */
   rerun(
     input: { command: string; cwd: string; stepId: string },
@@ -36,7 +36,7 @@ export interface SandboxRerunPorts {
     offering: () => void,
   ): Promise<RerunOutcome>;
   /**
-   * Stops the agent's running turn so it waits for Pi Bot's result instead of working on from
+   * Stops the agent's running turn so it waits for 心腹的 result instead of working on from
    * the failure; false when no turn of the agent is running.
    */
   pause(): boolean;
@@ -64,7 +64,7 @@ export class SandboxReruns {
     private readonly calls: TurnPermissionCalls,
     /** The session folder: a command's relative folder is resolved against it. */
     private readonly cwd: string,
-    /** Steps whose request Pi Bot refused (or ran itself): their failure is not the sandbox's. */
+    /** Steps whose request 心腹 refused (or ran itself): their failure is not the sandbox's. */
     private readonly refused: ReadonlySet<string>,
     /**
      * Home-relative folders the agent itself reads at every prompt and works without (Antigravity
@@ -121,8 +121,8 @@ export class SandboxReruns {
     key: string,
   ) {
     // The agent only saw its command fail and would work on from that (Mac retest 2026-12-06:
-    // Codex redid an edit Pi Bot's run had already made, and the second run's failure arrived
-    // after its final answer). So its turn is stopped while Pi Bot runs the command, and the
+    // Codex redid an edit 心腹的 run had already made, and the second run's failure arrived
+    // after its final answer). So its turn is stopped while 心腹 runs the command, and the
     // result is its next prompt; a paused agent must always hear how that ended.
     let paused = false;
     let told = false;
@@ -190,11 +190,11 @@ function blockedText(block: SandboxBlock, language: "zh" | "en") {
 const shownCommand = (command: string) =>
   command.length > 2_000 ? `${command.slice(0, 2_000)}…` : command;
 
-/** The agent's turn was stopped for Pi Bot's run, which then did not happen. */
+/** The agent's turn was stopped for 心腹的 run, which then did not happen. */
 function notRerunNote(command: string, language: "zh" | "en") {
   return language === "zh"
-    ? `[Pi Bot] 你刚才运行的命令被沙箱拦下了，你自己的终端放不开这个限制。Pi Bot 为此暂停了你上一轮，准备替你运行它，但没有获准（或没能运行），所以这条命令没有执行。不要再自己运行它；换一种不需要它的做法接着做，做不到就告诉用户需要什么、为什么。\n命令：${shownCommand(command)}`
-    : `[Pi Bot] The command you just ran was blocked by the sandbox, which your own terminal cannot get past. Pi Bot paused your last turn to run it for you, but that was not allowed (or could not run), so the command was not carried out. Do not run it again yourself; carry on another way that does not need it, or tell the user what you need and why.\nCommand: ${shownCommand(command)}`;
+    ? `[心腹] 你刚才运行的命令被沙箱拦下了，你自己的终端放不开这个限制。心腹 为此暂停了你上一轮，准备替你运行它，但没有获准（或没能运行），所以这条命令没有执行。不要再自己运行它；换一种不需要它的做法接着做，做不到就告诉用户需要什么、为什么。\n命令：${shownCommand(command)}`
+    : `[心腹] The command you just ran was blocked by the sandbox, which your own terminal cannot get past. 心腹 paused your last turn to run it for you, but that was not allowed (or could not run), so the command was not carried out. Do not run it again yourself; carry on another way that does not need it, or tell the user what you need and why.\nCommand: ${shownCommand(command)}`;
 }
 
 function rerunNote(
@@ -211,16 +211,16 @@ function rerunNote(
   const shown = shownCommand(command);
   const why = paused
     ? language === "zh"
-      ? "Pi Bot 为此暂停了你上一轮，免得你在结果出来前接着做。"
-      : "Pi Bot paused your last turn for this, so you would not carry on before the result."
+      ? "心腹 为此暂停了你上一轮，免得你在结果出来前接着做。"
+      : "心腹 paused your last turn for this, so you would not carry on before the result."
     : "";
   const blocked = blockedText(block, language);
   return language === "zh"
-    ? `[Pi Bot] 你刚才运行的命令被沙箱拦下了（${blocked}）。经用户同意，Pi Bot 已在隔离环境中替你运行一次，只允许访问卡片列出的网站${result.isError ? "，但没有成功" : ""}。${why}请按下面的结果继续。
+    ? `[心腹] 你刚才运行的命令被沙箱拦下了（${blocked}）。经用户同意，心腹 已在隔离环境中替你运行一次，只允许访问卡片列出的网站${result.isError ? "，但没有成功" : ""}。${why}请按下面的结果继续。
 命令：${shown}
 结果：
 ${output}`
-    : `[Pi Bot] The sandbox blocked your command (${blocked}). The user approved one run in Pi Bot's sandbox with access limited to the websites shown on the card${result.isError ? ", but it did not succeed" : ""}.${why} Continue from this result.
+    : `[心腹] The sandbox blocked your command (${blocked}). The user approved one run in 心腹的 sandbox with access limited to the websites shown on the card${result.isError ? ", but it did not succeed" : ""}.${why} Continue from this result.
 Command: ${shown}
 Result:
 ${output}`;

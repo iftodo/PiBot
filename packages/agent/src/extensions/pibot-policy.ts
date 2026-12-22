@@ -8,7 +8,7 @@ export function policyExtension(
 ): ExtensionFactory {
   return (pi) => {
     // Calls whose arguments arrived as invalid JSON: pi then hands the tool `{}` (plus an
-    // argumentsError) and Pi Bot's own schema check could only say "path / patch missing", so the
+    // argumentsError) and 心腹的 own schema check could only say "path / patch missing", so the
     // model retried the same broken JSON (DeepSeek via OpenRouter, ~every other patch,
     // 2026-11-05). The real cause is told instead. Only the parser's first line is kept: the rest
     // of argumentsError quotes the raw arguments, which may be large or contain file content.

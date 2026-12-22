@@ -19,7 +19,7 @@ export function Logo({
   variant = "mark",
   tone = variant === "tray" ? "ink" : "violet",
   size = 96,
-  label = "Pi Bot",
+  label = "心腹",
   className,
 }: LogoProps) {
   const id = useId();

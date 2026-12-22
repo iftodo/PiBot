@@ -9,7 +9,7 @@ import { windowsSystemRoot } from "../core/windows-environment.ts";
  * sandbox it cannot: on Linux the command has its own network namespace (it sees only its own
  * loopback), on macOS Seatbelt refuses the routing socket and most network sysctls, so `netstat
  * -rn`, `route get default` or `arp -a` fail there. Opening those would mean sharing the host's
- * network with every sandboxed command. Instead Pi Bot runs a fixed set of read-only system
+ * network with every sandboxed command. Instead 心腹 runs a fixed set of read-only system
  * programs itself, with fixed arguments and no shell: none of them changes a setting, and no
  * model text reaches their argument list (the ping host is validated by policy first).
  */

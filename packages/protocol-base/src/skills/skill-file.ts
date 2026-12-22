@@ -18,7 +18,7 @@ import {
 
 /**
  * SKILL.md in Agent Skills form. `name` is the folder slug (the format requires it to match the
- * folder); Pi Bot's display name and `{parameter}` defaults live under `metadata` so the model sees
+ * folder); 心腹的 display name and `{parameter}` defaults live under `metadata` so the model sees
  * them when it reads the file. Values are JSON strings, which are valid double-quoted YAML.
  */
 export function renderSkillFile(slug: string, document: SkillDocument): string {
@@ -71,7 +71,7 @@ export interface ParsedSkillFile {
 /**
  * Reads the YAML subset SKILL.md files use: top-level `key: value` scalars (plain, quoted or `|`/`>`
  * blocks) and one level under `metadata:`. Anything else (lists, `allowed-tools`, nested maps) is
- * ignored: it never grants anything and Pi Bot does not need it.
+ * ignored: it never grants anything and 心腹 does not need it.
  */
 export function parseSkillFile(text: string): ParsedSkillFile {
   const normalized = text.replace(/^﻿/, "").replace(/\r\n?/g, "\n");
@@ -159,7 +159,7 @@ export function storedContract(parsed: ParsedSkillFile): string | undefined {
   const raw = parsed.metadata["pibot-contract"]?.trim();
   return raw && raw.length <= SKILL_CONTRACT_MAX_CHARS ? raw : undefined;
 }
-/** The source's own version, written by Pi Bot on import; bounded so a later update check can compare it. */
+/** The source's own version, written by 心腹 on import; bounded so a later update check can compare it. */
 export function storedSourceVersion(parsed: ParsedSkillFile): string | undefined {
   const raw = parsed.metadata["pibot-source-version"]?.trim();
   return raw && raw.length <= SKILL_SOURCE_VERSION_MAX_CHARS ? raw : undefined;
@@ -215,7 +215,7 @@ export function storedName(parsed: ParsedSkillFile): string | undefined {
 
 /** Builds the document for an imported file; throws when it has no usable name, description or body. */
 export function importedDocument(parsed: ParsedSkillFile, fallbackName: string): SkillDocument {
-  // External files cannot nominate a future update endpoint, including Pi Bot exports.
+  // External files cannot nominate a future update endpoint, including 心腹 exports.
   const { linkOrigin: _untrustedOrigin, ...workflow } = storedWorkflow(parsed);
   // First import: keep the source's declared version instead of rewriting the file without it;
   // the update check has nothing else to compare against on the next update.

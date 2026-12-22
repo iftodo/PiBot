@@ -313,7 +313,7 @@ export function activityStep(this: LocalRunOperations, event: LocalToolActivity)
 }
 
 /**
- * A step Pi Bot itself starts in this run (the automatic check). It takes exactly the
+ * A step 心腹 itself starts in this run (the automatic check). It takes exactly the
  * path of a model's tool call — the same gate, card, YOLO, write lock, execution, audit and
  * step record — so there is no second way to run a command.
  */

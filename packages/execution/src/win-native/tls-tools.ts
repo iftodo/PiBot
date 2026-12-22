@@ -93,7 +93,7 @@ const TLS_FAILURE_MARKERS: readonly RegExp[] = [
 
 /**
  * Detects a runtime Windows Schannel/TLS handshake failure from stderr/output of a sandboxed
- * command so Pi Bot can offer the plain-language outside-sandbox retry card instead of a cryptic
+ * command so 心腹 can offer the plain-language outside-sandbox retry card instead of a cryptic
  * TLS error.
  */
 export function isWindowsTlsHandshakeFailure(

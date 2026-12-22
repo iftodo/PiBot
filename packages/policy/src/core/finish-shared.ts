@@ -126,7 +126,7 @@ export function finishShared(
     result.canRemember = false;
     return trace.result(result, "intrinsic");
   }
-  // The message itself names this file, and Pi Bot's own attachment folder is where the
+  // The message itself names this file, and 心腹的 own attachment folder is where the
   // app put it; a read there is the request being carried out, not a new access to ask about.
   if (attachment) {
     result.decision = "allow";

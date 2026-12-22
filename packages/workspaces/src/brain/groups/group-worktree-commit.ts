@@ -103,7 +103,7 @@ export async function commitGroupWorktree(
           kind: "commit",
           pathspecFile: pathspec,
           messageFile: message,
-          name: "Pi Bot",
+          name: "心腹",
           email: "pibot@localhost",
         },
       ],

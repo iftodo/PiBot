@@ -49,7 +49,7 @@ export function chatGPTSignIn(
 /**
  * The plan through pi's legacy Codex login (maintainers 2026-11-15): pi's own `openai-codex` OAuth,
  * which signs in as the Codex CLI (its fixed client id, localhost:1455 callback). pi asks "browser
- * or device code" first; Pi Bot's sign-in is the browser one, so that question is answered here
+ * or device code" first; 心腹的 sign-in is the browser one, so that question is answered here
  * instead of reaching a login screen that only takes a pasted redirect URL.
  */
 export function chatGPTCodexSignIn(
@@ -96,7 +96,7 @@ export function chatGPTCodexSignIn(
  * backend route exactly as pi defines it: the `openai-codex` catalog and its
  * `openai-codex-responses` API (chatgpt.com/backend-api/codex, bearer token plus the
  * `chatgpt-account-id` header read from the token). Only pi's legacy sign-in (Codex CLI client id)
- * is replaced by Pi Bot's official one, and the id changes so credentials resolve to this
+ * is replaced by 心腹的 official one, and the id changes so credentials resolve to this
  * provider (pi resolves them by `model.provider`). The OpenAI provider stays API-key only.
  */
 export function chatGPTPlanFromCodex(
@@ -117,7 +117,7 @@ export function chatGPTPlanFromCodex(
   // ours is the plan's own id, so pi sent prompt_cache_retention and every request got
   // 400 "Unsupported parameter: prompt_cache_retention" (owner, r6, 2026-11-15). The same
   // omissions as pi's isChatGPTSignIn, stated as compat: no cache retention/options, no
-  // max_output_tokens, no configuration_update items. Pi Bot never sends temperature for chat.
+  // max_output_tokens, no configuration_update items. 心腹 never sends temperature for chat.
   // Also set supportsStrictMode: true so pi's openai-responses route explicitly sends strict: false
   // on non-strict tools (matching openai.json). openai-codex.json omits this flag because the Codex
   // route defaults it to true, whereas openai-responses defaults it to false and omits `strict`,

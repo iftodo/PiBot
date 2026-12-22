@@ -9,9 +9,9 @@ export const officeZh = {
   "office.convertHelp.libreoffice_isolation_unavailable":
     "这次转换所需的系统保护没能启动。请到「设置 › 权限」检查，再让 Bot 重试。",
   "office.convertHelp.libreoffice_cleanup_unconfirmed":
-    "Pi Bot 正在等待转换程序退出，之后会删除这次转换的私有临时文件。你可以先用原来的办公软件导出文件。",
+    "心腹 正在等待转换程序退出，之后会删除这次转换的私有临时文件。你可以先用原来的办公软件导出文件。",
   "office.convertHelp.download": "下载 LibreOffice",
-  "office.convertHelp.libreoffice_timeout": "转换用时过长，Pi Bot 已停止这次转换。",
+  "office.convertHelp.libreoffice_timeout": "转换用时过长，心腹 已停止这次转换。",
   "office.convertHelp.libreoffice_failed": "LibreOffice 未能完成这次转换。",
   "office.convertHelp.recovery": "查看恢复方法",
   "office.convertHelp.recoverySteps":
@@ -36,7 +36,7 @@ export const officeZh = {
   "office.render.expired": "本次渲染结果不可用或已过期。",
   "office.render.issuesExpired": "渲染的图片已不可用；下面是当时的自查结果。",
   "office.render.status.partial": "部分页面不可用或超出范围。",
-  "office.render.status.unsupported": "预览需要 Pi Bot 桌面版。下方显示可用的程序自查结果。",
+  "office.render.status.unsupported": "预览需要 心腹 桌面版。下方显示可用的程序自查结果。",
   "office.render.status.restricted": "文档未通过敏感内容检查，已跳过渲染。",
   "office.render.status.failed": "页面渲染失败或超时。下方显示可用的程序自查结果。",
   "office.render.activeContent": "检测到宏、活动内容或外部链接；不会运行或加载。",
@@ -99,10 +99,10 @@ export const officeEn: Record<keyof typeof officeZh, string> = {
   "office.convertHelp.libreoffice_isolation_unavailable":
     "The system protection needed for this conversion couldn’t start. Check Settings → Permissions, then ask your Bot to try again.",
   "office.convertHelp.libreoffice_cleanup_unconfirmed":
-    "Pi Bot is waiting for the converter to exit before deleting this conversion’s private temporary files. You can export the file in its original office app in the meantime.",
+    "心腹 is waiting for the converter to exit before deleting this conversion’s private temporary files. You can export the file in its original office app in the meantime.",
   "office.convertHelp.download": "Download LibreOffice",
   "office.convertHelp.libreoffice_timeout":
-    "Pi Bot stopped the conversion because it took too long.",
+    "心腹 stopped the conversion because it took too long.",
   "office.convertHelp.libreoffice_failed": "LibreOffice couldn’t finish the conversion.",
   "office.convertHelp.recovery": "See how to recover",
   "office.convertHelp.recoverySteps":
@@ -129,7 +129,7 @@ export const officeEn: Record<keyof typeof officeZh, string> = {
     "The rendered images are no longer available; the checks from that render are shown below.",
   "office.render.status.partial": "Some pages are unavailable or out of range.",
   "office.render.status.unsupported":
-    "Preview needs Pi Bot desktop. Available programmatic checks are shown below.",
+    "Preview needs 心腹 desktop. Available programmatic checks are shown below.",
   "office.render.status.restricted":
     "The document did not pass the sensitive content check. Rendering was skipped.",
   "office.render.status.failed":

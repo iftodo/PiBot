@@ -70,7 +70,7 @@ export function handoffMessage(
   return count >= COMPUTER_RETRY_LIMIT ? "retry_limit" : undefined;
 }
 
-/** Permission cards are about Pi Bot itself, so declining one covers every app in the run. */
+/** Permission cards are about 心腹 itself, so declining one covers every app in the run. */
 export function declinedKey(message: ComputerHandoffMessage, app: ComputerApp) {
   return ["accessibility", "screen_recording", "screen_recording_not_effective"].includes(message)
     ? message
