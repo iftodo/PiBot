@@ -3,6 +3,7 @@ import { withPibotAndroid } from "./modules/pibot-android/plugin.ts";
 import { withDataOnlyWebRtc } from "./plugins/with-data-only-webrtc.ts";
 import { withIosForegroundOnly } from "./plugins/with-ios-foreground-only.ts";
 import { withLanDiscovery } from "./plugins/with-lan-discovery.ts";
+import { withReleaseSigning } from "./plugins/with-release-signing.ts";
 import { nativePermissionLocales, nativePermissions } from "./src/i18n/messages.ts";
 
 // The phone app carries the desktop's version so both ends of a release read the same number.
@@ -69,6 +70,8 @@ export default {
     withDataOnlyWebRtc,
     withIosForegroundOnly,
     withLanDiscovery,
+    // 正式签名：没有 keystore 时回落到 debug 并在构建日志里告警。
+    withReleaseSigning,
     "expo-router",
     ["@config-plugins/react-native-webrtc", { cameraPermission: nativePermissions.camera }],
     // libwebrtc references optional native decoders (e.g. org.webrtc.Dav1dDecoder$Natives) that the
@@ -194,7 +197,7 @@ export default {
     predictiveBackGestureEnabled: true,
     package: "work.mofa.xinfu",
     allowBackup: false,
-    adaptiveIcon: { foregroundImage: "./assets/adaptive-icon.png", backgroundColor: "#9159FE" },
+    adaptiveIcon: { foregroundImage: "./assets/adaptive-icon.png", backgroundColor: "#4A20B0" },
     ...(googleServicesFile ? { googleServicesFile } : {}),
   },
   updates: { enabled: false },

@@ -372,7 +372,7 @@ export function approvalDisplay(
   call: LocalToolCall,
   facts: ApprovalFact[],
   language: "zh" | "en",
-  bot = "Pi",
+  bot = "心腹",
   about: {
     secrets?: boolean;
     fileRead?: "list_dir" | "read_file";
