@@ -3,7 +3,7 @@ import { hostname } from "node:os";
 /*
  * A paired runner is named after the machine it runs on, not after the product: people pick the
  * device in the desktop's device list and in approval cards, and three machines all called
- * "Pi Bot Runner" could not be told apart. `pibot runner pair --name "Build box"` overrides it at
+ * "心腹工作位置" could not be told apart. `pibot runner pair --name "Build box"` overrides it at
  * pairing time (the desktop can rename the device afterwards).
  *
  * The name is shown in another person's app, so it is bounded here as well as by DeviceNameSchema
@@ -18,6 +18,6 @@ export function runnerDeviceName(requested: string | undefined): string {
     .replace(/[\p{Cc}\p{Cf}]+/gu, " ")
     .replace(/\s+/gu, " ")
     .trim();
-  const name = cleaned || fallback || "Pi Bot Runner";
+  const name = cleaned || fallback || "心腹工作位置";
   return [...name].slice(0, 80).join("");
 }

@@ -8,11 +8,11 @@ $zh = [Globalization.CultureInfo]::CurrentUICulture.TwoLetterISOLanguageName -eq
 function L($a,$b) { if ($zh) { $a } else { $b } }
 $tray = New-Object System.Windows.Forms.NotifyIcon
 $menu = New-Object System.Windows.Forms.ContextMenuStrip
-$state = $menu.Items.Add('Pi Bot Runner'); $state.Enabled = $false
+$state = $menu.Items.Add('心腹工作位置'); $state.Enabled = $false
 $pair = $menu.Items.Add((L '配对…' 'Pair…'))
 $unpair = $menu.Items.Add((L '解除配对…' 'Unpair…')); $unpair.Visible = $false
 $login = $menu.Items.Add((L '登录时启动' 'Start at sign-in'))
-$startupLink = Join-Path ([Environment]::GetFolderPath('Startup')) 'Pi Bot Runner.lnk'
+$startupLink = Join-Path ([Environment]::GetFolderPath('Startup')) '心腹工作位置.lnk'
 $login.Checked = [IO.File]::Exists($startupLink)
 $logs = $menu.Items.Add((L '打开日志' 'Open logs'))
 $quit = $menu.Items.Add((L '退出' 'Quit'))
@@ -22,7 +22,7 @@ $form = $null
 $paired = $false
 $connecting = $false
 $pair.Add_Click({
-  if ($script:paired -and [System.Windows.Forms.MessageBox]::Show((L '更换已配对的电脑？' 'Replace the paired computer?'), 'Pi Bot Runner', 'YesNo', 'Question') -ne 'Yes') { return }
+  if ($script:paired -and [System.Windows.Forms.MessageBox]::Show((L '更换已配对的电脑？' 'Replace the paired computer?'), '心腹工作位置', 'YesNo', 'Question') -ne 'Yes') { return }
   $dialog = New-Object Windows.Forms.Form; $dialog.Text = L '配对工作位置' 'Pair work location'; $dialog.Width=500; $dialog.Height=235
   $label = New-Object Windows.Forms.Label; $label.Text=L '在主电脑的「设置 › 远程访问 › 添加设备 › 添加工作位置 › 其他设备」复制配对码，再粘贴到这里。' 'On your main computer, go to Settings › Remote access › Add device › Add work location › Other device. Copy the code and paste it here.'; $label.SetBounds(15,15,450,45)
   $inputCode = New-Object Windows.Forms.TextBox; $inputCode.SetBounds(15,62,450,25); $inputCode.MaxLength=1152
@@ -38,7 +38,7 @@ $pair.Add_Click({
   } finally { $dialog.Dispose() }
 })
 $unpair.Add_Click({
-  if ([Windows.Forms.MessageBox]::Show((L '解除配对后，这个工作位置会停止接收已配对设备的任务。要再次使用，请重新配对。' 'After unpairing, Pi Bot Runner stops accepting work from paired devices. Pair again to use it.'), (L '解除配对？' 'Unpair?'), 'YesNo', 'Question') -ne 'Yes') { return }
+  if ([Windows.Forms.MessageBox]::Show((L '解除配对后，这个工作位置会停止接收已配对设备的任务。要再次使用，请重新配对。' 'After unpairing, 心腹工作位置 stops accepting work from paired devices. Pair again to use it.'), (L '解除配对？' 'Unpair?'), 'YesNo', 'Question') -ne 'Yes') { return }
   [Console]::Out.WriteLine('unpair'); [Console]::Out.Flush()
 })
 $login.Add_Click({
@@ -46,7 +46,7 @@ $login.Add_Click({
     if ([IO.File]::Exists($startupLink)) {
       [IO.File]::Delete($startupLink)
     } else {
-      $install = (Get-ItemProperty -LiteralPath 'HKCU:\Software\Pi Bot Runner' -Name InstallDir -ErrorAction Stop).InstallDir
+      $install = (Get-ItemProperty -LiteralPath 'HKCU:\Software\心腹工作位置' -Name InstallDir -ErrorAction Stop).InstallDir
       $launcher = Join-Path $install 'pibot-start.vbs'
       if (-not [IO.File]::Exists($launcher)) { throw 'missing launcher' }
       $shell = New-Object -ComObject WScript.Shell
@@ -58,7 +58,7 @@ $login.Add_Click({
     }
     $login.Checked = [IO.File]::Exists($startupLink)
   } catch {
-    $tray.ShowBalloonTip(5000, 'Pi Bot Runner', (L '没能更改登录时启动的设置。请从安装好的 Pi Bot Runner 再试一次。' 'Could not change start at sign-in. Try again from the installed Pi Bot Runner.'), 'Warning')
+    $tray.ShowBalloonTip(5000, '心腹工作位置', (L '没能更改登录时启动的设置。请从安装好的 心腹工作位置 再试一次。' 'Could not change start at sign-in. Try again from the installed 心腹工作位置.'), 'Warning')
   }
 })
 $logs.Add_Click({ [Console]::Out.WriteLine('logs'); [Console]::Out.Flush() })
@@ -75,7 +75,7 @@ $timer.Add_Tick({
   if ($v.close) { [System.Windows.Forms.Application]::Exit(); return }
   if ($v.error) {
     $quit.Enabled = $true
-    $tray.ShowBalloonTip(5000, 'Pi Bot Runner', (L $v.error.zh $v.error.en), 'Warning')
+    $tray.ShowBalloonTip(5000, '心腹工作位置', (L $v.error.zh $v.error.en), 'Warning')
   }
   if ($v.PSObject.Properties.Name -contains 'connecting') {
     $script:connecting = $v.connecting
@@ -84,7 +84,7 @@ $timer.Add_Tick({
     if ($script:connecting) {
       $state.Text = L '正在连接…' 'Connecting…'
       $tray.Text = $state.Text
-      $tray.ShowBalloonTip(3000, 'Pi Bot Runner', $state.Text, 'Info')
+      $tray.ShowBalloonTip(3000, '心腹工作位置', $state.Text, 'Info')
     }
   }
   if ($null -ne $v.status) {
