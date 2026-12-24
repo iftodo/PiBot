@@ -82,8 +82,7 @@ export const wslIsolationZh = {
   "permissions.wsl.reason.wsl_distribution_conflict": "专用发行版的名称已被占用。",
   "permissions.wsl.reason.wsl_distribution_not_initialized":
     "这个发行版还没有准备好，请重新选择并实测。",
-  "permissions.wsl.reason.wsl_distribution_unsupported":
-    "心腹 不支持为这个发行版安装 bubblewrap。",
+  "permissions.wsl.reason.wsl_distribution_unsupported": "心腹 不支持为这个发行版安装 bubblewrap。",
   "permissions.wsl.reason.wsl_download_failed": "下载失败，请检查网络后重试。",
   "permissions.wsl.reason.wsl_checksum_mismatch": "下载的文件校验失败，请重试。",
   "permissions.wsl.reason.wsl_import_failed": "导入发行版失败，请重新检测。",

@@ -810,8 +810,7 @@ export const routinesZh = {
   "routines.webhookDelivery.error.private_address_denied":
     "这是本机或局域网地址，要先打开上面的「允许本机或局域网地址」",
   "routines.webhookDelivery.error.cloud_metadata_denied": "这是云服务器的内部地址，不能发到这里",
-  "routines.webhookDelivery.error.pibot_local_service_denied":
-    "这是 心腹 自己的地址，不能发到这里",
+  "routines.webhookDelivery.error.pibot_local_service_denied": "这是 心腹 自己的地址，不能发到这里",
   "routines.webhookDelivery.error.dns_failed": "找不到这个网址，检查一下有没有写错",
   "routines.webhookDelivery.error.timeout": "对方 10 秒内没有回应",
   "routines.webhookDelivery.error.redirect_blocked":

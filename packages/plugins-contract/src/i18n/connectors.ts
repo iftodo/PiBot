@@ -775,8 +775,7 @@ export const connectorsEn: Record<keyof typeof connectorsZh, string> = {
   "connectors.previewComponents": "Plugin components · {count} items ({skills} skills/commands)",
   "connectors.componentImport": "Will import",
   "connectors.componentUnsupported": "Unsupported",
-  "connectors.generatedSecret":
-    "Saved to 心腹的 encrypted secret store at install; never echoed.",
+  "connectors.generatedSecret": "Saved to 心腹的 encrypted secret store at install; never echoed.",
   "connectors.generatedSetting": "Saved as a regular 心腹 setting at install.",
   "connectors.unsupported.policy-bypass": "Would bypass 心腹 policy and approval gates",
   "connectors.asset.pi": "Pi resource package",

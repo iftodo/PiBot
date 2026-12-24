@@ -404,15 +404,13 @@ const common = {
     'Help me tidy the folder "{folder}": look at what is in it and propose a plan by type and purpose (which subfolders to make, where each kind of file goes, which files look duplicated or outdated). Show me the plan first and move nothing until I agree. Don\'t delete any file; just list what looks safe to clean up and let me decide.',
   "welcomeCards.browser.title": "Do something in my browser",
   "welcomeCards.browser.detail": "Uses the sites you're signed in to, like the page you have open",
-  "welcomeCards.browser.detailSetup":
-    "Connect the 心腹 browser extension first; it takes a minute",
+  "welcomeCards.browser.detailSetup": "Connect the 心腹 browser extension first; it takes a minute",
   "welcomeCards.browser.prompt":
     "Use my own browser to look at the page I have open, sum up the key points, then tell me what you could do next with it.",
   "welcomeCards.browser.optedOutTitle": "You chose the Bot's own browser",
   "welcomeCards.browser.optedOutBody":
     "To let the Bot use your browser and the sites you're signed in to, switch in Settings › Browser.",
-  "welcomeCards.browser.unsupportedTitle":
-    "Your default browser can't take the 心腹 extension yet",
+  "welcomeCards.browser.unsupportedTitle": "Your default browser can't take the 心腹 extension yet",
   "welcomeCards.browser.unsupportedBody":
     "The extension works in Chrome, Edge, Brave and Firefox; Settings › Browser shows how to connect. Until then the Bot uses its own browser.",
   "welcomeCards.browser.failed": "Couldn't read the browser extension's status right now.",

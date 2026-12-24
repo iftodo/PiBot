@@ -129,8 +129,7 @@ export const remoteZh = {
     "没能生成另一台电脑的配对码。请确认设备连接已开启，再试一次。",
   "remote.runner.role": "让 Bot 在另一台电脑或服务器上工作。",
   "remote.runner.download": "在另一台设备上安装并打开 心腹 Runner。",
-  "remote.runner.openTray":
-    "在 Mac 菜单栏或 Windows 任务栏的 心腹 Runner 图标菜单里选「配对…」。",
+  "remote.runner.openTray": "在 Mac 菜单栏或 Windows 任务栏的 心腹 Runner 图标菜单里选「配对…」。",
   "remote.runner.pasteCode": "复制下面的配对码，再粘贴到另一台设备上的 心腹 Runner。",
   "remote.runner.creating": "正在生成配对码…",
   "remote.privacyDetails": "隐私详情",
@@ -399,8 +398,7 @@ export const remoteZh = {
   "remote.phoneControl.connectionToolDescription": "用电脑连接的手机（iPhone / USB 连接的安卓）",
   "remote.phoneControl.connectionToolConsent":
     "Bot 第一次用手机时，心腹 会在自己的沙箱外用你的电脑账号启动这个第三方工具，只用它读屏、点按、输入、滑动和打开 App。付款时，它可能在自己的窗口里再问一次，需要你亲自确认。请保留工具默认的「只拦付款」，其余仍由 心腹 的确认卡来问。工具默认开启匿名使用统计，可在它自己的设置里关闭。也可以在工具自己的窗口里停止。要撤回，回到这里关掉「电脑上的手机连接工具」。",
-  "remote.phoneControl.setupPair":
-    "安装 心腹 安卓 App（官网版），并在本页上方点「添加设备」配对。",
+  "remote.phoneControl.setupPair": "安装 心腹 安卓 App（官网版），并在本页上方点「添加设备」配对。",
   "remote.phoneControl.setupPairLink": "添加设备",
   "remote.phoneControl.setupEnable": "在手机上打开「让 Bot 操作这台手机」。",
   "remote.phoneControl.setupPaired": "已配对 {name}",

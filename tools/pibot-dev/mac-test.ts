@@ -188,12 +188,7 @@ export async function testMacCopy(
       // Set ownership before spawn: a launch error still runs cleanup of this private target.
       launched = true;
       cleaned = false;
-      const child = await launchMacCopy(
-        join(app, "Contents", "MacOS", "心腹"),
-        args,
-        data,
-        signal,
-      );
+      const child = await launchMacCopy(join(app, "Contents", "MacOS", "心腹"), args, data, signal);
       children.push(child);
       const waiting = new AbortController();
       try {

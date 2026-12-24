@@ -27,11 +27,7 @@
         "documentationUrl": "https://example.com"
       }
     ],
-    "platforms": [
-      "darwin",
-      "win32",
-      "linux"
-    ]
+    "platforms": ["darwin", "win32", "linux"]
   },
   "server": {
     "entry": "server.mjs",

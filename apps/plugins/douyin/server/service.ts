@@ -22,8 +22,7 @@ const HINTS: Record<string, string> = {
   douyin_platform_unsupported: "Douyin's official program does not support this computer.",
   douyin_device_sdk_unsupported:
     "Douyin's official program cannot sign in on Linux ARM computers (its device component is unavailable there).",
-  douyin_linux_pending:
-    "The Douyin connection is not available on Linux in this 心腹 version yet.",
+  douyin_linux_pending: "The Douyin connection is not available on Linux in this 心腹 version yet.",
   douyin_data_unavailable:
     "Douyin's plugin storage is unavailable right now. Ask the person to reconnect Douyin in Connections.",
   douyin_download_failed:

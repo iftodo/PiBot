@@ -101,8 +101,7 @@ export const officeEn: Record<keyof typeof officeZh, string> = {
   "office.convertHelp.libreoffice_cleanup_unconfirmed":
     "心腹 is waiting for the converter to exit before deleting this conversion’s private temporary files. You can export the file in its original office app in the meantime.",
   "office.convertHelp.download": "Download LibreOffice",
-  "office.convertHelp.libreoffice_timeout":
-    "心腹 stopped the conversion because it took too long.",
+  "office.convertHelp.libreoffice_timeout": "心腹 stopped the conversion because it took too long.",
   "office.convertHelp.libreoffice_failed": "LibreOffice couldn’t finish the conversion.",
   "office.convertHelp.recovery": "See how to recover",
   "office.convertHelp.recoverySteps":

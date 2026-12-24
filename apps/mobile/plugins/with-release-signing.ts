@@ -55,11 +55,13 @@ export const withReleaseSigning: ConfigPlugin = (config) =>
       gradle = gradle.replace(signingBlock, SIGNING_GRADLE);
     }
     // release buildType 原来无条件用 debug 签名。
-    const releaseSigning = /        release \{\n            \/\/ Caution! In production[\s\S]*?signingConfig signingConfigs\.debug\n/;
-    if (releaseSigning.test(gradle))
-      gradle = gradle.replace(releaseSigning, USE_RELEASE_SIGNING);
+    const releaseSigning =
+      /        release \{\n            \/\/ Caution! In production[\s\S]*?signingConfig signingConfigs\.debug\n/;
+    if (releaseSigning.test(gradle)) gradle = gradle.replace(releaseSigning, USE_RELEASE_SIGNING);
     else if (!gradle.includes("hasReleaseKey"))
-      throw new Error("with-release-signing: 找不到 release buildType 的 signingConfig，Expo 模板可能已变");
+      throw new Error(
+        "with-release-signing: 找不到 release buildType 的 signingConfig，Expo 模板可能已变",
+      );
     next.modResults.contents = gradle;
     return next;
   });

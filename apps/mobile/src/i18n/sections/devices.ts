@@ -177,8 +177,7 @@ export const devicesEn: Record<keyof typeof devicesZh, string> = {
     "A direct connection was unavailable. Your devices are connected and you can use them normally.",
   pasteWarning: "Use this code once and keep it private.",
   cameraOpenSettings: "Open system settings",
-  cameraSettingsFailed:
-    "Could not open settings. Allow camera access for 心腹 in system settings.",
+  cameraSettingsFailed: "Could not open settings. Allow camera access for 心腹 in system settings.",
   pairInvalid:
     "This is not a complete 心腹 pairing code. Scan again or copy the full code from the computer.",
   pairExpired: "This pairing code has expired. Get a new one on the computer and try again.",
@@ -290,8 +289,7 @@ export const devicesEn: Record<keyof typeof devicesZh, string> = {
   appVersion: "心腹 mobile {version}",
   desktopVersion: "Desktop {version}",
   versionFooter: "心腹 mobile {phone} · Desktop {desktop}",
-  compatUpdatePhone:
-    "心腹 on your computer was updated to {version}. Please update the phone app",
+  compatUpdatePhone: "心腹 on your computer was updated to {version}. Please update the phone app",
   compatUpdateDesktop: "Please update 心腹 on your computer (now {version})",
   compatDownload: "Download",
   updateAvailable: "New version {version}",

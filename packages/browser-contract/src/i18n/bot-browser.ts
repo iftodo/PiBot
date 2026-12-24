@@ -144,8 +144,7 @@ export const botBrowserZh = {
   "browserExtension.update.openPage": "去扩展页面",
   // Grey line when the extension stopped answering and reconnecting by itself did not work.
   "browserExtension.notResponding.line": "你浏览器里的 心腹 扩展没响应，刚才那一步没做成。",
-  "browserExtension.notResponding.lineNamed":
-    "{browser} 里的 心腹 扩展没响应，刚才那一步没做成。",
+  "browserExtension.notResponding.lineNamed": "{browser} 里的 心腹 扩展没响应，刚才那一步没做成。",
   "browserExtension.notResponding.reconnect": "重新连接并再试一次",
   "browserExtension.notResponding.connecting": "正在重新连接…",
   "browserExtension.notResponding.connected": "已重新连上，正在再试一次。",

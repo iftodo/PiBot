@@ -14,7 +14,8 @@ export const SMS_SHORTCUT_NAME = "心腹 SMS Code";
  * signed on a Mac with `shortcuts sign --mode anyone`. Shortcuts names an imported shortcut after
  * its file, so the file keeps SMS_SHORTCUT_NAME (the test button runs the shortcut by that name).
  */
-export const SMS_SHORTCUT_URL = "https://xinfu.mofa.work/shortcuts/%E5%BF%83%E8%85%B9%20SMS%20Code.shortcut";
+export const SMS_SHORTCUT_URL =
+  "https://xinfu.mofa.work/shortcuts/%E5%BF%83%E8%85%B9%20SMS%20Code.shortcut";
 /** Same window as Android: the page may send the SMS before the Bot starts waiting. */
 export const SMS_SHORTCUT_LOOK_BACK_MS = 300_000;
 const TEST_MS = 120_000;

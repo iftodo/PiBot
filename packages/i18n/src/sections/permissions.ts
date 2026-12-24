@@ -1230,8 +1230,7 @@ export const permissionsEn: { [K in keyof typeof permissionsZh]: string } = {
   "approval.yoloSkip.publish": "this step publishes something on a website",
   "approval.yoloSkip.paid": "this step costs money",
   "approval.yoloSkip.stop": "this step stops work in progress",
-  "approval.yoloSkip.unknownAgentAction":
-    "this is an external agent's action 心腹 cannot identify",
+  "approval.yoloSkip.unknownAgentAction": "this is an external agent's action 心腹 cannot identify",
   "approval.yoloSkip.windows": "this step runs without Windows command isolation",
   "approval.yoloSkip.windowsConsent":
     "Auto-approve is on, but this computer has not agreed to run ordinary commands directly. Review this consent in the conversation’s Auto-approve confirmation.",

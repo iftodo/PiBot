@@ -141,14 +141,7 @@ export function builtMacArtifact(worktree: string): MacArtifact | undefined {
     )
       return undefined;
     const saved = JSON.parse(readFileSync(target, "utf8")) as MacArtifact;
-    const expected = resolve(
-      worktree,
-      "apps",
-      "desktop",
-      "dist",
-      nativeMacDirectory(),
-      "心腹.app",
-    );
+    const expected = resolve(worktree, "apps", "desktop", "dist", nativeMacDirectory(), "心腹.app");
     if (saved.path !== expected) return undefined;
     const actual = inspectMacArtifact(expected);
     return saved.digest === actual.digest &&

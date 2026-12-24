@@ -37,12 +37,10 @@ export const linuxStartupEn = {
   "linuxStartup.flagsDetails":
     "Remove any launch options that disable system protection (such as --no-sandbox) and the ELECTRON_DISABLE_SANDBOX environment variable, then reopen 心腹.",
   "linuxStartup.title": "心腹 cannot start safely",
-  "linuxStartup.intro":
-    "心腹 needs system protection to limit what its app processes can access.",
+  "linuxStartup.intro": "心腹 needs system protection to limit what its app processes can access.",
   "linuxStartup.flags":
     "The launch settings turn off required system protection. Reopen 心腹 with its default launch settings.",
-  "linuxStartup.root":
-    "Leave the administrator session and open 心腹 with a regular user account.",
+  "linuxStartup.root": "Leave the administrator session and open 心腹 with a regular user account.",
   "linuxStartup.clone":
     "This computer prevents regular users from starting the system protection 心腹 needs. Ask an administrator to check the advanced instructions.",
   "linuxStartup.cloneDetails":

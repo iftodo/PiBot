@@ -420,8 +420,7 @@ export const remoteEn = {
   "remote.phoneControl.iosUnsupported": "The 心腹 phone app cannot operate an iPhone",
   "remote.phoneControl.offline": "Offline",
   "remote.phoneControl.noteCode.offline": "Offline \u2014 open 心腹 on the phone",
-  "remote.phoneControl.noteCode.build_unsupported":
-    "This phone's 心腹 version cannot be operated",
+  "remote.phoneControl.noteCode.build_unsupported": "This phone's 心腹 version cannot be operated",
   "remote.phoneControl.noteCode.switch_off":
     "Turn on \u201cLet Bots operate this phone\u201d in 心腹 on the phone",
   "remote.phoneControl.noteCode.accessibility_off":

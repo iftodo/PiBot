@@ -8,11 +8,7 @@
       "en": "Image Inspiration Library"
     },
     "category": "local",
-    "platforms": [
-      "darwin",
-      "win32",
-      "linux"
-    ],
+    "platforms": ["darwin", "win32", "linux"],
     "description": {
       "zh": "在本地查找 MIT 图像风格与版式提示词模板",
       "en": "Search bundled MIT-licensed image style and layout prompt templates"
@@ -46,10 +42,7 @@
         "networkDomains": []
       }
     },
-    "readOnlyTools": [
-      "inspiration_search",
-      "inspiration_get"
-    ],
+    "readOnlyTools": ["inspiration_search", "inspiration_get"],
     "disabledTools": [],
     "draftBindings": [],
     "trusted": {

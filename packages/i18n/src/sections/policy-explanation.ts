@@ -103,8 +103,7 @@ export const policyExplanationZh = {
   "policy.reason.inside_workplace": "目标位于已关联的工作文件夹",
   "policy.reason.outside_workplace_write_denied": "不能写入工作文件夹之外",
   "policy.reason.outside_workplace_write": "要写工作文件夹之外的路径，只能允许这一次",
-  "policy.reason.protected_path":
-    "根目录、主目录本身、系统目录、心腹 数据目录和凭据位置始终不能写",
+  "policy.reason.protected_path": "根目录、主目录本身、系统目录、心腹 数据目录和凭据位置始终不能写",
   "policy.reason.trash_workplace_root_denied": "不能把整个工作文件夹或它的上级目录移到回收站",
   "policy.reason.trash_unsupported": "当前环境不支持系统回收站",
   "policy.reason.outside_workplace_send_denied": "附件不在当前可读取的工作范围内",

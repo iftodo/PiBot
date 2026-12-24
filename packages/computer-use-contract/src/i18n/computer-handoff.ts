@@ -101,8 +101,7 @@ export const computerHandoffEn: Record<keyof typeof computerHandoffZh, string> =
   "computerHandoff.expiresMinutes":
     "If unhandled within {minutes} minutes, this step will be skipped.",
   "computerHandoff.expiresHours": "If unhandled within {hours} hours, this step will be skipped.",
-  "computerHandoff.subtitle.accessibility.darwin":
-    "macOS hasn't granted 心腹 Accessibility access",
+  "computerHandoff.subtitle.accessibility.darwin": "macOS hasn't granted 心腹 Accessibility access",
   "computerHandoff.subtitle.accessibility.win32": "Windows hasn't allowed 心腹 computer access",
   "computerHandoff.subtitle.accessibility.linux": "Your system hasn't allowed Accessibility access",
   "computerHandoff.subtitle.screen_recording.darwin":

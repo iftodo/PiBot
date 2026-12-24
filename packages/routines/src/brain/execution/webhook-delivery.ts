@@ -319,9 +319,7 @@ export async function testRoutineWebhookDelivery(params: {
   const payload = buildPayload(params.delivery.format, {
     event: "routine.webhook.test",
     routineId: null,
-    routineName: params.redactor
-      .redact(params.routineName?.trim() || "心腹 Routine")
-      .slice(0, 80),
+    routineName: params.redactor.redact(params.routineName?.trim() || "心腹 Routine").slice(0, 80),
     runId: null,
     status: "test",
     attention: false,

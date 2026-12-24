@@ -113,8 +113,7 @@ export const baseEn: Record<keyof typeof baseZh, string> = {
     "This phone has no screen lock and no face or fingerprint enrolled, so it cannot verify you. Nothing was done. Set a screen lock in system settings first",
   unlockLocked:
     "Too many failed attempts. Try again later, or unlock the phone with its passcode first",
-  notifyDenied:
-    "Notifications are turned off. Allow 心腹 to send notifications in system settings",
+  notifyDenied: "Notifications are turned off. Allow 心腹 to send notifications in system settings",
   nativeUnavailable: "A phone system feature is unavailable right now. Try again",
   pushUnavailable: "Push is not configured or unavailable on this device",
   invalidTime: "Choose a time in the future",

@@ -125,11 +125,9 @@ export const skillsZh = {
     "allowed-tools 不会授予工具权限；工具仍按 心腹 的权限与审批规则执行。",
   "skills.compatibility.allowed_tools.values":
     "allowed-tools 写的是 {tools}；这些名称不会授予工具权限，工具仍按 心腹 的权限与审批规则执行。",
-  "skills.compatibility.tool_mapping":
-    "{tool} 可对应 心腹 的 {replacement}；参数和行为仍需核对。",
+  "skills.compatibility.tool_mapping": "{tool} 可对应 心腹 的 {replacement}；参数和行为仍需核对。",
   "skills.compatibility.cli": "检测到 {tool} 命令行依赖；心腹 不提供该命令，需要改写。",
-  "skills.compatibility.slash_command":
-    "检测到 /slash 命令；心腹 不提供对应的命令机制，需要改写。",
+  "skills.compatibility.slash_command": "检测到 /slash 命令；心腹 不提供对应的命令机制，需要改写。",
   "skills.compatibility.subagent": "检测到 Task 或子代理机制；不能直接作为 心腹 的子任务调用。",
   "skills.compatibility.claude_environment": "检测到 CLAUDE 环境变量依赖；心腹 不提供这些变量。",
   "skills.compatibility.claude_path":

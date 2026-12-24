@@ -447,8 +447,7 @@ export const externalAgentsEn: { [K in keyof typeof externalAgentsZh]: string } 
   "externalAgents.presets.review": "Review configuration",
   "externalAgents.presets.ampAdapter":
     "心腹 needs a separate ACP adapter for Amp. The link shows how to install the official Amp CLI.",
-  "externalAgents.presets.disclaimer":
-    "Community configuration. 心腹 hasn’t tested every preset.",
+  "externalAgents.presets.disclaimer": "Community configuration. 心腹 hasn’t tested every preset.",
   "externalAgents.presets.install": "Install {name}",
   "externalAgents.presets.installHint":
     "Follow the official instructions in your terminal, then check again here.",

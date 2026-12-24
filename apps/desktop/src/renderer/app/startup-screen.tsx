@@ -116,7 +116,9 @@ function SlowNote({
         ? t("startup.slow", { seconds })
         : undefined;
   if (!note) return null;
-  return inline ? <>{`${note} `}</> : <p>{note}</p>;
+  // 上游这里是 `<>{…}</>`，biome 的 noUselessFragments 判为冗余（单元素片段）；
+  // JSX 里裸字符串与包一层片段渲染完全一致，直接去掉片段消掉这个 lint error。
+  return inline ? `${note} ` : <p>{note}</p>;
 }
 
 // The cached screen can mount twice (before and after the background answers); time it once.

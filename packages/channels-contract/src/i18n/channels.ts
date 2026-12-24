@@ -660,8 +660,7 @@ export const channelsEn: { [K in keyof typeof channelsZh]: string } = {
   "channels.im.approval.round": "Allow for this round",
   "channels.im.approval.phoneConversation": "Allow in this conversation",
   "channels.im.approval.deny": "Deny",
-  "channels.im.approval.localOnly":
-    "Please handle this step in 心腹 (on your computer or phone).",
+  "channels.im.approval.localOnly": "Please handle this step in 心腹 (on your computer or phone).",
   "channels.im.approval.ownerOnly": "Only the owner can approve.",
   "channels.im.approval.resolved": "Handled on the {place}: {decision}",
   "channels.im.approval.expired": "This approval has expired.",

@@ -43,8 +43,7 @@ export const connectorSandboxZh = {
   "connectors.network.revoke": "撤销网站访问",
   "connectors.network.confirmRevoke": "确认撤销",
   "connectors.network.confirmAllow": "确认允许",
-  "connectors.network.remoteConsent":
-    "再次连接时，心腹 可以向此网站发送请求和此连接已保存的密钥。",
+  "connectors.network.remoteConsent": "再次连接时，心腹 可以向此网站发送请求和此连接已保存的密钥。",
   "connectors.network.error": "连接访问 {host} 时被拦下。",
   "connectors.network.errorAction": "可在此连接的设置中点击「允许」。",
   "connectors.network.reason.private": "本机、局域网和云元数据地址不能访问。",

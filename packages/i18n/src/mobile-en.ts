@@ -108,8 +108,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   busySteerHint: "It sees the message before its next step",
   cameraDenied: "Camera access was denied. Allow it in system settings",
   cameraOpenSettings: "Open system settings",
-  cameraSettingsFailed:
-    "Could not open settings. Allow camera access for 心腹 in system settings.",
+  cameraSettingsFailed: "Could not open settings. Allow camera access for 心腹 in system settings.",
   cancel: "Cancel",
   capabilitiesSection: "Capabilities and data",
   capabilitiesSectionTitle: "Capabilities",
@@ -157,8 +156,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   compactingPart: "Compacting context ({current} / {total})…",
   compatDownload: "Download",
   compatUpdateDesktop: "Please update 心腹 on your computer (now {version})",
-  compatUpdatePhone:
-    "心腹 on your computer was updated to {version}. Please update the phone app",
+  compatUpdatePhone: "心腹 on your computer was updated to {version}. Please update the phone app",
   computerBackOnline: "Your computer is back online",
   computerModelUpdated: "The model was changed on the computer; using that one",
   computerOfflineLine: "Your computer is offline · {name}",
@@ -787,8 +785,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   noticeTaskFailed: "Task didn't finish",
   notifyAndSecurity: "Notifications and security",
   notifyBlocked: "Notifications for 心腹 are off in system settings",
-  notifyDenied:
-    "Notifications are turned off. Allow 心腹 to send notifications in system settings",
+  notifyDenied: "Notifications are turned off. Allow 心腹 to send notifications in system settings",
   notifyHint:
     "For approvals, replies and finished tasks. Only the Bot's name and a short phrase like “Needs your approval”, never any content",
   notifySection: "Notifications",

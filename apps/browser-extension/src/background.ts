@@ -239,8 +239,7 @@ async function ensureFallbackWindow(botId: string): Promise<number> {
     }
   }
   const created = await chrome.windows.create({ focused: false, type: "normal" });
-  if (created.id === undefined)
-    error("browser_window_unavailable", "心腹 window was not created");
+  if (created.id === undefined) error("browser_window_unavailable", "心腹 window was not created");
   fallbackWindows.set(botId, created.id);
   // The new window's own blank tab is the Bot's first tab, so no stray tab is left behind.
   const first = created.tabs?.[0]?.id;

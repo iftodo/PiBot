@@ -8,10 +8,7 @@
       "en": "Douyin"
     },
     "category": "local",
-    "platforms": [
-      "darwin",
-      "win32"
-    ],
+    "platforms": ["darwin", "win32"],
     "unsupportedReason": "douyin_linux_pending",
     "unsupportedReasonByTarget": {
       "linux-arm64": "douyin_device_sdk_unsupported"
@@ -75,9 +72,7 @@
       "douyin_favorites"
     ],
     "disabledTools": [],
-    "outwardPublishToolPatterns": [
-      "(?:^|_)(?:publish|comment|reply|dm|message|post)(?:$|_)"
-    ],
+    "outwardPublishToolPatterns": ["(?:^|_)(?:publish|comment|reply|dm|message|post)(?:$|_)"],
     "draftBindings": [],
     "trusted": {
       "stdio": {
