@@ -3,7 +3,7 @@ name: deck-from-document
 description: "把 Word、PDF 或网页的已读内容整理成有来源的可编辑演示文稿时使用。"
 metadata:
   pibot-name: "由文档做演示"
-  pibot-version: "2"
+  pibot-version: "3"
   pibot-contract: "{\"inputs\":[{\"name\":\"源文档\",\"kind\":\"file\",\"required\":true}],\"prechecks\":[{\"check\":\"exists\",\"input\":\"源文档\"}],\"deliverables\":[{\"id\":\"deck\",\"path\":\"演示.pptx\",\"kind\":\"pptx\"}],\"acceptance\":[{\"id\":\"exists\",\"check\":\"exists\",\"deliverable\":\"deck\"},{\"id\":\"review\",\"check\":\"manual\",\"deliverable\":\"deck\",\"text\":\"核对页数、标题、原生图表、备注与实际渲染自查；未验证不通过\"}],\"stop\":[\"源文档不可读或核心事实冲突时报告阻塞\"],\"maxFixRounds\":2}"
 ---
 

@@ -3,7 +3,7 @@ name: media-desk-produce
 description: "从一句话灵感一键生成策划案、口播脚本或文章、标题备选、封面与配图提示词及分镜脚本，并用 心腹 自带生图与视频工具产出视觉素材。"
 metadata:
   pibot-name: "一键成稿"
-  pibot-version: "4"
+  pibot-version: "5"
 ---
 
 # 一键成稿（自媒体工作台）

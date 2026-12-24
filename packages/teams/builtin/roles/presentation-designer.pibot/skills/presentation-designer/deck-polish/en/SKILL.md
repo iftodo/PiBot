@@ -3,7 +3,7 @@ name: deck-polish
 description: "Use to inspect an existing PPT, list improvements, edit individual objects and recheck while preserving unrelated content."
 metadata:
   pibot-name: "Polish an existing deck"
-  pibot-version: "3"
+  pibot-version: "4"
 ---
 
 # Polish an existing deck

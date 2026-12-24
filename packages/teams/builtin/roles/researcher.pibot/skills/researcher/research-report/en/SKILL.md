@@ -3,7 +3,7 @@ name: research-report
 description: "Use when researching a topic and writing it up: split the question, find sources, separate fact from inference, cite every conclusion with confidence."
 metadata:
   pibot-contract: "{\"inputs\":[],\"deliverables\":[{\"id\":\"report\",\"path\":\"report.md\",\"kind\":\"md\",\"sections\":[\"Key findings\",\"Questions\",\"Sources\"]}],\"acceptance\":[{\"id\":\"exists\",\"check\":\"exists\",\"deliverable\":\"report\"},{\"id\":\"sections\",\"check\":\"sections\",\"deliverable\":\"report\"},{\"id\":\"source-count\",\"check\":\"minCitations\",\"min\":3,\"deliverable\":\"report\"},{\"id\":\"sourced\",\"check\":\"sectionsSourced\",\"deliverable\":\"report\"}],\"maxFixRounds\":2}"
-  pibot-version: "7"
+  pibot-version: "8"
   pibot-name: "Research report"
   pibot-params: "[{\"name\":\"question\",\"description\":\"What you need to find out\"},{\"name\":\"purpose\",\"description\":\"Who reads it and what decision it informs\",\"default\":\"help the user decide\"}]"
 ---

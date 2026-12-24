@@ -42,7 +42,7 @@
       ],
       "role": {
         "id": "content-writer",
-        "version": 3,
+        "version": 4,
         "name": {
           "zh": "自媒体撰稿人",
           "en": "Content Writer"
@@ -157,7 +157,7 @@
       "autoRoundLimit": 8,
       "template": {
         "id": "content-desk",
-        "version": 4
+        "version": 5
       },
       "summary": {
         "zh": "一句话灵感出脚本、封面、配图、分镜与风格卡",

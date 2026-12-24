@@ -2,7 +2,7 @@
 name: plugin-review
 description: "Review plugin safety and installation readiness."
 metadata:
-  pibot-version: "4"
+  pibot-version: "5"
   pibot-name: "插件交付检查"
 ---
 

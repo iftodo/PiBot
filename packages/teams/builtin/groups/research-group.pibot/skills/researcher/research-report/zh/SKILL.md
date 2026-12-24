@@ -3,7 +3,7 @@ name: research-report
 description: "做调研并写报告时使用：拆问题、找来源、区分事实与推断，结论附来源和把握程度。"
 metadata:
   pibot-contract: "{\"inputs\":[],\"deliverables\":[{\"id\":\"report\",\"path\":\"报告.md\",\"kind\":\"md\",\"sections\":[\"结论摘要\",\"子问题\",\"来源\"]}],\"acceptance\":[{\"id\":\"exists\",\"check\":\"exists\",\"deliverable\":\"report\"},{\"id\":\"sections\",\"check\":\"sections\",\"deliverable\":\"report\"},{\"id\":\"source-count\",\"check\":\"minCitations\",\"min\":3,\"deliverable\":\"report\"},{\"id\":\"sourced\",\"check\":\"sectionsSourced\",\"deliverable\":\"report\"}],\"maxFixRounds\":2}"
-  pibot-version: "7"
+  pibot-version: "8"
   pibot-name: "调研报告"
   pibot-params: "[{\"name\":\"调研问题\",\"description\":\"要弄清楚的问题\"},{\"name\":\"用途\",\"description\":\"报告给谁看、用来做什么决定\",\"default\":\"帮助用户做决定\"}]"
 ---

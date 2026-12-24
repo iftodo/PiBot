@@ -3,7 +3,7 @@ name: media-desk-produce
 description: "Turn one idea into a cohesive planning brief, voiceover script or article, title options, cover and illustration prompts, storyboard shot list, and optional visuals/video using 心腹的 own tools."
 metadata:
   pibot-name: "Idea to Production Pack"
-  pibot-version: "4"
+  pibot-version: "5"
 ---
 
 # Idea to Production Pack (Media Desk)

@@ -3,7 +3,7 @@ name: deck-from-document
 description: "Use to turn content actually read from Word, PDF or web sources into a sourced, editable presentation."
 metadata:
   pibot-name: "Deck from document"
-  pibot-version: "2"
+  pibot-version: "3"
   pibot-contract: "{\"inputs\":[{\"name\":\"Source document\",\"kind\":\"file\",\"required\":true}],\"prechecks\":[{\"check\":\"exists\",\"input\":\"Source document\"}],\"deliverables\":[{\"id\":\"deck\",\"path\":\"presentation.pptx\",\"kind\":\"pptx\"}],\"acceptance\":[{\"id\":\"exists\",\"check\":\"exists\",\"deliverable\":\"deck\"},{\"id\":\"review\",\"check\":\"manual\",\"deliverable\":\"deck\",\"text\":\"Verify slide count, titles, native charts, notes and actual rendered review; unverified checks do not pass\"}],\"stop\":[\"Report unreadable sources or conflicting central facts\"],\"maxFixRounds\":2}"
 ---
 
