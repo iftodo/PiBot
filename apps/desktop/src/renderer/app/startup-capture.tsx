@@ -32,7 +32,7 @@ function snapshotEntry(
       );
   return {
     key: entry.conversationKey,
-    name: (group?.name ?? bot?.name)?.slice(0, 200) ?? "Pi Bot",
+    name: (group?.name ?? bot?.name)?.slice(0, 200) ?? "心腹",
     unread: entry.unread,
     ...(entry.pinnedAt ? { pinned: true } : {}),
     ...(bot?.isMain ? { main: true } : {}),

@@ -7,7 +7,7 @@ Please do not report security problems in public issues, discussions or pull req
 Report them privately through GitHub: on this repository's **Security** tab choose
 **Report a vulnerability** (private vulnerability reporting). Include:
 
-- the Pi Bot version and platform (macOS, Windows, Linux, Android, runner or relay);
+- the 心腹 version and platform (macOS, Windows, Linux, Android, runner or relay);
 - what an attacker can do, and what they need first (a malicious web page, file, MCP server,
   model reply, a paired device, local access, …);
 - steps to reproduce, or a proof of concept.
@@ -33,5 +33,5 @@ behaviour, are usually out of scope, but tell us if you are unsure.
 
 ## Supported versions
 
-Fixes go into the latest release. Pi Bot updates itself; please check that you are on the latest
+Fixes go into the latest release. 心腹 updates itself; please check that you are on the latest
 version before reporting.

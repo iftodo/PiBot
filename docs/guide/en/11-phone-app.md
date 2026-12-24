@@ -17,7 +17,7 @@ On this page:
 
 ## Install
 
-Download the Android app package (APK) from the [official download page](https://pibot.space/en/download/). After installation, open Pi Bot and pair it from the first-launch screen.
+Download the Android app package (APK) from the [official download page](https://xinfu.mofa.work/en/download/). After installation, open 心腹 and pair it from the first-launch screen.
 
 ### iPhone: public beta (TestFlight)
 
@@ -25,7 +25,7 @@ The iOS app is in public beta through Apple's TestFlight and shares its code wit
 
 1. On your iPhone, install Apple's TestFlight app from the App Store.
 2. On the iPhone, open the beta link [https://testflight.apple.com/join/uUHRmfsu](https://testflight.apple.com/join/uUHRmfsu), tap **Accept**, then **Install**.
-3. Open Pi Bot and pair it the same way as the Android app: follow [Turn on remote access on the computer](#turn-on-remote-access-on-the-computer) and [Pair](#pair) below.
+3. Open 心腹 and pair it the same way as the Android app: follow [Turn on remote access on the computer](#turn-on-remote-access-on-the-computer) and [Pair](#pair) below.
 
 When a new beta build is out, TestFlight offers the update; your chats and pairings stay.
 
@@ -38,7 +38,7 @@ If you have a Mac with Xcode, you can also build it and install it on an iPhone 
 3. Open the `.xcworkspace` in `apps/mobile/ios/` in Xcode. Under Signing & Capabilities, pick your own Apple ID (Personal Team). If Xcode says the bundle identifier is taken, change it to your own in the local project.
 4. Connect the iPhone, turn on Settings › Privacy & Security › Developer Mode, then choose the iPhone in Xcode and run. If the app won't open the first time, trust your developer app under Settings › General › VPN & Device Management.
 
-Limits of a free Apple ID: the signature expires after 7 days (run it from Xcode again; your data stays), there are no background push notifications (alerts while the app is open or just backgrounded still work), Share to Pi Bot isn't available, and iOS never lets apps read messages, so verification codes reach a Bot [through a Shortcut](#chats-tasks-and-approvals) or by typing them. Pairing, chat, approvals and reconnecting have been tested on the simulator; pairing, direct connection and reconnecting after switching away have been tested on a real iPhone.
+Limits of a free Apple ID: the signature expires after 7 days (run it from Xcode again; your data stays), there are no background push notifications (alerts while the app is open or just backgrounded still work), Share to 心腹 isn't available, and iOS never lets apps read messages, so verification codes reach a Bot [through a Shortcut](#chats-tasks-and-approvals) or by typing them. Pairing, chat, approvals and reconnecting have been tested on the simulator; pairing, direct connection and reconnecting after switching away have been tested on a real iPhone.
 
 The full build guide, with the simulator, Release builds, a paid developer account and fixes for common problems, is in [apps/mobile/docs/ios-build.md](../../../apps/mobile/docs/ios-build.md).
 
@@ -46,10 +46,10 @@ The full build guide, with the simulator, Release builds, a paid developer accou
 
 The app checks for updates at startup, with at least 24 hours between automatic checks, and skips the check while your phone is offline. You can also tap **Check for updates** on the **Devices** page to check manually.
 
-1. Open **Devices** in Pi Bot on your phone. When you see “New version,” tap **Download and install**.
-2. After the download, Pi Bot checks the package size and checksum automatically. If verification fails, Pi Bot deletes the downloaded package. Tap **Try again** to download it again.
-3. If you see “Allow installation,” tap **Open settings**, allow Pi Bot to install apps in Android settings, then return to Pi Bot. If the update card is still waiting, follow its prompt to continue.
-4. Confirm the update in the Android system installer. An official update signed with the same key keeps your chats and pairings when installed over your existing copy. Leave Pi Bot installed while updating.
+1. Open **Devices** in 心腹 on your phone. When you see “New version,” tap **Download and install**.
+2. After the download, 心腹 checks the package size and checksum automatically. If verification fails, 心腹 deletes the downloaded package. Tap **Try again** to download it again.
+3. If you see “Allow installation,” tap **Open settings**, allow 心腹 to install apps in Android settings, then return to 心腹. If the update card is still waiting, follow its prompt to continue.
+4. Confirm the update in the Android system installer. An official update signed with the same key keeps your chats and pairings when installed over your existing copy. Leave 心腹 installed while updating.
 
 If your version has no in-app update option (0.0.3 and earlier), you can download the new APK from the official download page above, open it on your phone, and follow Android’s prompts to update your existing installation.
 
@@ -80,7 +80,7 @@ The text below the switch explains what the relay sees: IP addresses, connection
 
    ![Scan with the phone](../images/en/devices-qr.png)
 
-2. On the phone, open Pi Bot to **Connect your computer**. Tap **Allow camera to scan**, grant access, and point the camera at the QR code on the computer. You can also copy the code on the computer and tap **Paste pairing code** on the phone.
+2. On the phone, open 心腹 to **Connect your computer**. Tap **Allow camera to scan**, grant access, and point the camera at the QR code on the computer. You can also copy the code on the computer and tap **Paste pairing code** on the phone.
 
    ![Android pairing screen with camera and paste options](../images/en/android-pair-guide.png)
 
@@ -94,7 +94,7 @@ The phone app has five tabs at the bottom:
 
 - **Chats**: chats with Bots and groups, the same history as on the computer. The top says how many things are waiting for you and whether the computer is online. While the computer is offline you can keep writing; messages are queued and sent in order once it's back (Bots with offline replies turned on answer from the phone, see below). **Tasks & controls** at the top right of a chat shows changes, plans and auto-approve mode, and replies have the same work receipts as on the computer.
 
-   ![Chats lists Pi and shows when the test computer was last online.](../images/en/android-chats-guide.png)
+   ![Chats lists 心腹 and shows when the test computer was last online.](../images/en/android-chats-guide.png)
 
 - **Inbox**: three pages; the red number counts what is waiting for you.
   - **Needs action**: approvals and other decisions.
@@ -117,7 +117,7 @@ Ordinary actions can be remembered. Dangerous actions can't be, and need Face ID
 Turn on **SMS verification codes** under **Devices › Phone data this computer can read** (in the **Capabilities and data** section). When a Bot signing in to a site then needs a code:
 
 - **Android**: the system normally asks whether to hand over that one message. The Bot gets only the code and the sender's last four digits.
-- **iPhone**: apps aren't allowed to read messages. Follow the steps under **Set up the Shortcut** to have Apple's Shortcuts app hand only the code to Pi Bot, or simply type the code yourself.
+- **iPhone**: apps aren't allowed to read messages. Follow the steps under **Set up the Shortcut** to have Apple's Shortcuts app hand only the code to 心腹, or simply type the code yourself.
 
 A code that arrived up to five minutes before the Bot asked counts too, so a text that comes in early isn't missed.
 
@@ -134,13 +134,13 @@ Off by default. Once it's on, you can ask a Bot in chat to do things on your pho
 
 | How | Phones | What it can do |
 |---|---|---|
-| Pi Bot phone app | Android, with the app from our website (not the app store version) | See the screen, tap, type, swipe, open apps |
+| 心腹 phone app | Android, with the app from our website (not the app store version) | See the screen, tap, type, swipe, open apps |
 | Phone connection tool on this computer | An iPhone connected to the computer, or Android over USB | The same |
 | Shortcuts | iPhone | Nine fixed actions, without seeing the screen |
 
 ### Android
 
-1. On the phone: under **Devices › Phone data this computer can read**, turn on **Let Bots operate this phone**, tap **Open Accessibility settings** and turn on Pi Bot there.
+1. On the phone: under **Devices › Phone data this computer can read**, turn on **Let Bots operate this phone**, tap **Open Accessibility settings** and turn on 心腹 there.
 
    ![Phone data and Let Bots operate this phone on Android](../images/en/android-capabilities-guide.png)
 
@@ -161,12 +161,12 @@ iPhone doesn't let one app operate another, so Bots can only run fixed actions t
 
 ### Phone connection tool on this computer
 
-This is a third-party program you install on the computer yourself; Pi Bot neither downloads nor includes it. Its switch appears in Settings › Remote access › **Bots operating phones** only once it's detected. It runs outside Pi Bot's sandbox under your computer account and collects anonymous usage statistics of its own, which you can turn off in its settings.
+This is a third-party program you install on the computer yourself; 心腹 neither downloads nor includes it. Its switch appears in Settings › Remote access › **Bots operating phones** only once it's detected. It runs outside 心腹的 sandbox under your computer account and collects anonymous usage statistics of its own, which you can turn off in its settings.
 
 ### When you're asked, and how to stop
 
 - You're asked first: the card names the Bot, the phone and what this step does. After **Allow in this conversation**, ordinary steps by the same Bot on the same phone in the same conversation no longer ask.
-- To take it back, click the × on **Phone · not asking in this chat** by the message box on the computer, or tap the same line under **Tasks & controls** in the phone's chat. Tapping **Stop**, turning phone control off or restarting Pi Bot also ends it.
+- To take it back, click the × on **Phone · not asking in this chat** by the message box on the computer, or tap the same line under **Tasks & controls** in the phone's chat. Tapping **Stop**, turning phone control off or restarting 心腹 also ends it.
 - Sending, paying, ordering, deleting, calling, installing apps, opening external links and changing settings are each asked separately, and auto-approve mode doesn't answer them.
 - Bots never see or operate banking, wallet, payment, password manager or authenticator apps, and never type into password or verification code fields.
 - With the Android app, touching the screen pauses the Bot; tap **Continue** to go on, or **Stop** on the **Bot is operating this phone** bar at the top to end it.
@@ -205,7 +205,7 @@ If the phone is authorized for a work location (**Work locations it can direct**
 
 ![Wake and connection options on the desktop](../images/en/devices-advanced.png)
 
-- The phone gets a notification when a Bot needs your approval or a task finishes. The title is only the Bot's or group's name ("Pi Bot" for notifications that arrive as a push), and the text is a fixed short sentence, never chat or approval content; tapping one opens the app and reloads.
+- The phone gets a notification when a Bot needs your approval or a task finishes. The title is only the Bot's or group's name ("心腹" for notifications that arrive as a push), and the text is a fixed short sentence, never chat or approval content; tapping one opens the app and reloads.
 - When the computer needs one of the phone's capabilities, it can wake the phone app with a high-priority push.
 - After the computer wakes from sleep or changes networks, phone and work location connections come back by themselves, with no new pairing; sessions also survive the relay switching rooms.
 - On Android you can turn on **Stay connected** to keep the connection with a foreground service (off by default; uses more battery).
@@ -218,7 +218,7 @@ On the phone, open **Devices** and switch to the computer if you have more than 
 
 ## Example: approve a desktop task from your phone
 
-1. After pairing, test on the same local network. Confirm the computer shows as online in Devices, then send Pi a short message.
+1. After pairing, test on the same local network. Confirm the computer shows as online in Devices, then send 心腹 a short message.
 2. Start a task in a test folder. If approval is required, open **Inbox › Needs action** and check the Bot, action, and folder before allowing or denying it (dangerous actions require Face ID / fingerprint confirmation).
 3. Follow progress under **Inbox › Now** and read the result in the chat when done. Verify the same task appears in the desktop conversation.
-4. If the computer stays offline, check that Pi Bot is running and paired connections are enabled. Pair again if you switched relays. Ordinary messages queue while the computer is temporarily offline.
+4. If the computer stays offline, check that 心腹 is running and paired connections are enabled. Pair again if you switched relays. Ordinary messages queue while the computer is temporarily offline.

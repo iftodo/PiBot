@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Pi Bot adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
+心腹 adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
 as its code of conduct, for everyone taking part in the project's issues, pull requests,
 discussions and other spaces.
 

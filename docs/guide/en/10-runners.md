@@ -10,7 +10,7 @@ On this page:
 
 - [Which option to choose](#which-option-to-choose)
 - [Add an SSH host or WSL](#add-an-ssh-host-or-wsl)
-- [Install Pi Bot Runner on another machine](#install-pi-bot-runner-on-another-machine)
+- [Install 心腹 Runner on another machine](#install-pi-bot-runner-on-another-machine)
 - [Deploy with one command (Docker)](#deploy-with-one-command-docker)
 - [Pair](#pair)
 - [Have a topic work in a work location folder](#have-a-topic-work-in-a-work-location-folder)
@@ -27,7 +27,7 @@ On your computer, open Settings › Remote access › **Add device** › **Add w
 | This computer | The default | Nothing to add; choose a folder below the message box |
 | WSL | Windows with your own distribution installed; hidden if none is found | Choose a distribution; installed for you |
 | SSH host | A Linux or macOS machine you sign in to with an SSH key | Enter its address; installed for you |
-| Other device | Machines without SSH, Windows computers, Docker | Install Pi Bot Runner there, then use a pairing code |
+| Other device | Machines without SSH, Windows computers, Docker | Install 心腹 Runner there, then use a pairing code |
 
 ## Add an SSH host or WSL
 
@@ -39,16 +39,16 @@ On your computer, open Settings › Remote access › **Add device** › **Add w
 
 Good to know:
 
-- **Set up key sign-in first.** Pi Bot uses your computer's own SSH program. You never type a password into Pi Bot and it doesn't read your private keys. If a host needs a password, a second verification step or a key passphrase, set it up in your terminal first.
-- Trusting a host adds a line to `~/.ssh/known_hosts`. If a host's fingerprint differs from the remembered one, Pi Bot refuses to connect; verify the host in your terminal.
+- **Set up key sign-in first.** 心腹 uses your computer's own SSH program. You never type a password into 心腹 and it doesn't read your private keys. If a host needs a password, a second verification step or a key passphrase, set it up in your terminal first.
+- Trusting a host adds a line to `~/.ssh/known_hosts`. If a host's fingerprint differs from the remembered one, 心腹 refuses to connect; verify the host in your terminal.
 - This computer downloads the installation files from GitHub, checks them and copies them to the other machine, under `.pibot-runner` in the user folder there. No administrator rights are needed.
 - The other machine opens no new port and no relay is involved; data goes only between the two machines.
 - 64-bit Linux and macOS are supported. A Windows computer itself can't be added over SSH; use **Other device**.
-- You can add up to 16, and only from Pi Bot on this computer, not from the phone.
+- You can add up to 16, and only from 心腹 on this computer, not from the phone.
 
-## Install Pi Bot Runner on another machine
+## Install 心腹 Runner on another machine
 
-**Pi Bot Runner** is the small program on the other machine. You only install it yourself for **Other device**. Download it from [pibot.space](https://pibot.space); its version number matches the desktop app.
+**心腹 Runner** is the small program on the other machine. You only install it yourself for **Other device**. Download it from [pibot.space](https://xinfu.mofa.work); its version number matches the desktop app.
 
 | System | Form | Notes |
 |---|---|---|
@@ -64,7 +64,7 @@ systemctl --user enable --now pibot-runner
 
 ## Deploy with one command (Docker)
 
-Use the same image as the [resident brain](18-resident-host.md) on a 64-bit Linux Docker host. Get a one-time pairing code from desktop Pi Bot, **Devices › Add a work location** on your phone, or `pibot brain pair --runner` on a resident host, set `PIBOT_RUNNER_PAIR_CODE` in your private terminal session, and run this command.
+Use the same image as the [resident brain](18-resident-host.md) on a 64-bit Linux Docker host. Get a one-time pairing code from desktop 心腹, **Devices › Add a work location** on your phone, or `pibot brain pair --runner` on a resident host, set `PIBOT_RUNNER_PAIR_CODE` in your private terminal session, and run this command.
 
 ```sh
 docker run -d --name pibot-runner --init --restart unless-stopped --stop-timeout 120 \
@@ -80,7 +80,7 @@ For Compose, use the [work location Compose file](../../../docker/resident/docke
 
 **Other device** uses a pairing code. Pairing exchanges a one-time code through the relay; after that both ends talk end-to-end encrypted, and connect directly when they're on the same local network.
 
-**On your computer (Pi Bot):**
+**On your computer (心腹):**
 
 1. Open Settings › Remote access.
 2. Turn on **Allow paired devices to connect**. The text below the switch explains what the relay can see (IP addresses, connection times, frame sizes and presence; it forwards end-to-end encrypted data without storing chats).
@@ -90,8 +90,8 @@ For Compose, use the [work location Compose file](../../../docker/resident/docke
 
 **On the other machine:**
 
-4. Copy the code shown on your computer. Paste it under **Pair…** in the Pi Bot Runner icon menu, or run `pibot runner pair "<code>"`. The code lasts 10 minutes and can be used once. New code or closing the card invalidates it. Optionally add `--name "Build box"`.
-5. A custom relay is included after `@` and saved automatically. With an older Pi Bot Runner, run `pibot runner pair` without a code and choose **Have a code from the other device? Enter it** on the computer.
+4. Copy the code shown on your computer. Paste it under **Pair…** in the 心腹 Runner icon menu, or run `pibot runner pair "<code>"`. The code lasts 10 minutes and can be used once. New code or closing the card invalidates it. Optionally add `--name "Build box"`.
+5. A custom relay is included after `@` and saved automatically. With an older 心腹 Runner, run `pibot runner pair` without a code and choose **Have a code from the other device? Enter it** on the computer.
 
 ![Add work location](../images/en/devices-add-runner.png)
 
@@ -104,14 +104,14 @@ Two ways:
 - **Choose it yourself**: click the folder name below the message box › **Choose a folder on a work location…**, browse that machine's folders and click **Use this folder**. This item is unavailable while the work location is offline.
 - **The Bot proposes it**: when a Bot sees that work belongs elsewhere, it posts a "… proposes working on a work location" card naming the work location and folder. **Move there** makes the topic work in that folder from the next message (read-only references and added writable folders are cleared); **Don't move** changes nothing.
 
-Pick a project folder on a local drive of that machine. Pi Bot Runner's own data folder, system folders, a disk root, mapped drives and network shares can't be used. A topic's main folder and read-only references must be on the same device. Groups can use a work location folder too.
+Pick a project folder on a local drive of that machine. 心腹 Runner's own data folder, system folders, a disk root, mapped drives and network shares can't be used. A topic's main folder and read-only references must be on the same device. Groups can use a work location folder too.
 
 ## Commands and approvals
 
 Commands and file access on a work location go through the same permission checks and approvals on your computer as local work, and approval cards say where a command will run.
 
-- **Linux / macOS** (including Linux in WSL): commands run in that machine's isolated environment. Linux needs `bubblewrap` and `socat`; without them Pi Bot says **Commands that need isolation are blocked** and how to install them.
-- **Windows**: without available isolation, commands verified as read-only run directly. Ordinary commands run directly only with auto-approve mode on and your consent to run without isolation. Dangerous commands, and commands Pi Bot can't parse, still ask.
+- **Linux / macOS** (including Linux in WSL): commands run in that machine's isolated environment. Linux needs `bubblewrap` and `socat`; without them 心腹 says **Commands that need isolation are blocked** and how to install them.
+- **Windows**: without available isolation, commands verified as read-only run directly. Ordinary commands run directly only with auto-approve mode on and your consent to run without isolation. Dangerous commands, and commands 心腹 can't parse, still ask.
 
 On another work location, Bots can't write outside the working folders, and looking at files outside them still asks as usual.
 
@@ -119,14 +119,14 @@ When a work location goes offline, steps waiting for it fail with the reason. It
 
 ## Manage and revoke
 
-**SSH hosts and WSL**: each one shows whether it's online and when it last connected, with **Disconnect**, **Reconnect** and **Remove**. When removing, you can tick **Also delete the files Pi Bot installed on this device**.
+**SSH hosts and WSL**: each one shows whether it's online and when it last connected, with **Disconnect**, **Reconnect** and **Remove**. When removing, you can tick **Also delete the files 心腹 installed on this device**.
 
 **Added with a pairing code**: click it in Settings › Remote access to rename it, see what it offers Bots, or **Revoke pairing**.
 
 - After that it can no longer connect.
 - If it's offline, the revocation can't be delivered; choose **Remove anyway**. Trust on this computer is revoked at once and it can't connect, but the other machine keeps its own pairing details until you choose **Unpair…** in its icon menu or run `pibot runner revoke` there.
 
-## Running Pi Bot Runner
+## Running 心腹 Runner
 
 **Windows / macOS (tray)**: the tray app starts by itself after installation; its menu shows status and offers pairing, logs, start at login and quit. Quit waits for running work to stop; if the program no longer responds, the tray checks the process and ends it, then quits.
 
@@ -162,10 +162,10 @@ Copy the code from your computer and paste it on the other machine. The code inc
 ## Status, logs and common problems
 
 - `pibot runner status` shows whether it runs, whether it is paired and how it is connected; add `--json` for scripts.
-- Data and logs: macOS `~/Library/Application Support/Pi Bot Runner`; Windows `%LOCALAPPDATA%\Pi Bot Runner`; Linux `~/.local/share/pibot-runner` (or `$XDG_DATA_HOME/pibot-runner`). Logs are in `logs/<date>.log` there; the tray's **Open logs** opens that folder.
-- Your computer shows the work location offline: first check both ends use the same relay, then look for `connection_failed` in the Pi Bot Runner log.
+- Data and logs: macOS `~/Library/Application Support/心腹 Runner`; Windows `%LOCALAPPDATA%\心腹 Runner`; Linux `~/.local/share/pibot-runner` (or `$XDG_DATA_HOME/pibot-runner`). Logs are in `logs/<date>.log` there; the tray's **Open logs** opens that folder.
+- Your computer shows the work location offline: first check both ends use the same relay, then look for `connection_failed` in the 心腹 Runner log.
 - `passphrase_required`: see the passphrase notes above.
-- To pair with another computer: remove it in the old Pi Bot first, then run `pibot runner pair` on that machine.
+- To pair with another computer: remove it in the old 心腹 first, then run `pibot runner pair` on that machine.
 
 ## Running from source
 

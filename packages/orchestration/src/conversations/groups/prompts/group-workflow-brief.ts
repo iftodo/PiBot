@@ -1,7 +1,7 @@
 // Generated from group-workflow-brief.md by tools/dev/prompts-gen.ts. Edit the md file, then run `pnpm gen:prompts`.
 export const groupWorkflowBriefPrompts = {
   resumed:
-    "这一步因群组暂停被中断，现在继续：暂停期间文件可能有变化（包括用户的修改），继续前先重新读取你要依赖的文件和当前进度，已经完成的部分不要重做。 / This step was interrupted by the group pause and is continuing now: files may have changed during the pause (including by the user). Re-read the files and progress you rely on before editing, and don't redo parts that are already done.",
+    "这一步因群组暂停被中断，现在继续：暂停期间文件可能有变化（包括用户的修改），继续前先重新读取就要依赖的文件和当前进度，已经完成的部分不要重做。 / This step was interrupted by the group pause and is continuing now: files may have changed during the pause (including by the user). Re-read the files and progress you rely on before editing, and don't redo parts that are already done.",
   resumedLost:
     "这一步之前在自己工作区里还没合并的改动没能保留，这次从当前的群文件夹开始。 / The unmerged changes this step had made in its own workspace could not be kept; this run starts from the current group folder.",
   resumedAfterRestart:
@@ -22,9 +22,9 @@ export const groupWorkflowBriefPrompts = {
   },
   summary: {
     files:
-      "上一次运行改过这些文件（心腹 的记录，路径相对于你的工作文件夹）： / Files the previous run changed (心腹的 records; paths relative to your working folder):",
+      "上一次运行改过这些文件（心腹 的记录，路径相对于就的工作文件夹）： / Files the previous run changed (心腹的 records; paths relative to your working folder):",
     filesLost:
-      "上次被暂停停下的运行在自己工作区里改过这些文件，这些改动没有保留（路径相对于你的工作文件夹）： / Files the stopped run had changed in its own workspace; those changes were not kept (paths relative to your working folder):",
+      "上次被暂停停下的运行在自己工作区里改过这些文件，这些改动没有保留（路径相对于就的工作文件夹）： / Files the stopped run had changed in its own workspace; those changes were not kept (paths relative to your working folder):",
     commands:
       "上一次运行最近执行的命令和结果（按先后）： / The previous run's latest commands and their outcomes (in order):",
     others:

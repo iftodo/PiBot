@@ -1,4 +1,4 @@
-# Pi Bot
+# 心腹
 
 **Pi'ye ne istediğinizi söyleyin. Bir yapay zekâ Bot ekibi bunu kendi bilgisayarınızda planlar ve yapar; riskli her adım, telefonunuzdan bile verebileceğiniz onayınızı bekler.** Açık kaynaklı ve yerel öncelikli; macOS, Windows ve Linux'ta çalışır ve bir Android uygulaması vardır. [pi](https://github.com/earendil-works/pi) ajan çekirdeği üzerine inşa edilmiştir.
 
@@ -11,21 +11,21 @@
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
   <a href="https://github.com/pibotspace/PiBot/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/pibotspace/PiBot?include_prereleases"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android-lightgrey">
-  <a href="https://pibot.space"><img alt="Website" src="https://img.shields.io/badge/website-pibot.space-8b5cf6"></a>
-  <a href="https://pibot.space/en/guides/"><img alt="Docs" src="https://img.shields.io/badge/docs-pibot.space%2Fen%2Fguides-0ea5e9"></a>
+  <a href="https://xinfu.mofa.work"><img alt="Website" src="https://img.shields.io/badge/website-xinfu.mofa.work-8b5cf6"></a>
+  <a href="https://xinfu.mofa.work/en/guides/"><img alt="Docs" src="https://img.shields.io/badge/docs-xinfu.mofa.work/en/guides-0ea5e9"></a>
 </p>
 
 <p align="center">
-  <a href="docs/assets/pibot-intro-60s.mp4"><img src="docs/assets/pibot-intro-15s.gif" width="800" alt="15 saniyede Pi Bot (sesli 60 saniyelik video için tıklayın)"></a>
+  <a href="docs/assets/pibot-intro-60s.mp4"><img src="docs/assets/pibot-intro-15s.gif" width="800" alt="15 saniyede 心腹 (sesli 60 saniyelik video için tıklayın)"></a>
 </p>
 
-<p align="center">▶ <a href="docs/assets/pibot-intro-60s.mp4">60 saniyelik videoyu izleyin</a> · <a href="https://pibot.space">İndir</a> · <a href="docs/guide/README.md">Kullanıcı kılavuzu</a> · <a href="https://pibot.space/en/guides/">Çevrimiçi belgeler</a></p>
+<p align="center">▶ <a href="docs/assets/pibot-intro-60s.mp4">60 saniyelik videoyu izleyin</a> · <a href="https://xinfu.mofa.work">İndir</a> · <a href="docs/guide/README.md">Kullanıcı kılavuzu</a> · <a href="https://xinfu.mofa.work/en/guides/">Çevrimiçi belgeler</a></p>
 
 [English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md)
 
-Pi Bot, adlandırılmış Botlardan oluşan bir ekibin kendi bilgisayarınızda çalıştığı bir masaüstü uygulamasıdır. Bir Bot ile doğrudan sohbet edebilir veya birkaçını bir grup sohbetine alıp onlara bir çalışma klasörü verebilirsiniz; plan yapar, komut çalıştırır, dosya düzenler ve işi birbirine devrederler, riskli her adım ise onayınızı bekler. "Beyin" de makinenizde çalışır: sohbetler, dosyalar, bellek ve anahtarlar yerelde kalır ve gönderdiğiniz istemleri yalnızca seçtiğiniz model sağlayıcısı görür.
+心腹, adlandırılmış Botlardan oluşan bir ekibin kendi bilgisayarınızda çalıştığı bir masaüstü uygulamasıdır. Bir Bot ile doğrudan sohbet edebilir veya birkaçını bir grup sohbetine alıp onlara bir çalışma klasörü verebilirsiniz; plan yapar, komut çalıştırır, dosya düzenler ve işi birbirine devrederler, riskli her adım ise onayınızı bekler. "Beyin" de makinenizde çalışır: sohbetler, dosyalar, bellek ve anahtarlar yerelde kalır ve gönderdiğiniz istemleri yalnızca seçtiğiniz model sağlayıcısı görür.
 
-Web sitesi ve indirmeler: <https://pibot.space> · Kullanıcı kılavuzu: [docs/guide](docs/guide/README.md) · Çevrimiçi belgeler: <https://pibot.space/en/guides/>
+Web sitesi ve indirmeler: <https://xinfu.mofa.work> · Kullanıcı kılavuzu: [docs/guide](docs/guide/README.md) · Çevrimiçi belgeler: <https://xinfu.mofa.work/en/guides/>
 
 ## Sponsors
 
@@ -48,7 +48,7 @@ One API key, every model.
 - **Daha fazla yerde çalışın:** GitHub Copilot, Kimi Code, Qwen Code, Cline ve Windows'ta WSL içinde kurulu ajanları model anahtarı olmadan kullanabilir, Bot'unuzu bir SSH sunucusunda veya WSL içinde çalıştırabilirsiniz. Yenilenen telefon uygulamasında beş sekme ve rutinleri açıp kapatma seçenekleri var, web sitesinden indirilen Android sürümünde Bot'un telefonunuzu kullanmasına da izin verebilirsiniz (varsayılan olarak kapalı).
 - **Daha fazlası:** Rutinler için webhook desteği, ön kontrollerde daha az yanlış alarm, yenilenen To-dos, Routines ve Records sayfaları, isteğe bağlı değerlendirme modeli Jev (varsayılan olarak kapalı) ve daha sade karşılama ve Connections sayfaları. Bu sürüm ayrıca Live Island üzerinden yüksek riskli işlemleri onaylama ve geri alınan değişiklikleri kısa süre içinde geri yükleme seçeneklerini, kararlılık iyileştirmelerini ve Electron 44.9.1 ile gelen güvenlik düzeltmelerini içerir.
 
-Önceki sürümler: [Web sitesindeki sürüm notları (İngilizce)](https://pibot.space/en/releases/) ·
+Önceki sürümler: [Web sitesindeki sürüm notları (İngilizce)](https://xinfu.mofa.work/en/releases/) ·
 [Tüm sürümler](https://github.com/pibotspace/PiBot/releases)
 
 ## Neler yapar
@@ -63,16 +63,16 @@ One API key, every model.
 - **İsteğe bağlı diğer cihazlar.** Bir Android uygulaması, başka bilgisayarlarda veya sunucularda çalışan yürütücüler (runners), kendi barındırabileceğiniz bir aktarıcı (relay) ve ACP üzerinden düzenleyicilerden kullanım.
 - **Topluluk istemcisi:** [HarmonyOS NEXT](../../tree/community/harmony) (resmî değil, yazarı tarafından sürdürülüyor).
 
-Pi Bot; macOS 13 Ventura veya üzeri, Windows 10 / 11 ve 64-bit Linux üzerinde çalışır. Telemetri içermez ve Pi Bot'un kendi sunucuları sohbetlerinizi veya dosyalarınızı asla almaz. Seçtiğiniz model sağlayıcısı dışında yalnızca güncelleme kontrolleri, Botlarınızın kullandığı web siteleri ve aramalar ile açtığınız özellikler (telefon, yürütücüler, bağlantılar) için bağlantı kurar; her biri önceden açıklanır. Tüm giden bağlantılar için [docs/privacy](docs/privacy/en/outbound-connections.md) dosyasına bakın.
+心腹; macOS 13 Ventura veya üzeri, Windows 10 / 11 ve 64-bit Linux üzerinde çalışır. Telemetri içermez ve 心腹'un kendi sunucuları sohbetlerinizi veya dosyalarınızı asla almaz. Seçtiğiniz model sağlayıcısı dışında yalnızca güncelleme kontrolleri, Botlarınızın kullandığı web siteleri ve aramalar ile açtığınız özellikler (telefon, yürütücüler, bağlantılar) için bağlantı kurar; her biri önceden açıklanır. Tüm giden bağlantılar için [docs/privacy](docs/privacy/en/outbound-connections.md) dosyasına bakın.
 
 ## Kurulum
 
-Masaüstü uygulamasını <https://pibot.space> adresinden indirin, ardından [Başlangıç](docs/guide/en/01-getting-started.md) kılavuzunu izleyin.
+Masaüstü uygulamasını <https://xinfu.mofa.work> adresinden indirin, ardından [Başlangıç](docs/guide/en/01-getting-started.md) kılavuzunu izleyin.
 
 Sürümler henüz bir Apple Developer ID veya Windows kod imzalama sertifikasıyla imzalanmıyor:
 
 - **macOS, ilk açılış:** macOS uygulamayı doğrulayamadığını söylerse Sistem Ayarları › Gizlilik ve Güvenlik'te bir kez **Yine de Aç**'a tıklayın.
-- **macOS, güncellemeler:** Yeni DMG'yi indirin ve Pi Bot'u Uygulamalar klasörüne sürükleyin; verileriniz korunur. macOS ardından Pi Bot'un anahtar zincirini kullanıp kullanamayacağını sorarsa **Her Zaman İzin Ver**'i seçin; aksi halde kayıtlı anahtarlar ve telefon bağlantısı okunamaz.
+- **macOS, güncellemeler:** Yeni DMG'yi indirin ve 心腹'u Uygulamalar klasörüne sürükleyin; verileriniz korunur. macOS ardından 心腹'un anahtar zincirini kullanıp kullanamayacağını sorarsa **Her Zaman İzin Ver**'i seçin; aksi halde kayıtlı anahtarlar ve telefon bağlantısı okunamaz.
 - **Windows:** SmartScreen görünürse **Ek bilgi › Yine de çalıştır**'a tıklayın. Windows ve Linux (AppImage) uygulama içinden güncellenir.
 
 Tüm yükleyiciler bu depodan GitHub Actions ile derlenir ve doğrulama için `SHA256SUMS` sağlanır.
@@ -89,7 +89,7 @@ pnpm install
 pnpm dev        # masaüstü uygulamasını geliştirme modunda başlat
 ```
 
-Geliştirme verilerini kurulu bir Pi Bot'tan ayrı tutmak için `PIBOT_DATA_DIR` değişkenini ayarlayın. Diğer komutlar:
+Geliştirme verilerini kurulu bir 心腹'tan ayrı tutmak için `PIBOT_DATA_DIR` değişkenini ayarlayın. Diğer komutlar:
 
 | Komut | Amaç |
 |---|---|
@@ -116,7 +116,7 @@ Ajan çekirdeği [pi](https://github.com/earendil-works/pi)'dir, npm bağımlıl
 
 ## Topluluk
 
-Sorular sormak, Botlarınızın neler yaptığını paylaşmak ve yeni sürümlerden ilk siz haberdar olmak için Pi Bot Telegram grubuna katılın: [t.me/+zzEe3q-8QflkOTJl](https://t.me/+zzEe3q-8QflkOTJl)
+Sorular sormak, Botlarınızın neler yaptığını paylaşmak ve yeni sürümlerden ilk siz haberdar olmak için 心腹 Telegram grubuna katılın: [t.me/+zzEe3q-8QflkOTJl](https://t.me/+zzEe3q-8QflkOTJl)
 
 ## Katkıda bulunma
 

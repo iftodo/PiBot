@@ -57,8 +57,8 @@ function sandboxRepairText(
   if (rows.some((row) => row.reason === "linux_helper_node_unconfined")) {
     notes.push(
       builtin === "zh"
-        ? "\n说明 (linux_helper_node_unconfined)\n此诊断命令通过内置 Node（resources/bin/node）直接运行，不在主程序（pi-bot-bin）的 AppArmor 规则下，因此无法在这里判断应用内的命令隔离是否正常。应用本身在 pi-bot-bin 下运行；请直接启动 Pi Bot 查看，或在应用里打开「设置 › 权限」确认。"
-        : "\nNote (linux_helper_node_unconfined)\n--sandbox-doctor runs on the bundled helper Node (resources/bin/node), outside the AppArmor profile for pi-bot-bin, so it cannot judge from here whether in-app command isolation works. Start Pi Bot normally (which checks isolation under pi-bot-bin) or check Settings › Permissions inside the app.",
+        ? "\n说明 (linux_helper_node_unconfined)\n此诊断命令通过内置 Node（resources/bin/node）直接运行，不在主程序（pi-bot-bin）的 AppArmor 规则下，因此无法在这里判断应用内的命令隔离是否正常。应用本身在 pi-bot-bin 下运行；请直接启动 心腹 查看，或在应用里打开「设置 › 权限」确认。"
+        : "\nNote (linux_helper_node_unconfined)\n--sandbox-doctor runs on the bundled helper Node (resources/bin/node), outside the AppArmor profile for pi-bot-bin, so it cannot judge from here whether in-app command isolation works. Start 心腹 normally (which checks isolation under pi-bot-bin) or check Settings › Permissions inside the app.",
     );
   }
   const reasons = [
@@ -85,7 +85,7 @@ export async function startSandboxDoctor(env: Readonly<NodeJS.ProcessEnv>, resou
   process.once("SIGTERM", interrupt);
   try {
     process.stdout.write(
-      "Pi Bot 沙箱自检 / Sandbox doctor\n固定诊断规则（仅 example.com）；不读取或改变应用设置。 / Fixed diagnostic profile (example.com only); app settings are not read or changed.\n",
+      "心腹 沙箱自检 / Sandbox doctor\n固定诊断规则（仅 example.com）；不读取或改变应用设置。 / Fixed diagnostic profile (example.com only); app settings are not read or changed.\n",
     );
     if (process.platform === "win32")
       process.stdout.write(

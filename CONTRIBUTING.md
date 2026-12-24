@@ -1,4 +1,4 @@
-# Contributing to Pi Bot
+# Contributing to 心腹
 
 Thank you for helping. Issues and pull requests are welcome.
 

@@ -16,7 +16,7 @@
     "Bot 操作手机（安卓官网版）：打开后，Bot 能看屏幕、点按、输入、打开 App；你一碰屏幕它就停。普通操作可以选「这个对话里都允许」，不用每步都点。默认关着，支付和银行类 App 不会操作。",
     "手机 App 重做：底部五个标签，待办分三段，例行任务能在手机上开关；配对后可以让电脑保持不睡；主机连不上时，手机用自己的模型先回复，要用主机的步骤排队等它回来。",
     "判断模型 Jev（可选，默认关闭）：填 TypeSafe 的 Key 后，可以让它帮忙判断风险、检查发出去的稿子、少弹低风险的卡片。开启前会写明发什么、发给谁。",
-    "欢迎页、新建 Bot 和连接页更简单：先说想要什么，再推荐角色；添加 MCP 只要粘贴网址、命令或配置；能导入 Pi 和 DeepSeek 的技能与提示词。",
+    "欢迎页、新建 Bot 和连接页更简单：先说想要什么，再推荐角色；添加 MCP 只要粘贴网址、命令或配置；能导入 心腹 和 DeepSeek 的技能与提示词。",
     "灵动岛和撤回：高风险操作的审批卡直接出现在灵动岛上，可以用快捷键批准或拒绝；撤回 Bot 改的文件后，短时间内还能恢复回来；正在运行的命令能看到实时输出，停止前会先确认。",
     "更可靠：电脑睡醒后告诉你补跑了什么；崩溃后能正常重启；更新失败会说清原因；你不在时，外部 Agent 的请求最长等你 24 小时，不再 10 分钟就失效；聊天里的宽表格不再左右抖动，表格预览第一次打开就铺满；Electron 升级到 44.9.1，包含安全修复。",
     "感谢：@Pybsama（手机改待办时日期保持正确 #71；表格公式的区域、括号和查找函数 #75）、@Suyog007（认出更多写法的密钥引用 #73）、@wshuai190（Keenable 搜索可以说明要找什么 #78）、@peJoJo（认出商店版 Codex 的办法 #76）。"
@@ -25,7 +25,7 @@
     "Fewer prompts, same protection: undoable sandboxed commands no longer ask each time. Reading outside the work folder doesn't ask, but gets no network. To leave the sandbox, installs and tests can be allowed for good; sending out, paying and permanent deletion always ask. See Settings › Permissions.",
     "Windows isolation: Bot commands run in WSL2 where available, with Python, Node, npm, Git and curl included (about 51 MB). Elsewhere, such as in a VM, a Windows sandbox takes over after one admin prompt. Either way they can only write to the work folder and reach allowed sites.",
     "Approval cards in plain words: what will happen, why it asks and whether it can be undone. Requests from one step share a card you can tick item by item. Answered, expired or failed cards always offer a next step and no longer get stuck or vanish (#77).",
-    "A reorganised interface: folder, model and thinking level sit under the message box, things that need you are in one place, Settings is a full, searchable page, and you can pick your avatar colour. When a control has moved, Pi Bot shows you where the first time.",
+    "A reorganised interface: folder, model and thinking level sit under the message box, things that need you are in one place, Settings is a full, searchable page, and you can pick your avatar colour. When a control has moved, 心腹 shows you where the first time.",
     "Quick ask: press Option + Space (Alt + Space on Windows and Linux) in any app to ask a Bot, type @ to pick another one, and attach your current screen if you like.",
     "Menu bar and tray: click the icon to see progress, handle what needs you, stop tasks or pause routines without opening the main window. Linux uses a system menu, and the Windows taskbar icon shows how many to-dos are waiting.",
     "Smoother chats: answer again, or edit and resend in a new topic while the original stays. Messages queued while a Bot is busy can be edited or removed. A one-line receipt under each reply says what it read, did and cost; hide it in Settings if you prefer.",
@@ -38,9 +38,9 @@
     "Bots can use your phone (Android, website version): once on, a Bot can see the screen, tap, type and open apps, and it pauses when you touch the screen. Ordinary steps can be allowed for the whole conversation. Off by default; it won't operate payment or banking apps.",
     "The phone app is redesigned: five tabs, a three-part to-do page and routine switches, and the computer can stay awake while a phone is paired. When the host is unreachable, the phone replies with its own model and queues the steps that need the host.",
     "Jev judgment model (optional, off by default): with a TypeSafe key it can help judge risk, check drafts before they go out and skip low-risk prompts. What is sent, and to whom, is explained before you turn it on.",
-    "Simpler welcome, New Bot and Connections pages: say what you want and get a suggested role, add an MCP server by pasting an address, command or config, and import skills and prompts from Pi and DeepSeek.",
+    "Simpler welcome, New Bot and Connections pages: say what you want and get a suggested role, add an MCP server by pasting an address, command or config, and import skills and prompts from 心腹 and DeepSeek.",
     "Live Island and undo: high-risk approval cards appear on the Live Island, with shortcuts to allow or deny. Bot changes you discarded can be restored for a while afterwards, and running commands show live output and ask before they are stopped.",
-    "More reliable: Pi Bot says what it caught up on after sleep, restarts properly after a crash and explains failed updates. An external agent's request now waits up to 24 hours for you, not 10 minutes. Wide tables no longer jitter, previews fill the pane, and Electron 44.9.1 brings security fixes.",
+    "More reliable: 心腹 says what it caught up on after sleep, restarts properly after a crash and explains failed updates. An external agent's request now waits up to 24 hours for you, not 10 minutes. Wide tables no longer jitter, previews fill the pane, and Electron 44.9.1 brings security fixes.",
     "Thanks to @Pybsama (to-do dates stay valid when edited on the phone, #71; ranges, brackets and lookups in Excel formulas, #75), @Suyog007 (more forms of secret references detected, #73), @wshuai190 (search objectives for Keenable, #78) and @peJoJo (finding the Store version of Codex, #76)."
   ]
 }

@@ -25,7 +25,7 @@ const secrets = new SecretStore(db, cipher, redactor);
 - `openDatabase` 开启 WAL、外键和 5 秒 busy timeout，返回 `DatabaseSync`，不自动迁移。
 - `runMigrations(db, dir?)` 默认从本包 `migrations/` 加载 SQL，按数值版本排序，拒绝重复版本；每个未执行版本及记录在同一个写事务提交。允许跳号（本分支 1/2/3/5），以后补入 0004 也会执行，不按最大版本跳过。打包时需把 SQL 文件复制为资源，并传入资源目录；此包不依赖打包器。
 - Settings：`get()` 返回全部设置和默认值，`set(patch)` 校验后原子保存，`remove(key)` 使该项恢复默认。默认值不要求预先写入表。
-- Bots：`create/get/list/update/remove`；`ensureMainBot(systemPrompt?)` 只在没有主 Bot 时创建 Pi，保留之后的模型、头像和 persona 修改。默认 prompt 为空，具体中英文 persona 由 brain 注入。
+- Bots：`create/get/list/update/remove`；`ensureMainBot(systemPrompt?)` 只在没有主 Bot 时创建 心腹，保留之后的模型、头像和 persona 修改。默认 prompt 为空，具体中英文 persona 由 brain 注入。
 - Conversations：`create({botId, piSessionFile?})/get/list(botId?)/update/remove`；`ensureDm(botId)` 幂等地取或建私聊。外键删除限制遵循规格，需要调用方先删除消息再删除会话/Bot。
 - Messages：`MessagesRepo(db,dataDir?)` 的 `create/get/update/remove`；`get/list` 批量合入工具和附件元数据。`list(conversationId, {before?, limit?})` 默认返回最近 50 条，旧消息在前。before 是同一会话中的消息 ID（不含该消息）；不存在或属于其他会话的游标返回空列表。时间相同用 SQLite rowid 保持插入顺序。remove 先拒绝仍有工具外键的消息，再按dataDir清理附件副本；无dataDir不得删除带附件的消息。
 - 厂商仓储 ProvidersRepo 已迁至 `@pibot/models/store`，不再由本包导出；厂商 SQL 表的既有迁移仍保留在本包。用法见 `packages/models` 的 `/store` 入口。

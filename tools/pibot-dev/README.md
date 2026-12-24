@@ -1,6 +1,6 @@
 # pibot-dev
 
-Maintainer tooling for developing Pi Bot with Pi Bot: a development Bot implements a planned task
+Maintainer tooling for developing 心腹 with 心腹: a development Bot implements a planned task
 over ACP in its own git worktree, and `pnpm pibot-dev` runs the steps that must happen outside any
 agent sandbox (install, build, package, launch).
 

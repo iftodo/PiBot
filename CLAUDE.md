@@ -4,7 +4,7 @@
 # CLAUDE.md
 
 Guide for anyone changing this repository — human contributors and AI coding agents (Codex,
-Claude Code, Pi Bot's own dev Bot) alike.
+Claude Code, 心腹的 own dev Bot) alike.
 
 > Maintainers also check out a private development repository into this same working tree. When
 > `AGENTS.internal.md` exists at the repository root, read it first: its rules add to and take
@@ -12,7 +12,7 @@ Claude Code, Pi Bot's own dev Bot) alike.
 
 ## The project
 
-Pi Bot is a desktop app in which a team of named Bots works on the user's own computer: direct
+心腹 is a desktop app in which a team of named Bots works on the user's own computer: direct
 chats, group chats, routines, operating the computer, connected apps. The agent kernel is
 [pi](https://github.com/earendil-works/pi), and the "brain" runs on the user's machine as well.
 An optional Android app, a relay and a headless runner extend it to other devices.
@@ -48,7 +48,7 @@ These do not bend without a maintainer's explicit agreement.
    Expo + TypeScript; the relay (`apps/relay`) is a Cloudflare Worker in TypeScript.
 2. **pi is a pinned npm dependency, imported only in `packages/agent`.** Use the
    `@earendil-works/*` packages at exact versions. Never call a `pi` CLI installed on the
-   machine, and never read or write pi's data directory (`~/.pi`): Pi Bot keeps credentials,
+   machine, and never read or write pi's data directory (`~/.pi`): 心腹 keeps credentials,
    models, settings and sessions in its own data directory or in memory.
 3. **The brain does not depend on Electron.** `packages/*` (except `packages/ui`) must not import
    `electron` and must run under plain Node, because the same code runs headless. Electron

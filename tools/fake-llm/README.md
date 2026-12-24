@@ -53,7 +53,7 @@ CLI 请使用新建的临时日志目录，退出后由负责人清理；不要�
 
 三个模型都用本项假服务 `/v1`、`openai-completions`、合成 Key、思考 off。
 先在没有模型时建立两个 Bot，再显式设置名字/模型，避免人设请求消耗协作剧本。
-脚本登记本库合成厂商后经 `settings.set.defaultModel` 设置 coordinator/off，再逐 Bot 配置；普通默认保存不改 Pi，也不使用欢迎双写标记。两库厂商 UUID 不同，团队导入的失效模型按第二库应用默认回退，不依赖 Pi 或随机模型。
+脚本登记本库合成厂商后经 `settings.set.defaultModel` 设置 coordinator/off，再逐 Bot 配置；普通默认保存不改 心腹，也不使用欢迎双写标记。两库厂商 UUID 不同，团队导入的失效模型按第二库应用默认回退，不依赖 心腹 或随机模型。
 这些名字和 ID 是验收固定夹具，不是按任意同名 Bot、系统 prompt 或 UUID 自动路由。
 聊天 fixture 对全局回复和各 model route 应用 `tool-discovery.ts::withToolDiscovery`；例行任务演练在替换回复路由时复用同一 helper。调用方注入当前真实 `toolLoadGroup`，分组工具前插入经过正常权限闸门的 `tool_discover`，不改生产工具可见性或授权。纯回复变换不直接依赖 brain，保持工具入口的 `erasableSyntaxOnly` 编译边界。
 `assign_task` / `ask_bot` 参数使用群内唯一名字，后端真实校验成员及执行者身份；线程 ID 来自真实任务记录。

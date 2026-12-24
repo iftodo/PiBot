@@ -1,13 +1,13 @@
-// Downloads and installs the Pi Bot desktop app for `pi install npm:pibot-desktop`.
+// Downloads and installs the 心腹 desktop app for `pi install npm:pibot-desktop`.
 //
 // Run by npm as this package's `postinstall` (pi installs npm packages with a plain
 // `npm install`), and imported by the extension for `/pibot` when the app is missing, e.g.
 // after a package manager that skips install scripts. Plain Node, no dependencies: it runs
 // before pi loads anything, on whatever Node pi was installed with.
 //
-// It only talks to https://pibot.space: the release manifest, the update feed that lists each
+// It only talks to https://xinfu.mofa.work: the release manifest, the update feed that lists each
 // installer's SHA-512 and size, and the installer itself. Nothing about this computer, pi or
-// its sessions is sent. An installed Pi Bot is never replaced.
+// its sessions is sent. An installed 心腹 is never replaced.
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
@@ -32,9 +32,9 @@ import { Transform } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import { fileURLToPath } from "node:url";
 
-const ORIGIN = "https://pibot.space";
+const ORIGIN = "https://xinfu.mofa.work";
 const DOWNLOADS = `${ORIGIN}/downloads/`;
-const APP_NAME = "Pi Bot";
+const APP_NAME = "心腹";
 const PACKAGE_DIR = dirname(fileURLToPath(import.meta.url));
 /** Where the install script leaves its outcome for the extension to report at the next pi start. */
 export const STATUS_FILE = join(PACKAGE_DIR, ".install-status.json");
@@ -86,7 +86,7 @@ async function macArch() {
 }
 
 /**
- * Where an installed Pi Bot lives. On macOS only the Applications folders count unless
+ * Where an installed 心腹 lives. On macOS only the Applications folders count unless
  * `anywhere` is set: Spotlight also finds a copy in Downloads, the Trash, a build folder or an
  * open disk image, and treating that as installed left people with nothing in Applications.
  * @param {{ anywhere?: boolean }} [options]
@@ -376,7 +376,7 @@ export function launch(path) {
 }
 
 /**
- * Installs Pi Bot unless it is already on this computer.
+ * Installs 心腹 unless it is already on this computer.
  * @param {{ signal?: AbortSignal, onProgress?: (done: number, total: number) => void, open?: boolean }} [options]
  * @returns {Promise<{ state: "installed" | "already", path: string, version?: string }>}
  */
@@ -444,7 +444,7 @@ async function postinstall() {
         const percent = Math.floor((done / total) * 10) * 10;
         if (percent === shown) return;
         shown = percent;
-        process.stderr.write(`Pi Bot: downloading ${percent}%\n`);
+        process.stderr.write(`心腹: downloading ${percent}%\n`);
       },
     });
     writeStatus({ ...result, reported: false });

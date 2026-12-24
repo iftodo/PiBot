@@ -1,6 +1,6 @@
 # Microsoft Visual C++ Runtime (`vcruntime140.dll`), Windows builds only
 
-The Windows build of Pi Bot includes an unmodified app-local copy of `vcruntime140.dll` next to
+The Windows build of 心腹 includes an unmodified app-local copy of `vcruntime140.dll` next to
 `srt-win.exe` so the Windows native command sandbox works on computers without the system-wide
 Microsoft Visual C++ Redistributable installed.
 

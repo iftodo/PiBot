@@ -93,7 +93,7 @@ export function startAppUpdates(options: {
     try {
       const t = createTranslator(options.language());
       const notification = new Notification({
-        title: "Pi Bot",
+        title: "心腹",
         body: t("globalNotice.updateReadyOpen"),
       });
       readyNotice = notification;

@@ -72,7 +72,7 @@ export function useChatState({ peer, target, visible, disconnected }: ConnectedC
   useDisplayConversation({
     botId: state.bot?.id,
     topicId: state.conversationId,
-    name: state.bot?.name ?? "Pi Bot",
+    name: state.bot?.name ?? "心腹",
     bot: state.bot,
     complete: !state.hasMore,
     messages: state.messages,

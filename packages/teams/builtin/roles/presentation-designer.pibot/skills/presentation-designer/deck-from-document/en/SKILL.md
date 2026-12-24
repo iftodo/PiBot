@@ -13,7 +13,7 @@ metadata:
 2. Extract claims, figures, tables and limitations with source file/page/section. Show conflicting data together and distinguish inference from fact.
 3. Use deck-storyline for the audience and slide specifications instead of pasting long paragraphs. User-specified count, brand and template take precedence.
 4. Generate native charts/tables and speaker notes with built-in Office tools. Templates: when office_template_fields / office_template_fill are available, use them to fill fields; otherwise locate placeholders with office_inspect and replace them with office_edit, retaining masters and fonts.
-5. Default to built-in tools. Use a ready imported skill only when named by the user or needed for missing capabilities. Direct runtime preparation to skill details; explain missing Keys and that Pi Bot does not supply them, without installing dependencies.
+5. Default to built-in tools. Use a ready imported skill only when named by the user or needed for missing capabilities. Direct runtime preparation to skill details; explain missing Keys and that 心腹 does not supply them, without installing dependencies.
 6. Call office_validate and office_render, fix issues using deck-design-review and recheck. If rendering is unavailable, mark visual acceptance incomplete rather than treating program checks as visual proof.
 7. Deliver presentation.pptx with path, slide count, theme, source coverage, review and outstanding items. Confirm manual contract checks from actual evidence only; unverified checks cannot pass.
 

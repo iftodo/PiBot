@@ -12,7 +12,7 @@ On this page:
 - [Run once: the date and time picker](#run-once-the-date-and-time-picker)
 - [Preauthorizations and how it runs](#preauthorizations-and-how-it-runs)
 - [Run history](#run-history)
-- [When the computer sleeps or Pi Bot quits](#when-the-computer-sleeps-or-pi-bot-quits)
+- [When the computer sleeps or 心腹 quits](#when-the-computer-sleeps-or-pi-bot-quits)
 - [Inbox](#inbox)
 - [Your own to-dos](#your-own-to-dos)
 - [Log](#log)
@@ -74,7 +74,7 @@ It can check four kinds of things:
 1. Choose **When a webpage or RSS changes** and enter the URL. To watch only one part, fill in **Narrow what to watch (optional)**. You can also just tell a Bot in chat which page and which part to watch.
 2. Save. The first check only records the current content and doesn't wake the Bot. **Check now** tries it right away.
 
-Lines that change on every visit, such as a time or a view count, don't count as a change. When the same one or two lines keep changing, Pi Bot asks whether to ignore them: **Ignore this line** or **Keep watching**. To undo it, click **Stop ignoring** under **Ignored noisy lines**. If a line contains both noise and a number you care about, ignoring it silences both.
+Lines that change on every visit, such as a time or a view count, don't count as a change. When the same one or two lines keep changing, 心腹 asks whether to ignore them: **Ignore this line** or **Keep watching**. To undo it, click **Stop ignoring** under **Ignored noisy lines**. If a line contains both noise and a number you care about, ignoring it silences both.
 
 The routine shows how often it checked and woke the Bot this week, and roughly how much that saved. The amount is estimated from the average cost of recent runs; it isn't a bill.
 
@@ -120,7 +120,7 @@ After choosing **Once at a specified time**, click **Pick a date and time**:
 
 **What this routine can do (Permissions)**: you may be away when a routine runs. Its first run is the trial: approval cards default to **Always allow for this routine**, narrowed to a specific folder, command or website, so later scheduled runs run quietly. The routine editor lists every granted permission in plain words with a **Revoke** button beside each item that takes effect immediately. You can also:
 
-- **Turn on Auto-approve per routine**: sandboxed actions for this routine run without asking; `sudo`, dangerous operations, and changes to Pi Bot's own data or keys are still blocked, and every auto-approved step goes into the activity log.
+- **Turn on Auto-approve per routine**: sandboxed actions for this routine run without asking; `sudo`, dangerous operations, and changes to 心腹的 own data or keys are still blocked, and every auto-approved step goes into the activity log.
 - **Access tokens**: when a command in the routine uses access tokens (see [8 · Connections](08-connections.md#access-tokens)), choosing **Always allow for this routine** also remembers those tokens for this routine; the card names them. Later runs of the same routine use the same tokens without asking. Another routine, another token or a changed token value still asks, and dangerous commands always ask. Each token is listed as "Use access token …" with its own **Revoke**.
 - **Allow specific apps for computer use**: click **Choose apps** to let this routine operate only chosen apps (such as Calendar or Finder); any other app still asks.
 - **Script content check**: if an allowed script changes later, the routine asks you again before running it.
@@ -146,16 +146,16 @@ Click a routine to open its details, where you can turn it off, **Run now** or d
 
 Each run shows its time, how it was triggered, status, a result summary and its work receipt. You can open its chat, **Stop this run** while it's running, or choose **View steps in Log** for details. Actions that need your approval during a run appear in the Inbox.
 
-## When the computer sleeps or Pi Bot quits
+## When the computer sleeps or 心腹 quits
 
 Settings › Routines:
 
 ![Routines settings](../images/en/settings-routines.png)
 
-- **When a run is missed** because Pi Bot was closed or the computer slept: Run once after opening (only the latest one, even if several were missed) / Skip until next time / Ask me in Needs action.
+- **When a run is missed** because 心腹 was closed or the computer slept: Run once after opening (only the latest one, even if several were missed) / Skip until next time / Ask me in Needs action.
 - **Prevent idle sleep near routines**: On AC power / Always / Never. Closing the lid or sleeping manually may still pause tasks.
 - **Pause after 7 days away and ask when I return**.
-- **After you quit Pi Bot**: Stop, or Keep running schedules (chats and groups stop; signing out, sleep and shutdown still interrupt).
+- **After you quit 心腹**: Stop, or Keep running schedules (chats and groups stop; signing out, sleep and shutdown still interrupt).
 - **Background service**: status, and **Restart background service**.
 
 To start routines in the background when you sign in to the computer, choose **Background only** in Settings › General › Startup.
@@ -185,7 +185,7 @@ The **Mine** tab is your own list.
 
 ![Your own to-dos](../images/en/todos.png)
 
-Dates are kept in Pi Bot only and aren't added to your system calendar.
+Dates are kept in 心腹 only and aren't added to your system calendar.
 
 ## Log
 

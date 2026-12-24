@@ -66,7 +66,7 @@ export function nativeManifestPath(
 export function nativeManifest(browser: NativeBrowser, launcher: string) {
   return {
     name: NATIVE_HOST_NAME,
-    description: "Pi Bot browser bridge",
+    description: "心腹 browser bridge",
     path: launcher,
     type: "stdio",
     ...(browser === "firefox"

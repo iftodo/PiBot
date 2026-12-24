@@ -53,6 +53,6 @@ builtin/
 
 ## 来源与许可
 
-- Pi Bot 原创的角色、群模板、技能和脚本随本仓库的许可发布。
+- 心腹 原创的角色、群模板、技能和脚本随本仓库的许可发布。
 - 写作时参考过 WorkBuddy「专家」市场里对应职业的专家定义，**只用来了解一个好的角色定义应该覆盖哪些方面**；没有复制其中的任何句子、结构、名字、头像或文件。
-- `roles/content-writer.pibot/skills/content-writer/` 的三项 Media Desk 技能改编自 woniuniuniu 的 dsh-media-desk（MIT）。`media-desk-produce` 将 `src/produce.js`、`src/ai.js`、`src/images.js` 和 `src/intents.js` 的成稿、画面规划和改稿流程改为 Pi Bot 的群聊协作。`media-desk-style` 用 `src/style.js` 和 `src/style-presets.js` 提炼样稿风格。`media-desk-review` 根据 `src/learn.js` 整理复盘规则。群模板由同步命令复制这些技能。许可证随各技能打包，并存于 [licenses/media-desk-MIT.txt](./licenses/media-desk-MIT.txt)。[原始仓库](https://github.com/woniuniuniu/dsh-media-desk/tree/d51464345705489b942bdcec242375ee3930c2b6/src)
+- `roles/content-writer.pibot/skills/content-writer/` 的三项 Media Desk 技能改编自 woniuniuniu 的 dsh-media-desk（MIT）。`media-desk-produce` 将 `src/produce.js`、`src/ai.js`、`src/images.js` 和 `src/intents.js` 的成稿、画面规划和改稿流程改为 心腹 的群聊协作。`media-desk-style` 用 `src/style.js` 和 `src/style-presets.js` 提炼样稿风格。`media-desk-review` 根据 `src/learn.js` 整理复盘规则。群模板由同步命令复制这些技能。许可证随各技能打包，并存于 [licenses/media-desk-MIT.txt](./licenses/media-desk-MIT.txt)。[原始仓库](https://github.com/woniuniuniu/dsh-media-desk/tree/d51464345705489b942bdcec242375ee3930c2b6/src)

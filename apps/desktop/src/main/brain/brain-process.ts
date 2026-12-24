@@ -30,7 +30,7 @@ export function forkBrainProcess(options: Options) {
   const at = performance.now();
   const child = utilityProcess.fork(join(options.outputDir, "brain.js"), [], {
     env,
-    serviceName: "Pi Bot Brain",
+    serviceName: "心腹 Brain",
     stdio: "ignore",
   });
   child.once("spawn", () =>

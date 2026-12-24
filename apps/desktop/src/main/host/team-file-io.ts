@@ -105,13 +105,13 @@ export async function saveTeamFile(path: string, text: string | Buffer, signal: 
 }
 
 /** A display name suggests one basename, never a directory or a platform device name. */
-export function teamExportFilename(name = "Pi Bot") {
+export function teamExportFilename(name = "心腹") {
   const stem = name
     .replace(/[<>:"/\\|?*\p{Cc}]/gu, "_")
     .replace(/[. ]+$/u, "")
     .slice(0, 100)
     .trim();
   const safe =
-    !stem || /^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/iu.test(stem) ? "Pi Bot" : stem;
+    !stem || /^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/iu.test(stem) ? "心腹" : stem;
   return `${safe.replace(/\.pibot$/iu, "")}.pibot`;
 }

@@ -1,6 +1,6 @@
 # @pibot/sdk
 
-Pi Bot 的 TypeScript 客户端。当前是仓库内的私有 L5 包，不发布到 npm。
+心腹 的 TypeScript 客户端。当前是仓库内的私有 L5 包，不发布到 npm。
 
 SDK 不建立配对连接，也不直接打开数据库。调用方把以下任一种已连接对象交给 SDK：
 

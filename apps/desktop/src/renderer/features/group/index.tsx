@@ -87,7 +87,7 @@ export function GroupChat({
   useEffect(() => controller.start(), [controller]);
   useDisplayConversation({
     groupId,
-    name: "Pi Bot",
+    name: "心腹",
     messages: EMPTY_DISPLAY_MESSAGES,
     ready: false,
     failed: !data.loading && !data.group,

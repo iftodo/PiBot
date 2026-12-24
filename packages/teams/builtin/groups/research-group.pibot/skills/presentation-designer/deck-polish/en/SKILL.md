@@ -8,7 +8,7 @@ metadata:
 
 # Polish an existing deck
 
-1. Read current content and revision with office_inspect / office_read, locating masters, slides, shape ids, charts, notes and each slide's click order. Do not rely on a private Pi Bot model or stale preview.
+1. Read current content and revision with office_inspect / office_read, locating masters, slides, shape ids, charts, notes and each slide's click order. Do not rely on a private 心腹 model or stale preview.
 2. Use deck-design-review for an evidence-based list of improvements, identifying objects to change and content to preserve. Proceed with nonblocking layout choices.
 3. Establish a checkpoint before writing and use the supported in-place edit flow by default, or the requested new path for save-as. Report unsupported preservation or unavailable checkpoints instead of rebuilding the deck and claiming fidelity.
 4. Edit titles, text, charts, positions and sizes individually; retain unrelated slides, masters, animations and resources. Reading SmartArt or creating editable grouped shapes is not native SmartArt generation.

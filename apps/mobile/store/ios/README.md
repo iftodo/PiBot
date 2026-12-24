@@ -1,6 +1,6 @@
 # App Store materials (iPhone and iPad)
 
-The App Store Connect listing for the Pi Bot phone app, kept next to the code so wording and
+The App Store Connect listing for the 心腹 phone app, kept next to the code so wording and
 privacy answers change together with the app. Nothing here is uploaded automatically.
 
 ## Layout
@@ -52,8 +52,8 @@ Suggested answers to the age rating questionnaire:
 
 ## App Privacy
 
-Answers for the "App Privacy" section, taken from the code of the iOS build. Pi Bot has no
-analytics, advertising, crash-reporting or tracking SDK, and no Pi Bot account.
+Answers for the "App Privacy" section, taken from the code of the iOS build. 心腹 has no
+analytics, advertising, crash-reporting or tracking SDK, and no 心腹 account.
 
 **Tracking: No.** No IDFA, no App Tracking Transparency prompt, no data shared with data brokers,
 and every privacy manifest in the build declares `NSPrivacyTracking = false`
@@ -120,7 +120,7 @@ locales.
 | `NSPhotoLibraryUsageDescription` | Pick photos to send to your Bots, and let Bots on your paired computer view photos you allow when you turn this on | 选照片发给 Bot；在你打开开关后，让已配对电脑上的 Bot 查看你允许的照片 | Photo sharing for Bots (the picker itself needs no access) |
 | `NSPhotoLibraryAddUsageDescription` | Save images from your conversations to Photos | 把对话里的图片存到相册 | Saving an image from a chat |
 
-Not declared on purpose: microphone (`plugins/with-data-only-webrtc.ts` removes it; Pi Bot uses
+Not declared on purpose: microphone (`plugins/with-data-only-webrtc.ts` removes it; 心腹 uses
 WebRTC for data only and never records audio), location, contacts, calendars, tracking.
 
 ## iOS configuration
@@ -150,13 +150,13 @@ Set in `app.config.ts`:
 Required sizes: iPhone 6.9" (1320 × 2868 portrait, simulator "iPhone 17 Pro Max") and iPad 13"
 (2064 × 2752 portrait, simulator "iPad Pro 13-inch"). Smaller devices are scaled from these.
 Capture each shot in English and Chinese, light appearance, with demo data only: a fresh desktop
-data folder, a demo computer name such as "Studio Mac", the built-in Pi plus two or three Bots
+data folder, a demo computer name such as "Studio Mac", the built-in 心腹 plus two or three Bots
 with made-up names, a demo folder, and no real keys, chats, photos or personal data.
 
 Shot list (same order for both sizes and both languages):
 
-1. **Chats**: the chat list with Pi, a group and two Bots; "Studio Mac" online.
-2. **A conversation**: Pi replying to a short request, with a finished task result card.
+1. **Chats**: the chat list with 心腹, a group and two Bots; "Studio Mac" online.
+2. **A conversation**: 心腹 replying to a short request, with a finished task result card.
 3. **Approval**: an approval card ("Create file report.md in Demo folder") showing why approval
    is needed, with Allow and Deny.
 4. **Tasks**: one running task, a group plan with steps, a routine run.

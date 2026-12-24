@@ -122,7 +122,7 @@ export function GroupConversationView({
     groupId: target.groupId,
     color: groupColor({ avatarColor: coordinatorColor }),
     topicId: target.conversationId,
-    name: data.group?.name ?? "Pi Bot",
+    name: data.group?.name ?? "心腹",
     bots: data.bots,
     messages: state.messages,
     ready: state.confirmed && !state.loading,

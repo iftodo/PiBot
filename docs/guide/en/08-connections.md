@@ -27,17 +27,17 @@ On this page:
 
 Click **Connect** on **Local calendar** (read and create events) or **Local contacts** (find contacts); both are not available on Linux yet. The data stays on this computer. Once connected, Bots reading or writing events and contacts still go through your permissions, and the local calendar can trigger routines.
 
-**Douyin (read-only)**: built-in connection backed by Douyin's official read-only program; scan a QR code to let Bots read your own videos, captions and favorites. It asks for confirmation before running and removes the program when you disconnect. It isn't available on Linux yet. If a connection has no authentication configured yet, Pi Bot says so clearly instead of prompting sign-in repeatedly.
+**Douyin (read-only)**: built-in connection backed by Douyin's official read-only program; scan a QR code to let Bots read your own videos, captions and favorites. It asks for confirmation before running and removes the program when you disconnect. It isn't available on Linux yet. If a connection has no authentication configured yet, 心腹 says so clearly instead of prompting sign-in repeatedly.
 
 ## Reading a connection
 
 Click a connection to open its details on the right, in two parts, **Overview** and **Advanced**:
 
-- **Status**: Connected, Not connected, Needs attention, Couldn't connect, Sign in again, or Turned off. Where Pi Bot can help, there is a button, such as adding a token or signing in again.
+- **Status**: Connected, Not connected, Needs attention, Couldn't connect, Sign in again, or Turned off. Where 心腹 can help, there is a button, such as adding a token or signing in again.
 - **Who can use**: click avatars one by one, or let every Bot use it.
 - **When to ask you**: **Read freely, ask before changes** (default), **Ask every time**, or **Read only**.
 - **Tools**: whether each tool runs directly, asks first or is turned off; you can change each one.
-- **Advanced**: websites it can reach, how it runs, updates, technical details and removal. Before removing, Pi Bot says who will lose it; your original data isn't affected.
+- **Advanced**: websites it can reach, how it runs, updates, technical details and removal. Before removing, 心腹 says who will lose it; your original data isn't affected.
 
 ## The Add menu
 
@@ -45,7 +45,7 @@ Click **Add** at the top right:
 
 ![Add menu](../images/en/connections-add.png)
 
-- **Bring over from other AI tools**: Pi Bot looks at the MCP servers, skills and plugins set up in Claude Code, Codex, Cursor, pi, OpenCode and DeepSeek Harness on this computer. It reads only names and settings, never changes their files and uploads nothing. **Stop looking at other AI tools** turns this off.
+- **Bring over from other AI tools**: 心腹 looks at the MCP servers, skills and plugins set up in Claude Code, Codex, Cursor, pi, OpenCode and DeepSeek Harness on this computer. It reads only names and settings, never changes their files and uploads nothing. **Stop looking at other AI tools** turns this off.
 - **Add MCP**: paste a URL, command or MCP configuration.
 - **Import an app package from a folder**: choose a folder or zip.
 - **Import from link**: paste a GitHub repository or zip link.
@@ -59,7 +59,7 @@ Click **Add** at the top right:
 To add one:
 
 1. Click **Add** › **Add MCP**.
-2. Paste the service URL, start command or MCP configuration as a whole; Pi Bot recognizes which it is.
+2. Paste the service URL, start command or MCP configuration as a whole; 心腹 recognizes which it is.
 3. Check what it will touch, and fill in a key if it needs one.
 4. Preview it, then confirm to connect.
 
@@ -69,7 +69,7 @@ Anything brought over from another AI tool is previewed too, and nothing is impo
 
 If an MCP server's start command matches a high-risk rule, it's flagged as a dangerous command; check the source and command before deciding. Importing doesn't authorize running it: Bots using it still go through permission and isolation checks.
 
-On macOS and Linux, a local MCP running in the sandbox can reach the public websites declared by the connection. When a tool needs a new website, the chat shows a card with the hostname. **Allow, don't ask again** saves the website for this connection and lets the waiting request continue. A denial or timed-out approval suppresses further prompts for that website until Pi Bot quits, you choose **Undo denial**, or you allow the website in the connection's settings. If nobody is available, the blocked website also appears in settings so you can allow it for future calls. Each connection can show one card at a time, up to two for a tool call and four in any rolling minute.
+On macOS and Linux, a local MCP running in the sandbox can reach the public websites declared by the connection. When a tool needs a new website, the chat shows a card with the hostname. **Allow, don't ask again** saves the website for this connection and lets the waiting request continue. A denial or timed-out approval suppresses further prompts for that website until 心腹 quits, you choose **Undo denial**, or you allow the website in the connection's settings. If nobody is available, the blocked website also appears in settings so you can allow it for future calls. Each connection can show one card at a time, up to two for a tool call and four in any rolling minute.
 
 Use **Advanced › Manually edit allowed websites** to change the extra websites you have allowed. Use hostnames. A bare hostname covers ports 80 and 443, and other ports are authorized individually, such as `api.your-service.com:8443`. The sandbox blocks IP literals, local and private destinations, and cloud metadata. auto-approve mode cannot add a new website to the list. Local MCPs on a Windows computer without isolation, and MCPs explicitly moved outside the sandbox, have no sandbox website list. A remote MCP uses its configured server address, shown under **Declared by the connection**.
 
@@ -83,8 +83,8 @@ The list shows each skill's description and where it came from (Built in, From a
 
 - **Edit**: change the skill. Built-in skills can only be viewed and assigned; skills you wrote, imported, brought over from other AI tools or got with a group template can be edited.
 - **Source and version**.
-- **Runtime and CLI programs**: some skills include scripts or need npm / PyPI programs (such as `lark-cli`). After you confirm, Pi Bot installs those programs and builds a separate runtime inside Pi Bot's own folder (for Python, a `uv` managed by Pi Bot is downloaded on demand and checksum-verified) without touching your system environment. Later you can **Prepare again** or **Remove environment**.
-- **Compatibility**: **Check compatibility** to see whether the skill works properly in Pi Bot.
+- **Runtime and CLI programs**: some skills include scripts or need npm / PyPI programs (such as `lark-cli`). After you confirm, 心腹 installs those programs and builds a separate runtime inside 心腹的 own folder (for Python, a `uv` managed by 心腹 is downloaded on demand and checksum-verified) without touching your system environment. Later you can **Prepare again** or **Remove environment**.
+- **Compatibility**: **Check compatibility** to see whether the skill works properly in 心腹.
 - **Who can use it**: click a Bot's avatar to give it the skill (a copy goes into that Bot's skills); taking it away only turns that copy off. Turn on the **All Bots** switch to give it to every existing Bot at once; turning it off takes it away from all of them.
 
 ## Write a skill
@@ -121,11 +121,11 @@ Then say "do a pre-launch check" in a chat and the Bot follows the skill. Each B
 
 ## Import skills and plugin packages
 
-When bringing over many skills at once from Claude Code or Codex, Pi Bot starts with one summary page where you can pick a target project, and linked skills keep working. **Import an app package from a folder** and **Import from link** bring in ready-made skill packages (compatible with the Claude Code plugin format), including large skills with scripts and dependencies. You preview before importing; a package containing links or files that can't be imported for safety reasons is refused with the reason. A skill package can be up to 2 GB uncompressed with up to 50,000 files, and no single file larger than 1 GB; if it goes over, the message says which limit. When importing from a link whose size isn't known in advance, the download stops once it passes a limit.
+When bringing over many skills at once from Claude Code or Codex, 心腹 starts with one summary page where you can pick a target project, and linked skills keep working. **Import an app package from a folder** and **Import from link** bring in ready-made skill packages (compatible with the Claude Code plugin format), including large skills with scripts and dependencies. You preview before importing; a package containing links or files that can't be imported for safety reasons is refused with the reason. A skill package can be up to 2 GB uncompressed with up to 50,000 files, and no single file larger than 1 GB; if it goes over, the message says which limit. When importing from a link whose size isn't known in advance, the download stops once it passes a limit.
 
 ![Import from a folder or link using the Add menu in Connections](../images/en/connections-add.png)
 
-### Import from Pi and DeepSeek Harness
+### Import from 心腹 and DeepSeek Harness
 
 Either pick items under **Bring over from other AI tools**, or import one of their resource packages (a folder, a zip or a GitHub link) with the entries above.
 
@@ -133,12 +133,12 @@ Either pick items under **Bring over from other AI tools**, or import one of the
 | --- | --- |
 | Skills (`SKILL.md`) and prompts (Markdown) | Imported |
 | MCP settings that state a URL or command | Imported, turned off at first |
-| Code that runs, such as Pi extensions, DeepSeek Harness plugins and scripts | Not imported; listed with the reason |
+| Code that runs, such as 心腹 extensions, DeepSeek Harness plugins and scripts | Not imported; listed with the reason |
 | Attachments that look like keys, shortcuts and linked files | Skipped or refused |
 
 Imported skills and connections aren't given to any Bot at first; choose who can use them afterwards. DeepSeek Harness plugins only run inside DeepSeek Harness itself; if you need them, [add it as an external agent Bot](02-bots-and-roles.md#external-agents).
 
-Prompts from Pi are used by typing `/` in the message box. If a prompt takes parameters, type them after the command in order, with quotes around any that contain spaces.
+Prompts from 心腹 are used by typing `/` in the message box. If a prompt takes parameters, type them after the command in order, with quotes around any that contain spaces.
 
 ## Knowledge
 
@@ -157,7 +157,7 @@ Bots can search and read assigned libraries. To let them create, edit, or delete
 
    ![The Access tokens dialog](../images/en/connections-tokens.png)
 
-2. To add or replace a connection's token, check which connection the entry belongs to and use the button on that entry. After you save the new value, Pi Bot reconnects with it.
+2. To add or replace a connection's token, check which connection the entry belongs to and use the button on that entry. After you save the new value, 心腹 reconnects with it.
 3. To add a separate token for commands, choose **New token** and enter a name and value. Tokens are stored encrypted on this computer; you can replace a value later but not view the original.
 
    ![The New token form](../images/en/connections-token-form.png)
@@ -166,20 +166,20 @@ Manage model API keys under **Settings → Models & API keys** and website crede
 
 ## Language packs
 
-Besides 中文 and English, Pi Bot can show its interface in other languages through **Language packs**. Open **More languages** in Settings › General.
+Besides 中文 and English, 心腹 can show its interface in other languages through **Language packs**. Open **More languages** in Settings › General.
 
 A language pack is a translation file that only changes the text you see. To add a language:
 
-1. Open **More languages** and choose **Export English text**. Pi Bot saves a JSON file with all the interface text, including the phone app's.
+1. Open **More languages** and choose **Export English text**. 心腹 saves a JSON file with all the interface text, including the phone app's.
 2. Translate the text in that file (a Bot can do it for you) and set its `locale` to the language's code, for example `ja` for Japanese (not `zh` or `en`).
-3. Choose **Import language pack** and pick the translated file (up to 4 MB). Before importing, Pi Bot shows how much of the interface it translates, and how many lines it will ignore; choose **Import**.
+3. Choose **Import language pack** and pick the translated file (up to 4 MB). Before importing, 心腹 shows how much of the interface it translates, and how many lines it will ignore; choose **Import**.
 4. Under **Imported languages**, choose **Use** to switch to it; the one in use is marked **In use**. **Remove** deletes a pack; if it was in use, the interface goes back to following the system language.
 
 Imported languages also appear in the language choices of Settings › General and your avatar menu. A paired phone shows the same language and keeps it while the computer is away.
 
 For safety, wording about approvals, permissions and keys is never replaced: it stays in English, so a bad translation can't make a risky step look harmless. Lines that try to change that wording have no effect, and anything not translated yet, or that doesn't match the original, stays in English.
 
-**Ask Pi instead**: you can tell Pi "switch the interface to Japanese", "import this language pack" (with the file), "remove the Japanese pack" or "make a Korean language pack". Switching between languages that are already imported happens right away. Importing, removing and making a pack each show a card you confirm yourself. To make a pack, Pi translates the English text in batches with the current model; the card shows how many lines, the model, and the estimated tokens and time first, and Pi asks again before importing the finished pack. If you ask for a language that isn't imported yet, Pi says so: import its pack first, or have Pi make one.
+**Ask 心腹 instead**: you can tell 心腹 "switch the interface to Japanese", "import this language pack" (with the file), "remove the Japanese pack" or "make a Korean language pack". Switching between languages that are already imported happens right away. Importing, removing and making a pack each show a card you confirm yourself. To make a pack, 心腹 translates the English text in batches with the current model; the card shows how many lines, the model, and the estimated tokens and time first, and 心腹 asks again before importing the finished pack. If you ask for a language that isn't imported yet, 心腹 says so: import its pack first, or have 心腹 make one.
 
 ![More languages panel in Settings › General](../images/en/more-languages.png)
 

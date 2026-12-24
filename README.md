@@ -1,6 +1,6 @@
-# Pi Bot
+# 心腹
 
-**Tell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every
+**Tell 心腹 what you need. A team of AI Bots plans it and does it on your own computer, and every
 risky step waits for your OK, even from your phone.** Open source, local-first, on macOS,
 Windows and Linux, with an Android app. Built on the [pi](https://github.com/earendil-works/pi)
 agent kernel.
@@ -17,25 +17,25 @@ agent kernel.
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
   <a href="https://github.com/pibotspace/PiBot/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/pibotspace/PiBot?include_prereleases"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android-lightgrey">
-  <a href="https://pibot.space"><img alt="Website" src="https://img.shields.io/badge/website-pibot.space-8b5cf6"></a>
-  <a href="https://pibot.space/en/guides/"><img alt="Docs" src="https://img.shields.io/badge/docs-pibot.space%2Fen%2Fguides-0ea5e9"></a>
+  <a href="https://xinfu.mofa.work"><img alt="Website" src="https://img.shields.io/badge/website-xinfu.mofa.work-8b5cf6"></a>
+  <a href="https://xinfu.mofa.work/en/guides/"><img alt="Docs" src="https://img.shields.io/badge/docs-xinfu.mofa.work/en/guides-0ea5e9"></a>
 </p>
 
 <p align="center">
-  <a href="docs/assets/pibot-intro-60s.mp4"><img src="docs/assets/pibot-intro-15s.gif" width="800" alt="Pi Bot in 15 seconds (click for the 60-second video with sound)"></a>
+  <a href="docs/assets/pibot-intro-60s.mp4"><img src="docs/assets/pibot-intro-15s.gif" width="800" alt="心腹 in 15 seconds (click for the 60-second video with sound)"></a>
 </p>
 
-<p align="center">▶ <a href="docs/assets/pibot-intro-60s.mp4">Watch the 60-second video</a> · <a href="https://pibot.space">Download</a> · <a href="docs/guide/README.md">User guide</a> · <a href="https://pibot.space/en/guides/">Online docs</a></p>
+<p align="center">▶ <a href="docs/assets/pibot-intro-60s.mp4">Watch the 60-second video</a> · <a href="https://xinfu.mofa.work">Download</a> · <a href="docs/guide/README.md">User guide</a> · <a href="https://xinfu.mofa.work/en/guides/">Online docs</a></p>
 
 [English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md)
 
-Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
+心腹 is a desktop app in which a team of named Bots works on your own computer. You chat with a
 Bot directly or put several in a group chat, give them a working folder, and they plan, run
 commands, edit files and hand work to each other, while every risky step waits for your approval.
 The "brain" runs on your machine too: chats, files, memory and keys stay local, and only the
 model provider you choose sees the prompts you send.
 
-Website and downloads: <https://pibot.space> · User guide: [docs/guide](docs/guide/README.md) · Online docs: <https://pibot.space/en/guides/>
+Website and downloads: <https://xinfu.mofa.work> · User guide: [docs/guide](docs/guide/README.md) · Online docs: <https://xinfu.mofa.work/en/guides/>
 
 ## Sponsors
 
@@ -54,7 +54,7 @@ One API key, every model.
 **v0.3.0**
 - **Fewer cards, same safety:** Undoable commands in the sandbox (WSL2 or Windows Sandbox on
   Windows) and read-only checks outside the work folder without network access no longer prompt you
-  each time. Outside the sandbox, Pi Bot checks the action and clearer cards explain why it asks
+  each time. Outside the sandbox, 心腹 checks the action and clearer cards explain why it asks
   (#77) — you can always allow installs and tests, but sending, spending and permanent deletion
   still need approval every time.
 - **A reworked interface:** Folder, model and thinking level sit below the message box, things that need
@@ -73,7 +73,7 @@ One API key, every model.
   and Connections pages. This release also adds high-risk approvals on the Live Island, a chance to
   restore changes just after undoing them, reliability fixes and security fixes in Electron 44.9.1.
 
-Earlier versions: [release notes on the website](https://pibot.space/en/releases/) ·
+Earlier versions: [release notes on the website](https://xinfu.mofa.work/en/releases/) ·
 [all releases on GitHub](https://github.com/pibotspace/PiBot/releases)
 
 ## What it does
@@ -95,23 +95,23 @@ Earlier versions: [release notes on the website](https://pibot.space/en/releases
   can host yourself, and use from editors over ACP.
 - **Community client:** [HarmonyOS NEXT](../../tree/community/harmony) (unofficial, maintained by its author).
 
-Pi Bot runs on macOS 13 Ventura or later, Windows 10 / 11 and 64-bit Linux. It has no telemetry,
-and Pi Bot's own servers never receive your chats or files. Besides the model provider you choose,
+心腹 runs on macOS 13 Ventura or later, Windows 10 / 11 and 64-bit Linux. It has no telemetry,
+and 心腹's own servers never receive your chats or files. Besides the model provider you choose,
 it connects only for update checks, the websites and searches your Bots use, and features you turn
 on (phone, work locations, connections), each explained first. See
 [docs/privacy](docs/privacy/en/outbound-connections.md) for every outbound connection.
 
 ## Install
 
-Download the desktop app from <https://pibot.space>, then follow
+Download the desktop app from <https://xinfu.mofa.work>, then follow
 [Getting started](docs/guide/en/01-getting-started.md).
 
 - **macOS:** from 0.2.1, the DMG on the website is signed with an Apple Developer ID and notarized.
   An installed 0.2.0 still updates in the app as usual. Your data always stays; the first time it
   runs as the notarized build (after installing the DMG over an older version, or after the later
   in-app update that switches over), choose **Always Allow** if macOS asks for Keychain access, and
-  re-enable Accessibility and Screen Recording in Settings › Computer use; if Pi Bot already shows
-  as on in System Settings but Pi Bot still says off, remove it from that list with − and add it
+  re-enable Accessibility and Screen Recording in Settings › Computer use; if 心腹 already shows
+  as on in System Settings but 心腹 still says off, remove it from that list with − and add it
   back with +.
 - **Windows:** releases are not yet signed with a Windows code-signing certificate; if SmartScreen
   appears, click **More info › Run anyway**. Windows and Linux (AppImage) update from inside the app.
@@ -134,7 +134,7 @@ pnpm install
 pnpm dev        # start the desktop app in development
 ```
 
-Set `PIBOT_DATA_DIR` to keep development data apart from an installed Pi Bot. Other commands:
+Set `PIBOT_DATA_DIR` to keep development data apart from an installed 心腹. Other commands:
 
 | Command | Purpose |
 |---|---|
@@ -163,7 +163,7 @@ headless.
 
 ## Community
 
-Join the Pi Bot Telegram group to ask questions, share what your Bots are doing and hear about new releases first: [t.me/+zzEe3q-8QflkOTJl](https://t.me/+zzEe3q-8QflkOTJl)
+Join the 心腹 Telegram group to ask questions, share what your Bots are doing and hear about new releases first: [t.me/+zzEe3q-8QflkOTJl](https://t.me/+zzEe3q-8QflkOTJl)
 
 Thanks to [LINUX DO](https://linux.do/) for supporting open-source projects and giving developers
 a place to share and discuss them.
@@ -176,7 +176,7 @@ in [AGENTS.md](AGENTS.md) first; report security problems as described in
 
 ## Contributors
 
-Thank you to everyone who has contributed to Pi Bot. See the
+Thank you to everyone who has contributed to 心腹. See the
 [contribution activity](https://github.com/pibotspace/PiBot/graphs/contributors) on GitHub.
 
 <!-- CONTRIBUTORS:START -->

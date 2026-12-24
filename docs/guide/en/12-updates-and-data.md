@@ -6,11 +6,11 @@ On this page:
 - [Where your data is stored](#where-your-data-is-stored)
 - [Clear caches and old records](#clear-caches-and-old-records)
 - [Report a problem and export logs](#report-a-problem-and-export-logs)
-- [About Pi Bot](#about-pi-bot)
+- [About 心腹](#about-pi-bot)
 
 ## Check for and install updates
 
-After it starts and every few hours while running, Pi Bot asks pibot.space for the latest version. Only version information is read; the request carries just the app version and platform, with no identifier or usage data. The first automatic check of each day adds one fixed marker so the server can count how many installs are in use per day; no IP is kept (see the [outbound connections list](../../privacy/en/outbound-connections.md#update-checks)). Downloading and installing always wait for you.
+After it starts and every few hours while running, 心腹 asks pibot.space for the latest version. Only version information is read; the request carries just the app version and platform, with no identifier or usage data. The first automatic check of each day adds one fixed marker so the server can count how many installs are in use per day; no IP is kept (see the [outbound connections list](../../privacy/en/outbound-connections.md#update-checks)). Downloading and installing always wait for you.
 
 To check yourself: your avatar › **Check for updates**.
 
@@ -21,7 +21,7 @@ When a new version is available:
 1. The dialog shows the new version; **Release notes** lists what it changes.
 2. Click **Update** to download. Updates download only what changed; you can **Cancel download**.
 3. When the download finishes, choose one:
-   - **Restart and update**: closes Pi Bot and the background service, installs, and reopens. If Bots are still working, you're asked first: **Wait and restart**, **Restart now** or **Keep the current version**.
+   - **Restart and update**: closes 心腹 and the background service, installs, and reopens. If Bots are still working, you're asked first: **Wait and restart**, **Restart now** or **Keep the current version**.
    - **Install when I quit**: doesn't interrupt what's running.
    - **Skip this version**: no more reminders for this version.
 
@@ -29,11 +29,11 @@ Per platform:
 
 | System | In-app updates |
 |---|---|
-| macOS | Pi Bot must be in the Applications folder; otherwise download the new version from the website |
-| Windows | Supported; installs in place, with a small "Updating Pi Bot…" window on screen until the new version opens |
+| macOS | 心腹 must be in the Applications folder; otherwise download the new version from the website |
+| Windows | Supported; installs in place, with a small "Updating 心腹…" window on screen until the new version opens |
 | Linux | Only the AppImage updates in-app; download other formats from the website |
 
-If an update fails, Pi Bot says why. Retry, or download the installer from the website and install over the current version; your data is kept. If the new version's signature can't be verified, Pi Bot stops the update; click **Download installer**.
+If an update fails, 心腹 says why. Retry, or download the installer from the website and install over the current version; your data is kept. If the new version's signature can't be verified, 心腹 stops the update; click **Download installer**.
 
 **Going back one version**: your data is migrated automatically when you upgrade. From 0.1.3 on, each version keeps a data format the previous version can still open, so if a new version gives you trouble you can download the previous one from [GitHub Releases](https://github.com/pibotspace/PiBot/releases) and install it over the top. You can go back one version only; 0.1.3 cannot go back to 0.1.2, and 0.2.1 cannot go back to 0.2.0.
 
@@ -43,13 +43,13 @@ Chats, settings, Bots, memory and audit records are stored in the local data fol
 
 | System | Location |
 |---|---|
-| macOS | `~/Library/Application Support/Pi Bot` |
-| Windows | `%APPDATA%\Pi Bot` |
+| macOS | `~/Library/Application Support/心腹` |
+| Windows | `%APPDATA%\心腹` |
 | Linux | `~/.local/share/pi-bot` (or under `XDG_DATA_HOME` if set) |
 
-API keys and sign-in tokens are encrypted with the system secret store and don't appear in plain text in the data folder. Uninstalling Pi Bot doesn't delete the data folder; to remove everything, quit Pi Bot and delete that folder yourself.
+API keys and sign-in tokens are encrypted with the system secret store and don't appear in plain text in the data folder. Uninstalling 心腹 doesn't delete the data folder; to remove everything, quit 心腹 and delete that folder yourself.
 
-To bring in settings from other AI tools, use **Bring over from other AI tools** on the Connections page. To bring in chats, use **Import from another AI** in the avatar menu. These actions read the source settings or conversations without changing them. If you choose to import project notes too, Pi Bot shows the proposed change to the destination folder before writing it.
+To bring in settings from other AI tools, use **Bring over from other AI tools** on the Connections page. To bring in chats, use **Import from another AI** in the avatar menu. These actions read the source settings or conversations without changing them. If you choose to import project notes too, 心腹 shows the proposed change to the destination folder before writing it.
 
 ## Clear caches and old records
 
@@ -64,7 +64,7 @@ Each Bot's command log retention (days and size cap) is set in its profile panel
 
 ## Report a problem and export logs
 
-Pi Bot never reports anything automatically. When something goes wrong: your avatar › **Report a problem**.
+心腹 never reports anything automatically. When something goes wrong: your avatar › **Report a problem**.
 
 ![Report a problem](../images/en/report-problem.png)
 
@@ -76,11 +76,11 @@ Pi Bot never reports anything automatically. When something goes wrong: your ava
 
 Check the description for keys and private details before posting.
 
-## About Pi Bot
+## About 心腹
 
-Your avatar › **About Pi Bot** shows the version, the pi engine version, and the searchable list of third-party dependencies and licenses.
+Your avatar › **About 心腹** shows the version, the pi engine version, and the searchable list of third-party dependencies and licenses.
 
-![About Pi Bot](../images/en/about.png)
+![About 心腹](../images/en/about.png)
 
 Settings › General also has language, appearance, startup at sign-in, quick ask, the Live Island and more. **More languages** adds interface languages besides 中文 and English (see [8 · Connections](08-connections.md#language-packs)). The network proxy and the background command time limit are in Settings › Data & network:
 

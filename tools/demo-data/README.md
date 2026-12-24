@@ -1,4 +1,4 @@
-# Pi Bot v0.1.0 Launch Video Demo Data (`tools/demo-data`)
+# 心腹 v0.1.0 Launch Video Demo Data (`tools/demo-data`)
 
 私有演练与录屏数据生成工具（不随安装包发布）。所有内容均为虚构的中文为主（含少量英文术语）示例，围绕独立数字商品小店项目 **`shop`** 构建，全程确定性生成，**不读取用户真实目录，也不直接写 SQLite 数据库**。
 
@@ -19,17 +19,17 @@ node tools/demo-data/make.ts /tmp/pibot-0.1.0-demo
 | `chatgpt-export/chatgpt-export.zip` | 40 段关于 `shop`（重构计划、定价思路、发布文章草稿、运维问答）的 ChatGPT 对话 + `memories.json`（10 条）+ `custom_instructions.json` | 聊天记录与记忆导入（ChatGPT ZIP 适配器） |
 | `codex-home/` | `session_index.jsonl` + `sessions/YYYY/MM/DD/rollout-*.jsonl`（8 段 `shop` 开发会话）+ `memories/MEMORY.md` | 本地 Agent 导入（通过 `CODEX_HOME` 覆盖） |
 | `claude-config/` | `projects/<encoded-shop>/` 下 6 段 `<uuid>.jsonl` 会话 + `memory/*.md`（含 YAML frontmatter） | 本地 Agent 导入（通过 `CLAUDE_CONFIG_DIR` 覆盖） |
-| `shop/` | 独立 TypeScript Git 仓库（`git init`、2 次确定性提交、`README.md`、`AGENTS.md`、`CLAUDE.md`、`src/*.ts`、`docs/launch-draft.md`） | Pi 项目文件夹派活与上下文读取 |
+| `shop/` | 独立 TypeScript Git 仓库（`git init`、2 次确定性提交、`README.md`、`AGENTS.md`、`CLAUDE.md`、`src/*.ts`、`docs/launch-draft.md`） | 心腹 项目文件夹派活与上下文读取 |
 | `pibot-data/` | 空的隔离 `PIBOT_DATA_DIR`（权限 `0700`，不手写数据库） | 测试副本运行目录 |
 | `manifest.json` | 生成结果汇总、环境变量与可直接复制的命令 | 编排脚本 / 录屏核对 |
 
-> **安全边界**：切勿指向真实 `~/Library/Application Support/Pi Bot`、`~/.codex` 或 `~/.claude`。每次录屏前用全新的空目录重新生成即可。
+> **安全边界**：切勿指向真实 `~/Library/Application Support/心腹`、`~/.codex` 或 `~/.claude`。每次录屏前用全新的空目录重新生成即可。
 
 ---
 
-## 2. 启动隔离的 Pi Bot 测试副本
+## 2. 启动隔离的 心腹 测试副本
 
-退出正在运行的正式版 Pi Bot（或确保不共享数据目录），带上三个环境变量启动测试副本：
+退出正在运行的正式版 心腹（或确保不共享数据目录），带上三个环境变量启动测试副本：
 
 ```sh
 PIBOT_DATA_DIR=/tmp/pibot-0.1.0-demo/pibot-data \
@@ -42,12 +42,12 @@ pnpm dev
 
 ---
 
-## 3. 编排器通过 Pi Bot 自身 UI / RPC 完成初始化（禁止直写数据库）
+## 3. 编排器通过 心腹 自身 UI / RPC 完成初始化（禁止直写数据库）
 
 按以下顺序在运行中的测试副本里操作：
 
 ### Step A：首次引导与模型配置
-1. 打开 Pi Bot 测试副本，语言选择 **简体中文**（或跟随系统）。
+1. 打开 心腹 测试副本，语言选择 **简体中文**（或跟随系统）。
 2. 在 **设置 → 模型与服务商** 中配置你用于录屏真实对话的模型并设为默认模型（若仅跑离线假模型演练，可跳过此步，由 `drive.ts` 临时注册本地假服务）。
 
 ### Step B：导入历史对话与记忆（ChatGPT / Codex / Claude Code）
@@ -67,7 +67,7 @@ pnpm dev
 
 1. **绑定项目文件夹 `shop` 给默认 Pi（用于项目文件夹派活）**：
    - 在与 **Pi** 的对话中点击 **工作目录 / 添加文件夹**，选中 `/tmp/pibot-0.1.0-demo/shop`。
-   - 确认工作区芯片显示 `shop`，即可演示在 Pi 对话里直接围绕 `shop` 的 `README.md`、`AGENTS.md` 和 `src/` 派活。
+   - 确认工作区芯片显示 `shop`，即可演示在 心腹 对话里直接围绕 `shop` 的 `README.md`、`AGENTS.md` 和 `src/` 派活。
 2. **创建核心演示 Bot**（可选用内置角色模板或「新建 Bot」）：
    - **代码助手 / 全栈开发**：绑定 `/tmp/pibot-0.1.0-demo/shop`，负责 `src/orders.ts`、`src/pricing.ts`、`src/coupons.ts` 重构与检查。
    - **产品文案**：负责 `docs/launch-draft.md` 与定价值文案润色。
@@ -92,17 +92,17 @@ node tools/demo-data/drive.ts /tmp/pibot-0.1.0-demo --only dream,stuck-task,held
 ```
 
 ### `drive.ts` 做了什么
-1. 通过 Pi Bot 现有的后台连接器（`packages/sdk/src/node` 的 `readDescriptor` + `connectBackground`）连上运行中的测试副本，并用 `@pibot/protocol` 的 `createPeer` 发送标准业务 RPC。
+1. 通过 心腹 现有的后台连接器（`packages/sdk/src/node` 的 `readDescriptor` + `connectBackground`）连上运行中的测试副本，并用 `@pibot/protocol` 的 `createPeer` 发送标准业务 RPC。
 2. 在本机 `127.0.0.1` 随机端口（`port: 0`）启动 `tools/fake-llm`，通过 `customProviders.upsert` 临时挂载假模型服务，并在结束后恢复原有默认模型设置（如原本已配真实模型，则自动清理临时假服务；若希望保留可加 `--keep-fake-provider`）。
 3. 通过正常应用动作依次制造三个状态：
    - **已完成且带待确认提案的 Dream（睡眠整理）**：通过 `memory.manage` 写入围绕 `shop` 的几条重叠记忆，再调用 `memory.dream.run({ ownerInitiated: true })`，生成状态为 `done` 且包含合并提案的 Dream 记录。
-     - UI 核对：**设置 → 记忆** 可看到最新 Dream 总结卡片；「关于你」与 Pi 的记忆列表可见待确认的合并提案。
+     - UI 核对：**设置 → 记忆** 可看到最新 Dream 总结卡片；「关于你」与 心腹 的记忆列表可见待确认的合并提案。
      - 已知基线问题提示：在 `v004/rc2`（提交 `f00dfb39`）中，`packages/storage/src/bots/memory-dream.ts` 第 154、182 行存在 `AND sr${visibleImportedRows("c.import_id")}` 的 SQL 拼写错误，会导致 `memory.dream.run` 返回 `status: "failed"`（`ERR_SQLITE_ERROR`）；修复该两行为 `AND ${visibleImportedRows("src.import_id")}` 后即可正常生成 `status: "done"` 与合并提案。
    - **卡住/闲置的群任务（Stuck idle group task）**：通过 `bots.create` + `groups.create` 建立「shop 日常巡检群」，发消息触发统筹 `assign_task`，被分派成员在假模型返回 `provider_error` 后停止，留下 `status = "open"` 且无活跃运行的任务。
      - UI 核对：进入「shop 日常巡检群」→ **任务** 面板可见未完成且已停滞的任务与恢复/取消操作。
-     - 说明：默认 Pi 的 `pi_health_check` 中 `task_idle_open` 规则要求任务超过 24 小时无活动（`PI_HEALTH_IDLE_TASK_MS`）；由于本工具严禁直写数据库，若录屏需要该任务直接被 `task_idle_open` 检出，请提前一天运行 `drive.ts`。
+     - 说明：默认 心腹 的 `pi_health_check` 中 `task_idle_open` 规则要求任务超过 24 小时无活动（`PI_HEALTH_IDLE_TASK_MS`）；由于本工具严禁直写数据库，若录屏需要该任务直接被 `task_idle_open` 检出，请提前一天运行 `drive.ts`。
    - **停在等待用户选择的动态计划（Held plan）**：通过 `bots.create` + `groups.create` 建立「shop v0.4 发布小组」，触发统筹提交 3 步动态计划（`draft -> review -> publish`）。`review` 连续两次 `Verdict: FAIL` 触发程序自动修复与复验（`2/2`），第三次仍不通过后自然进入 `holdForReplanLimit`（`status = "waiting"`、`choice.kind = "replan_limit"`）。
-     - UI 核对：进入「shop v0.4 发布小组」，计划卡片直接停在「重新规划次数已用完（2/2）」等待选择状态（**按剩下的步骤继续** / **新开计划**）；同时在默认 **Pi** 对话中让 Pi 体检（`pi_health_check`），该计划会**立即**被检出为 `plan_hold_replan_limit`，并可直接演示一键修复。
+     - UI 核对：进入「shop v0.4 发布小组」，计划卡片直接停在「重新规划次数已用完（2/2）」等待选择状态（**按剩下的步骤继续** / **新开计划**）；同时在默认 **Pi** 对话中让 心腹 体检（`pi_health_check`），该计划会**立即**被检出为 `plan_hold_replan_limit`，并可直接演示一键修复。
 
 ---
 

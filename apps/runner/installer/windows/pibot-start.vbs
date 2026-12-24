@@ -1,4 +1,4 @@
-' Pi Bot Runner: start the tray when the user signs in, without a console window.
+' 心腹 Runner: start the tray when the user signs in, without a console window.
 '
 ' The Startup shortcut runs this file through wscript.exe. The install folder comes from the script's
 ' own location, so it still works when the user picks another install folder in the installer.

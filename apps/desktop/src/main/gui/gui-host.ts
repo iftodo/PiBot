@@ -31,7 +31,7 @@ export function createGuiHost(
       if (kind === "team-save") {
         const result = await dialog.showSaveDialog(window, {
           defaultPath: teamExportFilename(defaultName),
-          filters: [{ name: "Pi Bot", extensions: ["pibot"] }],
+          filters: [{ name: "心腹", extensions: ["pibot"] }],
           properties: ["showOverwriteConfirmation"],
         });
         check();
@@ -58,7 +58,7 @@ export function createGuiHost(
                     }
                   : {
                       properties: ["openFile"],
-                      filters: [{ name: "Pi Bot", extensions: ["pibot"] }],
+                      filters: [{ name: "心腹", extensions: ["pibot"] }],
                     },
       );
       check();

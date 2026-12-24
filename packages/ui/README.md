@@ -16,7 +16,7 @@ import { Avatar, Button, Logo, ThemeProvider } from "@pibot/ui";
 ```
 
 - `ThemeProvider` 的 `theme` 为 `system | light | dark`，默认 `system`，系统模式订阅 `prefers-color-scheme`。`useTheme()` 返回 `theme` 和 `resolvedTheme`。设置由宿主保存；Provider 修改 `document.documentElement.dataset.theme`，卸载时恢复原属性。SSR 不访问浏览器，系统模式的服务端快照为浅色。
-- `Avatar`：12 种 shape、10 种 color、5 种 eyes、6 种 state；默认与主 Bot Pi 一致，size 默认 96。blocked / done 的眼睛覆盖所选眼睛。label 用于 SVG 无障碍名称；状态说明由宿主用 i18n 提供。动画遵循减少动态效果的系统偏好。
+- `Avatar`：12 种 shape、10 种 color、5 种 eyes、6 种 state；默认与主 Bot 心腹 一致，size 默认 96。blocked / done 的眼睛覆盖所选眼睛。label 用于 SVG 无障碍名称；状态说明由宿主用 i18n 提供。动画遵循减少动态效果的系统偏好。
 - `Logo`：mark、app-mac、app-win、app-linux、tray；tone 为 violet、ink、paper、night，size 默认 96。mark 是圆角方块脸，app-mac 是满铺正方形资源预览，app-win 是 blob，app-linux 是圆形。tray 是实心 blob 加透明眼睛；22px 及以下眼睛加粗。
 - `Button`：primary / secondary / ghost，默认 `type=button`；loading 禁用按钮并显示装饰性进度圈。调用方传入本地化的可见文字。`IconButton` 需要本地化的 `label`。
 - `TextField`：需要 label，原生 input props（含 ref）透传；自动关联 description / error；错误为 `aria-invalid` + alert。Key 输入用 `type=password`，保存逻辑在业务层。

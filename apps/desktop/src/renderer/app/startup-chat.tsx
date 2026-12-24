@@ -27,7 +27,7 @@ export function CachedChat({
   useLayoutEffect(() => {
     if (scroll.current) scroll.current.scrollTop = scroll.current.scrollHeight;
   }, []);
-  const name = conversation?.name ?? "Pi Bot";
+  const name = conversation?.name ?? "心腹";
   const group = !!conversation?.groupId;
   const messages = conversation?.messages ?? [];
   const today = new Date().toDateString();

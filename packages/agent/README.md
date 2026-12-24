@@ -60,8 +60,8 @@ probe 的 `textDelta()` 通过实际 `AgentSessionEvent` 类型检查。`prompt(
 |---|---|
 | P1：只用 SDK | 动态导入 npm 公共入口，调用 createAgentSession；不启动 pi CLI。probe 拦截全部 Node 子进程入口，调用尝试为 0 |
 | P2：不碰用户 `.pi` | 显式 cwd / agentDir，内存 credentials、`modelsPath: null`、内存 settings、显式 sessionManager、静态 ResourceLoader；在导入前覆盖 HOME / USERPROFILE。`PI_CODING_AGENT_DIR` 也显式指向独立 agentDir，防止内部辅助路径回退。不要继承用户的 `PI_CODING_AGENT_DIR` / `PI_CODING_AGENT_SESSION_DIR` |
-| P3：凭据归 Pi Bot | 公开 `CreateModelRuntimeOptions.credentials` 是 CredentialStore（read/list/modify/delete）。封装可使用 Pi Bot 自己的字面值内存实现；probe 已验证，不读文件、不做配置表达式解析。也可使用 pi-ai 公共 `InMemoryCredentialStore`，届时应在 agent 包显式增加精确依赖，不能依赖 pnpm 隐式提升 |
-| P4：模型归 Pi Bot | ModelRuntime 内存配置 + 可选 ModelRegistry facade。注册 config **不带 apiKey**，由 `setRuntimeApiKey` 注入已校验字面 Key；这是旧 `authStorage.set` 的等效替代。probe 验证自定义模型可列出、只返回配置的厂商；取消 Key 后不可用 |
+| P3：凭据归 心腹 | 公开 `CreateModelRuntimeOptions.credentials` 是 CredentialStore（read/list/modify/delete）。封装可使用 心腹 自己的字面值内存实现；probe 已验证，不读文件、不做配置表达式解析。也可使用 pi-ai 公共 `InMemoryCredentialStore`，届时应在 agent 包显式增加精确依赖，不能依赖 pnpm 隐式提升 |
+| P4：模型归 心腹 | ModelRuntime 内存配置 + 可选 ModelRegistry facade。注册 config **不带 apiKey**，由 `setRuntimeApiKey` 注入已校验字面 Key；这是旧 `authStorage.set` 的等效替代。probe 验证自定义模型可列出、只返回配置的厂商；取消 Key 后不可用 |
 | P5：拒绝 `!` | 输入和存储仍须拒绝首字符 `!`。内部 AuthStorage.read、注册厂商 apiKey、厂商/模型 headers 均可能进入配置解析器，不能绕过校验。`!` 的执行路径只读源码确认，probe 没有执行任何命令。请求头还要将字面 `$` 编码成 `$$` 再交给 pi，避免模板替换；probe 验证了这个往返 |
 | P6：设置不落盘、关遥测 | SettingsManager.inMemory + `enableAnalytics: false`（1.7.0 已删除安装遥测），再设 `PI_OFFLINE=1`；`PI_TELEMETRY=0` 留作对旧版本的防护，agentDir 保持空目录。无需要自动上报的功能；不注入外部 telemetryContext |
 | P7：会话目录 | create(botHome, sessionDir)、open(file, 同一 sessionDir)；不要使用默认目录。probe 的 JSONL header、创建和重开路径都只在独立 bots/probe/sessions；聊天检查采用 inMemory，不写会话 |
@@ -81,7 +81,7 @@ probe 的 `textDelta()` 通过实际 `AgentSessionEvent` 类型检查。`prompt(
 1. 请求 `getAuth(..., { apiKey })` 覆盖。
 2. `setRuntimeApiKey` 的字面内存覆盖。
 3. 注入 CredentialStore 的已存凭据；OAuth 凭据走对应 handler / 必要时刷新。
-4. 注册 config / models.json 的配置 Key（Pi Bot 不使用这个存 Key）。
+4. 注册 config / models.json 的配置 Key（心腹 不使用这个存 Key）。
 5. 厂商的环境变量或云认证来源；普通 Key 厂商采用第一个非空环境值。
 
 probe 验证 OpenAI 的 request → runtime → stored → environment。源码另行确认：存储凭据类型不匹配或 OAuth 刷新失败时不会悄悄回退环境。
@@ -291,7 +291,7 @@ pibot-tools 以 sequential 注册并消费绑定 ID/工具/参数的单次许可
 公开调用：
 
 ```ts
-await runtime.login(providerId, "oauth", interaction, { agentName: "Pi Bot" });
+await runtime.login(providerId, "oauth", interaction, { agentName: "心腹" });
 await runtime.logout(providerId, { signal });
 await runtime.getAuth(providerId, { signal, minOAuthValidityMs: 5 * 60_000 });
 ```
@@ -319,7 +319,7 @@ Copilot 设备期限由响应 `expires_in` 决定，SDK 首次轮询先等待；
 
 Anthropic state 为 PKCE verifier；Codex 为独立随机 16 字节十六进制串。
 SDK listener 严格校验 state、路由和 GET；成功回调用单次 claim 防重放。
-**手工输入只有在带 state 时才校验**，裸 code 也被 SDK 接受；Pi Bot 应从 auth_url 捕获
+**手工输入只有在带 state 时才校验**，裸 code 也被 SDK 接受；心腹 应从 auth_url 捕获
 本轮 state，要求完整 redirect URL 或 `code#state`，自己拒绝缺失/错误 state 后再交 SDK。
 不要记录授权 URL、code、verifier、device code、access/refresh、JWT/accountId 或原始错误 body。
 
@@ -336,7 +336,7 @@ Copilot 登录会读取模型目录，对 `unconfigured` 模型还可能 POST `/
 自动启用模型；探针的合成目录全部为 enabled，**未触发此写入**。
 接入时须说明外部账户影响并纳入审计，不能把登录当作纯只读请求。
 Copilot token 派生的 baseUrl、Enterprise domain、verification URI 都是边界输入，
-需要 schema、协议/host 约束；SDK 只保证验证码 URI 为 http(s)，不自动满足 Pi Bot 的接收方边界。
+需要 schema、协议/host 约束；SDK 只保证验证码 URI 为 http(s)，不自动满足 心腹 的接收方边界。
 
 ### 自有 CredentialStore、加密与刷新锁
 
@@ -505,4 +505,4 @@ pi.on("before_agent_start", (event, ctx) => {
 
 ## 本地补丁
 
-`patches/@earendil-works__pi-ai@1.10.0.patch` 保留 Pi Bot OAuth 回调页（`dist/utils/oauth-page.js`）的双语、深浅色和清理授权 URL 行为，以及旧 Codex 回调的 GET/state 校验。升级时核对工作区解析到带 `patch_hash` 的对应包，步骤见 [pi 补丁升级手册](../../tools/dev/pi-patch-upgrade.md)。
+`patches/@earendil-works__pi-ai@1.10.0.patch` 保留 心腹 OAuth 回调页（`dist/utils/oauth-page.js`）的双语、深浅色和清理授权 URL 行为，以及旧 Codex 回调的 GET/state 校验。升级时核对工作区解析到带 `patch_hash` 的对应包，步骤见 [pi 补丁升级手册](../../tools/dev/pi-patch-upgrade.md)。

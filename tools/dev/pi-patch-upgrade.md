@@ -1,12 +1,12 @@
 # Upgrading pi with the add-only patches
 
-Pi Bot applies three upgrade-related patches. The `pi-coding-agent` patch is **add-only**
+心腹 applies three upgrade-related patches. The `pi-coding-agent` patch is **add-only**
 (new files and `exports` keys) so it re-applies cleanly on new versions.
 
 | Package | What the patch adds |
 |---|---|
 | `@earendil-works/pi-coding-agent` | `dist/sdk.js` + `.d.ts` (headless SDK entry without `modes/*`), `dist/version.js` + `.d.ts`, `dist/truncate.js` + `.d.ts`, generated `dist/context-helpers.js` and `dist/async-session.js` with their declarations, and the five matching `exports` keys |
-| `@earendil-works/pi-ai` | OAuth GET/state check, Pi Bot callback page, and the `./env-api-keys` export |
+| `@earendil-works/pi-ai` | OAuth GET/state check, 心腹 callback page, and the `./env-api-keys` export |
 | `@google/genai` | Preserve errors carried by successful HTTP streams for every CJS/ESM/browser entry |
 
 ## Steps for a new pi version `X`

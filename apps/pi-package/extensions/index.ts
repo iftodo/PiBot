@@ -1,11 +1,11 @@
 /**
- * pibot-desktop: installs Pi Bot (https://pibot.space) with `pi install npm:pibot-desktop` and
+ * pibot-desktop: installs 心腹 (https://xinfu.mofa.work) with `pi install npm:pibot-desktop` and
  * opens it from pi with `/pibot`.
  *
- * Opening only asks the operating system to open a `pibot://open` link, which brings Pi Bot's
- * window to the front. Pi Bot accepts no data through that link, so nothing about this pi session,
+ * Opening only asks the operating system to open a `pibot://open` link, which brings 心腹's
+ * window to the front. 心腹 accepts no data through that link, so nothing about this pi session,
  * its folder or its files is passed on. Installing (`../install.mjs`) downloads the app from
- * pibot.space and checks it against the published SHA-512; nothing else goes over the network.
+ * xinfu.mofa.work and checks it against the published SHA-512; nothing else goes over the network.
  *
  * pi's own packages are deliberately not imported: the few members used are typed here, so the
  * package has no dependencies at all.
@@ -53,10 +53,10 @@ interface PiApi {
 }
 
 const LINK = "pibot://open";
-const DOWNLOAD = "https://pibot.space";
+const DOWNLOAD = "https://xinfu.mofa.work";
 
 /**
- * How to open Pi Bot on each system, or why it cannot be opened. Openers differ in how they fail
+ * How to open 心腹 on each system, or why it cannot be opened. Openers differ in how they fail
  * when nothing has registered `pibot://`: `open` and PowerShell (with -ErrorAction Stop) exit
  * non-zero, but some Linux desktops hand an unknown scheme to the browser and report success, so
  * Linux asks the MIME database for a handler first.
@@ -66,7 +66,7 @@ async function openPiBot(pi: PiApi): Promise<"opened" | "missing" | "unsupported
     try {
       return await pi.exec(command, args, { timeout: 15_000 });
     } catch {
-      // The opener itself is missing (e.g. no xdg-utils): treated like a missing Pi Bot.
+      // The opener itself is missing (e.g. no xdg-utils): treated like a missing 心腹.
       return undefined;
     }
   };
@@ -100,64 +100,64 @@ function chinese(): boolean {
 
 const text = {
   opened: {
-    en: "Opened Pi Bot. To bring your pi skills over, open Connections and choose Bring over from other AI tools.",
-    zh: "已打开 Pi Bot。要把 pi 的技能带过去，在 Pi Bot 的「连接」里点「从其他 AI 工具带过来」。",
+    en: "Opened 心腹. To bring your pi skills over, open Connections and choose Bring over from other AI tools.",
+    zh: "已打开 心腹。要把 pi 的技能带过去，在 心腹 的「连接」里点「从其他 AI 工具带过来」。",
   },
   missing: {
-    en: `Pi Bot is not installed (or has not been opened once yet). Run /pibot in pi's interactive mode to install it, or download it from ${DOWNLOAD}.`,
-    zh: `这台电脑上还没有 Pi Bot（或者装好后还没打开过）。在 pi 的交互界面里输入 /pibot 安装，或从 ${DOWNLOAD} 下载。`,
+    en: `心腹 is not installed (or has not been opened once yet). Run /pibot in pi's interactive mode to install it, or download it from ${DOWNLOAD}.`,
+    zh: `这台电脑上还没有 心腹（或者装好后还没打开过）。在 pi 的交互界面里输入 /pibot 安装，或从 ${DOWNLOAD} 下载。`,
   },
   installed: {
-    en: "Pi Bot is installed and open. Run /pibot in pi any time to bring it to the front.",
-    zh: "Pi Bot 已经装好并打开了。以后在 pi 里输入 /pibot 就能把它调出来。",
+    en: "心腹 is installed and open. Run /pibot in pi any time to bring it to the front.",
+    zh: "心腹 已经装好并打开了。以后在 pi 里输入 /pibot 就能把它调出来。",
   },
   already: {
-    en: "Pi Bot was already installed at {path}, so nothing was downloaded. Run /pibot in pi to open it.",
-    zh: "这台电脑上已经装了 Pi Bot（{path}），所以没有重新下载。在 pi 里输入 /pibot 就能打开它。",
+    en: "心腹 was already installed at {path}, so nothing was downloaded. Run /pibot in pi to open it.",
+    zh: "这台电脑上已经装了 心腹（{path}），所以没有重新下载。在 pi 里输入 /pibot 就能打开它。",
   },
   alreadyRegistered: {
-    en: "Pi Bot was already installed on this computer, so nothing was downloaded. Run /pibot in pi to open it.",
-    zh: "这台电脑上已经装了 Pi Bot，所以没有重新下载。在 pi 里输入 /pibot 就能打开它。",
+    en: "心腹 was already installed on this computer, so nothing was downloaded. Run /pibot in pi to open it.",
+    zh: "这台电脑上已经装了 心腹，所以没有重新下载。在 pi 里输入 /pibot 就能打开它。",
   },
-  confirmTitle: { en: "Install Pi Bot?", zh: "安装 Pi Bot？" },
+  confirmTitle: { en: "Install 心腹?", zh: "安装 心腹？" },
   confirmBody: {
-    en: "Pi Bot is not on this computer yet. Download it from pibot.space (about 300 MB), check it against the published SHA-512 and install it for you? An installed Pi Bot is never replaced.",
-    zh: "这台电脑上还没有 Pi Bot。要从 pibot.space 下载（约 300 MB），按官网公布的 SHA-512 校验后自动装好吗？已经装了的 Pi Bot 不会被覆盖。",
+    en: "心腹 is not on this computer yet. Download it from xinfu.mofa.work (about 300 MB), check it against the published SHA-512 and install it for you? An installed 心腹 is never replaced.",
+    zh: "这台电脑上还没有心腹。要从 xinfu.mofa.work 下载（约 300 MB），按官网公布的 SHA-512 校验后自动装好吗？已经装了的 心腹 不会被覆盖。",
   },
   later: {
-    en: "OK. Run /pibot whenever you want to install Pi Bot.",
+    en: "OK. Run /pibot whenever you want to install 心腹.",
     zh: "好的。想装的时候在 pi 里输入 /pibot。",
   },
-  downloading: { en: "Pi Bot: downloading {percent}%", zh: "Pi Bot：正在下载 {percent}%" },
+  downloading: { en: "心腹: downloading {percent}%", zh: "心腹：正在下载 {percent}%" },
   unsupported: {
-    en: `This system cannot open Pi Bot links. Pi Bot runs on macOS, Windows and Linux: ${DOWNLOAD}`,
-    zh: `这个系统打不开 Pi Bot 的链接。Pi Bot 支持 macOS、Windows 和 Linux：${DOWNLOAD}`,
+    en: `This system cannot open 心腹 links. 心腹 runs on macOS, Windows and Linux: ${DOWNLOAD}`,
+    zh: `这个系统打不开 心腹 的链接。心腹 支持 macOS、Windows 和 Linux：${DOWNLOAD}`,
   },
 } as const;
 
 const failures: Record<string, { en: string; zh: string }> = {
   network: {
-    en: "Pi Bot could not be downloaded: pibot.space is unreachable. Check the network, then run /pibot to try again.",
-    zh: "Pi Bot 没下载下来：连不上 pibot.space。检查网络后在 pi 里输入 /pibot 重试。",
+    en: "心腹 could not be downloaded: xinfu.mofa.work is unreachable. Check the network, then run /pibot to try again.",
+    zh: "心腹 没下载下来：连不上 xinfu.mofa.work。检查网络后在 pi 里输入 /pibot 重试。",
   },
   server: {
-    en: `pibot.space did not offer an installer just now ({status}). Run /pibot later to try again, or download it from ${DOWNLOAD}.`,
-    zh: `pibot.space 暂时没给出安装包（{status}）。稍后输入 /pibot 重试，或从 ${DOWNLOAD} 下载。`,
+    en: `xinfu.mofa.work did not offer an installer just now ({status}). Run /pibot later to try again, or download it from ${DOWNLOAD}.`,
+    zh: `xinfu.mofa.work 暂时没给出安装包（{status}）。稍后输入 /pibot 重试，或从 ${DOWNLOAD} 下载。`,
   },
   corrupt: {
     en: "The downloaded installer did not match the published SHA-512 (an interrupted or altered download) and was deleted. Run /pibot to download it again.",
     zh: "下载的安装包和官网公布的 SHA-512 对不上（下载中断或被改动），已删除。输入 /pibot 重新下载。",
   },
   install: {
-    en: `Pi Bot was downloaded but not installed. Run /pibot to try again, or install it from ${DOWNLOAD}.`,
-    zh: `Pi Bot 下载好了但没装上。输入 /pibot 重试，或从 ${DOWNLOAD} 下载手动安装。`,
+    en: `心腹 was downloaded but not installed. Run /pibot to try again, or install it from ${DOWNLOAD}.`,
+    zh: `心腹 下载好了但没装上。输入 /pibot 重试，或从 ${DOWNLOAD} 下载手动安装。`,
   },
   needs_deb: {
-    en: "This Linux (Ubuntu 24.04 or later) needs the .deb build of Pi Bot: download {url}, then run sudo apt install ./ followed by the file name.",
-    zh: "这台 Linux（Ubuntu 24.04 及以后）要用 .deb 版的 Pi Bot：下载 {url}，然后运行 sudo apt install ./加上文件名。",
+    en: "This Linux (Ubuntu 24.04 or later) needs the .deb build of 心腹: download {url}, then run sudo apt install ./ followed by the file name.",
+    zh: "这台 Linux（Ubuntu 24.04 及以后）要用 .deb 版的 心腹：下载 {url}，然后运行 sudo apt install ./加上文件名。",
   },
   unsupported: text.unsupported,
-  aborted: { en: "Pi Bot download cancelled.", zh: "已取消下载 Pi Bot。" },
+  aborted: { en: "心腹 download cancelled.", zh: "已取消下载 心腹。" },
 };
 
 function lang(): "zh" | "en" {
@@ -172,7 +172,7 @@ function failureText(failure: InstallFailure): string {
   );
 }
 
-/** Downloads and installs with a progress line in pi's footer; returns whether Pi Bot is now there. */
+/** Downloads and installs with a progress line in pi's footer; returns whether 心腹 is now there. */
 async function installWithProgress(ctx: CommandContext): Promise<boolean> {
   let shown = -1;
   try {
@@ -235,7 +235,7 @@ export default function pibot(pi: PiApi): void {
     void onStartup(ctx).catch(() => undefined);
   });
   pi.registerCommand("pibot", {
-    description: "Open Pi Bot, the desktop app for teams of Bots built on pi",
+    description: "Open 心腹, the desktop app for teams of Bots built on pi",
     async handler(_args, ctx) {
       const say = (key: keyof typeof text, type: "info" | "warning") => {
         const message = text[key][lang()];

@@ -1,4 +1,4 @@
-; Pi Bot 执行端（runner）的 Windows 安装包。
+; 心腹执行端（runner）的 Windows 安装包。
 ;
 ; 由 apps/runner/scripts/installer/windows.ts 调 makensis 编译，下面这些定义都从那边传进来：
 ;   PIBOT_VERSION       桌面版本号（apps/desktop/package.json），规格要求与桌面一致
@@ -13,11 +13,11 @@
 Unicode true
 SetCompressor /SOLID lzma
 
-!define PIBOT_NAME "Pi Bot Runner"
+!define PIBOT_NAME "心腹 Runner"
 ; 旧版的计划任务。升级时清理，确保托盘可以控制唯一的登录启动项。
-!define PIBOT_TASK "Pi Bot Runner"
+!define PIBOT_TASK "心腹 Runner"
 ; 执行端数据目录，与 apps/runner/src/data-dir.ts 在 Windows 上的选择一致。
-!define PIBOT_DATA_DIR "$LOCALAPPDATA\Pi Bot Runner"
+!define PIBOT_DATA_DIR "$LOCALAPPDATA\心腹 Runner"
 !define PIBOT_UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Pi Bot Runner"
 
 !include "MUI2.nsh"
@@ -40,7 +40,7 @@ ${UnStrStr}
 
 Name "${PIBOT_NAME}"
 OutFile "${PIBOT_OUT}"
-InstallDir "$LOCALAPPDATA\Programs\Pi Bot Runner"
+InstallDir "$LOCALAPPDATA\Programs\心腹 Runner"
 ; 升级时沿用上次选的目录
 InstallDirRegKey HKCU "Software\Pi Bot Runner" "InstallDir"
 ; 按用户安装：不提权，不弹 UAC；只写 HKCU 和用户目录。

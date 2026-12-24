@@ -76,7 +76,7 @@ export function AboutPanel({
     setLinkError(false);
     try {
       await navigator.clipboard.writeText(
-        [`Pi Bot ${version}`, commit, piVersion ? `pi ${piVersion}` : undefined, hostPlatform()]
+        [`心腹 ${version}`, commit, piVersion ? `pi ${piVersion}` : undefined, hostPlatform()]
           .filter(Boolean)
           .join(" · "),
       );
