@@ -1,0 +1,16 @@
+{
+  "zh": [
+    "全线改名「心腹」：应用名、窗口标题、托盘与通知、浏览器扩展、iOS 快捷方式、更新 feed 与官网全部统一；主 Bot 默认名也改成心腹，老库里叫 Pi 的会自动改过来。",
+    "工作位置（runner）改造完成并上线：A201 上大脑与工作位置各起一个容器，手机端配对后可以让 Bot 在 A201 的 /work 里读写文件、跑命令。",
+    "桌面版可以自己在 Linux / Windows 上编译了：AppImage、deb、tar.gz 与 NSIS exe 都在本地出包，更新 feed（stable.json + latest-*.yml）用绝对 URL 指向 xinfu.mofa.work，sha512 与 size 全部实测校验通过。",
+    "深链统一为 xinfu://：安装器注册的协议、Linux .desktop 的 MimeType、iOS 快捷方式的回调都改成同一个 scheme，登录回跳和 /pibot 打开不再落空。",
+    "中继加了访问日志与按客户端 IP 限流（只在来源属于 Cloudflare 网段时信任 CF-Connecting-IP），并新增带 token 的 /_stats 端点。"
+  ],
+  "en": [
+    "Rebranded to 心腹 throughout: app name, window titles, tray and notifications, browser extension, iOS shortcuts, update feeds and the website. The main Bot is named 心腹 too, and existing databases with Pi are migrated.",
+    "Work locations (runner) shipped: brain and runner now run as separate containers on A201, so Bots can read and write /work there once a phone pairs.",
+    "Desktop builds self-hosted: AppImage, deb, tar.gz and the NSIS exe are packaged locally on Linux/Windows, with update feeds (stable.json + latest-*.yml) using absolute URLs to xinfu.mofa.work and verified sha512/size.",
+    "Deep links unified on xinfu://: installer scheme registration, the Linux .desktop MimeType and iOS shortcut callbacks all use one scheme, so sign-in returns and /pibot no longer dead-end.",
+    "The relay gained access logs and per-client-IP rate limiting (CF-Connecting-IP trusted only from Cloudflare ranges) plus a token-gated /_stats endpoint."
+  ]
+}
