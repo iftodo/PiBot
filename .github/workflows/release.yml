@@ -191,7 +191,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { host: macos-latest, target: darwin-arm64 }
+          # 上游只对 build-mac-arm64 用 vars.MAC_ARM64_RUNNER；apple silicon runner 抢不到时
+          # 整个 work-location 矩阵会被拖到 cancelled（§1754），pin-work-locations 随之 skip。
+          - { host: ${{ vars.MAC_ARM64_RUNNER || 'macos-latest' }}, target: darwin-arm64 }
           - { host: macos-15-intel, target: darwin-x64 }
           - { host: ubuntu-latest, target: linux-x64 }
           - { host: ubuntu-24.04-arm, target: linux-arm64 }
