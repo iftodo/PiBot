@@ -36,10 +36,10 @@ async function verifySignature(application: string, signal?: AbortSignal): Promi
   });
   if (/^Signature=adhoc\r?$/m.test(stderr)) return "ad-hoc";
   const authority =
-    /^Authority=(Developer ID Application: .+|Apple Development: .+|Pi Bot Dev)\r?$/m.exec(
+    /^Authority=(Developer ID Application: .+|Apple Development: .+|心腹 Dev)\r?$/m.exec(
       stderr,
     )?.[1];
-  assert.ok(authority, "Expected ad-hoc, Developer ID, Apple Development or Pi Bot Dev signature");
+  assert.ok(authority, "Expected ad-hoc, Developer ID, Apple Development or 心腹 Dev signature");
   const { stdout: requirement } = await promisify(execFile)(
     "/usr/bin/codesign",
     ["-d", "-r-", application],
@@ -61,7 +61,7 @@ export async function verifyMacPackage(
 ): Promise<void> {
   const signature = await verifySignature(application, signal);
   await verifyPackageFuses(application, mode);
-  verifyTargetBinary(join(application, "Contents", "MacOS", "Pi Bot"), "darwin", arch);
+  verifyTargetBinary(join(application, "Contents", "MacOS", "心腹"), "darwin", arch);
   const resources = join(application, "Contents", "Resources");
   const daemon = join(resources, "cua-driver");
   accessSync(daemon, constants.X_OK);
@@ -152,8 +152,8 @@ export async function verifyMacPackage(
     );
   }
   const plist = readFileSync(join(application, "Contents", "Info.plist"), "utf8");
-  assert(plist.includes("app.pibot.desktop"), "Wrong application ID");
-  assert(plist.includes("Pi Bot"), "Wrong product name");
+  assert(plist.includes("work.mofa.xinfu"), "Wrong application ID");
+  assert(plist.includes("心腹"), "Wrong product name");
   assert.match(plist, new RegExp(`<key>PiBotBuildMode</key>\\s*<string>${mode}</string>`));
   if (mode === "release")
     assert(plist.includes("<key>ElectronAsarIntegrity</key>"), "Missing ASAR integrity metadata");
@@ -336,7 +336,7 @@ export async function verifyMacPackage(
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const application = process.argv[2];
-  if (!application) throw new Error("Usage: node scripts/verify-mac-package.ts <Pi Bot.app>");
+  if (!application) throw new Error("Usage: node scripts/verify-mac-package.ts <心腹.app>");
   await verifyMacPackage(
     resolve(application),
     undefined,

@@ -17,9 +17,9 @@ export function planSection(repo: string, milestone: string, task: string) {
     .trim();
 }
 
-const RULES = `规则（Pi Bot 自我迭代工作流；违反会被审查退回）：
+const RULES = `规则（心腹 自我迭代工作流；违反会被审查退回）：
 - 当前目录是这个任务独立的 git worktree。只改这里，不碰别的目录；不提交、不 merge/rebase/push，不写 git 元数据——审查和合并由 Claude 做。
-- AGENTS.md（公开贡献指南）已由 Pi Bot 作为项目说明放进上下文（CLAUDE.md 是它的副本），不要再读这两个；先完整读一遍 AGENTS.internal.md（私有开发仓库的内部规则，优先于 AGENTS.md）。先读规格里与这一节相关的部分；docs/PROGRESS.md 有三千多行，只用 search_text 找这个里程碑的小节读。docs/CODEMAP.md 同样按包名 search_text，不整篇读。只读要改的文件和它们直接相关的代码，不通读整个仓库。要读的几个文件在同一轮里一起调用 read_file（并行），不要一轮读一个；每一轮模型请求约 8 秒，轮数是最大的耗时。
+- AGENTS.md（公开贡献指南）已由 心腹 作为项目说明放进上下文（CLAUDE.md 是它的副本），不要再读这两个；先完整读一遍 AGENTS.internal.md（私有开发仓库的内部规则，优先于 AGENTS.md）。先读规格里与这一节相关的部分；docs/PROGRESS.md 有三千多行，只用 search_text 找这个里程碑的小节读。docs/CODEMAP.md 同样按包名 search_text，不整篇读。只读要改的文件和它们直接相关的代码，不通读整个仓库。要读的几个文件在同一轮里一起调用 read_file（并行），不要一轮读一个；每一轮模型请求约 8 秒，轮数是最大的耗时。
 - 读文件用 read_file（可带 offset/limit），搜文本用 search_text / find_files，不要用 run_command 跑 cat / sed -n / head / tail / grep / ls / wc：它们每次都要起一次命令沙箱，比这两个工具慢得多。
 - 遵守 AGENTS.md 的硬性约束与工程实践：中英文一起加、颜色走主题 token、工具都经 policy、命令只经 execution、不写新单元测试、注释写为什么。
 - 已有测试里两处要跟着改（「不写新测试」不包括它们，漏了会在 verify 失败）：新增 RPC 方法或事件 → \`packages/protocol/test/schemas.test.ts\`（或它引入的 \`test/fixtures/*.ts\`）补一条用例；新增迁移 → \`packages/storage/test/store.test.ts\` 的表清单和迁移数。

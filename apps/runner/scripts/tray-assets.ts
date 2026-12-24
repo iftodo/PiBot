@@ -31,17 +31,17 @@ export async function writeRunnerAppInfo(contentsDir: string, version: string, e
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>com.pibot.runner</string>
-<key>CFBundleName</key><string>Pi Bot Runner</string>
+<key>CFBundleName</key><string>心腹 Runner</string>
 <key>CFBundleExecutable</key><string>${executable}</string>
 <key>CFBundleVersion</key><string>${bundleVersion}</string>
 <key>CFBundleShortVersionString</key><string>${bundleVersion}</string>
 <key>LSUIElement</key><true/>
-<key>NSAppleEventsUsageDescription</key><string>Pi Bot Runner performs computer actions you approve.</string>
+<key>NSAppleEventsUsageDescription</key><string>心腹 Runner performs computer actions you approve.</string>
 </dict></plist>\n`,
   );
   for (const [language, description] of [
-    ["en", "Pi Bot Runner performs computer actions you approve."],
-    ["zh-Hans", "Pi Bot Runner 只执行你批准的电脑操作。"],
+    ["en", "心腹 Runner performs computer actions you approve."],
+    ["zh-Hans", "心腹 Runner 只执行你批准的电脑操作。"],
   ]) {
     const localization = join(contentsDir, "Resources", `${language}.lproj`);
     await mkdir(localization, { recursive: true });

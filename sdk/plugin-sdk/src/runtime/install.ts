@@ -79,7 +79,7 @@ const missing = (error: NodeJS.ErrnoException) => {
   return undefined;
 };
 
-/** Case-insensitive drive letter comparison on Windows, matching Pi Bot's three-platform rule. */
+/** Case-insensitive drive letter comparison on Windows, matching 心腹的 three-platform rule. */
 export function normalizeForContainment(path: string, platform: NodeJS.Platform): string {
   if (platform !== "win32") return path;
   return /^[a-z]:/i.test(path) ? `${path[0]?.toUpperCase()}${path.slice(1)}` : path;

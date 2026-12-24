@@ -59,7 +59,7 @@ $stream = [IO.File]::Open($ownerTemp, [IO.FileMode]::CreateNew, [IO.FileAccess]:
 try { $stream.Write($ownerBytes, 0, $ownerBytes.Length); $stream.Flush() } finally { $stream.Dispose() }
 $null = WindowOwner
 Move-Item -LiteralPath $ownerTemp -Destination (Join-Path $root 'owner.json') -Force -ErrorAction Stop
-$exe = Join-Path $root 'win-unpacked\Pi Bot.exe'
+$exe = Join-Path $root 'win-unpacked\心腹.exe'
 $env:PIBOT_DATA_DIR = Join-Path $root 'data'
 $started = [DateTime]::UtcNow
 $deadline = $started.AddSeconds(150)
@@ -130,7 +130,7 @@ function ReadWindowReceipt {
 export function idleScript(runId: string) {
   return `${header(runId)}${String.raw`
 try {
-  $directory = Join-Path $env:APPDATA 'Pi Bot\logs'
+  $directory = Join-Path $env:APPDATA '心腹\logs'
   $files = @(Get-ChildItem -LiteralPath $directory -Filter '*.log' -File -ErrorAction Stop)
   if ($files.Count -eq 0) { Emit 'idle' 'harness_failed' 'owner_idle_unknown'; exit 1 }
   $last = $files | Sort-Object LastWriteTimeUtc | Select-Object -Last 1
@@ -255,7 +255,7 @@ try {
   InvokeTar @('-xzf', ('"' + $archive + '"'), '-C', ('"' + $root + '"')) 120 | Out-Null
   $links = @(Get-ChildItem -LiteralPath (Join-Path $root 'win-unpacked') -Recurse -Force -Attributes ReparsePoint -ErrorAction Stop)
   if ($links.Count) { throw 'reparse' }
-  $exe = Join-Path $root 'win-unpacked\Pi Bot.exe'
+  $exe = Join-Path $root 'win-unpacked\心腹.exe'
   if (-not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw 'executable' }
   $data = Join-Path $root 'data'
   New-Item -ItemType Directory -Path $data -ErrorAction Stop | Out-Null

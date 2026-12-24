@@ -1,5 +1,5 @@
 // pnpm pibot-dev <command> — the self-iteration workflow.
-// Claude plans and reviews; a Pi Bot Bot implements over ACP in its own worktree; this script
+// Claude plans and reviews; a 心腹 Bot implements over ACP in its own worktree; this script
 // runs the fixed sandbox-outside steps. Run outside any agent sandbox (it installs, builds and
 // launches apps).
 import { execFileSync } from "node:child_process";
@@ -153,7 +153,7 @@ async function startTask(args: string[], signal?: AbortSignal) {
 /**
  * Archives the topics of task sessions nothing will continue in (maintainers 2026-11-05): sessions of
  * merged, cleaned or restarted tasks, except each milestone's current topic and any session an
- * active task still uses. Pi Bot keeps them under 已归档; nothing is deleted.
+ * active task still uses. 心腹 keeps them under 已归档; nothing is deleted.
  */
 async function tidy() {
   const state = store.read();
@@ -166,7 +166,7 @@ async function tidy() {
     for (const id of ids) seen.add(id);
     if (task.status !== "finished") for (const id of ids) keep.add(id);
   }
-  // Restarted tasks lose their state record; Pi Bot's own ACP session file still lists them.
+  // Restarted tasks lose their state record; 心腹的 own ACP session file still lists them.
   // Only sessions whose folder is a pibot-dev task worktree: other ACP clients' sessions stay.
   const active = new Set(
     Object.values(state.tasks)

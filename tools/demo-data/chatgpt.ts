@@ -1,4 +1,4 @@
-// Deterministic fake ChatGPT data-export ZIP for the Pi Bot v0.1.0 launch video.
+// Deterministic fake ChatGPT data-export ZIP for the 心腹 v0.1.0 launch video.
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { buildDeterministicZip } from "./zip.ts";

@@ -64,13 +64,13 @@ export async function inspectMacArtifactAsync(
   const plist = join(path, "Contents", "Info.plist");
   const field = (key: string) =>
     command("/usr/libexec/PlistBuddy", ["-c", `Print :${key}`, plist], signal);
-  if ((await field("CFBundleIdentifier")) !== "app.pibot.desktop")
+  if ((await field("CFBundleIdentifier")) !== "work.mofa.xinfu")
     throw new Error("mac_artifact_app_id");
   const executable = await field("CFBundleExecutable"),
     version = await field("CFBundleShortVersionString");
   if (
     basename(executable) !== executable ||
-    executable !== "Pi Bot" ||
+    executable !== "心腹" ||
     !version ||
     version.length > 100
   )

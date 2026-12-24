@@ -96,14 +96,14 @@ it.each([false, true])(
 
 describe("resolveDataDir", () => {
   it.each([
-    ["darwin", false, {}, "/home/test/Library/Application Support/Pi Bot"],
-    ["darwin", true, {}, "/home/test/Library/Application Support/Pi Bot Dev"],
-    ["linux", false, {}, "/home/test/.local/share/pi-bot"],
-    ["linux", true, {}, "/home/test/.local/share/pi-bot-dev"],
-    ["linux", false, { XDG_DATA_HOME: "/xdg" }, "/xdg/pi-bot"],
-    ["linux", true, { XDG_DATA_HOME: "/xdg" }, "/xdg/pi-bot-dev"],
-    ["win32", false, { APPDATA: "C:\\Roaming" }, "C:\\Roaming\\Pi Bot"],
-    ["win32", true, { APPDATA: "C:\\Roaming" }, "C:\\Roaming\\Pi Bot Dev"],
+    ["darwin", false, {}, "/home/test/Library/Application Support/心腹"],
+    ["darwin", true, {}, "/home/test/Library/Application Support/心腹 Dev"],
+    ["linux", false, {}, "/home/test/.local/share/xinfu"],
+    ["linux", true, {}, "/home/test/.local/share/xinfu-dev"],
+    ["linux", false, { XDG_DATA_HOME: "/xdg" }, "/xdg/xinfu"],
+    ["linux", true, { XDG_DATA_HOME: "/xdg" }, "/xdg/xinfu-dev"],
+    ["win32", false, { APPDATA: "C:\\Roaming" }, "C:\\Roaming\\心腹"],
+    ["win32", true, { APPDATA: "C:\\Roaming" }, "C:\\Roaming\\心腹 Dev"],
   ] as const)("%s dev=%s env=%j", (platform, dev, env, expected) => {
     const frozenEnv = Object.freeze(env);
     expect(resolveDataDir({ platform, dev, env: frozenEnv, homedir: "/home/test" })).toBe(expected);
@@ -111,7 +111,7 @@ describe("resolveDataDir", () => {
 
   it.each([false, true])("uses the Windows roaming fallback dev=%s", (dev) => {
     expect(resolveDataDir({ platform: "win32", dev, env: {}, homedir: "C:\\Users\\test" })).toBe(
-      `C:\\Users\\test\\AppData\\Roaming\\${dev ? "Pi Bot Dev" : "Pi Bot"}`,
+      `C:\\Users\\test\\AppData\\Roaming\\${dev ? "心腹 Dev" : "心腹"}`,
     );
   });
 
@@ -380,8 +380,8 @@ describe("database and migrations", () => {
       "worktree_allocations",
     ]);
     const versions = db.prepare("SELECT * FROM schema_migrations").all();
-    expect(versions).toHaveLength(215);
-    expect(versions.at(-1)?.version).toBe(322);
+    expect(versions).toHaveLength(217);
+    expect(versions.at(-1)?.version).toBe(324);
     expect(versions[0]?.version).toBe(1);
     expect(String(versions[0]?.applied_at)).toMatch(/Z$/);
     const bot = new BotsRepo(db).ensureMainBot();
@@ -561,11 +561,11 @@ describe("repositories", () => {
     );
   });
 
-  it("ensures Pi once and preserves later model, avatar and persona edits", () => {
+  it("ensures the main Bot once and preserves later model, avatar and persona edits", () => {
     const bots = new BotsRepo(db);
     const pi = bots.ensureMainBot("test persona");
     expect(pi).toMatchObject({
-      name: "Pi",
+      name: "心腹",
       isMain: true,
       avatarShape: "blob",
       avatarColor: "violet",
@@ -928,7 +928,7 @@ describe("repositories", () => {
         baseUrl: "http://127.0.0.1:11434/v1",
         api: "openai-completions",
         models: [{ id: "local-model", maxTokens: 2048 }],
-        headers: { "X-Client": "Pi Bot" },
+        headers: { "X-Client": "心腹" },
         compat: { supportsDeveloperRole: false },
       },
     });

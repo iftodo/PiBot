@@ -101,7 +101,7 @@ export function createWinAdapter(): PlatformAdapter {
     const resourcesDir = win32.join(appDir, "resources");
     return {
       stagedRoot: appDir,
-      executable: win32.join(appDir, "Pi Bot.exe"),
+      executable: win32.join(appDir, "心腹.exe"),
       resourcesDir,
       helperNode: win32.join(resourcesDir, "bin", "node.exe"),
       nativeHostEntry: win32.join(
@@ -160,10 +160,10 @@ export function createWinAdapter(): PlatformAdapter {
     async describeBuildSource(buildPath: string) {
       const resolvedPath = resolve(buildPath);
       if (await isDirectory(resolvedPath)) {
-        const exe = win32.join(resolvedPath, "Pi Bot.exe");
+        const exe = win32.join(resolvedPath, "心腹.exe");
         if (await isFile(exe)) return { kind: "win-unpacked", resolvedPath };
         const nested = win32.join(resolvedPath, "win-unpacked");
-        if (await isFile(win32.join(nested, "Pi Bot.exe"))) {
+        if (await isFile(win32.join(nested, "心腹.exe"))) {
           return { kind: "win-unpacked", resolvedPath: nested };
         }
       }
@@ -177,12 +177,12 @@ export function createWinAdapter(): PlatformAdapter {
         }
         if (name.endsWith(".exe")) {
           throw new Error(
-            `Refusing to run Windows installer "${resolvedPath}": NSIS silent installs touch %LOCALAPPDATA%\\Programs\\Pi Bot and user shortcuts/registry. Pass a win-unpacked directory or use --package (which builds --dir).`,
+            `Refusing to run Windows installer "${resolvedPath}": NSIS silent installs touch %LOCALAPPDATA%\\Programs\\心腹 and user shortcuts/registry. Pass a win-unpacked directory or use --package (which builds --dir).`,
           );
         }
       }
       throw new Error(
-        `Unsupported Windows build path "${buildPath}". Pass a win-unpacked directory (containing Pi Bot.exe) or use --package.`,
+        `Unsupported Windows build path "${buildPath}". Pass a win-unpacked directory (containing 心腹.exe) or use --package.`,
       );
     },
 

@@ -96,7 +96,7 @@ export async function testMacCopy(
     "desktop",
     "dist",
     process.arch === "arm64" ? "mac-arm64" : "mac",
-    "Pi Bot.app",
+    "心腹.app",
   );
   // Read the package receipt without running the synchronous inspector in this cancellable path.
   const receiptFile = join(task.worktree, "apps", "desktop", "dist", ".pibot-mac-artifact.json");
@@ -119,7 +119,7 @@ export async function testMacCopy(
     throw new Error("mac_test_artifact_unavailable");
   await mkdir(store.dir, { recursive: true });
   const root = await mkdtemp(join(store.dir, "m-")),
-    app = join(root, "Pi Bot.app"),
+    app = join(root, "心腹.app"),
     data = join(root, "d"),
     runId = attemptId ?? randomUUID();
   const shots = join(store.dir, "shots", task.id, runId);
@@ -189,7 +189,7 @@ export async function testMacCopy(
       launched = true;
       cleaned = false;
       const child = await launchMacCopy(
-        join(app, "Contents", "MacOS", "Pi Bot"),
+        join(app, "Contents", "MacOS", "心腹"),
         args,
         data,
         signal,
@@ -228,7 +228,7 @@ export async function testMacCopy(
     const { child, port } = await start(true);
     const identity: CdpIdentity = {
       pid: child.pid,
-      executable: join(app, "Contents", "MacOS", "Pi Bot"),
+      executable: join(app, "Contents", "MacOS", "心腹"),
       dataDir: data,
       runId,
       port: port as number,

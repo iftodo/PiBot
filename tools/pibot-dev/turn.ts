@@ -23,23 +23,23 @@ import type { StepRecord, TaskRecord } from "./state.ts";
  * launched with arguments (debug port, --pibot-background …), so only a bare executable counts.
  */
 export function runningApp(): string {
-  const listed = spawnSync("pgrep", ["-fl", "Pi Bot.app/Contents/MacOS/Pi Bot"], {
+  const listed = spawnSync("pgrep", ["-fl", "心腹.app/Contents/MacOS/心腹"], {
     encoding: "utf8",
   });
   for (const line of listed.stdout.split("\n")) {
     // An absolute path only: with several pibot-dev jobs at once, another job's own
-    // `pgrep -fl …Pi Bot` line matched too and was spawned as the app (fixed 2026-11-05).
-    const match = /^\d+ (\/.*Pi Bot\.app\/Contents\/MacOS\/Pi Bot)$/.exec(line.trim());
+    // `pgrep -fl …心腹` line matched too and was spawned as the app (fixed 2026-11-05).
+    const match = /^\d+ (\/.*心腹\.app\/Contents\/MacOS\/心腹)$/.exec(line.trim());
     if (match?.[1] && !match[1].includes("/PiBot-wt/")) return match[1];
   }
-  throw new AcpHarnessError("app_not_running", "open Pi Bot first");
+  throw new AcpHarnessError("app_not_running", "open 心腹 first");
 }
 
 /**
  * Maintainers 2026-11-04: the dev Bot runs on a fast model; when a run keeps being cut off, retry
  * several times, then switch to a stronger fallback. Matched by provider display name and model id
- * against the models Pi Bot offers (ACP "model" option). PIBOT_DEV_MAIN_PROVIDER / _MODEL and
- * PIBOT_DEV_FALLBACK_PROVIDER / _MODEL pick the ones configured in your Pi Bot.
+ * against the models 心腹 offers (ACP "model" option). PIBOT_DEV_MAIN_PROVIDER / _MODEL and
+ * PIBOT_DEV_FALLBACK_PROVIDER / _MODEL pick the ones configured in your 心腹.
  */
 export const MODELS = {
   main: {
@@ -56,7 +56,7 @@ const RETRY_WAITS_MS = [30_000, 60_000, 120_000, 240_000];
 const FALLBACK_TRIES = 2;
 
 /**
- * Pi Bot running without its GUI refuses interactive ACP work, so the harness waits for
+ * 心腹 running without its GUI refuses interactive ACP work, so the harness waits for
  * a window to attach. Ten minutes is enough for a person to notice and open the app; past that,
  * the workflow is blocked on a human and should report rather than keep a job hanging all day.
  */
@@ -237,13 +237,13 @@ export async function turn(
         await delay(30_000, undefined, { signal: options.signal });
         continue;
       }
-      // Pi Bot is running background-only, so every interactive call is refused until a window
+      // 心腹 is running background-only, so every interactive call is refused until a window
       // attaches. Nothing was sent and nothing in the task is wrong: wait, then report if no
       // person opened the app within the limit.
       if (error instanceof AcpHarnessError && error.code === "interactive_unavailable") {
         if (interactiveWaitMs >= INTERACTIVE_WAIT_LIMIT_MS) throw error;
         process.stderr.write(
-          "pibot-dev: Pi Bot has no window attached; waiting up to 10 min for its GUI — open Pi Bot to continue\n",
+          "pibot-dev: 心腹 has no window attached; waiting up to 10 min for its GUI — open 心腹 to continue\n",
         );
         await delay(INTERACTIVE_WAIT_MS, undefined, { signal: options.signal });
         interactiveWaitMs += INTERACTIVE_WAIT_MS;
@@ -284,7 +284,7 @@ async function turnOnce(
   options: { sessionReset?: boolean; signal?: AbortSignal } = {},
 ) {
   // No wait for the Bot's other runs: tasks run in parallel topics (maintainers 2026-11-05), and a
-  // message sent to a topic that is still running queues behind that run in Pi Bot.
+  // message sent to a topic that is still running queues behind that run in 心腹.
   mkdirSync(dirname(store.logPath(task.id)), { recursive: true });
   let dispatch: AcpDispatchIdentity | undefined;
   let lastGroup = "";
@@ -450,7 +450,7 @@ async function turnOnce(
       (error.code === "acp_busy" || error.code === "interactive_unavailable")
     )
       throw error;
-    // The workflow itself broke: Claude fixes Pi Bot / ACP / this script, then resumes.
+    // The workflow itself broke: Claude fixes 心腹 / ACP / this script, then resumes.
     const harness = error instanceof AcpHarnessError;
     const groupFailed =
       task.target?.kind === "group" && harness && error.group?.terminal && error.group.drained;

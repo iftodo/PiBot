@@ -20,7 +20,7 @@ export function resolveDataDir({ platform, env, homedir, dev }: DataDirOptions):
     case "linux":
       return posix.join(
         env.XDG_DATA_HOME || posix.join(homedir, ".local", "share"),
-        dev ? "pi-bot-dev" : "pi-bot",
+        dev ? "xinfu-dev" : "xinfu",
       );
     default:
       throw new Error(`Unsupported platform: ${platform}`);

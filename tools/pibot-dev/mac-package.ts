@@ -123,7 +123,7 @@ export async function packageMacAsync(
           : (run.errorCode ?? "package_failed");
     } else {
       const artifact = await inspectMacArtifactAsync(
-        join(task.worktree, "apps", "desktop", "dist", nativeMacDirectory(), "Pi Bot.app"),
+        join(task.worktree, "apps", "desktop", "dist", nativeMacDirectory(), "心腹.app"),
         signal,
         {
           run: async (command, args, current, timeoutMs = 30_000) => {

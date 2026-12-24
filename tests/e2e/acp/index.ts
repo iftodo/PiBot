@@ -105,7 +105,7 @@ try {
     },
     clientInfo: { name: "acceptance", version: "1" },
   });
-  assert.equal(initialized.agentInfo?.name, "Pi Bot");
+  assert.equal(initialized.agentInfo?.name, "心腹");
   const created = await connection.agent.request(acpMethods.agent.session.new, {
     cwd: workDir,
     mcpServers: [],

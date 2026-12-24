@@ -1,6 +1,6 @@
-appId: app.pibot.desktop
-productName: Pi Bot
-artifactName: PiBot-${version}-${os}-${arch}-test.${ext}
+appId: work.mofa.xinfu
+productName: 心腹
+artifactName: xinfu-${version}-${os}-${arch}-test.${ext}
 extraMetadata:
   pibotBuildMode: test
 directories:
@@ -52,16 +52,16 @@ npmRebuild: false
 # In-app updates (electron-updater, generic provider): builder writes latest*.yml next to the
 # installers and app-update.yml into the app. Packaging passes --publish never; the release script
 # (tools/release/publish.mjs) uploads installers to R2 and points the yml files' URLs at
-# https://pibot.space/downloads/<version>/ before writing them into the website's updates/ folder.
+# https://xinfu.mofa.work/downloads/<version>/ before writing them into the website's updates/ folder.
 publish:
   provider: generic
-  url: https://pibot.space/updates/
-# The sign-in page's "back to Pi Bot" link (Info.plist on macOS, desktop file on Linux;
+  url: https://xinfu.mofa.work/updates/
+# The sign-in page's "back to 心腹" link (Info.plist on macOS, desktop file on Linux;
 # Windows registers at runtime, see src/main/window/app-url.ts).
 protocols:
-  - name: Pi Bot
+  - name: 心腹
     schemes:
-      - pibot
+      - xinfu
 mac:
   extraResources:
     - from: out/native-resources/mac-${arch}/cua-driver
@@ -92,9 +92,9 @@ mac:
       - zh_CN
       - zh_TW
     CFBundleAllowMixedLocalizations: true
-    NSCalendarsUsageDescription: Pi Bot accesses calendars only when you connect the calendar app and approve the operation.
-    NSCalendarsFullAccessUsageDescription: Pi Bot reads and edits selected calendar events after you enable the connection and approve the operation.
-    NSContactsUsageDescription: Pi Bot reads and edits contacts after you enable the connection and approve the operation.
+    NSCalendarsUsageDescription: 心腹 accesses calendars only when you connect the calendar app and approve the operation.
+    NSCalendarsFullAccessUsageDescription: 心腹 reads and edits selected calendar events after you enable the connection and approve the operation.
+    NSContactsUsageDescription: 心腹 reads and edits contacts after you enable the connection and approve the operation.
   # SMAppService rejects login item changes for an unsigned application.
   identity: "-"
   notarize: false
@@ -113,7 +113,7 @@ nsis:
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
   createStartMenuShortcut: true
-  shortcutName: Pi Bot
+  shortcutName: 心腹
   runAfterFinish: true
   # User data stays on uninstall; removing chats and keys is the user's own call.
   deleteAppDataOnUninstall: false
@@ -139,8 +139,8 @@ deb:
   synopsis: A team of Bots that works on your own computer
   # Also the desktop entry's Comment, so it stays one sentence.
   description: Chats, group chats, routines, computer use and connected apps, run by Bots on your own computer.
-  maintainer: Pi Bot <noreply@pibot.space>
-  vendor: Pi Bot
+  maintainer: 心腹 <noreply@mofa.work>
+  vendor: 心腹
   priority: optional
   packageCategory: utils
   # Replaces builder's defaults, which miss Electron's ALSA/GBM libraries and the command sandbox.

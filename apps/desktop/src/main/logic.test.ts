@@ -61,9 +61,9 @@ describe("external link allowlist", () => {
 
 describe("login items", () => {
   it("generates a desktop entry with quoted paths and literal field-code characters", () => {
-    const file = autostartFile("/opt/Pi Bot/pi%bot", ["/project/Pi Bot"]);
-    expect(file).toContain('Exec="/opt/Pi Bot/pi%%bot" "/project/Pi Bot"\n');
-    expect(file).toContain("Type=Application\nName=Pi Bot\n");
+    const file = autostartFile("/opt/心腹/pi%bot", ["/project/心腹"]);
+    expect(file).toContain('Exec="/opt/心腹/pi%%bot" "/project/心腹"\n');
+    expect(file).toContain("Type=Application\nName=心腹\n");
     expect(file).toContain("Terminal=false\n");
     expect(() => autostartFile("bad\nExec=evil")).toThrow();
   });
@@ -75,7 +75,7 @@ describe("login items", () => {
         openAtLogin: true,
         homedir: "unused",
         env: { XDG_CONFIG_HOME: directory },
-        executable: "/opt/Pi Bot/pi-bot",
+        executable: "/opt/心腹/pi-bot",
         args: [],
         setNative: vi.fn(),
       };

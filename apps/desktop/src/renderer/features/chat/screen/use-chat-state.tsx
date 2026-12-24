@@ -195,7 +195,7 @@ export function useChatState({ peer, target, visible, disconnected }: ConnectedC
   const messageContent = useRef<HTMLDivElement>(null);
   const atBottom = useRef(true);
   const anchor = useRef<{ height: number; top: number } | undefined>(undefined);
-  const name = state.bot?.name ?? "Pi";
+  const name = state.bot?.name ?? "心腹";
   const notices = usePlacedNotices(
     disconnected ? null : peer,
     state.conversationId,

@@ -2,7 +2,7 @@ import { posix, win32 } from "node:path";
 import type { SupportedPlatform } from "./types.ts";
 
 /**
- * Unix domain sockets cap sun_path at 104 bytes on macOS and 108 on Linux; Pi Bot enforces 100
+ * Unix domain sockets cap sun_path at 104 bytes on macOS and 108 on Linux; 心腹 enforces 100
  * bytes for `<dataDir>/background-runtime/owner.sock` (see background-directory.ts).
  */
 export const UNIX_SOCKET_MAX_BYTES = 100;
@@ -52,9 +52,9 @@ export function defaultBuildCandidates(platform: SupportedPlatform, projectRoot:
   const dist = lib.join(projectRoot, "apps", "desktop", "dist");
   if (platform === "darwin") {
     return [
-      lib.join(dist, "mac-arm64", "Pi Bot.app"),
-      lib.join(dist, "mac", "Pi Bot.app"),
-      lib.join(dist, "mac-universal", "Pi Bot.app"),
+      lib.join(dist, "mac-arm64", "心腹.app"),
+      lib.join(dist, "mac", "心腹.app"),
+      lib.join(dist, "mac-universal", "心腹.app"),
     ];
   }
   if (platform === "win32") {
@@ -89,7 +89,7 @@ function pathsOverlap(platform: SupportedPlatform, a: string, b: string): boolea
 }
 
 /**
- * Returns every production install location, real Pi Bot data directory, and real user browser
+ * Returns every production install location, real 心腹 data directory, and real user browser
  * profile/native-host root that `test-env` must never read/write or delete.
  */
 export function forbiddenProductionPaths(
@@ -103,10 +103,10 @@ export function forbiddenProductionPaths(
   };
   if (platform === "darwin") {
     const appSupport = posix.join(homedir, "Library", "Application Support");
-    add("production app (/Applications/Pi Bot.app)", "/Applications/Pi Bot.app");
-    add("user app (~/Applications/Pi Bot.app)", posix.join(homedir, "Applications", "Pi Bot.app"));
-    add("real Pi Bot data dir", posix.join(appSupport, "Pi Bot"));
-    add("real Pi Bot Dev data dir", posix.join(appSupport, "Pi Bot Dev"));
+    add("production app (/Applications/心腹.app)", "/Applications/心腹.app");
+    add("user app (~/Applications/心腹.app)", posix.join(homedir, "Applications", "心腹.app"));
+    add("real 心腹 data dir", posix.join(appSupport, "心腹"));
+    add("real 心腹 Dev data dir", posix.join(appSupport, "心腹 Dev"));
     add("real pi directory (~/.pi)", posix.join(homedir, ".pi"));
     add("real Chrome profile/NativeMessagingHosts", posix.join(appSupport, "Google", "Chrome"));
     add("real Edge profile/NativeMessagingHosts", posix.join(appSupport, "Microsoft Edge"));
@@ -119,16 +119,16 @@ export function forbiddenProductionPaths(
     const roaming = env.APPDATA || win32.join(homedir, "AppData", "Roaming");
     const local = env.LOCALAPPDATA || win32.join(homedir, "AppData", "Local");
     add(
-      "production install (%LOCALAPPDATA%\\Programs\\Pi Bot)",
-      win32.join(local, "Programs", "Pi Bot"),
+      "production install (%LOCALAPPDATA%\\Programs\\心腹)",
+      win32.join(local, "Programs", "心腹"),
     );
     if (env.ProgramFiles)
-      add("production install (%ProgramFiles%\\Pi Bot)", win32.join(env.ProgramFiles, "Pi Bot"));
-    add("real Pi Bot data dir", win32.join(roaming, "Pi Bot"));
-    add("real Pi Bot Dev data dir", win32.join(roaming, "Pi Bot Dev"));
+      add("production install (%ProgramFiles%\\心腹)", win32.join(env.ProgramFiles, "心腹"));
+    add("real 心腹 data dir", win32.join(roaming, "心腹"));
+    add("real 心腹 Dev data dir", win32.join(roaming, "心腹 Dev"));
     add("real pi directory (%USERPROFILE%\\.pi)", win32.join(homedir, ".pi"));
     add(
-      "real Pi Bot Windows NativeMessagingHosts",
+      "real 心腹 Windows NativeMessagingHosts",
       win32.join(local, "PiBot", "NativeMessagingHosts"),
     );
     add("real Chrome user data", win32.join(local, "Google", "Chrome", "User Data"));
@@ -138,11 +138,11 @@ export function forbiddenProductionPaths(
   } else {
     const xdgData = env.XDG_DATA_HOME || posix.join(homedir, ".local", "share");
     const xdgConfig = env.XDG_CONFIG_HOME || posix.join(homedir, ".config");
-    add("production install (/opt/Pi Bot)", "/opt/Pi Bot");
-    add("real Pi Bot data dir", posix.join(xdgData, "pi-bot"));
-    add("real Pi Bot Dev data dir", posix.join(xdgData, "pi-bot-dev"));
-    add("real Pi Bot config dir", posix.join(xdgConfig, "Pi Bot"));
-    add("real Pi Bot Dev config dir", posix.join(xdgConfig, "Pi Bot Dev"));
+    add("production install (/opt/心腹)", "/opt/心腹");
+    add("real 心腹 data dir", posix.join(xdgData, "pi-bot"));
+    add("real 心腹 Dev data dir", posix.join(xdgData, "pi-bot-dev"));
+    add("real 心腹 config dir", posix.join(xdgConfig, "心腹"));
+    add("real 心腹 Dev config dir", posix.join(xdgConfig, "心腹 Dev"));
     add("real pi directory (~/.pi)", posix.join(homedir, ".pi"));
     add("real Chrome config/NativeMessagingHosts", posix.join(xdgConfig, "google-chrome"));
     add("real Edge config/NativeMessagingHosts", posix.join(xdgConfig, "microsoft-edge"));
@@ -198,10 +198,10 @@ export function assertSafeTestPaths(options: {
     if (options.platform === "win32") {
       const lower = normalizeForCompare("win32", target.path);
       const protectedPatterns = [
-        { label: "Windows AppData Pi Bot", re: /\\appdata\\roaming\\pi bot(?: dev)?(?:\\|$)/ },
-        { label: "Windows installed Pi Bot", re: /\\appdata\\local\\programs\\pi bot(?:\\|$)/ },
+        { label: "Windows AppData 心腹", re: /\\appdata\\roaming\\pi bot(?: dev)?(?:\\|$)/ },
+        { label: "Windows installed 心腹", re: /\\appdata\\local\\programs\\pi bot(?:\\|$)/ },
         {
-          label: "Windows Pi Bot NativeMessagingHosts",
+          label: "Windows 心腹 NativeMessagingHosts",
           re: /\\appdata\\local\\pibot\\nativemessaginghosts(?:\\|$)/,
         },
       ];
@@ -224,7 +224,7 @@ export function assertSocketBudget(platform: SupportedPlatform, dataDir: string)
     const budget =
       UNIX_SOCKET_MAX_BYTES - Buffer.byteLength("/background-runtime/owner.sock", "utf8");
     throw new Error(
-      `Test data directory path is too long for Pi Bot's Unix socket (${bytes} > ${UNIX_SOCKET_MAX_BYTES} bytes for "${socketPath}"). ` +
+      `Test data directory path is too long for 心腹的 Unix socket (${bytes} > ${UNIX_SOCKET_MAX_BYTES} bytes for "${socketPath}"). ` +
         `Keep --dir / --data-dir under ${budget} bytes (e.g. /tmp/pibot-test-env/<short-name>).`,
     );
   }

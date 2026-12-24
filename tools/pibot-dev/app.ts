@@ -28,8 +28,8 @@ import type { TaskRecord } from "./state.ts";
  */
 
 const MIN = 60 * 1000;
-const INSTALLED = "/Applications/Pi Bot.app";
-export const ownerData = join(homedir(), "Library", "Application Support", "Pi Bot");
+const INSTALLED = "/Applications/心腹.app";
+export const ownerData = join(homedir(), "Library", "Application Support", "心腹");
 
 export function builtApp(worktree: string) {
   return builtMacArtifact(worktree)?.path;

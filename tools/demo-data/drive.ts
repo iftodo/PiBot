@@ -1,4 +1,4 @@
-// Drives a running Pi Bot test copy through its existing background RPC client + tools/fake-llm
+// Drives a running 心腹 test copy through its existing background RPC client + tools/fake-llm
 // to produce historical v0.1.0 demo states via normal app actions (never writes SQLite directly):
 //   1. dream      — finished Memory Dream run with reviewable merge proposals
 //   2. stuck-task — open idle group task (assigned, assignee run failed, no active worker)
@@ -80,7 +80,7 @@ async function resolveDataDir(rawTarget: string): Promise<{ dataDir: string; log
     }
   }
   throw new Error(
-    `No running Pi Bot background owner found under ${target} (missing background-runtime/owner.json). Launch the test copy first with PIBOT_DATA_DIR set.`,
+    `No running 心腹 background owner found under ${target} (missing background-runtime/owner.json). Launch the test copy first with PIBOT_DATA_DIR set.`,
   );
 }
 
@@ -552,7 +552,7 @@ export async function driveDemoStates(options: {
 
     const bots = await peer.call("bots.list", {});
     const mainBot = bots.find((bot) => bot.isMain);
-    if (!mainBot) throw new Error("Main Pi Bot not found in running test copy.");
+    if (!mainBot) throw new Error("Main 心腹 not found in running test copy.");
 
     // --- 1. Finished Dream run with reviewable merge proposals ---
     if (options.states.has("dream")) {

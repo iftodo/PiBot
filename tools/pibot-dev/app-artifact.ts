@@ -86,12 +86,12 @@ export function inspectMacArtifact(
   const command = options.run ?? run;
   const plist = join(path, "Contents", "Info.plist");
   const field = (key: string) => command("/usr/libexec/PlistBuddy", ["-c", `Print :${key}`, plist]);
-  if (field("CFBundleIdentifier") !== "app.pibot.desktop") throw new Error("mac_artifact_app_id");
+  if (field("CFBundleIdentifier") !== "work.mofa.xinfu") throw new Error("mac_artifact_app_id");
   const executable = field("CFBundleExecutable"),
     version = field("CFBundleShortVersionString");
   if (
     basename(executable) !== executable ||
-    executable !== "Pi Bot" ||
+    executable !== "心腹" ||
     !version ||
     version.length > 100
   )
@@ -122,7 +122,7 @@ const receipt = (worktree: string) =>
   join(worktree, "apps", "desktop", "dist", ".pibot-mac-artifact.json");
 export function recordMacArtifact(worktree: string): MacArtifact {
   const artifact = inspectMacArtifact(
-    join(worktree, "apps", "desktop", "dist", nativeMacDirectory(), "Pi Bot.app"),
+    join(worktree, "apps", "desktop", "dist", nativeMacDirectory(), "心腹.app"),
   );
   const target = receipt(worktree),
     pending = `${target}.${process.pid}.tmp`;
@@ -147,7 +147,7 @@ export function builtMacArtifact(worktree: string): MacArtifact | undefined {
       "desktop",
       "dist",
       nativeMacDirectory(),
-      "Pi Bot.app",
+      "心腹.app",
     );
     if (saved.path !== expected) return undefined;
     const actual = inspectMacArtifact(expected);

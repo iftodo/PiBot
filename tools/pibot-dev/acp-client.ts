@@ -14,7 +14,7 @@ import { groupSnapshot } from "./group-target.ts";
 import { failureCode, sessionLost, throwIfCancelled } from "./session-fallback.ts";
 
 /*
- * One ACP turn against the running Pi Bot: `Pi Bot --acp` is only a pipe to
+ * One ACP turn against the running 心腹: `心腹 --acp` is only a pipe to
  * the app's own brain, so the dev Bot works under the app's normal policy, sandbox and approvals.
  * Each step is a new connection; session/load continues the task's topic while the app keeps
  * the session, otherwise the worktree, its task note and the prompt carry the context.
@@ -111,10 +111,10 @@ export type AcpHarnessCode =
   | "bot_missing"
   | "group_missing"
   | "acp_busy"
-  /** Pi Bot is running headless: without a GUI client it refuses interactive ACP work. */
+  /** 心腹 is running headless: without a GUI client it refuses interactive ACP work. */
   | "interactive_unavailable"
   | "version_mismatch"
-  /** The requested model is not among the models Pi Bot can run now. */
+  /** The requested model is not among the models 心腹 can run now. */
   | "model_missing"
   /** The Bot's run failed inside the app (model network, missing key …); detail = run code. */
   | "run_failed"
@@ -344,7 +344,7 @@ export async function runAcpTurn(input: AcpTurnInput): Promise<AcpTurnResult> {
       acpMethods.agent.initialize,
       {
         protocolVersion: acpProtocolVersion,
-        // No editor fs / terminal: Pi Bot runs everything in its own sandbox.
+        // No editor fs / terminal: 心腹 runs everything in its own sandbox.
         clientCapabilities: { fs: { readTextFile: false, writeTextFile: false }, terminal: false },
         clientInfo: { name: "pibot-dev", version: "1" },
       },

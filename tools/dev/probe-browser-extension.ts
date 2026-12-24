@@ -5,7 +5,7 @@
 //   manifests are never read or modified;
 // - a profile-local native-host manifest (`<profile>/NativeMessagingHosts/com.pibot.browser.json`)
 //   pointing ONLY at a test `PIBOT_DATA_DIR`;
-// - the unpacked Pi Bot extension loaded via CDP pipe (`Extensions.loadUnpacked`), because branded
+// - the unpacked 心腹 extension loaded via CDP pipe (`Extensions.loadUnpacked`), because branded
 //   Chrome ignores `--load-extension`.
 //
 // Usage:
@@ -101,13 +101,13 @@ function packagedAppCandidates(platform: NodeJS.Platform): string[] {
   const dist = join(projectRoot, "apps", "desktop", "dist");
   if (platform === "darwin") {
     return [
-      join(dist, "mac-arm64", "Pi Bot.app", "Contents", "MacOS", "Pi Bot"),
-      join(dist, "mac", "Pi Bot.app", "Contents", "MacOS", "Pi Bot"),
-      join(dist, "mac-universal", "Pi Bot.app", "Contents", "MacOS", "Pi Bot"),
+      join(dist, "mac-arm64", "心腹.app", "Contents", "MacOS", "心腹"),
+      join(dist, "mac", "心腹.app", "Contents", "MacOS", "心腹"),
+      join(dist, "mac-universal", "心腹.app", "Contents", "MacOS", "心腹"),
     ];
   }
   if (platform === "win32") {
-    return [join(dist, "win-unpacked", "Pi Bot.exe")];
+    return [join(dist, "win-unpacked", "心腹.exe")];
   }
   return [join(dist, "linux-unpacked", "pibot"), join(dist, "linux-arm64-unpacked", "pibot")];
 }
@@ -121,7 +121,7 @@ function buildNativeManifest(launcherPath: string, derivedId: string | undefined
   const ids = [...new Set([...(derivedId ? [derivedId] : []), ...CHROME_EXTENSION_IDS])];
   return {
     name: NATIVE_HOST_NAME,
-    description: "Pi Bot browser bridge (isolated probe)",
+    description: "心腹 browser bridge (isolated probe)",
     path: launcherPath,
     type: "stdio",
     allowed_origins: ids.map((id) => `chrome-extension://${id}/`),
@@ -186,8 +186,8 @@ function buildLauncherFiles(options: {
 }
 
 async function startLocalProbePage(): Promise<{ server: Server; url: string }> {
-  const html = `<!doctype html><meta charset="utf-8"><title>Pi Bot Extension Probe</title>
-<h1>Pi Bot Isolated Chrome Probe</h1>
+  const html = `<!doctype html><meta charset="utf-8"><title>心腹 Extension Probe</title>
+<h1>心腹 Isolated Chrome Probe</h1>
 <form action="/submitted" method="post">
   <label>Probe input <input name="field" aria-label="Probe input" /></label>
   <button type="submit">Submit probe</button>
@@ -211,14 +211,14 @@ function printHelp() {
     [
       "Usage: pnpm probe:browser-extension [options]",
       "",
-      "Launches an isolated Chrome/Chromium profile with the unpacked Pi Bot extension loaded via",
+      "Launches an isolated Chrome/Chromium profile with the unpacked 心腹 extension loaded via",
       "CDP pipe (`Extensions.loadUnpacked`) and a profile-scoped native-host manifest.",
       "",
       "Options:",
       "  --dry-run              Inspect extension, Chrome path, and manifest plan without launching",
       "  --extension <dir>      Unpacked extension folder (default: apps/browser-extension/dist/chrome)",
       "  --data-dir <dir>       Test PIBOT_DATA_DIR for the native-host launcher",
-      "  --app <path>           Path to packaged Pi Bot executable",
+      "  --app <path>           Path to packaged 心腹 executable",
       "  --dev                  Launch native host via repo TypeScript entry instead of packaged app",
       "  --chrome <path>        Explicit path to Chrome/Chromium executable (or set CHROME env)",
       "  --debug-port <port>    Optional 127.0.0.1 --remote-debugging-port for external CDP tools",

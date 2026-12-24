@@ -192,7 +192,7 @@ export function createWindowsTester(deps: WindowsDependencies) {
             "win-unpacked",
           );
           activeStage = "artifact";
-          verifyTargetBinary(join(unpacked, "Pi Bot.exe"), "win32", "x64");
+          verifyTargetBinary(join(unpacked, "心腹.exe"), "win32", "x64");
           temporary = await mkdtemp(join(deps.dir, "windows-"));
           const archive = join(temporary, "application.tgz");
           requireCommand(

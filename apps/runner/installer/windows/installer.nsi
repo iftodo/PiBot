@@ -18,7 +18,7 @@ SetCompressor /SOLID lzma
 !define PIBOT_TASK "心腹 Runner"
 ; 执行端数据目录，与 apps/runner/src/data-dir.ts 在 Windows 上的选择一致。
 !define PIBOT_DATA_DIR "$LOCALAPPDATA\心腹 Runner"
-!define PIBOT_UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Pi Bot Runner"
+!define PIBOT_UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\心腹 Runner"
 
 !include "MUI2.nsh"
 !include "LogicLib.nsh"
@@ -42,7 +42,7 @@ Name "${PIBOT_NAME}"
 OutFile "${PIBOT_OUT}"
 InstallDir "$LOCALAPPDATA\Programs\心腹 Runner"
 ; 升级时沿用上次选的目录
-InstallDirRegKey HKCU "Software\Pi Bot Runner" "InstallDir"
+InstallDirRegKey HKCU "Software\心腹 Runner" "InstallDir"
 ; 按用户安装：不提权，不弹 UAC；只写 HKCU 和用户目录。
 RequestExecutionLevel user
 ShowInstDetails show
@@ -53,7 +53,7 @@ VIAddVersionKey "ProductName" "${PIBOT_NAME}"
 VIAddVersionKey "FileDescription" "${PIBOT_NAME} Setup"
 VIAddVersionKey "FileVersion" "${PIBOT_VERSION}"
 VIAddVersionKey "ProductVersion" "${PIBOT_VERSION}"
-VIAddVersionKey "LegalCopyright" "Pi Bot"
+VIAddVersionKey "LegalCopyright" "心腹"
 
 !define MUI_ICON "${PIBOT_ICON}"
 !define MUI_UNICON "${PIBOT_ICON}"
@@ -71,28 +71,28 @@ VIAddVersionKey "LegalCopyright" "Pi Bot"
 !insertmacro MUI_LANGUAGE "SimpChinese"
 !insertmacro MUI_LANGUAGE "English"
 
-LangString SecMain ${LANG_SIMPCHINESE} "Pi Bot 工作位置程序（必需）"
-LangString SecMain ${LANG_ENGLISH} "Pi Bot Runner (required)"
+LangString SecMain ${LANG_SIMPCHINESE} "心腹 工作位置程序（必需）"
+LangString SecMain ${LANG_ENGLISH} "心腹 Runner (required)"
 LangString SecAutoStart ${LANG_SIMPCHINESE} "登录时自动启动"
 LangString SecAutoStart ${LANG_ENGLISH} "Start at sign-in"
 LangString ShortcutPair ${LANG_SIMPCHINESE} "配对"
 LangString ShortcutPair ${LANG_ENGLISH} "Pair"
 LangString ShortcutStatus ${LANG_SIMPCHINESE} "状态"
 LangString ShortcutStatus ${LANG_ENGLISH} "Status"
-LangString StartMenuGroup ${LANG_SIMPCHINESE} "Pi Bot 工作位置"
-LangString StartMenuGroup ${LANG_ENGLISH} "Pi Bot Runner"
+LangString StartMenuGroup ${LANG_SIMPCHINESE} "心腹 工作位置"
+LangString StartMenuGroup ${LANG_ENGLISH} "心腹 Runner"
 LangString DetailStopping ${LANG_SIMPCHINESE} "停止正在运行的工作位置程序…"
-LangString DetailStopping ${LANG_ENGLISH} "Stopping Pi Bot Runner..."
+LangString DetailStopping ${LANG_ENGLISH} "Stopping 心腹 Runner..."
 LangString DetailShortcuts ${LANG_SIMPCHINESE} "创建开始菜单快捷方式…"
 LangString DetailShortcuts ${LANG_ENGLISH} "Creating Start menu shortcuts..."
 LangString DetailPath ${LANG_SIMPCHINESE} "把 pibot 加入用户 PATH…"
 LangString DetailPath ${LANG_ENGLISH} "Adding pibot to the user PATH..."
 LangString MsgTaskFailed ${LANG_SIMPCHINESE} "无法创建登录启动项。安装已完成，可在工作位置程序的菜单中重试。"
-LangString MsgTaskFailed ${LANG_ENGLISH} "Could not set up start at sign-in. Installation is complete. Try again from the Pi Bot Runner tray."
+LangString MsgTaskFailed ${LANG_ENGLISH} "Could not set up start at sign-in. Installation is complete. Try again from the 心腹 Runner tray."
 LangString MsgDeleteData ${LANG_SIMPCHINESE} "是否同时删除配对数据？$\r$\n$\r$\n删除后这个工作位置需要重新配对。选「否」保留数据，以后重装可直接继续用。"
 LangString MsgDeleteData ${LANG_ENGLISH} "Delete the pairing data as well?$\r$\n$\r$\nThis work location would have to be paired again. Choose No to keep the data so a future install can reuse it."
-LangString MsgCredentialFailed ${LANG_SIMPCHINESE} "凭据管理器里的 Pi Bot Runner 条目没能删除（可能本来就不存在）。如果它还在，重装后可能沿用原来的设备身份；需要时请在「凭据管理器」里手动删除 secrets: 开头的条目。"
-LangString MsgCredentialFailed ${LANG_ENGLISH} "The Pi Bot Runner entry in Credential Manager could not be removed (it may already be missing). If it is still there, a reinstall may reuse the old device identity; delete the entry starting with secrets: in Credential Manager."
+LangString MsgCredentialFailed ${LANG_SIMPCHINESE} "凭据管理器里的 心腹 Runner 条目没能删除（可能本来就不存在）。如果它还在，重装后可能沿用原来的设备身份；需要时请在「凭据管理器」里手动删除 secrets: 开头的条目。"
+LangString MsgCredentialFailed ${LANG_ENGLISH} "The 心腹 Runner entry in Credential Manager could not be removed (it may already be missing). If it is still there, a reinstall may reuse the old device identity; delete the entry starting with secrets: in Credential Manager."
 
 ; 同时识别旧目录包与显式注入的 SEA 文件名，绝不按目录前缀误杀其他 Node。
 Var RunnerWasRunning
@@ -174,7 +174,7 @@ Section "$(SecMain)" SEC_MAIN
   !insertmacro StopRunner
   nsExec::ExecToLog 'schtasks.exe /Delete /F /TN "${PIBOT_TASK}"'
   Pop $0
-  Delete "$SMSTARTUP\Pi Bot Runner.lnk"
+  Delete "$SMSTARTUP\心腹 Runner.lnk"
 
   ; 目录内容就是 pnpm runner:package 的产物：内置 Node、app/dist、app/node_modules、启动脚本。
   ; 运行时行为不改，安装包只负责摆好文件和系统集成。
@@ -205,13 +205,13 @@ Section "$(SecMain)" SEC_MAIN
 
   WriteUninstaller "$INSTDIR\Uninstall.exe"
 
-  WriteRegStr HKCU "Software\Pi Bot Runner" "InstallDir" "$INSTDIR"
-  WriteRegDWORD HKCU "Software\Pi Bot Runner" "StartupShortcut" 1
+  WriteRegStr HKCU "Software\心腹 Runner" "InstallDir" "$INSTDIR"
+  WriteRegDWORD HKCU "Software\心腹 Runner" "StartupShortcut" 1
   WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "DisplayName" "${PIBOT_NAME}"
   WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "DisplayVersion" "${PIBOT_VERSION}"
   WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "DisplayIcon" "$INSTDIR\pibot-runner.ico"
   WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "InstallLocation" "$INSTDIR"
-  WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "Publisher" "Pi Bot"
+  WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "Publisher" "心腹"
   WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
   WriteRegStr HKCU "${PIBOT_UNINSTALL_KEY}" "QuietUninstallString" '"$INSTDIR\Uninstall.exe" /S'
   WriteRegDWORD HKCU "${PIBOT_UNINSTALL_KEY}" "NoModify" 1
@@ -219,9 +219,9 @@ Section "$(SecMain)" SEC_MAIN
 
   DetailPrint "$(DetailShortcuts)"
   ; 0.2.x used this folder name on Chinese systems; an upgrade must not leave two groups behind.
-  Delete "$SMPROGRAMS\Pi Bot 执行端\配对.lnk"
-  Delete "$SMPROGRAMS\Pi Bot 执行端\状态.lnk"
-  RMDir "$SMPROGRAMS\Pi Bot 执行端"
+  Delete "$SMPROGRAMS\心腹 执行端\配对.lnk"
+  Delete "$SMPROGRAMS\心腹 执行端\状态.lnk"
+  RMDir "$SMPROGRAMS\心腹 执行端"
   CreateDirectory "$SMPROGRAMS\$(StartMenuGroup)"
   CreateShortCut "$SMPROGRAMS\$(StartMenuGroup)\$(ShortcutPair).lnk" "$WINDIR\System32\wscript.exe" \
     '"$INSTDIR\pibot-start.vbs"' "$INSTDIR\pibot-runner.ico" 0
@@ -244,7 +244,7 @@ SectionEnd
 Section "$(SecAutoStart)" SEC_AUTOSTART
   ; The tray uses the same shortcut in this user's Startup folder.
   ClearErrors
-  CreateShortCut "$SMSTARTUP\Pi Bot Runner.lnk" "$WINDIR\System32\wscript.exe" '"$INSTDIR\pibot-start.vbs"' "$INSTDIR\pibot-runner.ico" 0
+  CreateShortCut "$SMSTARTUP\心腹 Runner.lnk" "$WINDIR\System32\wscript.exe" '"$INSTDIR\pibot-start.vbs"' "$INSTDIR\pibot-runner.ico" 0
   ${If} ${Errors}
     DetailPrint "$(MsgTaskFailed)"
     ${IfNot} ${Silent}
@@ -255,14 +255,14 @@ SectionEnd
 
 Function .onInit
   SetShellVarContext current
-  ReadRegStr $0 HKCU "Software\Pi Bot Runner" "InstallDir"
+  ReadRegStr $0 HKCU "Software\心腹 Runner" "InstallDir"
   ${If} $0 == ""
     Return
   ${EndIf}
-  ${If} ${FileExists} "$SMSTARTUP\Pi Bot Runner.lnk"
+  ${If} ${FileExists} "$SMSTARTUP\心腹 Runner.lnk"
     Return
   ${EndIf}
-  ReadRegDWORD $0 HKCU "Software\Pi Bot Runner" "StartupShortcut"
+  ReadRegDWORD $0 HKCU "Software\心腹 Runner" "StartupShortcut"
   ${If} $0 != 1
     nsExec::ExecToLog 'schtasks.exe /Query /TN "${PIBOT_TASK}"'
     Pop $0
@@ -277,7 +277,7 @@ Section "Uninstall"
   SetShellVarContext current
   !insertmacro StopRunner
 
-  Delete "$SMSTARTUP\Pi Bot Runner.lnk"
+  Delete "$SMSTARTUP\心腹 Runner.lnk"
   ; Clean up the old scheduled task when uninstalling an upgraded installation.
   nsExec::ExecToLog 'schtasks.exe /Delete /F /TN "${PIBOT_TASK}"'
   Pop $0
@@ -290,7 +290,7 @@ Section "Uninstall"
   RMDir "$SMPROGRAMS\$(StartMenuGroup)"
 
   DeleteRegKey HKCU "${PIBOT_UNINSTALL_KEY}"
-  DeleteRegKey HKCU "Software\Pi Bot Runner"
+  DeleteRegKey HKCU "Software\心腹 Runner"
 
   ; 配对数据默认保留：重装后不用重新配对。静默卸载没人可问，按默认保留。
   ; 选「删除」时必须连凭据管理器里的设备种子一起删：只删目录的话重装会沿用（或重新拿到）

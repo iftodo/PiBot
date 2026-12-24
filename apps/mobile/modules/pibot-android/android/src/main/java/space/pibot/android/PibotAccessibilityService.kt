@@ -24,7 +24,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
 
 /**
- * Android Accessibility Service for Pi Bot phone control.
+ * Android Accessibility Service for 心腹 phone control.
  *
  * - Stays enabled while any paired computer has "Let Bots operate this phone" on (Android cannot turn it
  *   on programmatically); idle it observes nothing (`eventTypes = 0`, no overlay). Turning the
@@ -33,8 +33,8 @@ import java.util.concurrent.atomic.AtomicReference
  *   treats the person's own clicks, touches and swipes as a pause: the banner then offers
  *   Continue and Stop, and the computer's Bot waits.
  * - A Stop holds for the Bot run it interrupted (the computer's opaque `run` token) until a new
- *   run arrives or the person taps "Continue" in Pi Bot.
- * - Defense in depth: blocks banking, wallet, payment, password and authenticator apps, Pi Bot
+ *   run arrives or the person taps "Continue" in 心腹.
+ * - Defense in depth: blocks banking, wallet, payment, password and authenticator apps, 心腹
  *   itself, the permission dialog, the installer and Settings screens that hand out power, and
  *   refuses typing into password / secret fields (never uses the clipboard).
  */
@@ -49,7 +49,7 @@ class PibotAccessibilityService : AccessibilityService() {
   @Volatile private var stoppedRun: String? = null
   @Volatile private var currentRun: String? = null
   @Volatile private var lastSnapshot: ScreenSnapshot? = null
-  /** The app a Bot was operating when Pi Bot came to the front for an approval card. */
+  /** The app a Bot was operating when 心腹 came to the front for an approval card. */
   @Volatile private var resumePackage: String? = null
   @Volatile private var resumeAt = 0L
   @Volatile private var lastWindowClass: String? = null
@@ -96,7 +96,7 @@ class PibotAccessibilityService : AccessibilityService() {
       continueLabel = resume
     }
 
-    /** The person enabled the service (maybe in Android Settings): Pi Bot re-checks its switches. */
+    /** The person enabled the service (maybe in Android Settings): 心腹 re-checks its switches. */
     @Volatile var onServiceConnectedListener: (() -> Unit)? = null
 
     fun isConnected(): Boolean = instance != null
@@ -128,12 +128,12 @@ class PibotAccessibilityService : AccessibilityService() {
       }
     }
 
-    /** "Continue" in Pi Bot: the person lets the stopped run go on. */
+    /** "Continue" in 心腹: the person lets the stopped run go on. */
     fun resume() {
       instance?.clearStop()
     }
 
-    /** Opens an approval card in Pi Bot from the background; false when it could not. */
+    /** Opens an approval card in 心腹 from the background; false when it could not. */
     fun showApproval(url: String): Boolean = instance?.openApproval(url) == true
 
     /** `hint` tells the person who just turned the service on why it goes off again. */
@@ -174,7 +174,7 @@ class PibotAccessibilityService : AccessibilityService() {
         val pkg = event.packageName?.toString()
         val cls = event.className?.toString()
         if (pkg.isNullOrEmpty()) return
-        // Our own banner is a window of this package too; only an activity of Pi Bot counts.
+        // Our own banner is a window of this package too; only an activity of 心腹 counts.
         if (pkg == packageName && cls?.endsWith("Activity") != true) return
         lastWindowClass = cls
         val label = PhoneScreenReader.appLabel(this, pkg)
@@ -394,7 +394,7 @@ class PibotAccessibilityService : AccessibilityService() {
   }
 
   /**
-   * Without this the switch in Android Settings just jumps back and looks broken. Pi Bot opens only
+   * Without this the switch in Android Settings just jumps back and looks broken. 心腹 opens only
    * over Settings, where the person is standing: the service also connects when the phone starts.
    */
   private fun explainOff(hint: String, page: String?) {
@@ -413,7 +413,7 @@ class PibotAccessibilityService : AccessibilityService() {
   }
 
   /**
-   * After an approval brought Pi Bot to the front, the app the Bot was operating comes back
+   * After an approval brought 心腹 to the front, the app the Bot was operating comes back
    * before its next step, so the step lands where it was judged.
    */
   private fun returnToOperatedApp() {
@@ -428,7 +428,7 @@ class PibotAccessibilityService : AccessibilityService() {
     val launch = packageManager.getLaunchIntentForPackage(pkg)
     if (launch == null) {
       // Launchers (e.g. Samsung One UI Home) have no LAUNCHER intent; return to Home instead of
-      // leaving Pi Bot stuck in front after an approval card.
+      // leaving 心腹 stuck in front after an approval card.
       val homeIntent = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
       val homePkg = packageManager.resolveActivity(homeIntent, 0)?.activityInfo?.packageName
       if (homePkg == pkg) {
@@ -449,7 +449,7 @@ class PibotAccessibilityService : AccessibilityService() {
 
   private fun blockedRefusal(snapshot: ScreenSnapshot): Map<String, Any?> =
     if (snapshot.protectedApp) {
-      resultMap("refused", "Blocked on device: Bots never act in Pi Bot itself, permission dialogs or the installer.")
+      resultMap("refused", "Blocked on device: Bots never act in 心腹 itself, permission dialogs or the installer.")
     } else {
       resultMap("refused", "Blocked on device: banking, wallet, payment and password apps are off limits.")
     }
@@ -481,7 +481,7 @@ class PibotAccessibilityService : AccessibilityService() {
           ((serviceInfo?.capabilities ?: 0) and AccessibilityServiceInfo.CAPABILITY_CAN_TAKE_SCREENSHOT) != 0
       if (useAccessibility) {
         val data = PhoneScreenCapture.captureFromAccessibility(this) { cancelCurrent.get() }
-        // The picture is taken after the tree: if a blocked app, Pi Bot itself or the lock
+        // The picture is taken after the tree: if a blocked app, 心腹 itself or the lock
         // screen came up meanwhile, the frame may show it and is dropped.
         val now = PhoneScreenReader.foregroundPackage(this)
         val nowLabel = PhoneScreenReader.appLabel(this, now)
@@ -870,7 +870,7 @@ class PibotAccessibilityService : AccessibilityService() {
     get() = resultMap("refused", "Blocked on device: banking, wallet, payment and password apps are off limits.")
 
   private val protectedRefusal: Map<String, Any?>
-    get() = resultMap("refused", "Blocked on device: Bots never open Pi Bot itself, permission dialogs or the installer.")
+    get() = resultMap("refused", "Blocked on device: Bots never open 心腹 itself, permission dialogs or the installer.")
 
   private fun appRefusal(pkg: String?, label: String?): Map<String, Any?>? = when {
     PhoneControlGuard.isProtectedApp(pkg, label, packageName) -> protectedRefusal
@@ -963,7 +963,7 @@ class PibotAccessibilityService : AccessibilityService() {
       emptyList()
     }
     // An app this module cannot see could still take the link: unseen handlers mean no.
-    if (handlers.isEmpty()) return resultMap("not_found", "No app this phone shows to Pi Bot opens this link.")
+    if (handlers.isEmpty()) return resultMap("not_found", "No app this phone shows to 心腹 opens this link.")
     for (info in handlers) {
       val pkg = info.activityInfo.packageName
       val label = info.loadLabel(packageManager)?.toString()?.trim()
@@ -1011,7 +1011,7 @@ class PibotAccessibilityService : AccessibilityService() {
 
   private fun dispatchPathGesture(path: Path, durationMs: Long, x: Float, y: Float): Boolean {
     if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N) return false
-    // Pi Bot's own bar may lie over the target: the touch goes through it, not onto Stop.
+    // 心腹的 own bar may lie over the target: the touch goes through it, not onto Stop.
     val bar = overlay?.takeIf { it.covers(x, y) } ?: return dispatchStroke(path, durationMs)
     bar.setPassThrough(true)
     return try {

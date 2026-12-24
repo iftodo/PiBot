@@ -8,7 +8,7 @@ import { execCapture } from "./platform.ts";
 import type { ProcessRecord } from "./types.ts";
 
 const bundleName = "Pi Bot.app";
-const executableInBundle = join("Contents", "MacOS", "Pi Bot");
+const executableInBundle = join("Contents", "MacOS", "心腹");
 const psEnvironment = { PATH: "/usr/bin:/bin", LC_ALL: "C" };
 
 export async function canonicalMacPath(path: string): Promise<string> {

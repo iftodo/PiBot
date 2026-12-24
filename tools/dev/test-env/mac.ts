@@ -39,11 +39,11 @@ export function createMacAdapter(): PlatformAdapter {
     appDir: string,
     sourceKind = "app-bundle",
   ): StagedApp => {
-    const stagedRoot = posix.join(appDir, "Pi Bot.app");
+    const stagedRoot = posix.join(appDir, "心腹.app");
     const resourcesDir = posix.join(stagedRoot, "Contents", "Resources");
     return {
       stagedRoot,
-      executable: posix.join(stagedRoot, "Contents", "MacOS", "Pi Bot"),
+      executable: posix.join(stagedRoot, "Contents", "MacOS", "心腹"),
       resourcesDir,
       helperNode: posix.join(resourcesDir, "bin", "node"),
       nativeHostEntry: posix.join(
@@ -88,20 +88,20 @@ export function createMacAdapter(): PlatformAdapter {
         return { kind: "dmg", resolvedPath };
       }
       if (resolvedPath.endsWith(".app") && (await isDirectory(resolvedPath))) {
-        const exe = posix.join(resolvedPath, "Contents", "MacOS", "Pi Bot");
+        const exe = posix.join(resolvedPath, "Contents", "MacOS", "心腹");
         if (!(await isExecutableFile(exe))) {
           throw new Error(`Expected macOS app executable at "${exe}"`);
         }
         return { kind: "app-bundle", resolvedPath };
       }
       if (await isDirectory(resolvedPath)) {
-        const nested = posix.join(resolvedPath, "Pi Bot.app");
+        const nested = posix.join(resolvedPath, "心腹.app");
         if (await isDirectory(nested)) {
           return { kind: "app-bundle", resolvedPath: nested };
         }
       }
       throw new Error(
-        `Unsupported macOS build path "${buildPath}". Pass a Pi Bot.app bundle, a directory containing Pi Bot.app (e.g. apps/desktop/dist/mac-arm64), or a .dmg image.`,
+        `Unsupported macOS build path "${buildPath}". Pass a 心腹.app bundle, a directory containing 心腹.app (e.g. apps/desktop/dist/mac-arm64), or a .dmg image.`,
       );
     },
 
@@ -139,9 +139,9 @@ export function createMacAdapter(): PlatformAdapter {
             );
           }
           attached = true;
-          const mountedApp = posix.join(mountPoint, "Pi Bot.app");
+          const mountedApp = posix.join(mountPoint, "心腹.app");
           if (!(await isDirectory(mountedApp))) {
-            throw new Error(`No "Pi Bot.app" found inside DMG "${described.resolvedPath}"`);
+            throw new Error(`No "心腹.app" found inside DMG "${described.resolvedPath}"`);
           }
           await dittoCopy(mountedApp);
         } finally {

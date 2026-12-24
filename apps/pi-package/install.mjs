@@ -98,7 +98,7 @@ export async function findInstalled(options = {}) {
       if (existsSync(path)) return path;
     }
     if (!options.anywhere) return undefined;
-    const found = await run("mdfind", ["kMDItemCFBundleIdentifier == 'app.pibot.desktop'"], {
+    const found = await run("mdfind", ["kMDItemCFBundleIdentifier == 'work.mofa.xinfu'"], {
       timeout: 10_000,
     });
     return found.stdout.split("\n").find((line) => line.endsWith(".app")) || undefined;

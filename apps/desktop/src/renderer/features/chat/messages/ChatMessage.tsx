@@ -422,7 +422,7 @@ export const ChatMessage = memo(function ChatMessage({
   );
   const streaming = message.status === "streaming" && showProgress;
   // Every private chat used to say "Pi is replying", whichever Bot was answering.
-  const speakerName = bot?.name ?? name ?? "Pi";
+  const speakerName = bot?.name ?? name ?? "心腹";
   const generating = generatingLabel ?? t("chat.generating", { name: speakerName });
   const generatingPhase = generatingLabel ?? t("chat.generatingPhase", { name: speakerName });
   const hasContent = !!message.content.trim();

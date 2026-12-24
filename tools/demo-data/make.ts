@@ -1,4 +1,4 @@
-// Prepares deterministic fake demo inputs and an isolated Pi Bot data directory for v0.1.0.
+// Prepares deterministic fake demo inputs and an isolated 心腹 data directory for v0.1.0.
 // Usage: node tools/demo-data/make.ts <empty-dir>
 import { mkdir, readdir, realpath, stat, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
@@ -17,7 +17,7 @@ function usage(): string {
     "  <dir>/codex-home/                         8 fake Codex rollout sessions + memories/MEMORY.md (CODEX_HOME)",
     "  <dir>/claude-config/                      6 fake Claude Code sessions + memory/*.md (CLAUDE_CONFIG_DIR)",
     "  <dir>/shop/                               fake TypeScript git repo (~shop) with README.md & AGENTS.md",
-    "  <dir>/pibot-data/                         isolated empty Pi Bot data directory (no hand-written SQLite)",
+    "  <dir>/pibot-data/                         isolated empty 心腹 data directory (no hand-written SQLite)",
     "  <dir>/manifest.json                       generated paths, counts and launch environment variables",
   ].join("\n");
 }
@@ -51,7 +51,7 @@ async function ensureEmptyTarget(rawDir: string): Promise<string> {
 export async function makeDemoData(rawDir: string) {
   const root = await ensureEmptyTarget(rawDir);
 
-  // Isolated Pi Bot data dir (0700). Never writes SQLite directly — Pi Bot initializes it on launch.
+  // Isolated 心腹 data dir (0700). Never writes SQLite directly — 心腹 initializes it on launch.
   const pibotDataDir = join(root, "pibot-data");
   await mkdir(pibotDataDir, { recursive: true, mode: 0o700 });
 

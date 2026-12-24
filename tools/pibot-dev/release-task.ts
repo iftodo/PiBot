@@ -183,7 +183,7 @@ export async function finish(task: TaskRecord, options: { signal?: AbortSignal }
         baseOid: changes.baseOid,
         startOid: git(task.worktree, "rev-parse", "HEAD"),
         treeOid: git(task.worktree, "write-tree"),
-        message: `${task.task}: reviewed Pi Bot task`,
+        message: `${task.task}: reviewed 心腹 task`,
       };
       persist(task, state);
     }

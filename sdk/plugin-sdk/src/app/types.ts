@@ -136,7 +136,7 @@ export const PiBotPluginManifestSchema = z.strictObject({
 
 /**
  * User-facing text in plugin.json `userConfig` (title, description, option labels): a plain string,
- * "中文 / English", or `{ "zh": …, "en": … }`. Pi Bot shows the reader's language either way.
+ * "中文 / English", or `{ "zh": …, "en": … }`. 心腹 shows the reader's language either way.
  */
 export const PluginTextSchema = z.union([
   z.string().max(4096),
@@ -164,7 +164,7 @@ export const ClaudePluginUserConfigFieldSchema = z
 
 /**
  * One stored string for either form. A localized object becomes "中文 / English", the form older
- * Pi Bot versions and existing packages already use, so stored settings keep one shape.
+ * 心腹 versions and existing packages already use, so stored settings keep one shape.
  */
 export function pluginText(value: unknown): string | undefined {
   if (typeof value === "string") return value;

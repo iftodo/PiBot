@@ -112,7 +112,7 @@
 							</dict>
 						</dict>
 						<key>string</key>
-						<string>pibot-mobile://sms-code?code=￼</string>
+						<string>xinfu://sms-code?code=￼</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>

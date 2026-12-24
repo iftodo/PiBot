@@ -60,7 +60,7 @@ export function autostartFile(executable: string, args: readonly string[] = []):
   return [
     "[Desktop Entry]",
     "Type=Application",
-    "Name=Pi Bot",
+    "Name=心腹",
     `Exec=${[executable, ...args].map(quote).join(" ")}`,
     "Terminal=false",
     "X-GNOME-Autostart-enabled=true",

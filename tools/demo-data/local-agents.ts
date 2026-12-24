@@ -367,7 +367,7 @@ export async function generateLocalAgentFixtures(
     const updatedAt = addSeconds(startIso, offsetSec);
     const jsonl = `${rows.map((row) => JSON.stringify(row)).join("\n")}\n`;
     await writeFile(rolloutPath, jsonl, "utf8");
-    // Historical mtime (> 2 min old) so Pi Bot's IN_PROGRESS_MS check never flags source_in_use.
+    // Historical mtime (> 2 min old) so 心腹的 IN_PROGRESS_MS check never flags source_in_use.
     const mtime = new Date(updatedAt);
     await utimes(rolloutPath, mtime, mtime);
 
@@ -421,7 +421,7 @@ export async function generateLocalAgentFixtures(
 
     const updatedAt = addSeconds(session.isoStart, offsetSec);
     await writeFile(filePath, `${rows.map((row) => JSON.stringify(row)).join("\n")}\n`, "utf8");
-    // Historical mtime (> 2 min old) so Pi Bot lists these as completed sessions ready to import.
+    // Historical mtime (> 2 min old) so 心腹 lists these as completed sessions ready to import.
     const mtime = new Date(updatedAt);
     await utimes(filePath, mtime, mtime);
   }

@@ -4,7 +4,7 @@ const settings = {
   enabled: false,
   relay: "official",
   relayUrl: null,
-  desktopName: "Pi Bot",
+  desktopName: "心腹",
   keepAwake: false,
   direct: { mode: "lan", stunUrl: "stun:stun.cloudflare.com:3478" },
   lanDiscovery: true,
@@ -192,7 +192,7 @@ export const remoteMethodCases = {
     params: undefined,
     result: {
       desktopId: id,
-      desktopName: "Pi Bot",
+      desktopName: "心腹",
       deviceId: id,
       deviceName: "Phone",
       direct: settings.direct,

@@ -228,13 +228,13 @@ function conditionalEnd(seed, groupId) {
   };
 }
 
-// Pi Bot violet-indigo icon color across the set.
+// 心腹 violet-indigo icon color across the set.
 const ICON_COLOR = -1263359489;
 
 const SHORTCUTS = [
   {
-    name: "Pi Bot Send Message",
-    plist: "pi-bot-send-message.shortcut.plist",
+    name: "心腹 Send Message",
+    plist: "xinfu-send-message.shortcut.plist",
     glyph: 59761,
     build() {
       const dict = parseJsonAction("send_message");
@@ -259,8 +259,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Open App",
-    plist: "pi-bot-open-app.shortcut.plist",
+    name: "心腹 Open App",
+    plist: "xinfu-open-app.shortcut.plist",
     glyph: 59656,
     build() {
       const dict = parseJsonAction("open_app");
@@ -280,8 +280,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Add Reminder",
-    plist: "pi-bot-add-reminder.shortcut.plist",
+    name: "心腹 Add Reminder",
+    plist: "xinfu-add-reminder.shortcut.plist",
     glyph: 59722,
     build() {
       const dict = parseJsonAction("create_reminder");
@@ -323,8 +323,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Add Event",
-    plist: "pi-bot-add-event.shortcut.plist",
+    name: "心腹 Add Event",
+    plist: "xinfu-add-event.shortcut.plist",
     glyph: 59718,
     build() {
       const dict = parseJsonAction("create_calendar_event");
@@ -357,8 +357,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Music",
-    plist: "pi-bot-music.shortcut.plist",
+    name: "心腹 Music",
+    plist: "xinfu-music.shortcut.plist",
     glyph: 59789,
     build() {
       const dict = parseJsonAction("media_playback");
@@ -421,8 +421,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Open URL",
-    plist: "pi-bot-open-url.shortcut.plist",
+    name: "心腹 Open URL",
+    plist: "xinfu-open-url.shortcut.plist",
     glyph: 59803,
     build() {
       const dict = parseJsonAction("open_url");
@@ -450,8 +450,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Set Alarm",
-    plist: "pi-bot-set-alarm.shortcut.plist",
+    name: "心腹 Set Alarm",
+    plist: "xinfu-set-alarm.shortcut.plist",
     glyph: 59721,
     build() {
       const dict = parseJsonAction("set_alarm");
@@ -493,8 +493,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Set Timer",
-    plist: "pi-bot-set-timer.shortcut.plist",
+    name: "心腹 Set Timer",
+    plist: "xinfu-set-timer.shortcut.plist",
     glyph: 59842,
     build() {
       const dict = parseJsonAction("set_timer");
@@ -520,8 +520,8 @@ const SHORTCUTS = [
     },
   },
   {
-    name: "Pi Bot Do Not Disturb",
-    plist: "pi-bot-set-dnd.shortcut.plist",
+    name: "心腹 Do Not Disturb",
+    plist: "xinfu-set-dnd.shortcut.plist",
     glyph: 59792,
     build() {
       const dict = parseJsonAction("set_dnd");

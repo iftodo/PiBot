@@ -3,7 +3,7 @@ import { join } from "node:path";
 import type { TaskRecord } from "./state.ts";
 
 /*
- * A turn can end while a check it started still runs in the background; Pi Bot then opens
+ * A turn can end while a check it started still runs in the background; 心腹 then opens
  * one more run in the same topic when that command ends.
  * Nothing of the running app is read: the only signal is the task note that automatic run writes.
  * Reading the live pibot.db from another process crashed the background process (SIGBUS,

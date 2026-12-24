@@ -8,8 +8,10 @@ import type { WindowInfo } from "../core/types.ts";
  * (bundle id / exe name / app name) or the display name.
  */
 const NEVER = [
-  // 心腹
+  // 心腹（work.mofa.xinfu；旧版 app.pibot.desktop 一并屏蔽）
+  "work.mofa.xinfu",
   "app.pibot.desktop",
+  "xinfu",
   "pi bot",
   "pi bot.exe",
   "pibot",

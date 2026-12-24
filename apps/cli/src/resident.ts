@@ -160,7 +160,7 @@ async function serve(dataDir: string, name?: string, container = false) {
     const current = await brain.client.call("remote.settings.get", undefined);
     await updateRemote(
       brain,
-      name ?? (current.desktopName === "Pi Bot" ? hostname().slice(0, 80) : undefined),
+      name ?? (current.desktopName === "心腹" ? hostname().slice(0, 80) : undefined),
     );
     async function handle(request: ControlRequest) {
       stopping.signal.throwIfAborted();

@@ -263,7 +263,7 @@ function printHelp() {
       "  --template <en|zh|mixed> Message template (default: en)",
       "  --delay-ms <ms>          Wait before injecting the SMS (default: 0)",
       "  --check-inbox            Verify synthetic metadata row arrived in emulator inbox",
-      "  --data-dir <path>        Optional local test Pi Bot data dir to check background status",
+      "  --data-dir <path>        Optional local test 心腹 data dir to check background status",
       "  --json                   Print structured JSON output",
       "  -h, --help               Show this help",
     ].join("\n"),
@@ -327,7 +327,7 @@ if (values["data-dir"]) {
     ok: running,
     detail: running
       ? `found background descriptor in ${values["data-dir"]}`
-      : `no background descriptor at ${descriptor} (start test Pi Bot with PIBOT_DATA_DIR set)`,
+      : `no background descriptor at ${descriptor} (start test 心腹 with PIBOT_DATA_DIR set)`,
   });
 }
 
@@ -359,7 +359,7 @@ if (dryRun) {
       console.error(
         `No running Android emulator found in \`adb devices\`.${physicalNote}\n` +
           "Start an Android Virtual Device (e.g. `emulator -avd <avd-name>`), verify it shows as `emulator-* device` in `adb devices`, " +
-          "open the paired Pi Bot Android app with SMS verification codes enabled, and re-run `pnpm test:android-sms`.\n" +
+          "open the paired 心腹 Android app with SMS verification codes enabled, and re-run `pnpm test:android-sms`.\n" +
           "Tip: pass `--dry-run` to validate the contract checks without an emulator.",
       );
       process.exit(1);
@@ -437,8 +437,8 @@ const report = {
   checks,
   nextSteps: dryRun
     ? [
-        "Start an Android emulator (`emulator -avd <name>`) and install the paired Pi Bot Android build.",
-        "Enable SMS verification codes in Pi Bot Android Settings › Phone data.",
+        "Start an Android emulator (`emulator -avd <name>`) and install the paired 心腹 Android build.",
+        "Enable SMS verification codes in 心腹 Android Settings › Phone data.",
         "Trigger `phone_sms_code` from a Bot (or pair with `--delay-ms 3000`) and run `pnpm test:android-sms --check-inbox`.",
         "Confirm the Bot receives only the exact 6-digit code and `senderLast4`, with no SMS text logged or stored.",
       ]
@@ -458,7 +458,7 @@ if (values.json) {
     `android-sms-smoke (${report.mode}): ${checks.filter((c) => c.ok).length}/${checks.length} checks passed (synthetic code: ${code}, senderLast4: ${report.senderLast4 ?? "null"})`,
   );
   if (injected) {
-    console.log("Verify in Pi Bot:");
+    console.log("Verify in 心腹:");
     for (const step of report.nextSteps) console.log(`  - ${step}`);
   }
 }

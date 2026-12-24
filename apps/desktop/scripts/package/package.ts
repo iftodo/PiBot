@@ -30,7 +30,7 @@ const args = process.argv.slice(2);
 const UPDATE_FEED_URL = "https://xinfu.mofa.work/updates/";
 if (args.includes("--help")) {
   console.info(
-    "pnpm package [--mac|--win|--linux|--all] [--x64] [--arm64] [--dir|--dmg] [--release|--test] [--plan]\n--all selects all three platforms and both architectures. Default: test, host platform/architecture. Release output: dist/release/<platform>-<arch>. No publishing or app restart.\nSet PIBOT_DEVTOOLS=1 before pnpm package to include Development > Developer Tools in the packaged app. Set PIBOT_LOCAL_GMAIL=1 only for a private local build that includes the unshipped Gmail code. This does not open a remote debugging port.\nmacOS signing: PIBOT_SIGN_IDENTITY=adhoc for ad-hoc, a certificate SHA-1 or exact name to require that certificate; unset picks an Apple Development, then the local Pi Bot Dev certificate.\nmacOS notarization (--release only): set APPLE_API_KEY (path to the .p8), APPLE_API_KEY_ID and APPLE_API_ISSUER, or APPLE_ID, APPLE_APP_SPECIFIC_PASSWORD and APPLE_TEAM_ID, or APPLE_KEYCHAIN_PROFILE, with a Developer ID Application certificate in the keychain. Check afterwards: pnpm release:verify-mac.",
+    "pnpm package [--mac|--win|--linux|--all] [--x64] [--arm64] [--dir|--dmg] [--release|--test] [--plan]\n--all selects all three platforms and both architectures. Default: test, host platform/architecture. Release output: dist/release/<platform>-<arch>. No publishing or app restart.\nSet PIBOT_DEVTOOLS=1 before pnpm package to include Development > Developer Tools in the packaged app. Set PIBOT_LOCAL_GMAIL=1 only for a private local build that includes the unshipped Gmail code. This does not open a remote debugging port.\nmacOS signing: PIBOT_SIGN_IDENTITY=adhoc for ad-hoc, a certificate SHA-1 or exact name to require that certificate; unset picks an Apple Development, then the local 心腹 Dev certificate.\nmacOS notarization (--release only): set APPLE_API_KEY (path to the .p8), APPLE_API_KEY_ID and APPLE_API_ISSUER, or APPLE_ID, APPLE_APP_SPECIFIC_PASSWORD and APPLE_TEAM_ID, or APPLE_KEYCHAIN_PROFILE, with a Developer ID Application certificate in the keychain. Check afterwards: pnpm release:verify-mac.",
   );
 } else {
   const jobs = packageOptions(args);
@@ -38,7 +38,7 @@ if (args.includes("--help")) {
   else await packageTargets(jobs);
 }
 async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
-  // Option a: refuse to package while any code path still runs Pi Bot as Node.
+  // Option a: refuse to package while any code path still runs 心腹 as Node.
   const runAsNode = runAsNodeProblems();
   if (runAsNode.length)
     throw new Error(`ELECTRON_RUN_AS_NODE is still set:\n${runAsNode.join("\n")}`);
@@ -103,7 +103,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
     });
     // An Apple Development certificate (free Personal Team in Xcode) carries a Team ID, so the
     // keychain recognises every rebuild and stops asking for the login password; the self-signed
-    // "Pi Bot Dev" has none, so macOS partitions keychain access per build hash.
+    // "心腹 Dev" has none, so macOS partitions keychain access per build hash.
     const valid = (name: string) =>
       new RegExp(`^\\s*\\d+\\)\\s+([\\dA-Fa-f]{40})\\s+"(${name})"(?:\\s|$)`, "m").exec(stdout);
     const requested = process.env.PIBOT_SIGN_IDENTITY?.trim();
@@ -134,7 +134,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
       identityName = developerId[2];
     } else {
       const apple = valid('Apple Development: [^"]+');
-      const local = valid("Pi Bot Dev");
+      const local = valid("心腹 Dev");
       identity = (apple ?? local)?.[1];
       identityName = (apple ?? local)?.[2];
     }
@@ -180,7 +180,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
       files: packageFiles(job.platform, job.arch),
       // Child entries and their dependencies run on the helper Node.
       asarUnpack: [...BASE_ASAR_UNPACK, ...childNodeUnpack(projectDir)],
-      artifactName: `PiBot-\${version}-\${os}-\${arch}${release ? "" : "-test"}.\${ext}`,
+      artifactName: `xinfu-\${version}-\${os}-\${arch}${release ? "" : "-test"}.\${ext}`,
       extraMetadata: {
         ...(job.platform === "win" ? { name: "pi-bot" } : {}),
         pibotBuildMode: job.mode,
@@ -190,7 +190,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
             extendInfo: {
               PiBotBuildMode: job.mode,
               NSAppleEventsUsageDescription:
-                "Pi Bot controls other apps only when a Bot operates the computer or uses a connection you enabled.",
+                "心腹 controls other apps only when a Bot operates the computer or uses a connection you enabled.",
             },
             identity,
             hardenedRuntime: true,
@@ -224,7 +224,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
       },
       afterSign: async ({ appOutDir }) => {
         if (job.platform === "mac") {
-          const app = join(appOutDir, "Pi Bot.app");
+          const app = join(appOutDir, "心腹.app");
           // Its own identifier and entitlements; then the bundle seal below covers it again.
           if (!developerId) await signNodeHelper(app, identity ?? "-", projectDir);
           if (developerId) console.info(`Signed and notarized ${app} with ${identityName}.`);
