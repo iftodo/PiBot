@@ -62,7 +62,7 @@ Download: <https://pibot.space> · Source: <https://github.com/pibotspace/PiBot>
 
 ## Privacy
 
-`/pibot` only asks your operating system to open a `pibot://open` link. 心腹 accepts no data
+`/pibot` only asks your operating system to open a `xinfu://open` link. 心腹 accepts no data
 through that link, so nothing about your pi session, folder or files is passed on.
 
 Installing talks only to pibot.space: it reads the release manifest (`/updates/stable.json`), the

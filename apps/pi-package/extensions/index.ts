@@ -2,7 +2,7 @@
  * pibot-desktop: installs 心腹 (https://xinfu.mofa.work) with `pi install npm:pibot-desktop` and
  * opens it from pi with `/pibot`.
  *
- * Opening only asks the operating system to open a `pibot://open` link, which brings 心腹's
+ * Opening only asks the operating system to open a `xinfu://open` link, which brings 心腹's
  * window to the front. 心腹 accepts no data through that link, so nothing about this pi session,
  * its folder or its files is passed on. Installing (`../install.mjs`) downloads the app from
  * xinfu.mofa.work and checks it against the published SHA-512; nothing else goes over the network.
@@ -52,12 +52,12 @@ interface PiApi {
   ): Promise<ExecResult>;
 }
 
-const LINK = "pibot://open";
+const LINK = "xinfu://open";
 const DOWNLOAD = "https://xinfu.mofa.work";
 
 /**
  * How to open 心腹 on each system, or why it cannot be opened. Openers differ in how they fail
- * when nothing has registered `pibot://`: `open` and PowerShell (with -ErrorAction Stop) exit
+ * when nothing has registered `xinfu://`: `open` and PowerShell (with -ErrorAction Stop) exit
  * non-zero, but some Linux desktops hand an unknown scheme to the browser and report success, so
  * Linux asks the MIME database for a handler first.
  */

@@ -5,12 +5,12 @@ import { z } from "zod";
 import type { DesktopRegistrationSkipReason } from "./login-item-scope.ts";
 
 /**
- * `pibot://` links only bring Pi Bot's window to the front, e.g. from the subscription
+ * `xinfu://` links only bring Pi Bot's window to the front, e.g. from the subscription
  * sign-in page once the browser is done. Any web page can open such a link, so it carries no
  * command or data: only the known actions count and nothing from the URL reaches the window or
  * brain.
  */
-export const APP_URL_SCHEME = "pibot";
+export const APP_URL_SCHEME = "xinfu";
 const ACTIONS = new Set(["open", "signed-in", "import"]);
 
 const RoleImportQuery = z
@@ -56,5 +56,5 @@ export function registerAppUrlScheme(
   if (process.platform !== "win32") return;
   // Not fatal: the sign-in page still says it can be closed; only its "back to Pi Bot" link fails.
   if (!app.setAsDefaultProtocolClient(APP_URL_SCHEME))
-    logger.warn("pibot:// link registration unavailable");
+    logger.warn("xinfu:// link registration unavailable");
 }

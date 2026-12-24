@@ -683,7 +683,7 @@ export function dingtalkAdapter(config: DingTalkAdapterConfig = {}): ChannelAdap
                     btnOrientation: "0",
                     btns: message.buttons.flat().map((b) => ({
                       title: b.label,
-                      actionURL: `pibot://action?data=${encodeURIComponent(b.data)}`,
+                      actionURL: `xinfu://action?data=${encodeURIComponent(b.data)}`,
                     })),
                   },
                 }

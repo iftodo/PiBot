@@ -573,7 +573,7 @@ export async function startBackgroundOwner(options: {
     /* Only isolated file converters may have windows here. */
   };
   app.on("window-all-closed", windowsClosed);
-  // With no window open, macOS may hand a pibot:// link to this process instead of the GUI.
+  // With no window open, macOS may hand a xinfu:// link to this process instead of the GUI.
   const openUrl = (event: Electron.Event, url: string) => {
     event.preventDefault();
     if (!isAppUrl(url)) return;

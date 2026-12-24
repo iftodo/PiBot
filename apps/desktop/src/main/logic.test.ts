@@ -51,7 +51,7 @@ describe("external link allowlist", () => {
     "javascript:alert(1)",
     "data:text/html,x",
     "mailto:test@example.com",
-    "pibot://x",
+    "xinfu://x",
     "invalid",
     "https://user:secret@example.com/",
   ])("rejects %s", (url) => {

@@ -113,8 +113,8 @@ export async function findInstalled(options = {}) {
       const path = join(root, APP_NAME, `${APP_NAME}.exe`);
       if (existsSync(path)) return path;
     }
-    // Installed to a folder the person picked: the app registers pibot:// on first start.
-    const registered = await run("reg", ["query", "HKCU\\Software\\Classes\\pibot"], {
+    // Installed to a folder the person picked: the app registers xinfu:// on first start.
+    const registered = await run("reg", ["query", "HKCU\\Software\\Classes\\xinfu"], {
       timeout: 10_000,
     });
     return registered.code === 0 ? "registered" : undefined;
@@ -127,7 +127,7 @@ export async function findInstalled(options = {}) {
     ]) {
       if (existsSync(path)) return path;
     }
-    const handler = await run("xdg-mime", ["query", "default", "x-scheme-handler/pibot"], {
+    const handler = await run("xdg-mime", ["query", "default", "x-scheme-handler/xinfu"], {
       timeout: 10_000,
     });
     return handler.code === 0 && handler.stdout.trim() ? "registered" : undefined;
@@ -341,7 +341,7 @@ async function installLinux(appImage, version) {
   copyFileSync(appImage, staged);
   chmodSync(staged, 0o755);
   renameSync(staged, target);
-  // A menu entry that also claims pibot://, so /pibot and sign-in links reach the app. The name
+  // A menu entry that also claims xinfu://, so /pibot and sign-in links reach the app. The name
   // matches the one Electron registers for this executable.
   const apps = join(process.env.XDG_DATA_HOME || join(home(), ".local", "share"), "applications");
   mkdirSync(apps, { recursive: true });
@@ -354,11 +354,11 @@ async function installLinux(appImage, version) {
       `Exec=${desktopQuote(target)} %U`,
       "Terminal=false",
       "Categories=Utility;Development;",
-      "MimeType=x-scheme-handler/pibot;",
+      "MimeType=x-scheme-handler/xinfu;",
       "",
     ].join("\n"),
   );
-  await run("xdg-mime", ["default", "pi-bot.desktop", "x-scheme-handler/pibot"]);
+  await run("xdg-mime", ["default", "pi-bot.desktop", "x-scheme-handler/xinfu"]);
   await run("update-desktop-database", [apps]);
   return target;
 }
