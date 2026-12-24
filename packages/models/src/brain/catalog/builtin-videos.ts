@@ -291,7 +291,9 @@ export async function discoverBuiltinVideos(
   else headers.set("Authorization", `Bearer ${key}`);
   if (provider.id === "openrouter") {
     headers.set("HTTP-Referer", "https://pibot.space");
-    headers.set("X-Title", "心腹");
+    // undici 头值限 latin1（同 client-identity 的 x-opencode-client）：中文品牌名会让 openrouter
+    // 视频目录探测在发请求前就抛 TypeError，导致 fallback:false。
+    headers.set("X-Title", "XinFu");
   }
   const read = async () =>
     readCatalogJson(
