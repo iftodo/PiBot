@@ -61,7 +61,8 @@ export async function verifyMacPackage(
 ): Promise<void> {
   const signature = await verifySignature(application, signal);
   await verifyPackageFuses(application, mode);
-  verifyTargetBinary(join(application, "Contents", "MacOS", "心腹"), "darwin", arch);
+  // electron-builder names the inner executable after mac/productName (electron-builder.yml: 魔法棒).
+  verifyTargetBinary(join(application, "Contents", "MacOS", "魔法棒"), "darwin", arch);
   const resources = join(application, "Contents", "Resources");
   const daemon = join(resources, "cua-driver");
   accessSync(daemon, constants.X_OK);
@@ -153,7 +154,7 @@ export async function verifyMacPackage(
   }
   const plist = readFileSync(join(application, "Contents", "Info.plist"), "utf8");
   assert(plist.includes("work.mofa.mofabang"), "Wrong application ID");
-  assert(plist.includes("心腹"), "Wrong product name");
+  assert(plist.includes("魔法棒"), "Wrong product name");
   assert.match(plist, new RegExp(`<key>PiBotBuildMode</key>\\s*<string>${mode}</string>`));
   if (mode === "release")
     assert(plist.includes("<key>ElectronAsarIntegrity</key>"), "Missing ASAR integrity metadata");
