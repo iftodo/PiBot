@@ -179,6 +179,9 @@ jobs:
     # install step doesn't dominate the job.
     env:
       NPM_CONFIG_REGISTRY: https://registry.npmmirror.com
+      # The direct route to github release assets from this box times out; the mirror serves the
+      # electron binary at ~100 MB/s (verified 2026-12-25), which pnpm's postinstall needs.
+      ELECTRON_MIRROR: https://registry.npmmirror.com/-/binary/electron/
     steps:
       - uses: actions/checkout@v4
       # Node first: our self-hosted image has no system node on PATH, and pnpm's self-installer
