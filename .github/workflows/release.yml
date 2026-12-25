@@ -171,8 +171,14 @@ jobs:
     name: Pre-release check
     needs: prepare
     if: needs.prepare.outputs.npm_only != 'true'
-    runs-on: ubuntu-latest
+    # Hosted ubuntu-latest kept getting shut down ~7 min into `pnpm check` (OOM/preemption on the
+    # 95-file vitest run). Route to our own box via the repo variable when it is registered.
+    runs-on: ${{ vars.CHECK_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 45
+    # Our self-hosted box sits behind a slow direct route to npm/nodejs.org; mirror both so the
+    # install step doesn't dominate the job.
+    env:
+      NPM_CONFIG_REGISTRY: https://registry.npmmirror.com
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -802,6 +808,29 @@ jobs:
               FLAGS+=(--draft)
             fi
             gh release create "$TAG" release-assets/* "${FLAGS[@]}"
+          fi
+      # The private fork's GitHub releases are not anonymously downloadable, and the runtime fetches
+      # installer + work-location archives from our own origin (see packages/execution/src/work-locations/install.ts).
+      # Push the same bytes to xinfu.mofa.work so desktop/mobile resolve them without GitHub credentials.
+      - name: Deploy release assets & feeds to xinfu.mofa.work
+        env:
+          FOLDER: ${{ needs.prepare.outputs.download_folder }}
+          ORIGIN_HOST: ${{ vars.XINFU_ORIGIN_HOST }}
+          ORIGIN_USER: ${{ vars.XINFU_ORIGIN_USER }}
+          SSH_KEY_B64: ${{ secrets.XINFU_ORIGIN_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          [ -n "$ORIGIN_HOST" ] || { echo "XINFU_ORIGIN_HOST unset; skip origin deploy"; exit 0; }
+          install -d -m 700 ~/.ssh/xinfu-origin
+          printf '%s' "$SSH_KEY_B64" | base64 -d > ~/.ssh/xinfu-origin/id_ed25519
+          chmod 600 ~/.ssh/xinfu-origin/id_ed25519
+          SSH="ssh -i ~/.ssh/xinfu-origin/id_ed25519 -o StrictHostKeyChecking=accept-new"
+          "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'install -d /var/www/xinfu/downloads/"$FOLDER" /var/www/xinfu/updates/rc'
+          tar -C release-assets -czf - . | "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'tar -C /var/www/xinfu/downloads/'"$FOLDER"' -xzf -'
+          if [ -d release-stage/updates/rc ]; then
+            tar -C release-stage/updates/rc -czf - . | "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'tar -C /var/www/xinfu/updates/rc -xzf -'
+            # Mobile reads the fixed production feed path regardless of channel; point it at this RC apk.
+            [ -f release-stage/updates/rc/android.json ] && cp release-stage/updates/rc/android.json /tmp/xinfu-android.json && "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'cat > /var/www/xinfu/updates/android.json' < /tmp/xinfu-android.json
           fi
       - uses: actions/upload-artifact@v4
         with:
