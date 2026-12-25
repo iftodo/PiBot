@@ -199,8 +199,8 @@ async function packageTarget(
       await writeFile(
         wrapper,
         target.platform === "win32"
-          ? '@echo off\r\nset "PIBOT_RUNNER_FIXTURE=1"\r\n"%~dp0pibot.exe" --pibot-internal runner-fixture %*\r\n'
-          : '#!/bin/sh\nset -eu\nbase=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)\nPIBOT_RUNNER_FIXTURE=1 exec "$base/pibot" --pibot-internal runner-fixture "$@"\n',
+          ? '@echo off\r\nset "PIBOT_RUNNER_FIXTURE=1"\r\n"%~dp0mofabang.exe" --pibot-internal runner-fixture %*\r\n'
+          : '#!/bin/sh\nset -eu\nbase=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)\nPIBOT_RUNNER_FIXTURE=1 exec "$base/mofabang" --pibot-internal runner-fixture "$@"\n',
       );
       if (target.platform !== "win32") await chmod(wrapper, 0o755);
     }
@@ -253,8 +253,8 @@ for (const target of options.targets) {
       version,
       repo,
       makensis: options.makensis,
-      // Single executable: the installer checks for and launches pibot.exe, not the old pibot.cmd.
-      executable: "pibot.exe",
+      // Single executable: the installer checks for and launches mofabang.exe, not the old pibot.cmd.
+      executable: "mofabang.exe",
     });
   else if (target.platform === "linux")
     await buildLinuxInstallers({

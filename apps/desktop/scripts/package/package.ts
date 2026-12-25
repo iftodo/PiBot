@@ -224,7 +224,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
       },
       afterSign: async ({ appOutDir }) => {
         if (job.platform === "mac") {
-          const app = join(appOutDir, "心腹.app");
+          const app = join(appOutDir, "魔法棒.app");
           // Its own identifier and entitlements; then the bundle seal below covers it again.
           if (!developerId) await signNodeHelper(app, identity ?? "-", projectDir);
           if (developerId) console.info(`Signed and notarized ${app} with ${identityName}.`);

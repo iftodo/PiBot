@@ -336,7 +336,7 @@ export async function verifyMacPackage(
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const application = process.argv[2];
-  if (!application) throw new Error("Usage: node scripts/verify-mac-package.ts <心腹.app>");
+  if (!application) throw new Error("Usage: node scripts/verify-mac-package.ts <魔法棒.app>");
   await verifyMacPackage(
     resolve(application),
     undefined,

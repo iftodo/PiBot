@@ -8,7 +8,7 @@ import { promisify } from "node:util";
 import { bridgeRequirements } from "./mac-bridge.ts";
 
 const run = promisify(execFile);
-const APP = "心腹.app";
+const APP = "魔法棒.app";
 
 interface Check {
   target: string;
