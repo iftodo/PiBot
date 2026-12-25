@@ -18,6 +18,7 @@ import {
   createReadStream,
   existsSync,
   mkdirSync,
+  readdirSync,
   readFileSync,
   statSync,
   writeFileSync,
@@ -273,6 +274,17 @@ for (const [button, arch, label] of runnerMacVariants) {
     }
   }
 }
+// The phone and desktop both fetch the runner archives by digest from our own origin: publish them
+// next to the installers so a private fork's GitHub releases stay out of the runtime path.
+const workLocationDir = join(root, "release-location");
+if (existsSync(workLocationDir)) {
+  for (const entry of readdirSync(workLocationDir)) {
+    if (!entry.endsWith(".tar.gz")) continue;
+    // The pin step already verified each archive against its recorded sha256 and size.
+    uploads.set(entry, join(workLocationDir, entry));
+  }
+}
+
 const runners = [];
 for (const [button, path, name, label] of runnerFiles) {
   if (!existsSync(path)) {
