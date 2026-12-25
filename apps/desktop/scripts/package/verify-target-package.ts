@@ -60,7 +60,8 @@ export async function verifyTargetPackage(
   ])
     assert(files.has(`/${name}`), `Missing entry: ${name}`);
   const win = platform === "win32";
-  assert(existsSync(join(directory, win ? "Pi Bot.exe" : "pi-bot")), "Missing target executable");
+  // Win exe 名跟 electron-builder.yml productName（心腹）；Linux 用 linux.executableName=pi-bot。
+  assert(existsSync(join(directory, win ? "心腹.exe" : "pi-bot")), "Missing target executable");
   verifyTargetBinary(packagedElectron(directory, platform), platform, arch);
   if (!win) {
     assert(files.has("/out/main/linux-sandbox-check.js"), "Missing Linux sandbox gate");
