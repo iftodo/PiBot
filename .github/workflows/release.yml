@@ -181,11 +181,13 @@ jobs:
       NPM_CONFIG_REGISTRY: https://registry.npmmirror.com
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      # Node first: our self-hosted image has no system node on PATH, and pnpm's self-installer
+      # spawns `node install.js` from the worker shell.
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
           cache: pnpm
+      - uses: pnpm/action-setup@v4
       - run: pnpm check
 
   build-work-location:
