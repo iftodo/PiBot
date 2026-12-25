@@ -838,12 +838,13 @@ jobs:
           printf '%s' "$SSH_KEY_B64" | base64 -d > ~/.ssh/xinfu-origin/id_ed25519
           chmod 600 ~/.ssh/xinfu-origin/id_ed25519
           SSH="ssh -i ~/.ssh/xinfu-origin/id_ed25519 -o StrictHostKeyChecking=accept-new"
-          "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'install -d /var/www/xinfu/downloads/"$FOLDER" /var/www/xinfu/updates/rc'
-          tar -C release-assets -czf - . | "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'tar -C /var/www/xinfu/downloads/'"$FOLDER"' -xzf -'
+          # $SSH must stay unquoted: it is a multi-word command prefix, quoting collapses it to one argv[0].
+          $SSH "$ORIGIN_USER@$ORIGIN_HOST" 'install -d /var/www/xinfu/downloads/"$FOLDER" /var/www/xinfu/updates/rc'
+          tar -C release-assets -czf - . | $SSH "$ORIGIN_USER@$ORIGIN_HOST" 'tar -C /var/www/xinfu/downloads/'"$FOLDER"' -xzf -'
           if [ -d release-stage/updates/rc ]; then
-            tar -C release-stage/updates/rc -czf - . | "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'tar -C /var/www/xinfu/updates/rc -xzf -'
+            tar -C release-stage/updates/rc -czf - . | $SSH "$ORIGIN_USER@$ORIGIN_HOST" 'tar -C /var/www/xinfu/updates/rc -xzf -'
             # Mobile reads the fixed production feed path regardless of channel; point it at this RC apk.
-            [ -f release-stage/updates/rc/android.json ] && cp release-stage/updates/rc/android.json /tmp/xinfu-android.json && "$SSH" "$ORIGIN_USER@$ORIGIN_HOST" 'cat > /var/www/xinfu/updates/android.json' < /tmp/xinfu-android.json
+            [ -f release-stage/updates/rc/android.json ] && cp release-stage/updates/rc/android.json /tmp/xinfu-android.json && $SSH "$ORIGIN_USER@$ORIGIN_HOST" 'cat > /var/www/xinfu/updates/android.json' < /tmp/xinfu-android.json
           fi
       - uses: actions/upload-artifact@v4
         with:
