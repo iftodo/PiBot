@@ -183,10 +183,11 @@ jobs:
       - uses: actions/checkout@v4
       # Node first: our self-hosted image has no system node on PATH, and pnpm's self-installer
       # spawns `node install.js` from the worker shell.
+      # No cache:pnn here: setup-node invokes pnpm to hash the lockfile, and our self-hosted image
+      # installs pnpm in the next step.
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-          cache: pnpm
       # pnpm/action-setup@v4 leans on corepack on this image and dies without putting pnpm on PATH;
       # install it directly from the packageManager field instead (NPM_CONFIG_REGISTRY applies).
       - name: Install pnpm
