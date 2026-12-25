@@ -265,7 +265,7 @@ export async function discoverWslLocations(host: LocationHost, signal: AbortSign
   }
 }
 
-/** The only SSH file 心腹 reads for discovery. OpenSSH handles the rest itself. */
+/** The only SSH file Mofabang reads for discovery. OpenSSH handles the rest itself. */
 export async function discoverSshLocations(host: LocationHost) {
   const path = join(host.userHome, ".ssh", "config");
   const info = await lstat(path).catch(() => undefined);

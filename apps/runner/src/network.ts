@@ -117,7 +117,7 @@ export function createRunnerNetwork(options: {
   let current: Port | undefined;
   let pendingCleanup: (() => Promise<void>) | undefined;
   let revocation: Promise<void> | undefined;
-  // `pibot runner status` reports these so a person can tell a paired-but-offline runner from a
+  // `mofabang runner status` reports these so a person can tell a paired-but-offline runner from a
   // connected one, and when the desktop last reached it, without reading the log files.
   let connection: RunnerConnection = "connecting";
   let lastSeenAt: string | undefined;

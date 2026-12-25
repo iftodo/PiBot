@@ -1,10 +1,10 @@
 import type { IsolationStatus } from "@pibot/execution";
 import { IsolationStatusSchema } from "@pibot/execution/isolation-probe";
-// The subpath keeps `pibot status` from loading the whole execution package at startup.
+// The subpath keeps `mofabang status` from loading the whole execution package at startup.
 import { linuxIsolationRemedy } from "@pibot/execution/isolation-remedy";
 
 /**
- * The runner's log and `pibot runner status` are the only evidence on a headless Linux
+ * The runner's log and `mofabang runner status` are the only evidence on a headless Linux
  * box, so one record must carry the cause and the fix. Fields stay flat scalars because the logger
  * only accepts them; both languages are kept because the operator and the log reader may differ.
  */

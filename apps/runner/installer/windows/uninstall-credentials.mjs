@@ -11,7 +11,7 @@ import { createHash } from "node:crypto";
 import { readFile, realpath } from "node:fs/promises";
 import { join } from "node:path";
 
-const SERVICE = "com.pibot.runner";
+const SERVICE = "work.mofa.mofabang.runner";
 const LEGACY_ACCOUNT = "device-seed-v1";
 const ACCOUNT_PATTERN = /^device-seed-v1(?:-[0-9a-f]{16})?$/u;
 const DELETE_TIMEOUT_MS = 10_000;

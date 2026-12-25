@@ -3,7 +3,7 @@ import { lstat, mkdir, unlink, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import { join } from "node:path";
 
-const LABEL = "com.pibot.runner.tray";
+const LABEL = "work.mofa.mofabang.runner.tray";
 const escapeXml = (value: string) =>
   value
     .replaceAll("&", "&amp;")

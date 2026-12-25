@@ -15,7 +15,7 @@ async function digest(path) {
   return hash.digest("hex");
 }
 
-const archiveName = (target, digest) => `PiBot-Work-Location-${release}-${target}-${digest}.tar.gz`;
+const archiveName = (target, digest) => `Mofabang-Work-Location-${release}-${target}-${digest}.tar.gz`;
 
 async function archiveEntry(file) {
   const { size } = await stat(file);

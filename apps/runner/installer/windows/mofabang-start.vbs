@@ -1,4 +1,4 @@
-' 心腹 Runner: start the tray when the user signs in, without a console window.
+' Mofabang Runner: start the tray when the user signs in, without a console window.
 '
 ' The Startup shortcut runs this file through wscript.exe. The install folder comes from the script's
 ' own location, so it still works when the user picks another install folder in the installer.
@@ -13,8 +13,8 @@ Set fs = CreateObject("Scripting.FileSystemObject")
 Set shell = CreateObject("WScript.Shell")
 folder = Left(WScript.ScriptFullName, InStrRev(WScript.ScriptFullName, "\"))
 command = Chr(34) & folder & "runtime\node.exe" & Chr(34) & " " & Chr(34) & folder & "app\dist\runner.js" & Chr(34) & " runner tray"
-If fs.FileExists(folder & "pibot-entry.txt") Then
-  entry = Trim(fs.OpenTextFile(folder & "pibot-entry.txt", 1).ReadAll)
+If fs.FileExists(folder & "mofabang-entry.txt") Then
+  entry = Trim(fs.OpenTextFile(folder & "mofabang-entry.txt", 1).ReadAll)
   Set pattern = New RegExp
   pattern.Pattern = "^[A-Za-z0-9._-]+\.exe$"
   pattern.IgnoreCase = True

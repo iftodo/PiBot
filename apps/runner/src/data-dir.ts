@@ -7,15 +7,15 @@ export function runnerDataDir(env: NodeJS.ProcessEnv = process.env, platform = p
   const override = env.PIBOT_DATA_DIR;
   if (override) return resolve(override);
   const home = homedir();
-  if (platform === "darwin") return join(home, "Library", "Application Support", "心腹工作位置");
+  if (platform === "darwin") return join(home, "Library", "Application Support", "Mofabang Runner");
   if (platform === "win32") {
     const local = env.LOCALAPPDATA;
-    if (local && isAbsolute(local)) return join(local, "心腹工作位置");
-    return join(home, "AppData", "Local", "心腹工作位置");
+    if (local && isAbsolute(local)) return join(local, "Mofabang Runner");
+    return join(home, "AppData", "Local", "Mofabang Runner");
   }
   const xdg = env.XDG_DATA_HOME;
-  if (xdg && isAbsolute(xdg)) return join(xdg, "xinfu-runner");
-  return join(home, ".local", "share", "xinfu-runner");
+  if (xdg && isAbsolute(xdg)) return join(xdg, "mofabang-runner");
+  return join(home, ".local", "share", "mofabang-runner");
 }
 
 export async function prepareRunnerDataDir(path: string) {

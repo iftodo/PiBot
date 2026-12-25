@@ -10,7 +10,7 @@ import { join } from "node:path";
  * command temp root and is outside that boundary.
  *
  * The name is derived from the data directory rather than the process id: a crashed predecessor
- * leaves its private `pibot-run-*` folders behind and this start must be able to find and remove
+ * leaves its private `mofabang-runner-*` folders behind and this start must be able to find and remove
  * them, while two runners with different data directories keep separate folders. The runner lock
  * admits one process per data directory, so removing the folder at startup cannot delete a live
  * runner's folders.
@@ -22,7 +22,7 @@ export async function prepareRunnerCommandTempDir(
     .update(await realpath(dataDir))
     .digest("hex")
     .slice(0, 16);
-  const path = join(tmpdir(), `pibot-runner-${identity}`);
+  const path = join(tmpdir(), `mofabang-runner-${identity}`);
   // Remove first: fs.rm unlinks a planted symlink instead of following it, and a leftover folder
   // from a crashed run may still hold files that make commands fail differently.
   await rm(path, { recursive: true, force: true });

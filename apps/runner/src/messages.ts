@@ -6,24 +6,24 @@ export const runnerLanguage = Intl.DateTimeFormat().resolvedOptions().locale.sta
 
 export const runnerMessages = {
   invalid_arguments: {
-    zh: "无法识别命令或参数。运行 pibot runner --help 查看用法。",
-    en: "The command or an option was not recognized. Run pibot runner --help.",
+    zh: "无法识别命令或参数。运行 mofabang runner --help 查看用法。",
+    en: "The command or an option was not recognized. Run mofabang runner --help.",
   },
   linux_only_command: {
-    zh: "这个命令只能在 Linux 上用。在 Mac 和 Windows 上，请直接打开 心腹工作位置，它会留在菜单栏或任务栏里。",
-    en: "This command is only for Linux. On Mac and Windows, open 心腹工作位置 and it stays in the menu bar or tray.",
+    zh: "这个命令只能在 Linux 上用。在 Mac 和 Windows 上，请直接打开 Mofabang Runner，它会留在菜单栏或任务栏里。",
+    en: "This command is only for Linux. On Mac and Windows, open Mofabang Runner and it stays in the menu bar or tray.",
   },
   runner_already_running: {
-    zh: "工作位置程序已经在运行。请查看任务栏或菜单栏，或运行 pibot runner status。",
-    en: "心腹工作位置 is already running. Check the tray, or run pibot runner status.",
+    zh: "工作位置程序已经在运行。请查看任务栏或菜单栏，或运行 mofabang runner status。",
+    en: "Mofabang Runner is already running. Check the tray, or run mofabang runner status.",
   },
   runner_lock_invalid: {
     zh: "无法确认哪个工作位置程序正在运行。请重启这台电脑后再试。",
-    en: "心腹工作位置 could not tell which copy is running. Restart this computer and try again.",
+    en: "Mofabang Runner could not tell which copy is running. Restart this computer and try again.",
   },
   runner_lock_recovery_busy: {
     zh: "另一个工作位置程序正在恢复。请稍候，再试一次。",
-    en: "Another copy of 心腹工作位置 is recovering. Wait a moment, then try again.",
+    en: "Another copy of Mofabang Runner is recovering. Wait a moment, then try again.",
   },
   container_data_dir_invalid: {
     zh: "请将私有数据卷挂载到 /data，目录须归容器运行用户所有。",
@@ -31,11 +31,11 @@ export const runnerMessages = {
   },
   container_volume_lock_required: {
     zh: "未取得数据卷的占用锁。请使用部署示例启动工作位置程序。",
-    en: "The data volume is not locked for 心腹工作位置. Start it with the deployment example.",
+    en: "The data volume is not locked for Mofabang Runner. Start it with the deployment example.",
   },
   passphrase_required: {
     zh: "需要口令才能保护或打开配对信息。请从终端运行工作位置程序并输入口令。",
-    en: "A passphrase is needed to protect or open the pairing details. Run 心腹工作位置 in a terminal to enter it.",
+    en: "A passphrase is needed to protect or open the pairing details. Run Mofabang Runner in a terminal to enter it.",
   },
   passphrase_invalid: {
     zh: "这次的口令打不开配对信息。请重试。如果忘了口令，请用新的数据目录启动，再重新配对。",
@@ -51,7 +51,7 @@ export const runnerMessages = {
   },
   system_credentials_failed: {
     zh: "打不开系统的安全凭据存储。请解锁电脑上的凭据存储，然后重新启动工作位置程序。",
-    en: "The system's protected credential store could not be opened. Unlock it and start 心腹工作位置 again.",
+    en: "The system's protected credential store could not be opened. Unlock it and start Mofabang Runner again.",
   },
   drain_incomplete: {
     zh: "有任务还没安全停止。请等任务结束后再试。",
@@ -67,7 +67,7 @@ export const runnerMessages = {
   },
   runner_already_paired: {
     zh: "这个工作位置已与一台电脑配对。若要更换，请先解除配对。",
-    en: "心腹工作位置 is already paired. Unpair before switching computers.",
+    en: "Mofabang Runner is already paired. Unpair before switching computers.",
   },
   runner_pair_failed: {
     zh: "配对未完成。请保持电脑上的配对页面开启，再用新的配对码试一次。",
@@ -75,7 +75,7 @@ export const runnerMessages = {
   },
   runner_pair_unreachable: {
     zh: "工作位置程序连不上设备所用的转发服务。请检查这台电脑能否上网，再试一次。",
-    en: "心腹工作位置 could not reach the service that links devices. Check this computer's internet connection and try again.",
+    en: "Mofabang Runner could not reach the service that links devices. Check this computer's internet connection and try again.",
   },
   invalid_relay: {
     zh: "设备连接地址无效。请输入以 wss:// 开头的地址，且不含登录信息，然后重试。",
@@ -87,47 +87,47 @@ export const runnerMessages = {
   },
   invalid_pairing: {
     zh: "工作位置程序无法识别这个配对码。请从电脑上重新复制完整的配对码。",
-    en: "心腹工作位置 could not read this pairing code. Copy the entire code from your computer again.",
+    en: "Mofabang Runner could not read this pairing code. Copy the entire code from your computer again.",
   },
   runner_start_failed: {
-    zh: "没能启动工作位置程序。请重新打开 心腹工作位置。",
-    en: "心腹工作位置 could not start. Open it again.",
+    zh: "没能启动工作位置程序。请重新打开 Mofabang Runner。",
+    en: "Mofabang Runner could not start. Open it again.",
   },
   runner_stop_failed: {
     zh: "工作位置程序还没有停止。请等正在运行的任务结束后，再点「退出」。",
-    en: "心腹工作位置 has yet to stop. Wait for running tasks to finish, then choose Quit again.",
+    en: "Mofabang Runner has yet to stop. Wait for running tasks to finish, then choose Quit again.",
   },
   runner_revoke_failed: {
     zh: "未能确认解除配对。请等正在运行的任务结束，再点「解除配对」。",
     en: "Unpairing could not be confirmed. Wait for running tasks to finish, then choose Unpair again.",
   },
   runner_login_failed: {
-    zh: "没能更改登录时启动的设置。请从安装好的 心腹工作位置 再试一次。",
-    en: "The start-at-login setting could not be changed. Try again from the installed 心腹工作位置.",
+    zh: "没能更改登录时启动的设置。请从安装好的 Mofabang Runner 再试一次。",
+    en: "The start-at-login setting could not be changed. Try again from the installed Mofabang Runner.",
   },
   runner_logs_failed: {
     zh: "打不开日志文件夹。请确认你已登录安装工作位置程序的系统账户，再试一次。",
-    en: "The log folder could not be opened. Sign in to the account that installed 心腹工作位置 and try again.",
+    en: "The log folder could not be opened. Sign in to the account that installed Mofabang Runner and try again.",
   },
   runner_control_failed: {
     zh: "操作未完成。请等正在运行的任务结束后再试。",
     en: "The operation did not finish. Wait for running tasks to finish and try again.",
   },
   runner_tray_unsupported: {
-    zh: "Linux 上没有工作位置程序菜单。请运行 pibot runner --help 查看可用命令。",
-    en: "The 心腹工作位置 tray is unavailable on Linux. Run pibot runner --help for available commands.",
+    zh: "Linux 上没有工作位置程序菜单。请运行 mofabang runner --help 查看可用命令。",
+    en: "The Mofabang Runner tray is unavailable on Linux. Run mofabang runner --help for available commands.",
   },
   unsafe_sandbox_environment: {
-    zh: "当前的启动配置可能暴露命令内容或允许写入受保护的文件夹。请从系统菜单重新打开已安装的 心腹工作位置。",
-    en: "The current launch settings could expose command text or allow writes to protected folders. Reopen the installed 心腹工作位置 from the system menu.",
+    zh: "当前的启动配置可能暴露命令内容或允许写入受保护的文件夹。请从系统菜单重新打开已安装的 Mofabang Runner。",
+    en: "The current launch settings could expose command text or allow writes to protected folders. Reopen the installed Mofabang Runner from the system menu.",
   },
   lifecycle_failed: {
     zh: "工作位置程序启动或关闭未完成。请重启这台电脑后再试。",
-    en: "心腹工作位置 could not finish starting or shutting down. Restart this computer and try again.",
+    en: "Mofabang Runner could not finish starting or shutting down. Restart this computer and try again.",
   },
   internal: {
-    zh: "工作位置程序遇到意外问题。请重新打开 心腹工作位置。",
-    en: "心腹工作位置 ran into a problem. Open it again.",
+    zh: "工作位置程序遇到意外问题。请重新打开 Mofabang Runner。",
+    en: "Mofabang Runner ran into a problem. Open it again.",
   },
 } satisfies Record<string, RunnerText>;
 

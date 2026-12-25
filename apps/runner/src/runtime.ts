@@ -191,7 +191,7 @@ export async function runRunner(options: {
     }
     const protectedRoots = [...mountedProtection];
     const workspaceProtection = options.stdio
-      ? [...protectedRoots, join(homedir(), ".pibot-runner", "work-locations")]
+      ? [...protectedRoots, join(homedir(), ".mofabang-runner", "work-locations")]
       : protectedRoots;
     const command: ExecOptions = {
       protectedRoots,

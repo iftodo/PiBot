@@ -7,8 +7,8 @@ import { prepareRunnerDataDir } from "./data-dir.ts";
 import { runnerInvocation } from "./linux-process.ts";
 import { acquireRunnerLock } from "./state.ts";
 
-const MARKER = "# Managed by 心腹 runner install-service\n";
-const UNIT = "pibot-runner.service";
+const MARKER = "# Managed by Mofabang Runner install-service\n";
+const UNIT = "mofabang-runner.service";
 
 // systemd expands percent specifiers even in quoted arguments; dollar expansion is disabled by colon.
 function quote(value: string) {
@@ -44,7 +44,7 @@ export async function configureLinuxService(options: {
   const directory = join(root, "systemd", "user");
   await mkdir(directory, { recursive: true, mode: 0o700 });
   const path = join(directory, UNIT);
-  const control = join(root, "pibot-runner", "service-control");
+  const control = join(root, "mofabang-runner", "service-control");
   await prepareRunnerDataDir(control);
   const claim = await acquireRunnerLock(control);
   try {
@@ -78,12 +78,12 @@ export async function configureLinuxService(options: {
     const body = [
       MARKER.trimEnd(),
       "[Unit]",
-      "Description=心腹工作位置",
+      "Description=Mofabang Runner (工作位置)",
       "After=network-online.target",
       "[Service]",
       "Type=simple",
       `ExecStart=:${[entry.executable, ...entry.prefix, "runner", "start", "--data-dir", options.dataDir, ...options.arguments].map(quote).join(" ")}`,
-      `EnvironmentFile=-${quote(join(root, "pibot-runner", "env"))}`,
+      `EnvironmentFile=-${quote(join(root, "mofabang-runner", "env"))}`,
       "Restart=on-failure",
       "RestartPreventExitStatus=78",
       "RestartSec=5",

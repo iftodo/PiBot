@@ -35,6 +35,7 @@ export type LocationAsset = z.infer<typeof bundle> & {
   target: z.infer<typeof target>;
 };
 const DOWNLOAD_HOSTS = new Set([
+  "xinfu.mofa.work",
   "github.com",
   "objects.githubusercontent.com",
   "release-assets.githubusercontent.com",
@@ -45,7 +46,7 @@ const DOWNLOAD_HOSTS = new Set([
 const guest = [
   "set -eu",
   "umask 077",
-  'base="$HOME/.pibot-runner"',
+  'base="$HOME/.mofabang-runner"',
   '[ ! -L "$base" ]',
   'mkdir -p "$base"',
   'base="$base/work-locations"',
@@ -76,10 +77,10 @@ const installScript =
     'verified "$stage/archive" "$archive"',
     'mkdir "$stage/payload"',
     'tar -xzf "$stage/archive" -C "$stage/payload"',
-    'verified "$stage/payload/pibot" "$executable"',
-    'chmod 700 "$stage/payload/pibot"',
+    'verified "$stage/payload/mofabang" "$executable"',
+    'chmod 700 "$stage/payload/mofabang"',
     // Publish the verified bundle atomically and keep the last activated release for rollback.
-    'if ! verified "$destination/pibot" "$executable"; then',
+    'if ! verified "$destination/mofabang" "$executable"; then',
     '  if [ -e "$destination" ]; then mv "$destination" "$stage/damaged"; fi',
     '  mv "$stage/payload" "$destination"',
     "fi",
@@ -94,16 +95,16 @@ const installScript =
     "done",
   ].join("\n");
 
-const probe = `${guest}\n[ ! -L "$base/v$2" ] && verified "$base/v$2/pibot" "$3" || exit 42`;
+const probe = `${guest}\n[ ! -L "$base/v$2" ] && verified "$base/v$2/mofabang" "$3" || exit 42`;
 const start =
   probe +
-  '\n[ ! -L "$base/state" ]\nbinary="$base/v$2/pibot"; id="$1"; shift 3\nexec "$binary" stdio --location-id "$id" --data-dir "$base/state" "$@"';
+  '\n[ ! -L "$base/state" ]\nbinary="$base/v$2/mofabang"; id="$1"; shift 3\nexec "$binary" stdio --location-id "$id" --data-dir "$base/state" "$@"';
 const remove = `${guest}\nrm -rf "$base"`;
 const shell = (script: string, id: string, ...args: string[]) => [
   "/bin/sh",
   "-c",
   script,
-  "pibot-location",
+  "mofabang-location",
   id,
   ...args,
 ];
@@ -172,7 +173,7 @@ export class WorkLocationAssets {
     const stage = await mkdtemp(join(cache, ".fetch-"));
     try {
       const partial = join(stage, "archive");
-      const url = `https://github.com/pibotspace/PiBot/releases/download/v${asset.release}/PiBot-Work-Location-${asset.release}-${asset.target}-${asset.sha256}.tar.gz`;
+      const url = `https://xinfu.mofa.work/downloads/${asset.release}/Mofabang-Work-Location-${asset.release}-${asset.target}-${asset.sha256}.tar.gz`;
       await withPublicDownload(
         {
           url,

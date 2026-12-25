@@ -74,8 +74,8 @@ export async function withPublicDownload<T>(
     const pinnedRelease =
       uvRelease ||
       (options.workLocationRelease === true &&
-        url.hostname === "github.com" &&
-        /^\/pibotspace\/PiBot\/releases\/download\/v\d+\.\d+\.\d+(?:-rc\.\d+)?\/PiBot-Work-Location-\d+\.\d+\.\d+(?:-rc\.\d+)?-(?:darwin|linux)-(?:x64|arm64)-[a-f0-9]{64}\.tar\.gz$/i.test(
+        url.hostname === "xinfu.mofa.work" &&
+        /^\/[\d.]+(?:-rc\.\d+)?\/Mofabang-Work-Location-\d+\.\d+\.\d+(?:-rc\.\d+)?-(?:darwin|linux)-(?:x64|arm64)-[a-f0-9]{64}\.tar\.gz$/iu.test(
           url.pathname,
         ));
     for (let hop = 0; hop <= 5; hop++) {

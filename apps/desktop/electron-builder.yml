@@ -1,6 +1,6 @@
 appId: work.mofa.mofabang
 productName: 魔法棒
-artifactName: xinfu-${version}-${os}-${arch}-test.${ext}
+artifactName: mofabang-${version}-${os}-${arch}-test.${ext}
 extraMetadata:
   pibotBuildMode: test
 directories:
@@ -61,7 +61,7 @@ publish:
 protocols:
   - name: 心腹
     schemes:
-      - xinfu
+      - mofabang
 mac:
   extraResources:
     - from: out/native-resources/mac-${arch}/cua-driver

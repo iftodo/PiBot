@@ -212,9 +212,9 @@ jobs:
         run: |
           pnpm runner:package --work-location --platform "${TARGET%-*}" --arch "${TARGET#*-}" --out-dir dist/work-location
           mkdir -p release-location
-          archive="release-location/PiBot-Work-Location-$RELEASE-$TARGET.tar.gz"
-          tar -czf "$archive" -C "dist/work-location/$TARGET" pibot manifest.json resources
-          node tools/release/work-location-assets.mjs record "$RELEASE" "$TARGET" "$archive" "dist/work-location/$TARGET/pibot"
+          archive="release-location/Mofabang-Work-Location-$RELEASE-$TARGET.tar.gz"
+          tar -czf "$archive" -C "dist/work-location/$TARGET" mofabang manifest.json resources
+          node tools/release/work-location-assets.mjs record "$RELEASE" "$TARGET" "$archive" "dist/work-location/$TARGET/mofabang"
       - uses: actions/upload-artifact@v4
         with:
           name: work-location-${{ matrix.target }}
@@ -349,15 +349,15 @@ jobs:
           VERSION: ${{ needs.prepare.outputs.version }}
         run: |
           pnpm runner:package --platform darwin --arch arm64
-          /usr/bin/ditto -c -k --keepParent "dist/runner/darwin-arm64/Pi Bot Runner.app" "dist/runner/PiBot-Runner-${VERSION}-mac-arm64.zip"
+          /usr/bin/ditto -c -k --keepParent "dist/runner/darwin-arm64/Mofabang Runner.app" "dist/runner/mofabang-runner-${VERSION}-mac-arm64.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: desktop-mac-arm64
           path: |
-            apps/desktop/dist/release/mac-arm64/xinfu-*.dmg
-            apps/desktop/dist/release/mac-arm64/xinfu-*.dmg.blockmap
-            apps/desktop/dist/release/mac-arm64/xinfu-*.zip
-            apps/desktop/dist/release/mac-arm64/xinfu-*.zip.blockmap
+            apps/desktop/dist/release/mac-arm64/mofabang-*.dmg
+            apps/desktop/dist/release/mac-arm64/mofabang-*.dmg.blockmap
+            apps/desktop/dist/release/mac-arm64/mofabang-*.zip
+            apps/desktop/dist/release/mac-arm64/mofabang-*.zip.blockmap
             apps/desktop/dist/release/mac-arm64/latest-mac.yml
             apps/desktop/dist/release/mac-arm64/release-package.json
           if-no-files-found: error
@@ -365,7 +365,7 @@ jobs:
         if: needs.prepare.outputs.desktop_only != 'true' && needs.prepare.outputs.skip_runner != 'true'
         with:
           name: runner-mac-arm64
-          path: dist/runner/PiBot-Runner-*-mac-arm64.zip
+          path: dist/runner/mofabang-runner-*-mac-arm64.zip
           if-no-files-found: error
 
   build-mac-x64:
@@ -468,15 +468,15 @@ jobs:
           VERSION: ${{ needs.prepare.outputs.version }}
         run: |
           pnpm runner:package --platform darwin --arch x64
-          /usr/bin/ditto -c -k --keepParent "dist/runner/darwin-x64/Pi Bot Runner.app" "dist/runner/PiBot-Runner-${VERSION}-mac-x64.zip"
+          /usr/bin/ditto -c -k --keepParent "dist/runner/darwin-x64/Mofabang Runner.app" "dist/runner/mofabang-runner-${VERSION}-mac-x64.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: desktop-mac-x64
           path: |
-            apps/desktop/dist/release/mac-x64/xinfu-*.dmg
-            apps/desktop/dist/release/mac-x64/xinfu-*.dmg.blockmap
-            apps/desktop/dist/release/mac-x64/xinfu-*.zip
-            apps/desktop/dist/release/mac-x64/xinfu-*.zip.blockmap
+            apps/desktop/dist/release/mac-x64/mofabang-*.dmg
+            apps/desktop/dist/release/mac-x64/mofabang-*.dmg.blockmap
+            apps/desktop/dist/release/mac-x64/mofabang-*.zip
+            apps/desktop/dist/release/mac-x64/mofabang-*.zip.blockmap
             apps/desktop/dist/release/mac-x64/latest-mac.yml
             apps/desktop/dist/release/mac-x64/release-package.json
           if-no-files-found: error
@@ -484,7 +484,7 @@ jobs:
         if: needs.prepare.outputs.desktop_only != 'true' && needs.prepare.outputs.skip_runner != 'true'
         with:
           name: runner-mac-x64
-          path: dist/runner/PiBot-Runner-*-mac-x64.zip
+          path: dist/runner/mofabang-runner-*-mac-x64.zip
           if-no-files-found: error
 
   build-win-x64:
@@ -520,8 +520,8 @@ jobs:
         with:
           name: desktop-win-x64
           path: |
-            apps/desktop/dist/release/win-x64/xinfu-*.exe
-            apps/desktop/dist/release/win-x64/xinfu-*.exe.blockmap
+            apps/desktop/dist/release/win-x64/mofabang-*.exe
+            apps/desktop/dist/release/win-x64/mofabang-*.exe.blockmap
             apps/desktop/dist/release/win-x64/latest.yml
             apps/desktop/dist/release/win-x64/release-package.json
           if-no-files-found: error
@@ -529,7 +529,7 @@ jobs:
         if: needs.prepare.outputs.desktop_only != 'true' && needs.prepare.outputs.skip_runner != 'true'
         with:
           name: runner-win-x64
-          path: dist/runner/installer/Pi Bot Runner Setup *.exe
+          path: dist/runner/installer/Mofabang Runner Setup *.exe
           if-no-files-found: error
 
   build-linux-x64:
@@ -566,9 +566,9 @@ jobs:
         with:
           name: desktop-linux-x64
           path: |
-            apps/desktop/dist/release/linux-x64/xinfu-*.AppImage
-            apps/desktop/dist/release/linux-x64/xinfu-*.deb
-            apps/desktop/dist/release/linux-x64/xinfu-*.tar.gz
+            apps/desktop/dist/release/linux-x64/mofabang-*.AppImage
+            apps/desktop/dist/release/linux-x64/mofabang-*.deb
+            apps/desktop/dist/release/linux-x64/mofabang-*.tar.gz
             apps/desktop/dist/release/linux-x64/latest-linux.yml
             apps/desktop/dist/release/linux-x64/release-package.json
           if-no-files-found: error
@@ -576,7 +576,7 @@ jobs:
         if: needs.prepare.outputs.desktop_only != 'true' && needs.prepare.outputs.skip_runner != 'true'
         with:
           name: runner-linux-x64
-          path: dist/runner/installer/pibot-runner_*_amd64.deb
+          path: dist/runner/installer/mofabang-runner_*_amd64.deb
           if-no-files-found: error
 
   build-resident-linux:
@@ -757,20 +757,20 @@ jobs:
           TAG: ${{ needs.prepare.outputs.tag }}
         run: |
           mkdir -p release-assets
-          cp apps/desktop/dist/release/mac-arm64/xinfu-*.dmg release-assets/
-          cp apps/desktop/dist/release/mac-arm64/xinfu-*.zip release-assets/
-          cp apps/desktop/dist/release/mac-x64/xinfu-*.dmg release-assets/
-          cp apps/desktop/dist/release/mac-x64/xinfu-*.zip release-assets/
-          cp apps/desktop/dist/release/win-x64/xinfu-*.exe release-assets/
-          cp apps/desktop/dist/release/linux-x64/xinfu-*.AppImage release-assets/
-          cp apps/desktop/dist/release/linux-x64/xinfu-*.deb release-assets/
-          [ -f "dist/runner/PiBot-Runner-${VERSION}-mac-arm64.zip" ] && cp "dist/runner/PiBot-Runner-${VERSION}-mac-arm64.zip" release-assets/
-          [ -f "dist/runner/PiBot-Runner-${VERSION}-mac-x64.zip" ] && cp "dist/runner/PiBot-Runner-${VERSION}-mac-x64.zip" release-assets/
-          [ -f "dist/runner/installer/Pi Bot Runner Setup ${VERSION}.exe" ] && cp "dist/runner/installer/Pi Bot Runner Setup ${VERSION}.exe" "release-assets/PiBot-Runner-${VERSION}-win-x64.exe"
-          [ -f "dist/runner/installer/pibot-runner_${VERSION}_amd64.deb" ] && cp "dist/runner/installer/pibot-runner_${VERSION}_amd64.deb" "release-assets/PiBot-Runner-${VERSION}-linux-x64.deb"
-          [ -f "apps/mobile/android/app/build/outputs/apk/release/app-release.apk" ] && cp "apps/mobile/android/app/build/outputs/apk/release/app-release.apk" "release-assets/PiBot-${VERSION}-android.apk"
+          cp apps/desktop/dist/release/mac-arm64/mofabang-*.dmg release-assets/
+          cp apps/desktop/dist/release/mac-arm64/mofabang-*.zip release-assets/
+          cp apps/desktop/dist/release/mac-x64/mofabang-*.dmg release-assets/
+          cp apps/desktop/dist/release/mac-x64/mofabang-*.zip release-assets/
+          cp apps/desktop/dist/release/win-x64/mofabang-*.exe release-assets/
+          cp apps/desktop/dist/release/linux-x64/mofabang-*.AppImage release-assets/
+          cp apps/desktop/dist/release/linux-x64/mofabang-*.deb release-assets/
+          [ -f "dist/runner/mofabang-runner-${VERSION}-mac-arm64.zip" ] && cp "dist/runner/mofabang-runner-${VERSION}-mac-arm64.zip" release-assets/
+          [ -f "dist/runner/mofabang-runner-${VERSION}-mac-x64.zip" ] && cp "dist/runner/mofabang-runner-${VERSION}-mac-x64.zip" release-assets/
+          [ -f "dist/runner/installer/Mofabang Runner Setup ${VERSION}.exe" ] && cp "dist/runner/installer/Mofabang Runner Setup ${VERSION}.exe" "release-assets/mofabang-runner-${VERSION}-win-x64.exe"
+          [ -f "dist/runner/installer/mofabang-runner_${VERSION}_amd64.deb" ] && cp "dist/runner/installer/mofabang-runner_${VERSION}_amd64.deb" "release-assets/mofabang-runner-${VERSION}-linux-x64.deb"
+          [ -f "apps/mobile/android/app/build/outputs/apk/release/app-release.apk" ] && cp "apps/mobile/android/app/build/outputs/apk/release/app-release.apk" "release-assets/mofabang-${VERSION}-android.apk"
           if [ -d dist/resident ]; then cp dist/resident/PiBot-Resident-*-linux-*.tar.gz release-assets/; fi
-          cp release-location/PiBot-Work-Location-*.tar.gz release-assets/
+          cp release-location/Mofabang-Work-Location-*.tar.gz release-assets/
           (cd release-assets && sha256sum * > SHA256SUMS)
           node - <<'EOF'
           import { readFileSync, writeFileSync } from "node:fs";
@@ -795,7 +795,7 @@ jobs:
             gh release upload "$TAG" release-assets/* --clobber
             gh release edit "$TAG" --notes-file release-stage/RELEASE_NOTES.md
           else
-            FLAGS=(--title "Pi Bot ${TAG}" --notes-file release-stage/RELEASE_NOTES.md)
+            FLAGS=(--title "${TAG} · Mofabang" --notes-file release-stage/RELEASE_NOTES.md)
             if [ "$IS_RC" = "true" ]; then
               FLAGS+=(--prerelease)
             else

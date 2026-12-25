@@ -30,13 +30,13 @@ export async function writeRunnerAppInfo(contentsDir: string, version: string, e
     `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
-<key>CFBundleIdentifier</key><string>com.pibot.runner</string>
-<key>CFBundleName</key><string>心腹 Runner</string>
+<key>CFBundleIdentifier</key><string>work.mofa.mofabang.runner</string>
+<key>CFBundleName</key><string>Mofabang Runner</string>
 <key>CFBundleExecutable</key><string>${executable}</string>
 <key>CFBundleVersion</key><string>${bundleVersion}</string>
 <key>CFBundleShortVersionString</key><string>${bundleVersion}</string>
 <key>LSUIElement</key><true/>
-<key>NSAppleEventsUsageDescription</key><string>心腹 Runner performs computer actions you approve.</string>
+<key>NSAppleEventsUsageDescription</key><string>Mofabang Runner performs computer actions you approve.</string>
 </dict></plist>\n`,
   );
   for (const [language, description] of [

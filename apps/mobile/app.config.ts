@@ -49,7 +49,7 @@ const playBuild = process.env.PIBOT_PLAY_BUILD === "1";
 // The iOS share extension needs an App Group, i.e. a paid Apple developer account. Off by
 // default so a free-account build signs; the app works without it (share sheet on Android only).
 const iosShareExtension = process.env.PIBOT_IOS_SHARE_EXTENSION === "1";
-const iosAppGroup = process.env.EXPO_PUBLIC_IOS_APP_GROUP || "group.space.pibot.app";
+const iosAppGroup = process.env.EXPO_PUBLIC_IOS_APP_GROUP || "group.work.mofa.mofabang";
 // iPhone remote push needs the aps-environment entitlement, which a free Apple ID (Personal Team)
 // cannot sign. Off by default; in-app notifications work either way.
 const iosPush = process.env.PIBOT_IOS_PUSH === "1";
@@ -59,7 +59,7 @@ export default {
   slug: "mofabang-mobile",
   ...(expoOwner ? { owner: expoOwner } : {}),
   version,
-  scheme: "xinfu",
+  scheme: "mofabang",
   // Generated from the desktop logo source: apps/desktop/scripts/icons/gen-mobile-icons.ts.
   icon: "./assets/icon.png",
   userInterfaceStyle: "automatic",

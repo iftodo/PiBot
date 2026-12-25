@@ -1,5 +1,5 @@
 [Unit]
-Description=心腹工作位置
+Description=Mofabang Runner (工作位置)
 Documentation=https://xinfu.mofa.work
 After=network-online.target
 Wants=network-online.target
@@ -10,8 +10,8 @@ Type=simple
 Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 # 没有 Secret Service 的机器需要口令。放在每用户 0600 的文件里，而不是 Environment= 的明文
 # （单元文件谁都能读）；`-` 让文件不存在时也能启动。
-EnvironmentFile=-%h/.config/pibot-runner/env
-ExecStart=/opt/pibot-runner/pibot runner start
+EnvironmentFile=-%h/.config/mofabang-runner/env
+ExecStart=/opt/mofabang-runner/mofabang runner start
 RestartPreventExitStatus=78
 Restart=on-failure
 RestartSec=5

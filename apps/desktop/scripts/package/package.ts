@@ -180,7 +180,7 @@ async function packageTargets(jobs: ReturnType<typeof packageOptions>) {
       files: packageFiles(job.platform, job.arch),
       // Child entries and their dependencies run on the helper Node.
       asarUnpack: [...BASE_ASAR_UNPACK, ...childNodeUnpack(projectDir)],
-      artifactName: `xinfu-\${version}-\${os}-\${arch}${release ? "" : "-test"}.\${ext}`,
+      artifactName: `mofabang-\${version}-\${os}-\${arch}${release ? "" : "-test"}.\${ext}`,
       extraMetadata: {
         ...(job.platform === "win" ? { name: "pi-bot" } : {}),
         pibotBuildMode: job.mode,

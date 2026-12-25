@@ -19,8 +19,8 @@ import { dirname, join } from "node:path";
 const FPM_TIMEOUT_MS = 600_000;
 // 执行端加内置 Node 有几十 MB，比这小得多的东西一定不是安装包。
 const MIN_INSTALLER_BYTES = 1_000_000;
-const PACKAGE_NAME = "pibot-runner";
-const INSTALL_ROOT = "/opt/pibot-runner";
+const PACKAGE_NAME = "mofabang-runner";
+const INSTALL_ROOT = "/opt/mofabang-runner";
 
 type LinuxPackageType = "deb" | "rpm";
 
@@ -108,8 +108,8 @@ async function verifyRunnerDirectory(directory: string, arch: LinuxTarget["arch"
     throw new Error(
       `Installers need a linux-${arch} runner package; ${directory} is ${String(manifest.platform)}-${String(manifest.arch)}`,
     );
-  for (const file of ["pibot", "resources/package.json"]) await access(join(directory, file));
-  await access(join(directory, "pibot"), constants.X_OK);
+  for (const file of ["mofabang", "resources/package.json"]) await access(join(directory, file));
+  await access(join(directory, "mofabang"), constants.X_OK);
 
   for (const script of ["postinst.sh", "prerm.sh", "postrm.sh"])
     await access(join(repo, "apps", "runner", "installer", "linux", script));
@@ -127,15 +127,22 @@ async function stageTree(options: LinuxInstallerBuild, staging: string) {
   await normalizeModes(root);
   const unitDir = join(staging, "usr", "lib", "systemd", "user");
   await mkdir(unitDir, { recursive: true });
-  const unit = join(options.repo, "apps", "runner", "installer", "linux", "pibot-runner.service");
-  await cp(unit, join(unitDir, "pibot-runner.service"));
-  await chmod(join(unitDir, "pibot-runner.service"), 0o644);
+  const unit = join(
+    options.repo,
+    "apps",
+    "runner",
+    "installer",
+    "linux",
+    "mofabang-runner.service",
+  );
+  await cp(unit, join(unitDir, "mofabang-runner.service"));
+  await chmod(join(unitDir, "mofabang-runner.service"), 0o644);
   await chmod(unitDir, 0o755);
   // 保留系统入口；单文件主程序从自身所在目录加载 resources。
   const binDir = join(staging, "usr", "bin");
   await mkdir(binDir, { recursive: true });
   await chmod(binDir, 0o755);
-  await symlink(join(INSTALL_ROOT, "pibot"), join(binDir, "pibot"), "file");
+  await symlink(join(INSTALL_ROOT, "mofabang"), join(binDir, "mofabang"), "file");
 }
 
 async function normalizeModes(directory: string) {

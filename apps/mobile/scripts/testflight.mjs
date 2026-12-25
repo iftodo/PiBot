@@ -4,7 +4,7 @@ import { setTimeout as delay } from "node:timers/promises";
 
 // Run only from release CI. This key must be a team App Store Connect API key, not an Apple ID.
 const origin = "https://api.appstoreconnect.apple.com";
-const bundleId = "space.pibot.app";
+const bundleId = "work.mofa.mofabang";
 const maxNotesLength = 4000;
 
 class ReleaseError extends Error {}

@@ -18,12 +18,12 @@ export async function androidFeed(apk, version, url, aapt = "aapt") {
     );
   }
   const metadata =
-    /^package: name='space\.pibot\.mobile' versionCode='([0-9]+)' versionName='([^']+)'/mu.exec(
+    /^package: name='work\.mofa\.mofabang' versionCode='([0-9]+)' versionName='([^']+)'/mu.exec(
       result.stdout,
     );
   const versionCode = Number(metadata?.[1]);
   if (!Number.isSafeInteger(versionCode) || versionCode <= 0 || metadata?.[2] !== version) {
-    throw new Error(`Expected a space.pibot.mobile APK for ${version} with a valid versionCode`);
+    throw new Error(`Expected a work.mofa.mofabang APK for ${version} with a valid versionCode`);
   }
 
   const hash = createHash("sha256");

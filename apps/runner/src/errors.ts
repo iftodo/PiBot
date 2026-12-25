@@ -29,7 +29,7 @@ export function runnerFailure(error: unknown): RunnerFailure {
       code: "unsafe_sandbox_environment",
       variables: error.variables,
       messageZh: `工作位置程序拒绝启动：${reasons.map(({ zh }) => zh).join("；")}。请从启动终端或服务的环境配置中移除 ${names}，再重新启动。`,
-      messageEn: `心腹工作位置 refused to start: ${reasons.map(({ en }) => en).join("; ")}. Remove ${names} from the launching shell or service environment, then start it again.`,
+      messageEn: `Mofabang Runner refused to start: ${reasons.map(({ en }) => en).join("; ")}. Remove ${names} from the launching shell or service environment, then start it again.`,
     };
   }
   if (error instanceof Error && isRunnerMessageCode(error.message)) return message(error.message);

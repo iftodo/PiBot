@@ -114,7 +114,7 @@ export async function findInstalled(options = {}) {
       if (existsSync(path)) return path;
     }
     // Installed to a folder the person picked: the app registers mofabang:// on first start.
-    const registered = await run("reg", ["query", "HKCU\\Software\\Classes\\xinfu"], {
+    const registered = await run("reg", ["query", "HKCU\\Software\\Classes\\mofabang"], {
       timeout: 10_000,
     });
     return registered.code === 0 ? "registered" : undefined;
@@ -127,7 +127,7 @@ export async function findInstalled(options = {}) {
     ]) {
       if (existsSync(path)) return path;
     }
-    const handler = await run("xdg-mime", ["query", "default", "x-scheme-handler/xinfu"], {
+    const handler = await run("xdg-mime", ["query", "default", "x-scheme-handler/mofabang"], {
       timeout: 10_000,
     });
     return handler.code === 0 && handler.stdout.trim() ? "registered" : undefined;
@@ -354,11 +354,11 @@ async function installLinux(appImage, version) {
       `Exec=${desktopQuote(target)} %U`,
       "Terminal=false",
       "Categories=Utility;Development;",
-      "MimeType=x-scheme-handler/xinfu;",
+      "MimeType=x-scheme-handler/mofabang;",
       "",
     ].join("\n"),
   );
-  await run("xdg-mime", ["default", "pi-bot.desktop", "x-scheme-handler/xinfu"]);
+  await run("xdg-mime", ["default", "pi-bot.desktop", "x-scheme-handler/mofabang"]);
   await run("update-desktop-database", [apps]);
   return target;
 }
