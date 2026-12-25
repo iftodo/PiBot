@@ -60,7 +60,7 @@ export const personalTodosZh = {
   "personalTodos.reopen": "重新打开",
   "personalTodos.done": "已完成",
   "personalTodos.due": "截止 {date}",
-  "personalTodos.note": "日期只记在 心腹 里，不会加进系统日历",
+  "personalTodos.note": "日期只记在 魔法棒 里，不会加进系统日历",
   "personalTodos.quickPlaceholder": "加一条待办，回车保存；写「明天」「周五」会自动定日期",
   "personalTodos.whichDay": "哪天",
   "personalTodos.tomorrow": "明天",
@@ -172,7 +172,7 @@ export const personalTodosEn: Record<keyof typeof personalTodosZh, string> = {
   "personalTodos.reopen": "Reopen",
   "personalTodos.done": "Completed",
   "personalTodos.due": "Due {date}",
-  "personalTodos.note": "Dates stay in 心腹 and are not added to your system calendar",
+  "personalTodos.note": "Dates stay in 魔法棒 and are not added to your system calendar",
   "personalTodos.quickPlaceholder":
     "Add a to-do, press Enter; “tomorrow” or “Friday” sets the date",
   "personalTodos.whichDay": "Day",

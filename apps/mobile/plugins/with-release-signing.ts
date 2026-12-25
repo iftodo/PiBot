@@ -49,14 +49,14 @@ export const withReleaseSigning: ConfigPlugin = (config) =>
     let gradle = next.modResults.contents;
     if (!gradle.includes("xinfu-release.properties")) {
       // 替换 prebuild 生成的 signingConfigs 块（只含 debug）。
-      const signingBlock = /    signingConfigs \{\n        debug \{[\s\S]*?\n        \}\n    \}\n/;
+      const signingBlock = / {4}signingConfigs \{\n {8}debug \{[\s\S]*?\n {8}\}\n {4}\}\n/;
       if (!signingBlock.test(gradle))
         throw new Error("with-release-signing: 找不到 signingConfigs 块，Expo 模板可能已变");
       gradle = gradle.replace(signingBlock, SIGNING_GRADLE);
     }
     // release buildType 原来无条件用 debug 签名。
     const releaseSigning =
-      /        release \{\n            \/\/ Caution! In production[\s\S]*?signingConfig signingConfigs\.debug\n/;
+      / {8}release \{\n {12}\/\/ Caution! In production[\s\S]*?signingConfig signingConfigs\.debug\n/;
     if (releaseSigning.test(gradle)) gradle = gradle.replace(releaseSigning, USE_RELEASE_SIGNING);
     else if (!gradle.includes("hasReleaseKey"))
       throw new Error(

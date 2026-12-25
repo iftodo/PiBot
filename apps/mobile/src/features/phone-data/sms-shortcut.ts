@@ -4,7 +4,7 @@ import type { LocalData } from "../../storage/types.ts";
 /**
  * iPhone lets no app read messages. A Shortcuts automation the owner sets up once ("when a
  * message contains 验证码 / code") runs the 心腹 shortcut, which opens
- * `xinfu://sms-code?code=…&sender=…`. Only the code and the sender's last four digits are
+ * `mofabang://sms-code?code=…&sender=…`. Only the code and the sender's last four digits are
  * kept, in memory, and only a Bot waiting in phone_sms_code (or starting to wait within the
  * look-back window, as Android's inbox look-back does) receives them. Nothing is ever stored.
  */

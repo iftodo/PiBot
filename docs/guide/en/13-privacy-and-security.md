@@ -1,6 +1,6 @@
 # 13 · Privacy and security
 
-心腹的 brain runs on your own computer: chat history, settings, memory and audit records stay on this machine. This page explains what stays local, what leaves and where it goes, and how 心腹 limits what Bots can do.
+魔法棒的 brain runs on your own computer: chat history, settings, memory and audit records stay on this machine. This page explains what stays local, what leaves and where it goes, and how 魔法棒 limits what Bots can do.
 
 On this page:
 
@@ -50,7 +50,7 @@ The complete list, including skills, plugins, external agents and phone notifica
 
 ## No telemetry
 
-心腹 collects no usage data and doesn't report crashes automatically. There are two ways to report a problem, both done by you: open a prefilled GitHub issue in your browser (you decide whether to post it), or export redacted logs and send them yourself. Neither contains chats, file contents or keys.
+魔法棒 collects no usage data and doesn't report crashes automatically. There are two ways to report a problem, both done by you: open a prefilled GitHub issue in your browser (you decide whether to post it), or export redacted logs and send them yourself. Neither contains chats, file contents or keys.
 
 ## Keys
 
@@ -65,7 +65,7 @@ The complete list, including skills, plugins, external agents and phone notifica
 
 - **Permission checks**: every tool a Bot calls goes through a permission check, with no way around it (see [5 · Approvals and permissions](05-approvals-and-permissions.md)).
 - **Working folders**: by default Bots write only in working folders; writes elsewhere are confirmed each time, read-only references can't be written, and sensitive folders that hold passwords and keys are off limits.
-- **Command isolation**: on macOS and Linux, commands run in a sandbox and network access is limited by the Allowed websites list. On Windows, commands can be isolated with WSL2 or the Windows native sandbox; with neither, 心腹 shows **Not isolated** and Bots ask more often (see [Command isolation on Windows](05-approvals-and-permissions.md#command-isolation-on-windows)).
+- **Command isolation**: on macOS and Linux, commands run in a sandbox and network access is limited by the Allowed websites list. On Windows, commands can be isolated with WSL2 or the Windows native sandbox; with neither, 魔法棒 shows **Not isolated** and Bots ask more often (see [Command isolation on Windows](05-approvals-and-permissions.md#command-isolation-on-windows)).
 - **The Bot's browser**: completely separate from your browser, with none of your sign-ins; by default it can't open this computer's or private network addresses.
 - **Computer use**: each task asks first; password managers, terminals and system security apps are always blocked; a global shortcut stops everything.
 - **Phone use**: off by default; banking, wallet, payment and password apps are always blocked, and sending, paying and deleting ask every time.

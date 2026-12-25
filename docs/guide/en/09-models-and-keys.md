@@ -25,7 +25,7 @@ On this page:
 
 ## Add a provider and an API key
 
-心腹 has dozens of built-in providers, grouped into Popular, China, Gateways, Cloud, Fast, Local, Other and All, with a search box.
+魔法棒 has dozens of built-in providers, grouped into Popular, China, Gateways, Cloud, Fast, Local, Other and All, with a search box.
 
 1. Under **Add a provider**, click a provider, for example OpenAI.
 2. Paste the key into **API key**.
@@ -42,10 +42,10 @@ Cloud providers (Amazon Bedrock, Azure, Google Vertex AI, Cloudflare) use cloud 
 OpenRouter can be connected in one click, here and in the welcome flow:
 
 1. Choose OpenRouter, then **Connect with OpenRouter**.
-2. Your browser opens OpenRouter's authorization page. Sign in and approve. OpenRouter creates an API key named 心腹, which is saved encrypted on this computer, and the model list is refreshed.
+2. Your browser opens OpenRouter's authorization page. Sign in and approve. OpenRouter creates an API key named 魔法棒, which is saved encrypted on this computer, and the model list is refreshed.
 3. With a free OpenRouter account, a free model is picked for you; you can change it any time. If OpenRouter says a free model doesn't match your privacy settings, allow free endpoints in OpenRouter's privacy settings.
 
-If the browser doesn't come back to 心腹 (for example in a virtual machine or remote desktop), open **Browser didn't return to 心腹?**, paste the full address from the browser's address bar (it starts with `http://localhost`) or the authorization code, and choose **Finish connecting**. You can still use **Or paste an existing API key** instead.
+If the browser doesn't come back to 魔法棒 (for example in a virtual machine or remote desktop), open **Browser didn't return to 魔法棒?**, paste the full address from the browser's address bar (it starts with `http://localhost`) or the authorization code, and choose **Finish connecting**. You can still use **Or paste an existing API key** instead.
 
 ## Sign in with a ChatGPT plan
 
@@ -60,8 +60,8 @@ Both options list the same ChatGPT models, such as GPT-6.2 Astra and GPT-6.2 Sol
 
 1. Settings › Models & API keys, click the **Subscriptions** group and choose **ChatGPT plan**.
 2. Click **Continue with ChatGPT**.
-3. The first time, 心腹 explains: you sign in on OpenAI's page; afterwards, conversations of Bots that use this plan go straight to OpenAI and count toward your ChatGPT plan's usage, with no other server involved; sign-in tokens are stored encrypted on this computer only. Click **Got it, continue**.
-4. Finish signing in in your browser; the browser returns to 心腹. If the browser says "can't be reached" or doesn't return (for example when 心腹 runs in a virtual machine or remote desktop), click the matching link on the page, paste the full address from the browser's address bar (it starts with `http://127.0.0.1`), and click **Finish sign-in**.
+3. The first time, 魔法棒 explains: you sign in on OpenAI's page; afterwards, conversations of Bots that use this plan go straight to OpenAI and count toward your ChatGPT plan's usage, with no other server involved; sign-in tokens are stored encrypted on this computer only. Click **Got it, continue**.
+4. Finish signing in in your browser; the browser returns to 魔法棒. If the browser says "can't be reached" or doesn't return (for example when 魔法棒 runs in a virtual machine or remote desktop), click the matching link on the page, paste the full address from the browser's address bar (it starts with `http://127.0.0.1`), and click **Finish sign-in**.
 5. The page then shows "Signed in as …", with **Manage usage** and **Disconnect**. Then pick a model from the **ChatGPT plan** group as a Bot's model.
 
 Notes:
@@ -79,26 +79,26 @@ Anthropic does not allow Claude subscriptions to sign in to third-party apps, so
 
 ## Local models and custom gateways
 
-To run a model locally with Ollama, start Ollama and download a model on the same computer. Configure Ollama in 心腹 under **Settings › Models & API keys**, then set it as the default model or assign it to a Bot. Send a test message and confirm that the model responds. To keep auxiliary model requests local too, have the auxiliary model follow the local main model or choose a local auxiliary model.
+To run a model locally with Ollama, start Ollama and download a model on the same computer. Configure Ollama in 魔法棒 under **Settings › Models & API keys**, then set it as the default model or assign it to a Bot. Send a test message and confirm that the model responds. To keep auxiliary model requests local too, have the auxiliary model follow the local main model or choose a local auxiliary model.
 
 The **Local** group:
 
 ![Local providers](../images/en/providers-local.png)
 
 - **Ollama**, **LM Studio**, **vLLM**: model servers you can run on your computer. When you use a local endpoint, requests to that model stay on that computer. Web search and connected external apps have their own data flows.
-- **Magpie (local gateway)**: when 心腹 detects Magpie running on this computer, a **Magpie detected** card appears at the top of Models & API keys (click **Not now** if you don't want it), and the provider list shows this entry too. Click **Add**, check the **Magpie port** (it connects to 127.0.0.1; the default port is 3425), optionally click **Detect Magpie** to confirm, then click **Add Magpie**. When saving, 心腹 sorts Magpie's models by type: chat models appear in the model pickers, while image and video models are listed separately for image Bots and the video tool and are never called as chat models. After Magpie gains new models, click **Refresh Magpie models**. 心腹 connects to the local Magpie directly, without the network proxy; where Magpie forwards requests depends on how you set up Magpie.
+- **Magpie (local gateway)**: when 魔法棒 detects Magpie running on this computer, a **Magpie detected** card appears at the top of Models & API keys (click **Not now** if you don't want it), and the provider list shows this entry too. Click **Add**, check the **Magpie port** (it connects to 127.0.0.1; the default port is 3425), optionally click **Detect Magpie** to confirm, then click **Add Magpie**. When saving, 魔法棒 sorts Magpie's models by type: chat models appear in the model pickers, while image and video models are listed separately for image Bots and the video tool and are never called as chat models. After Magpie gains new models, click **Refresh Magpie models**. 魔法棒 connects to the local Magpie directly, without the network proxy; where Magpie forwards requests depends on how you set up Magpie.
 - **Custom (gateway / proxy)**: any service with an OpenAI-compatible or other common interface (for example SiliconFlow, AMD or InternLM endpoints). Enter a name, the address and a key (local models can leave it empty), choose the interface type, click **Fetch models** or **Add model manually** (model ID, context window, maximum output tokens, image and reasoning support), then save. The system prompt goes out with the standard system role and tool parameters avoid a syntax some gateways reject, so most compatible endpoints can chat directly.
 - **Qwen API · Pay as you go**, **Z.ai API · Pay as you go**: pay-per-use endpoints.
 
-If your network needs a proxy, set it in Settings › Data & network › Network proxy (or in the welcome flow). Every model provider uses this proxy; only model servers on this computer (localhost, 127.0.0.1) connect directly. 心腹 uses only the proxy entered here and never uses the system proxy on its own; if this computer is already using a proxy, its address is filled in for you and takes effect once you turn on **Use proxy**.
+If your network needs a proxy, set it in Settings › Data & network › Network proxy (or in the welcome flow). Every model provider uses this proxy; only model servers on this computer (localhost, 127.0.0.1) connect directly. 魔法棒 uses only the proxy entered here and never uses the system proxy on its own; if this computer is already using a proxy, its address is filled in for you and takes effect once you turn on **Use proxy**.
 
 ## Video generation models
 
-After you save an API key for Google, OpenRouter or OpenAI, 心腹 loads the provider’s video catalog and enables the models it finds. In Settings › Models & API keys, click **Video models** below the default and auxiliary models to open a separate page with the models and available prices (the entry is hidden until a provider that can generate video is set up). Use **Enable video model** for a model you turned off or for a suggested ID the provider hasn’t confirmed.
+After you save an API key for Google, OpenRouter or OpenAI, 魔法棒 loads the provider’s video catalog and enables the models it finds. In Settings › Models & API keys, click **Video models** below the default and auxiliary models to open a separate page with the models and available prices (the entry is hidden until a provider that can generate video is set up). Use **Enable video model** for a model you turned off or for a suggested ID the provider hasn’t confirmed.
 
-When 心腹 can’t verify the catalog, it keeps your saved choices and labels the last known prices as cached, including on the video generation confirmation card.
+When 魔法棒 can’t verify the catalog, it keeps your saved choices and labels the last known prices as cached, including on the video generation confirmation card.
 
-For a **Custom** provider, choose its **Video API**. Options include OpenAI-compatible Videos, Gemini Veo, Kling, Volcengine Ark and Agnes. Enter the provider API key. If you use Kling's access key and secret key, enter them in the same field as `access-key:secret-key`. 心腹 saves credentials in the system secret store. Under **Video models**, select a model returned by **Fetch models** or enter its exact ID. Add a per-second or per-clip USD rate if you know it so the card can estimate the cost.
+For a **Custom** provider, choose its **Video API**. Options include OpenAI-compatible Videos, Gemini Veo, Kling, Volcengine Ark and Agnes. Enter the provider API key. If you use Kling's access key and secret key, enter them in the same field as `access-key:secret-key`. 魔法棒 saves credentials in the system secret store. Under **Video models**, select a model returned by **Fetch models** or enter its exact ID. Add a per-second or per-clip USD rate if you know it so the card can estimate the cost.
 
 Video models are available to the Bot's video tool and are separate from its chat model. Set a default video model in the chat Bot's profile. On desktop, you can also switch to another configured model on the approval card if it supports the request.
 

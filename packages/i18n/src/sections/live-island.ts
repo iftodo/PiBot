@@ -1,10 +1,10 @@
 // Live island: the always-on-top pill with the busy Bots, and its Settings › General section.
 export const liveIslandZh = {
   "liveIsland.title": "灵动岛",
-  "liveIsland.windowTitle": "心腹 灵动岛",
+  "liveIsland.windowTitle": "魔法棒 灵动岛",
   "liveIsland.show": "显示灵动岛",
   "liveIsland.showNote":
-    "心腹 不在前面时显示在做的事和待确认项，可拖动；操作电脑时控制条也显示在这里。",
+    "魔法棒 不在前面时显示在做的事和待确认项，可拖动；操作电脑时控制条也显示在这里。",
   "liveIsland.content": "显示内容",
   "liveIsland.contentNote": "只显示头像时更小，鼠标移上去再展开。",
   "liveIsland.content.full": "头像和在做的事",
@@ -67,10 +67,10 @@ export const liveIslandZh = {
 
 export const liveIslandEn = {
   "liveIsland.title": "Live Island",
-  "liveIsland.windowTitle": "心腹 Live Island",
+  "liveIsland.windowTitle": "魔法棒 Live Island",
   "liveIsland.show": "Show Live Island",
   "liveIsland.showNote":
-    "Shows active tasks and confirmations when 心腹 is in the background; also hosts the computer control bar.",
+    "Shows active tasks and confirmations when 魔法棒 is in the background; also hosts the computer control bar.",
   "liveIsland.content": "Display",
   "liveIsland.contentNote": "Avatars only is smaller and expands when you point at it.",
   "liveIsland.content.full": "Avatar and task",
@@ -114,8 +114,8 @@ export const liveIslandEn = {
   "liveIsland.viewInChat": "Open chat",
   "liveIsland.reviewInWindow": "Review in window",
   "liveIsland.reviewHighRiskNote":
-    "High-risk or sensitive action — review details in 心腹 before allowing",
-  "liveIsland.reviewNote": "Review the full options in 心腹 before allowing",
+    "High-risk or sensitive action — review details in 魔法棒 before allowing",
+  "liveIsland.reviewNote": "Review the full options in 魔法棒 before allowing",
   "liveIsland.allow": "Allow",
   "liveIsland.deny": "Deny",
   "liveIsland.decline": "No thanks",

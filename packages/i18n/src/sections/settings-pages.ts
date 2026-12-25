@@ -12,7 +12,7 @@ export const settingsPagesZh = {
   "settings.back.source": "回到这张卡片",
   "settings.saved": "已保存",
   "settings.instant": "设置改了立即生效",
-  "settings.footer": "心腹 {version} · 设置改了立即生效",
+  "settings.footer": "魔法棒 {version} · 设置改了立即生效",
   "settings.languageMore": "更多语言",
   "settings.relocated.title": "网络代理、后台命令时长、数据与存储",
   "settings.relocated.note": "搬到了「数据与网络」",
@@ -26,11 +26,11 @@ export const settingsPagesZh = {
   "settings.lead.remote": "用手机聊天、处理审批，或让另一台电脑替 Bot 干活。",
   "settings.tray.mac": "关窗后留在菜单栏",
   "settings.tray.other": "关窗后留在托盘",
-  "settings.tray.note.mac": "关掉窗口后 心腹 继续在后台运行。在菜单栏里选「完全退出」即可退出。",
+  "settings.tray.note.mac": "关掉窗口后 魔法棒 继续在后台运行。在菜单栏里选「完全退出」即可退出。",
   "settings.tray.note.other":
-    "关掉窗口后 心腹 继续在后台运行。在托盘菜单里选「完全退出」即可退出。",
+    "关掉窗口后 魔法棒 继续在后台运行。在托盘菜单里选「完全退出」即可退出。",
   "settings.tray.note.linux":
-    "关掉窗口后 心腹 继续在后台运行，在顶栏图标的菜单里选「完全退出」即可退出。GNOME 要装 AppIndicator 扩展才看得到这个图标；没装时，从应用列表再次打开 心腹 就能回到窗口。",
+    "关掉窗口后 魔法棒 继续在后台运行，在顶栏图标的菜单里选「完全退出」即可退出。GNOME 要装 AppIndicator 扩展才看得到这个图标；没装时，从应用列表再次打开 魔法棒 就能回到窗口。",
   "settings.textScale": "整个软件一起放大缩小，也可以按 {shortcuts}。",
   "settings.runReceipts": "显示工作明细",
   "settings.runReceiptsNote":
@@ -72,7 +72,7 @@ export const settingsPagesZh = {
   "settings.browser.fallback":
     "优先使用你的浏览器。扩展连不上时改用 Bot 浏览器。点「我来操作」就能自己操作。",
   "settings.browser.botOnly":
-    "只用 心腹 自带的浏览器，用不到你平时浏览器里的登录。点「我来操作」就能自己操作。",
+    "只用 魔法棒 自带的浏览器，用不到你平时浏览器里的登录。点「我来操作」就能自己操作。",
   "settings.problemCount": "{count} 项需要处理",
   "settings.modelCatalog": "添加厂商",
   "settings.modelUntested": "没测过",
@@ -87,7 +87,7 @@ export const settingsPagesZh = {
   "settings.languageTheme": "语言和外观",
   "settings.themeNote": "浅色、深色，或者跟着系统切换。",
   "settings.chatFontNote": "一起调整窗口内的文字和控件大小。",
-  "settings.versionLine": "心腹 {version} · pi 内核 {pi}",
+  "settings.versionLine": "魔法棒 {version} · pi 内核 {pi}",
   "network.localBypass":
     "所有模型厂商都走这个代理；只有本机地址（localhost、127.0.0.1）上的模型服务直接连接。",
   "models.contextShort": "上下文 {count} tokens",
@@ -140,8 +140,8 @@ export const settingsPagesZh = {
   "startup.loginStart.off": "不启动",
   "startup.loginStart.window": "打开窗口",
   "startup.loginStart.background": "只在后台运行",
-  "startup.loginStart.offNote": "登录时不启动 心腹；例行任务等你打开它以后再跑。",
-  "startup.loginStart.windowNote": "登录后自动打开 心腹 窗口。",
+  "startup.loginStart.offNote": "登录时不启动 魔法棒；例行任务等你打开它以后再跑。",
+  "startup.loginStart.windowNote": "登录后自动打开 魔法棒 窗口。",
   "startup.loginStart.backgroundNote": "只在后台运行：例行任务照常跑，不打开窗口。",
   "permissions.short.read_file": "工作文件夹以外的文件会先问你",
   "permissions.short.write_file": "工作文件夹以外的写入逐次确认",
@@ -197,7 +197,7 @@ export const settingsPagesEn = {
   "settings.back.source": "Back to this card",
   "settings.saved": "Saved",
   "settings.instant": "Changes take effect immediately",
-  "settings.footer": "心腹 {version} · Changes take effect immediately",
+  "settings.footer": "魔法棒 {version} · Changes take effect immediately",
   "settings.languageMore": "More languages",
   "settings.relocated.title": "Proxy, background commands, and storage",
   "settings.relocated.note": "Moved to Data & network",
@@ -214,11 +214,11 @@ export const settingsPagesEn = {
   "settings.tray.mac": "Stay in the menu bar when the window closes",
   "settings.tray.other": "Stay in the tray when the window closes",
   "settings.tray.note.mac":
-    "心腹 keeps running when the window closes. Choose Quit from the menu bar to exit.",
+    "魔法棒 keeps running when the window closes. Choose Quit from the menu bar to exit.",
   "settings.tray.note.other":
-    "心腹 keeps running when the window closes. Choose Quit from the tray menu to exit.",
+    "魔法棒 keeps running when the window closes. Choose Quit from the tray menu to exit.",
   "settings.tray.note.linux":
-    "心腹 keeps running when the window closes. Choose Quit completely from its top-bar icon menu to exit. On GNOME the icon only shows with the AppIndicator extension; without it, open 心腹 again from your app list to get the window back.",
+    "魔法棒 keeps running when the window closes. Choose Quit completely from its top-bar icon menu to exit. On GNOME the icon only shows with the AppIndicator extension; without it, open 魔法棒 again from your app list to get the window back.",
   "settings.textScale": "Changes the size of the whole app. Shortcuts: {shortcuts}.",
   "settings.runReceipts": "Show work details",
   "settings.runReceiptsNote":
@@ -261,7 +261,7 @@ export const settingsPagesEn = {
   "settings.browser.fallback":
     "Uses your browser first. If the extension cannot connect, it uses the Bot browser. Choose Take control to operate it yourself.",
   "settings.browser.botOnly":
-    "Only uses 心腹’s own browser, without the sign-ins in your everyday browser. Choose Take control to operate it yourself.",
+    "Only uses 魔法棒’s own browser, without the sign-ins in your everyday browser. Choose Take control to operate it yourself.",
   "settings.problemCount": "{count} needs attention",
   "settings.modelCatalog": "Add provider",
   "settings.modelUntested": "Untested",
@@ -276,7 +276,7 @@ export const settingsPagesEn = {
   "settings.languageTheme": "Language & appearance",
   "settings.themeNote": "Light, dark, or follow the system.",
   "settings.chatFontNote": "Scales text and controls throughout the window.",
-  "settings.versionLine": "心腹 {version} · pi engine {pi}",
+  "settings.versionLine": "魔法棒 {version} · pi engine {pi}",
   "network.localBypass":
     "Every model provider uses this proxy; only model servers on this computer (localhost, 127.0.0.1) connect directly.",
   "models.contextShort": "{count}-token context",
@@ -332,8 +332,8 @@ export const settingsPagesEn = {
   "startup.loginStart.off": "Don't start",
   "startup.loginStart.window": "Open window",
   "startup.loginStart.background": "Background only",
-  "startup.loginStart.offNote": "心腹 doesn't start at sign-in; routines wait until you open it.",
-  "startup.loginStart.windowNote": "Opens the 心腹 window after you sign in.",
+  "startup.loginStart.offNote": "魔法棒 doesn't start at sign-in; routines wait until you open it.",
+  "startup.loginStart.windowNote": "Opens the 魔法棒 window after you sign in.",
   "startup.loginStart.backgroundNote":
     "Background only: routines run as usual and no window opens.",
   "permissions.short.read_file": "Files outside the working folder ask first",

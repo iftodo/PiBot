@@ -1,6 +1,6 @@
-# 心腹
+# 魔法棒
 
-**Tell 心腹 what you need. A team of AI Bots plans it and does it on your own computer, and every
+**Tell 魔法棒 what you need. A team of AI Bots plans it and does it on your own computer, and every
 risky step waits for your OK, even from your phone.** Open source, local-first, on macOS,
 Windows and Linux, with an Android app. Built on the [pi](https://github.com/earendil-works/pi)
 agent kernel.
@@ -22,14 +22,14 @@ agent kernel.
 </p>
 
 <p align="center">
-  <a href="docs/assets/pibot-intro-60s.mp4"><img src="docs/assets/pibot-intro-15s.gif" width="800" alt="心腹 in 15 seconds (click for the 60-second video with sound)"></a>
+  <a href="docs/assets/pibot-intro-60s.mp4"><img src="docs/assets/pibot-intro-15s.gif" width="800" alt="魔法棒 in 15 seconds (click for the 60-second video with sound)"></a>
 </p>
 
 <p align="center">▶ <a href="docs/assets/pibot-intro-60s.mp4">Watch the 60-second video</a> · <a href="https://xinfu.mofa.work">Download</a> · <a href="docs/guide/README.md">User guide</a> · <a href="https://xinfu.mofa.work/en/guides/">Online docs</a></p>
 
 [English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md)
 
-心腹 is a desktop app in which a team of named Bots works on your own computer. You chat with a
+魔法棒 is a desktop app in which a team of named Bots works on your own computer. You chat with a
 Bot directly or put several in a group chat, give them a working folder, and they plan, run
 commands, edit files and hand work to each other, while every risky step waits for your approval.
 The "brain" runs on your machine too: chats, files, memory and keys stay local, and only the
@@ -54,7 +54,7 @@ One API key, every model.
 **v0.3.0**
 - **Fewer cards, same safety:** Undoable commands in the sandbox (WSL2 or Windows Sandbox on
   Windows) and read-only checks outside the work folder without network access no longer prompt you
-  each time. Outside the sandbox, 心腹 checks the action and clearer cards explain why it asks
+  each time. Outside the sandbox, 魔法棒 checks the action and clearer cards explain why it asks
   (#77) — you can always allow installs and tests, but sending, spending and permanent deletion
   still need approval every time.
 - **A reworked interface:** Folder, model and thinking level sit below the message box, things that need
@@ -95,8 +95,8 @@ Earlier versions: [release notes on the website](https://xinfu.mofa.work/en/rele
   can host yourself, and use from editors over ACP.
 - **Community client:** [HarmonyOS NEXT](../../tree/community/harmony) (unofficial, maintained by its author).
 
-心腹 runs on macOS 13 Ventura or later, Windows 10 / 11 and 64-bit Linux. It has no telemetry,
-and 心腹's own servers never receive your chats or files. Besides the model provider you choose,
+魔法棒 runs on macOS 13 Ventura or later, Windows 10 / 11 and 64-bit Linux. It has no telemetry,
+and 魔法棒's own servers never receive your chats or files. Besides the model provider you choose,
 it connects only for update checks, the websites and searches your Bots use, and features you turn
 on (phone, work locations, connections), each explained first. See
 [docs/privacy](docs/privacy/en/outbound-connections.md) for every outbound connection.
@@ -110,8 +110,8 @@ Download the desktop app from <https://xinfu.mofa.work>, then follow
   An installed 0.2.0 still updates in the app as usual. Your data always stays; the first time it
   runs as the notarized build (after installing the DMG over an older version, or after the later
   in-app update that switches over), choose **Always Allow** if macOS asks for Keychain access, and
-  re-enable Accessibility and Screen Recording in Settings › Computer use; if 心腹 already shows
-  as on in System Settings but 心腹 still says off, remove it from that list with − and add it
+  re-enable Accessibility and Screen Recording in Settings › Computer use; if 魔法棒 already shows
+  as on in System Settings but 魔法棒 still says off, remove it from that list with − and add it
   back with +.
 - **Windows:** releases are not yet signed with a Windows code-signing certificate; if SmartScreen
   appears, click **More info › Run anyway**. Windows and Linux (AppImage) update from inside the app.
@@ -134,7 +134,7 @@ pnpm install
 pnpm dev        # start the desktop app in development
 ```
 
-Set `PIBOT_DATA_DIR` to keep development data apart from an installed 心腹. Other commands:
+Set `PIBOT_DATA_DIR` to keep development data apart from an installed 魔法棒. Other commands:
 
 | Command | Purpose |
 |---|---|
@@ -163,7 +163,7 @@ headless.
 
 ## Community
 
-Join the 心腹 Telegram group to ask questions, share what your Bots are doing and hear about new releases first: [t.me/+zzEe3q-8QflkOTJl](https://t.me/+zzEe3q-8QflkOTJl)
+Join the 魔法棒 Telegram group to ask questions, share what your Bots are doing and hear about new releases first: [t.me/+zzEe3q-8QflkOTJl](https://t.me/+zzEe3q-8QflkOTJl)
 
 Thanks to [LINUX DO](https://linux.do/) for supporting open-source projects and giving developers
 a place to share and discuss them.
@@ -176,7 +176,7 @@ in [AGENTS.md](AGENTS.md) first; report security problems as described in
 
 ## Contributors
 
-Thank you to everyone who has contributed to 心腹. See the
+Thank you to everyone who has contributed to 魔法棒. See the
 [contribution activity](https://github.com/pibotspace/PiBot/graphs/contributors) on GitHub.
 
 <!-- CONTRIBUTORS:START -->

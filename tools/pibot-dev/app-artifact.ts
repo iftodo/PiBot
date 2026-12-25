@@ -86,7 +86,7 @@ export function inspectMacArtifact(
   const command = options.run ?? run;
   const plist = join(path, "Contents", "Info.plist");
   const field = (key: string) => command("/usr/libexec/PlistBuddy", ["-c", `Print :${key}`, plist]);
-  if (field("CFBundleIdentifier") !== "work.mofa.xinfu") throw new Error("mac_artifact_app_id");
+  if (field("CFBundleIdentifier") !== "work.mofa.mofabang") throw new Error("mac_artifact_app_id");
   const executable = field("CFBundleExecutable"),
     version = field("CFBundleShortVersionString");
   if (

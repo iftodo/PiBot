@@ -46,9 +46,9 @@ export const approvalsZh = {
   approvalActionAllow: "允许",
   approvalActionDeny: "拒绝",
   approvalActionVerify: "解锁并查看",
-  approvalNotifyNeedsUnlock: "这是危险操作，请解锁并打开 心腹 验证后再批准",
-  approvalNotifyOffline: "暂时连不上电脑，请打开 心腹 处理这项审批",
-  approvalNotifyFailed: "未能提交审批决定，请打开 心腹 查看",
+  approvalNotifyNeedsUnlock: "这是危险操作，请解锁并打开 魔法棒 验证后再批准",
+  approvalNotifyOffline: "暂时连不上电脑，请打开 魔法棒 处理这项审批",
+  approvalNotifyFailed: "未能提交审批决定，请打开 魔法棒 查看",
 } as const;
 export const approvalsEn: Record<keyof typeof approvalsZh, string> = {
   reviewCommand: "Review command risk",
@@ -100,7 +100,7 @@ export const approvalsEn: Record<keyof typeof approvalsZh, string> = {
   approvalActionAllow: "Allow",
   approvalActionDeny: "Deny",
   approvalActionVerify: "Unlock & review",
-  approvalNotifyNeedsUnlock: "Dangerous action — unlock and open 心腹 to verify and approve",
-  approvalNotifyOffline: "Computer unreachable — open 心腹 to handle this approval",
-  approvalNotifyFailed: "Couldn't submit decision — open 心腹 to review",
+  approvalNotifyNeedsUnlock: "Dangerous action — unlock and open 魔法棒 to verify and approve",
+  approvalNotifyOffline: "Computer unreachable — open 魔法棒 to handle this approval",
+  approvalNotifyFailed: "Couldn't submit decision — open 魔法棒 to review",
 };

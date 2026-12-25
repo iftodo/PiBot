@@ -66,5 +66,5 @@ export function chatSearchTopicLink({
   conversationId: string;
   messageId: string;
 }) {
-  return `xinfu://topic/${conversationId}?message=${messageId}`;
+  return `mofabang://topic/${conversationId}?message=${messageId}`;
 }

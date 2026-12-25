@@ -34,7 +34,7 @@ import { fileURLToPath } from "node:url";
 
 const ORIGIN = "https://xinfu.mofa.work";
 const DOWNLOADS = `${ORIGIN}/downloads/`;
-const APP_NAME = "心腹";
+const APP_NAME = "魔法棒";
 const PACKAGE_DIR = dirname(fileURLToPath(import.meta.url));
 /** Where the install script leaves its outcome for the extension to report at the next pi start. */
 export const STATUS_FILE = join(PACKAGE_DIR, ".install-status.json");
@@ -98,7 +98,7 @@ export async function findInstalled(options = {}) {
       if (existsSync(path)) return path;
     }
     if (!options.anywhere) return undefined;
-    const found = await run("mdfind", ["kMDItemCFBundleIdentifier == 'work.mofa.xinfu'"], {
+    const found = await run("mdfind", ["kMDItemCFBundleIdentifier == 'work.mofa.mofabang'"], {
       timeout: 10_000,
     });
     return found.stdout.split("\n").find((line) => line.endsWith(".app")) || undefined;
@@ -113,7 +113,7 @@ export async function findInstalled(options = {}) {
       const path = join(root, APP_NAME, `${APP_NAME}.exe`);
       if (existsSync(path)) return path;
     }
-    // Installed to a folder the person picked: the app registers xinfu:// on first start.
+    // Installed to a folder the person picked: the app registers mofabang:// on first start.
     const registered = await run("reg", ["query", "HKCU\\Software\\Classes\\xinfu"], {
       timeout: 10_000,
     });
@@ -341,7 +341,7 @@ async function installLinux(appImage, version) {
   copyFileSync(appImage, staged);
   chmodSync(staged, 0o755);
   renameSync(staged, target);
-  // A menu entry that also claims xinfu://, so /pibot and sign-in links reach the app. The name
+  // A menu entry that also claims mofabang://, so /pibot and sign-in links reach the app. The name
   // matches the one Electron registers for this executable.
   const apps = join(process.env.XDG_DATA_HOME || join(home(), ".local", "share"), "applications");
   mkdirSync(apps, { recursive: true });

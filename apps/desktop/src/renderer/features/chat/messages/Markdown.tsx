@@ -22,11 +22,11 @@ export function externalUrl(value: string | undefined) {
 }
 
 /**
- * Replies can point at a topic with `xinfu://topic/<conversationId>?message=<id>`.
+ * Replies can point at a topic with `mofabang://topic/<conversationId>?message=<id>`.
  * Only that exact shape becomes in-app navigation; anything else stays untrusted text.
  */
 export function topicReference(href: string | undefined) {
-  if (!href?.startsWith("xinfu://topic/")) return undefined;
+  if (!href?.startsWith("mofabang://topic/")) return undefined;
   try {
     const url = new URL(href);
     if (url.protocol !== "pibot:" || url.hostname !== "topic") return undefined;

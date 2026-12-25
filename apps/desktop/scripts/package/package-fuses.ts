@@ -9,8 +9,8 @@ export function packagedElectron(directory: string, platform: string) {
     return join(directory, "pi-bot-bin");
   return join(
     directory,
-    // 与 electron-builder.yml productName（心腹）一致：产物名由它决定，不是包名 @pibot/desktop。
-    platform === "darwin" ? "心腹.app" : platform === "win32" ? "心腹.exe" : "pi-bot",
+    // 与 electron-builder.yml productName（魔法棒）一致：产物名由它决定，不是包名 @pibot/desktop。
+    platform === "darwin" ? "魔法棒.app" : platform === "win32" ? "魔法棒.exe" : "pi-bot",
   );
 }
 

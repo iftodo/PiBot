@@ -1,6 +1,6 @@
 # 5 · Approvals and permissions
 
-Every tool a Bot calls goes through a permission check: allowed actions run, actions that need asking show an approval card, and disallowed actions are refused. Where a sandbox is available, commands run inside it, their changes can be undone, and 心腹 no longer asks about each one by default; sending things out, spending money and anything that can't be undone still asks every time. Every approval, command run and outgoing send is written to the activity records.
+Every tool a Bot calls goes through a permission check: allowed actions run, actions that need asking show an approval card, and disallowed actions are refused. Where a sandbox is available, commands run inside it, their changes can be undone, and 魔法棒 no longer asks about each one by default; sending things out, spending money and anything that can't be undone still asks every time. Every approval, command run and outgoing send is written to the activity records.
 
 On this page:
 
@@ -45,9 +45,9 @@ The page first lists what **Runs without asking**, what **Asks every time** and 
 
 The same page also has:
 
-- **Advanced › Commands & isolation**: Strict isolation, commands that run directly outside isolation, Command search paths (心腹 reads your computer's PATH at every start: the terminal shell on macOS and Linux, the system environment variables on Windows; add folders only for programs installed somewhere else), Local Docker (high privilege, off by default; OrbStack or Docker Desktop), SSH hosts (your `~/.ssh/config` is never changed).
+- **Advanced › Commands & isolation**: Strict isolation, commands that run directly outside isolation, Command search paths (魔法棒 reads your computer's PATH at every start: the terminal shell on macOS and Linux, the system environment variables on Windows; add folders only for programs installed somewhere else), Local Docker (high privilege, off by default; OrbStack or Docker Desktop), SSH hosts (your `~/.ssh/config` is never changed).
 - **Saved accounts**: the Bot browser signs in to websites with these; neither Bots nor models see the passwords.
-- **Allowed websites**: sites you added, and the full list under **Package & code download sites · allowed by 心腹 by default**.
+- **Allowed websites**: sites you added, and the full list under **Package & code download sites · allowed by 魔法棒 by default**.
 
 ### Commands inside the sandbox
 
@@ -61,7 +61,7 @@ A single Bot can ask more often than the global setting, never less.
 
 Whatever you choose, these **always ask**: sending or posting as you, publishing and uploading such as `git push` and `npm publish`, changes made with your command-line accounts, dangerous commands such as emptying the working folder or shutting down, writing outside the working folder, and running directly outside the sandbox. Paid image and video generation also asks every time by default.
 
-These are **never allowed**: privilege escalation (such as `sudo`), writing to 心腹的 own data, keys or system folders, and reading protected places such as passwords, SSH keys, browser data, mail and chat history.
+These are **never allowed**: privilege escalation (such as `sudo`), writing to 魔法棒的 own data, keys or system folders, and reading protected places such as passwords, SSH keys, browser data, mail and chat history.
 
 A sandboxed command may read a file outside the working folder when the command names it: only that file or folder is opened, read-only, and that command gets no network access. Files you send to a Bot are backed up before it changes them.
 
@@ -100,11 +100,11 @@ Approvals from routines go to the Inbox and are denied automatically after 24 ho
 
 ### Answering elsewhere
 
-When 心腹 isn't in front, the Live Island shows what needs you. Ordinary one-time confirmations can be answered there with **Allow** or **Deny**; high-risk ones can only be denied or opened with **Review in window**. On macOS and Windows system notifications, only things like read-only commands in the sandbox can be allowed directly. You can also answer on your phone; see [11 · Phone app](11-phone-app.md).
+When 魔法棒 isn't in front, the Live Island shows what needs you. Ordinary one-time confirmations can be answered there with **Allow** or **Deny**; high-risk ones can only be denied or opened with **Review in window**. On macOS and Windows system notifications, only things like read-only commands in the sandbox can be allowed directly. You can also answer on your phone; see [11 · Phone app](11-phone-app.md).
 
 ### Scripts are judged by their content
 
-When there is no sandbox and a Bot wants to run a script (for example `python tidy.py`), 心腹 reads the script first. A script that only reads and does nothing risky runs without a card; a risky one asks, and the card says "A script checked by its content (asks again if it changes)". If the script changes after the check, the command isn't run.
+When there is no sandbox and a Bot wants to run a script (for example `python tidy.py`), 魔法棒 reads the script first. A script that only reads and does nothing risky runs without a card; a risky one asks, and the card says "A script checked by its content (asks again if it changes)". If the script changes after the check, the command isn't run.
 
 ## Remembered permissions
 
@@ -120,9 +120,9 @@ Turn on **Auto-approve mode** from "⋯" at the top right of a chat. Actions tha
 
 - It only affects this conversation: a new topic starts with it off, and other conversations and routines are not affected.
 - **Allowed without asking**: running ordinary commands, reading and writing files, visiting sites and submitting forms, first-use search prompts, operating the computer, sending things out, logging in with a single saved account.
-- **Still asks or refuses**: paid image and video generation, commands that publish or push, local Docker commands, security setting changes proposed by 心腹, permissions set to Never, privilege escalation (such as sudo), dangerous operations, writes outside working folders, apps that can't be operated, unauthorized local network and loopback addresses, protected skill and data folders, read-only reference folders.
+- **Still asks or refuses**: paid image and video generation, commands that publish or push, local Docker commands, security setting changes proposed by 魔法棒, permissions set to Never, privilege escalation (such as sudo), dangerous operations, writes outside working folders, apps that can't be operated, unauthorized local network and loopback addresses, protected skill and data folders, read-only reference folders.
 - Actions allowed by auto-approve appear in the activity records. Turning it off restores the usual permission rules. Where there is a sandbox, commands still run inside it.
-- When 心腹 hands out work, **Auto-approve this task** (ticked by default) does the same in the receiving Bot's task topic; see [2 · Bots and roles](02-bots-and-roles.md#let-pi-manage-bots-and-assign-work).
+- When 魔法棒 hands out work, **Auto-approve this task** (ticked by default) does the same in the receiving Bot's task topic; see [2 · Bots and roles](02-bots-and-roles.md#let-pi-manage-bots-and-assign-work).
 
 ## Command isolation (sandbox)
 
@@ -132,7 +132,7 @@ Commands Bots run are kept in a sandbox by default: they can write only to worki
 |---|---|
 | macOS | The system's built-in sandbox; nothing to install |
 | Linux | `bubblewrap` and `socat`, which you install first (see [1 · Install](01-getting-started.md#linux)) |
-| Windows | WSL2 first; the Windows native sandbox if WSL2 isn't available; otherwise no isolation, and 心腹 asks more often before running commands |
+| Windows | WSL2 first; the Windows native sandbox if WSL2 isn't available; otherwise no isolation, and 魔法棒 asks more often before running commands |
 
 On Linux, commands that need isolation don't run while `bubblewrap` is missing. Open Settings › Permissions, click **Install bubblewrap**, then **Check again**. If there is no install button, ask your administrator to install it first:
 
@@ -144,27 +144,27 @@ When the sandbox blocks a command, the Bot explains why and can ask you to confi
 
 ## Command isolation on Windows
 
-The first time it's needed 心腹 asks **Isolate the Bot's commands?** You can also set it up in Settings › Permissions › **Windows command isolation**.
+The first time it's needed 魔法棒 asks **Isolate the Bot's commands?** You can also set it up in Settings › Permissions › **Windows command isolation**.
 
 ### With WSL2 (recommended)
 
 1. If WSL is off, click **Enable WSL**. Windows asks for administrator approval and may need to restart afterwards.
-2. Click **Turn on isolation** to use 心腹的 own distribution. It downloads a small Linux system and common tools (Python, Node, npm, Git, curl), about 51 MB in total and about 130 MB installed. A slow download switches to another mirror by itself, and you can cancel; if it fails, what was already downloaded is kept for the retry.
+2. Click **Turn on isolation** to use 魔法棒的 own distribution. It downloads a small Linux system and common tools (Python, Node, npm, Git, curl), about 51 MB in total and about 130 MB installed. A slow download switches to another mirror by itself, and you can cancel; if it fails, what was already downloaded is kept for the retry.
 3. Four checks follow: blocking Windows programs, hiding other drives and folders, isolating the network, and restricting file access. Isolation turns on only if all pass.
 
-You can also **Change distribution** to a WSL2 distribution you already have. 心腹 then installs only `bubblewrap` in it if needed, no other tools; without `socat`, commands there can't go online.
+You can also **Change distribution** to a WSL2 distribution you already have. 魔法棒 then installs only `bubblewrap` in it if needed, no other tools; without `socat`, commands there can't go online.
 
 PowerShell, `.exe` programs, background commands and folders on network drives don't run inside WSL and still ask you first.
 
 ### With the Windows native sandbox
 
-If WSL isn't available, 心腹 offers to **Turn on Windows sandbox**, which takes one administrator confirmation. It creates a hidden restricted local account (`srt-sandbox`) to run commands; the firewall rules apply to that account only and don't affect your own browsing. Some tools that rely on Windows' built-in encryption can't go online inside it (for example `curl.exe`, `winget`, `dotnet restore`, `cargo`); a card then asks whether to run that one command outside the sandbox. You can **Turn off Windows sandbox** on the same page at any time.
+If WSL isn't available, 魔法棒 offers to **Turn on Windows sandbox**, which takes one administrator confirmation. It creates a hidden restricted local account (`srt-sandbox`) to run commands; the firewall rules apply to that account only and don't affect your own browsing. Some tools that rely on Windows' built-in encryption can't go online inside it (for example `curl.exe`, `winget`, `dotnet restore`, `cargo`); a card then asks whether to run that one command outside the sandbox. You can **Turn off Windows sandbox** on the same page at any time.
 
 ### With neither
 
-The Permissions page shows **Not isolated**. 心腹 still works; it just asks more often before running commands. Commands it can verify as read-only and within your file permissions still run directly, such as listing files with `dir` or `Get-ChildItem` or reading a file with `type`. To be asked less, trust a project folder, or confirm everything once at the start of a task.
+The Permissions page shows **Not isolated**. 魔法棒 still works; it just asks more often before running commands. Commands it can verify as read-only and within your file permissions still run directly, such as listing files with `dir` or `Get-ChildItem` or reading a file with `type`. To be asked less, trust a project folder, or confirm everything once at the start of a task.
 
-The first time you turn on auto-approve mode on a Windows computer without isolation, 心腹 explains this and asks for your consent. After that, topics with auto-approve mode on can run ordinary read-only commands and deletes inside the Bot's own folder directly; other deletes, writes, dangerous commands, network shares and protected locations still require confirmation or are blocked. To withdraw consent, choose **Withdraw** next to **Auto-approve runs commands directly on Windows** in Settings › Permissions.
+The first time you turn on auto-approve mode on a Windows computer without isolation, 魔法棒 explains this and asks for your consent. After that, topics with auto-approve mode on can run ordinary read-only commands and deletes inside the Bot's own folder directly; other deletes, writes, dangerous commands, network shares and protected locations still require confirmation or are blocked. To withdraw consent, choose **Withdraw** next to **Auto-approve runs commands directly on Windows** in Settings › Permissions.
 
 ### Messages and what to do
 
@@ -179,7 +179,7 @@ The first time you turn on auto-approve mode on a Windows computer without isola
 
 ![Judgment model (Jev) settings](../images/en/settings-judgment.png)
 
-Jev is a small model from the company TypeSafe. It doesn't chat; it answers questions such as "is this so, and how likely?". 心腹 can use it for an extra check, or to ask you less often. It is **off by default** and needs your own TypeSafe API key. While it's off, offline or too slow, 心腹 works by its usual rules.
+Jev is a small model from the company TypeSafe. It doesn't chat; it answers questions such as "is this so, and how likely?". 魔法棒 can use it for an extra check, or to ask you less often. It is **off by default** and needs your own TypeSafe API key. While it's off, offline or too slow, 魔法棒 works by its usual rules.
 
 1. Open Settings › Judgment model (Jev), enter the key and click **Save key**.
 2. Turn on **Enable judgment model**, read what is sent and to whom, and click **I understand, enable**.
@@ -227,18 +227,18 @@ Audit records are kept for 90 days. To send logs to the developers, use your ava
 
 ## Sandbox doctor
 
-For blocked commands, certificate errors or network failures, run the installed app from a terminal. This opens no window, starts no brain database writer, and does not change permissions, logins or settings. Your running 心腹 can stay open.
+For blocked commands, certificate errors or network failures, run the installed app from a terminal. This opens no window, starts no brain database writer, and does not change permissions, logins or settings. Your running 魔法棒 can stay open.
 
 macOS (invoke the executable directly to see output):
 
 ```sh
-"/Applications/心腹.app/Contents/MacOS/心腹" --sandbox-doctor
+"/Applications/魔法棒.app/Contents/MacOS/魔法棒" --sandbox-doctor
 ```
 
 Windows (PowerShell; adjust the installation path; the pipeline waits for the report):
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\心腹\心腹.exe" --sandbox-doctor | Out-String
+& "$env:LOCALAPPDATA\Programs\魔法棒\魔法棒.exe" --sandbox-doctor | Out-String
 ```
 
 Linux (`pi-bot` after installing the `.deb`; otherwise from the extracted app directory, or substitute your downloaded AppImage filename):

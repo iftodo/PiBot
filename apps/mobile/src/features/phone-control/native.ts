@@ -246,7 +246,7 @@ export function createNativePhoneControl(
     async showApproval(id) {
       if (!phoneControlShowApproval) return false;
       return (
-        (await phoneControlShowApproval(`xinfu://approval/${encodeURIComponent(id)}`).catch(
+        (await phoneControlShowApproval(`mofabang://approval/${encodeURIComponent(id)}`).catch(
           () => false,
         )) === true
       );

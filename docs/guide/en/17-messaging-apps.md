@@ -2,9 +2,9 @@
 
 [中文](../zh/17-messaging-apps.md)
 
-Alongside the desktop and phone apps, you can reach 心腹 and your other Bots directly from the messaging apps you already use — chat, hand out work, answer approvals, and receive notifications.
+Alongside the desktop and phone apps, you can reach 魔法棒 and your other Bots directly from the messaging apps you already use — chat, hand out work, answer approvals, and receive notifications.
 
-Every messaging app connection is **off by default**. Your computer makes outbound connections directly to each platform's official servers with no public URL required, and traffic never passes through 心腹的 relay or servers. 心腹 does not reply while your computer sleeps or is off.
+Every messaging app connection is **off by default**. Your computer makes outbound connections directly to each platform's official servers with no public URL required, and traffic never passes through 魔法棒的 relay or servers. 魔法棒 does not reply while your computer sleeps or is off.
 
 ## Supported platforms
 
@@ -23,8 +23,8 @@ Click **Connect** beside a platform to review what passes through that company's
 
 ## Owner pairing and authorized people
 
-1. **Link as owner**: after connecting a platform, send 心腹 a private message there. 心腹 replies with an 8-character pairing code (valid for 1 hour), and the same request appears under **Settings › Remote access › Messaging apps › Waiting for you**. Verify the code matches and click **Allow** to become the owner on that platform.
-2. **Authorize others**: anyone else who messages 心腹 privately receives a pairing code and must be allowed by you on your computer. People appear by their real names; click **Edit** under **People who can reach Pi** to choose which Bots and groups they can message (心腹 only by default).
+1. **Link as owner**: after connecting a platform, send 魔法棒 a private message there. 魔法棒 replies with an 8-character pairing code (valid for 1 hour), and the same request appears under **Settings › Remote access › Messaging apps › Waiting for you**. Verify the code matches and click **Allow** to become the owner on that platform.
+2. **Authorize others**: anyone else who messages 魔法棒 privately receives a pairing code and must be allowed by you on your computer. People appear by their real names; click **Edit** under **People who can reach Pi** to choose which Bots and groups they can message (魔法棒 only by default).
 3. **Safety boundary**: authorized people can never answer approvals. Any sensitive step they trigger (touching files, running commands, sending outward) still requires the owner's approval.
 
 ## Reaching specific Bots or groups
@@ -34,7 +34,7 @@ Incoming messages follow deterministic routing rules (never guessed by a model),
 1. **Reply-quote**: replying to a message sent by a Bot or group routes back to that Bot or group.
 2. **Mention or command**: `@BotName`, `BotName: …`, or `/alias` goes straight to that Bot or group. You can set a lowercase alias in a Bot's profile under **Find this Bot in messaging apps**.
 3. **Topic / thread**: messages inside a topic or thread bound to a Bot or group keep going to it.
-4. **Default**: private chats default to 心腹 (which can reply itself or dispatch to another Bot whose reply arrives directly labelled `【BotName】`); IM groups go to the linked 心腹 group once confirmed by the owner.
+4. **Default**: private chats default to 魔法棒 (which can reply itself or dispatch to another Bot whose reply arrives directly labelled `【BotName】`); IM groups go to the linked 魔法棒 group once confirmed by the owner.
 
 In the desktop app, messages sent from a messaging app display a source badge such as `From Telegram`. Sending and receiving images and files works across all six platforms.
 
@@ -44,7 +44,7 @@ In the desktop app, messages sent from a messaging app display a source badge su
 
 Under **Approvals and notifications**, you can configure:
 
-- **Approve in the private chat**: approval cards appear on your computer, phone, and chosen owner private chat at the same time; answering anywhere updates the others. Only the owner can answer. Steps that require keychain secrets, unlocking, or taking over the browser are announced only and must be handled in 心腹 on your computer or phone.
+- **Approve in the private chat**: approval cards appear on your computer, phone, and chosen owner private chat at the same time; answering anywhere updates the others. Only the owner can answer. Steps that require keychain secrets, unlocking, or taking over the browser are announced only and must be handled in 魔法棒 on your computer or phone.
 - **Send to**: defaults to the owner's most recently used private chat, or you can pick specific owner private chats.
 - **Event toggles and summaries**: choose which events notify you. Notifications about desktop or phone chats send only a short line (such as "Mia: reply finished") by default so content does not traverse the platform's servers unless you turn on **Include a short summary**.
 - **Quiet hours**: only approvals arrive during quiet hours; other notices are merged and delivered afterwards.

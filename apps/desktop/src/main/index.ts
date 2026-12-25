@@ -147,7 +147,7 @@ if (process.argv.includes("--sandbox-doctor")) {
       }
     }
     app.setName(dev ? "心腹 Dev" : "心腹");
-    if (process.platform === "win32" && !dev) app.setAppUserModelId("work.mofa.xinfu");
+    if (process.platform === "win32" && !dev) app.setAppUserModelId("work.mofa.mofabang");
     // Align Wayland app_id and X11 WM_CLASS with /usr/share/applications/pi-bot.desktop before ready.
     if (process.platform === "linux" && !dev) app.setDesktopName("pi-bot.desktop");
     // Capture before prelaunchBackground creates pibot.db so fresh macOS installs are distinguished

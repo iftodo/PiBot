@@ -1,6 +1,6 @@
 # 2 · Bots and roles
 
-Each Bot has its own name, persona, model, skills, permissions and memory. 心腹 is the default main Bot; you can create more Bots from roles so each one owns an area, and put several into a group to split work (see [6 · Group chats](06-groups.md)).
+Each Bot has its own name, persona, model, skills, permissions and memory. 魔法棒 is the default main Bot; you can create more Bots from roles so each one owns an area, and put several into a group to split work (see [6 · Group chats](06-groups.md)).
 
 On this page:
 
@@ -9,9 +9,9 @@ On this page:
 - [Memory](#memory)
 - [External agents](#external-agents)
 - [Import and sidebar groups](#import-and-sidebar-groups)
-- [Let 心腹 manage Bots and assign work](#let-pi-manage-bots-and-assign-work)
-- [Let 心腹 change settings](#let-pi-change-settings)
-- [Let 心腹 check for and repair stuck state](#let-pi-check-for-and-repair-stuck-state)
+- [Let 魔法棒 manage Bots and assign work](#let-pi-manage-bots-and-assign-work)
+- [Let 魔法棒 change settings](#let-pi-change-settings)
+- [Let 魔法棒 check for and repair stuck state](#let-pi-check-for-and-repair-stuck-state)
 
 ## Create a Bot
 
@@ -19,7 +19,7 @@ Click "+" at the top of the sidebar and choose **New Bot** (⌘1 / Ctrl+1).
 
 ![New menu](../images/en/new-menu.png)
 
-Start by describing what it should do; 心腹 highlights the closest roles below. Pick a role for ready-made norms and skills, or click **Create from description** if none fits.
+Start by describing what it should do; 魔法棒 highlights the closest roles below. Pick a role for ready-made norms and skills, or click **Create from description** if none fits.
 
 ### From a role
 
@@ -34,7 +34,7 @@ Filter by category (Engineering, Product & design, Data & research, Content & ma
 - **Office & operations**: Personal Assistant, Project Manager, Recruiter / HR, Proactive Assistant
 - **General**: General Assistant
 
-The installer ships the common ones (such as Full-stack Developer, QA Engineer, Code Reviewer, Researcher, Social Media Manager, Presentation Designer and Plugin Builder), which work offline. The other roles and group templates live in the **role library**: they appear next to the bundled ones and are downloaded the first time you pick them, after their official signature is checked. **Check for new roles** above the list fetches the latest roles and new versions. You can also browse every role and group template in the [role library](https://xinfu.mofa.work/en/roles/) on the website and click **Open in 心腹** to add one (needs 心腹 0.0.3 or later; the app asks you before adding it).
+The installer ships the common ones (such as Full-stack Developer, QA Engineer, Code Reviewer, Researcher, Social Media Manager, Presentation Designer and Plugin Builder), which work offline. The other roles and group templates live in the **role library**: they appear next to the bundled ones and are downloaded the first time you pick them, after their official signature is checked. **Check for new roles** above the list fetches the latest roles and new versions. You can also browse every role and group template in the [role library](https://xinfu.mofa.work/en/roles/) on the website and click **Open in 魔法棒** to add one (needs 魔法棒 0.0.3 or later; the app asks you before adding it).
 
 The **Proactive Assistant** (Wren) checks your calendar and to-dos on the schedule you set and only alerts you when something needs you; otherwise it stays quiet. It only reads and organizes, and never replies or changes your calendar for you. A mail connection comes in a later version.
 
@@ -49,7 +49,7 @@ After you click a role you get a page to confirm: change the name or the model, 
 After you click **Create from description**, the name and avatar are filled in for you and you can change them; **Persona & working norms** is optional.
 
 - **It mainly generates images**: the Bot answers with an image model and draws on every reply. This can't be changed after creation.
-- If there is no model that can generate images yet, 心腹 takes you to set one up first.
+- If there is no model that can generate images yet, 魔法棒 takes you to set one up first.
 
 If someone shared a `.pibot` file with you, click **Import**; you preview it before importing.
 
@@ -110,7 +110,7 @@ Bots remember your preferences and agreements and use them next time. There are 
 | **Group memory** | Only this group | The group's roles, agreements and work | The **Memory** tab of the group's profile panel |
 | **Project memory** | Every Bot and group working in this folder | The project's conventions, build commands and layout | The folder menu below the message box › **Project memory for this folder** |
 
-Project memory belongs to the working folder: only a project folder you chose has it; a Bot's own folder and folders on another work location don't. Before a new project note is saved, the Bot asks you on a card (in every memory mode). When you choose **Remember**, it is written into this folder's `AGENTS.md`, in a section marked "心腹 记下的项目背景" (project background noted by 心腹), and the rest of the file is left as you wrote it. The note then travels with the project: Bots, groups and other coding tools working in this folder can read it. Lines you add to that section become project notes; to drop a note, delete its line from the file. Personal preferences, secrets and short-lived task progress are never written to project files.
+Project memory belongs to the working folder: only a project folder you chose has it; a Bot's own folder and folders on another work location don't. Before a new project note is saved, the Bot asks you on a card (in every memory mode). When you choose **Remember**, it is written into this folder's `AGENTS.md`, in a section marked "魔法棒 记下的项目背景" (project background noted by 魔法棒), and the rest of the file is left as you wrote it. The note then travels with the project: Bots, groups and other coding tools working in this folder can read it. Lines you add to that section become project notes; to drop a note, delete its line from the file. Personal preferences, secrets and short-lived task progress are never written to project files.
 
 When a Bot saves a memory it picks the kind itself: facts about you go to user memory, project conventions to project memory (only while it works in a project folder), and other work to Bot memory in a direct chat or group memory in a group.
 
@@ -120,9 +120,9 @@ Ways to add memory:
 
 - Tell a Bot "remember that I prefer…".
 - In a memory list click **+ Add**, write the memory and pick a category (About you, Work, How to work, Other).
-- Turn on **Extract memories from conversations**. 心腹 schedules extraction when you switch topics, after about 30 minutes without new messages, or after a group plan or routine with input from you finishes. Pending extraction is saved when you quit and can resume when you next open 心腹.
+- Turn on **Extract memories from conversations**. 魔法棒 schedules extraction when you switch topics, after about 30 minutes without new messages, or after a group plan or routine with input from you finishes. Pending extraction is saved when you quit and can resume when you next open 魔法棒.
 
-When you mention a lasting fact about yourself in chat (your job, a standing preference), the Bot remembers it on the spot and tells you in its reply what it saved; anything that needs your confirmation is explained in the conversation. You can also correct a Bot directly, for example by saying “Put the conclusion first in future reports.” With extraction on and **Remember** selected, 心腹 prioritizes corrections and lasting preferences it recognizes. Once saved, **Remembered** appears under the original reply, where you can choose **Undo**. If the model is busy, this may take longer. With **Ask first**, you get a suggestion to confirm.
+When you mention a lasting fact about yourself in chat (your job, a standing preference), the Bot remembers it on the spot and tells you in its reply what it saved; anything that needs your confirmation is explained in the conversation. You can also correct a Bot directly, for example by saying “Put the conclusion first in future reports.” With extraction on and **Remember** selected, 魔法棒 prioritizes corrections and lasting preferences it recognizes. Once saved, **Remembered** appears under the original reply, where you can choose **Undo**. If the model is busy, this may take longer. With **Ask first**, you get a suggestion to confirm.
 
 **When it learns something new** can be **Remember** or **Ask first**. With Ask first, the Bot shows a plain-language memory approval card ("Will remember…") spelling out what will be saved and where, waiting for you to click **Remember** or **Deny**. **Sort into place** in About you moves memories that belong to one Bot's work back to that Bot; the move proposals appear in the Inbox for you to confirm one by one. A move you declined on purpose isn't proposed again; one that failed because of an error is offered once more the next time you choose **Sort into place**.
 
@@ -140,18 +140,18 @@ Memory is stored only on this computer and can be edited or deleted any time. Ea
 
 ## External agents
 
-Coding agents already installed on your computer can join 心腹 as Bots, and work with your other Bots in direct chats, groups and routines. Supported: Codex, Claude Agent, Cursor, OpenCode, Antigravity, GitHub Copilot, Kimi Code, Qwen Code, Cline and DeepSeek Harness (a developer preview).
+Coding agents already installed on your computer can join 魔法棒 as Bots, and work with your other Bots in direct chats, groups and routines. Supported: Codex, Claude Agent, Cursor, OpenCode, Antigravity, GitHub Copilot, Kimi Code, Qwen Code, Cline and DeepSeek Harness (a developer preview).
 
 ### Add one
 
 ![External agents in Pick a role](../images/en/external-agents.png)
 
-When you create a Bot, choose **External agents**: 心腹 lists the ones installed on this computer (it checks only their paths and versions, never their accounts or chats). Pick one and follow **Add … as a Bot**. Codex and Claude Agent need a small adapter the first time; its size is shown before the download.
+When you create a Bot, choose **External agents**: 魔法棒 lists the ones installed on this computer (it checks only their paths and versions, never their accounts or chats). Pick one and follow **Add … as a Bot**. Codex and Claude Agent need a small adapter the first time; its size is shown before the download.
 
-- If several versions are installed, 心腹 uses **Use the newest version automatically**. To pin one, choose it under **Installation to use** in the Bot's profile. If a version is too old, you are asked to update it.
-- **Community presets** are ready-made settings for other common agents, marked "Community configuration. 心腹 hasn't tested every preset."
+- If several versions are installed, 魔法棒 uses **Use the newest version automatically**. To pin one, choose it under **Installation to use** in the Bot's profile. If a version is too old, you are asked to update it.
+- **Community presets** are ready-made settings for other common agents, marked "Community configuration. 魔法棒 hasn't tested every preset."
 - **Custom ACP**: for an agent that isn't listed but supports ACP (a common protocol for connecting agents to other software), enter the command yourself.
-- **Agents in WSL** (Windows): 心腹 looks inside WSL only after you click **Look inside WSL**, and reads only paths and versions. The distro needs Linux Node.js, and the working folder has to be on a local drive.
+- **Agents in WSL** (Windows): 魔法棒 looks inside WSL only after you click **Look inside WSL**, and reads only paths and versions. The distro needs Linux Node.js, and the working folder has to be on a local drive.
 
 ### Model, reasoning effort and speed
 
@@ -159,25 +159,25 @@ These sit below the message box. The choices come from the agent itself, so anyt
 
 ### What it can do
 
-- It uses its own sign-in and billing, and your conversation goes to its own service. 心腹 never reads or stores its tokens, and never hands it the keys 心腹 keeps.
-- It gets the same 心腹 tools as an ordinary Bot: files, browser, memory, routines and so on. Creating a routine shows a card for you to confirm; Claude Code's own scheduler stays off.
-- Typing `/` also lists 心腹的 apps, MCP tools and skills for it to use.
+- It uses its own sign-in and billing, and your conversation goes to its own service. 魔法棒 never reads or stores its tokens, and never hands it the keys 魔法棒 keeps.
+- It gets the same 魔法棒 tools as an ordinary Bot: files, browser, memory, routines and so on. Creating a routine shows a card for you to confirm; Claude Code's own scheduler stays off.
+- Typing `/` also lists 魔法棒的 apps, MCP tools and skills for it to use.
 - Its usage (steps, commands, files changed, approvals; counts only) is recorded in the work receipt.
 - While it is working, new messages wait until the current turn ends; you can't interrupt it midway.
-- **DeepSeek Harness** (DeepSeek's `dsh`): models you set up in dsh web, such as OpenRouter, are available to the Bot too. Save each provider's key in dsh web (Settings › Models); 心腹 doesn't pass your terminal's environment variables to it.
+- **DeepSeek Harness** (DeepSeek's `dsh`): models you set up in dsh web, such as OpenRouter, are available to the Bot too. Save each provider's key in dsh web (Settings › Models); 魔法棒 doesn't pass your terminal's environment variables to it.
 
 ### Isolation and approvals
 
-- **macOS and Linux**: it runs in 心腹的 sandbox by default, can write only to the topic's working folder, and reaches only the websites its own service needs.
-- **Windows**: external agents run directly as you, without isolation, and you confirm this before the first use. Only agents installed inside 心腹的 own WSL2 isolation are isolated.
-- Every request it makes is judged by 心腹的 permission rules, with approval cards when needed, which you can also answer on your phone. The commands it runs go into the log.
-- When the sandbox blocks something, 心腹 asks whether to run it once outside the sandbox, or writes files outside the working folder for the agent after you allow it. A command blocked only because it tried to reach a website is rerun inside 心腹的 own sandbox instead, under your usual website rules.
+- **macOS and Linux**: it runs in 魔法棒的 sandbox by default, can write only to the topic's working folder, and reaches only the websites its own service needs.
+- **Windows**: external agents run directly as you, without isolation, and you confirm this before the first use. Only agents installed inside 魔法棒的 own WSL2 isolation are isolated.
+- Every request it makes is judged by 魔法棒的 permission rules, with approval cards when needed, which you can also answer on your phone. The commands it runs go into the log.
+- When the sandbox blocks something, 魔法棒 asks whether to run it once outside the sandbox, or writes files outside the working folder for the agent after you allow it. A command blocked only because it tried to reach a website is rerun inside 魔法棒的 own sandbox instead, under your usual website rules.
 
 ![External coding agent (Codex) command approval card](../images/en/codex-approval.png)
 
-**Run without isolation (macOS and Linux)**: some agents can't work in the sandbox; GitHub Copilot on macOS, for example, keeps its sign-in in the Keychain. On the computer, you can allow this one Bot to run without isolation. Before you turn it on, 心腹 spells out what it can touch: it can read and change files, go online and use your sign-ins just as you can. It then always shows **Unisolated**, and you can switch back in its profile at any time. This isn't available while strict isolation is on, and a phone can only withdraw it, not turn it on.
+**Run without isolation (macOS and Linux)**: some agents can't work in the sandbox; GitHub Copilot on macOS, for example, keeps its sign-in in the Keychain. On the computer, you can allow this one Bot to run without isolation. Before you turn it on, 魔法棒 spells out what it can touch: it can read and change files, go online and use your sign-ins just as you can. It then always shows **Unisolated**, and you can switch back in its profile at any time. This isn't available while strict isolation is on, and a phone can only withdraw it, not turn it on.
 
-**Modes that stop asking**: before you switch its **Mode** to one that stops asking, 心腹 asks you to confirm. In that mode it edits files and runs commands without asking, so approval cards can't stop those actions, though its commands and changes are still recorded. If it also runs outside the sandbox, it can change anything on your computer without asking you. You can switch back at any time.
+**Modes that stop asking**: before you switch its **Mode** to one that stops asking, 魔法棒 asks you to confirm. In that mode it edits files and runs commands without asking, so approval cards can't stop those actions, though its commands and changes are still recorded. If it also runs outside the sandbox, it can change anything on your computer without asking you. You can switch back at any time.
 
 ### Sign-in expired or plan used up
 
@@ -190,40 +190,40 @@ The profile and chat show **Sign in needed** or **Plan limited** with the sign-i
 - **Import a .pibot file**: "+" › **Import a .pibot file**; you preview before importing. Multi-Bot or group templates import as a whole, as previewed.
 - **New sidebar group**: "+" › **New sidebar group** to organize the sidebar.
 
-## Let 心腹 manage Bots and assign work
+## Let 魔法棒 manage Bots and assign work
 
-The default 心腹 is your chief of staff. In your direct chat with 心腹, describe the Bot you want — or even send 心腹 a picture or video as reference — and say things like "set up someone for the bookkeeping", "make a group with Fin and Dev" or "have the reviewer check the contracts": 心腹 builds the matching Bot (with built-in image generation available), edits, archives or restores Bots, creates groups, adds or removes members, archives or restores groups, and hands tasks to a Bot or group.
+The default 魔法棒 is your chief of staff. In your direct chat with 魔法棒, describe the Bot you want — or even send 魔法棒 a picture or video as reference — and say things like "set up someone for the bookkeeping", "make a group with Fin and Dev" or "have the reviewer check the contracts": 魔法棒 builds the matching Bot (with built-in image generation available), edits, archives or restores Bots, creates groups, adds or removes members, archives or restores groups, and hands tasks to a Bot or group.
 
-- When 心腹 asks you to confirm, the card shows what will change or who gets the task. Ticking **Don't ask again** sets the matching row on Pi's permissions tab to **Always**. auto-approve mode in Pi's topic can skip eligible cards. A row set to **Never** still refuses.
-- Pi's **Permissions** tab starts with **Manage, assign, repair and configure · 心腹 only**: **Manage Bots and groups**, **Assign work to Bots and groups**, **Check and repair stuck state** and **Change settings** can each be **Never**, **Ask** (default) or **Always**. No other Bot has these rows or the tools behind them.
-- 心腹 can archive and restore Bots or groups. Deleting them is unavailable. For settings and permissions, see [Let 心腹 change settings](#let-pi-change-settings).
-- Assigned work opens a new topic marked **From Pi** at the receiver, which works under its own permissions; a group plans it through its coordinator as usual. When it finishes, fails, stops or needs you, a receipt card appears in Pi's chat (result, summary, outputs, **Open topic**) and 心腹 tells you in a sentence or two.
-- **Auto-approve this task** on the hand-off card is ticked by default: the Bot that takes the task doesn't ask you step by step in it, while raising privileges and changing 心腹的 own data are still blocked. The task topic shows **Auto-approve · not asking**, and you can turn it off there at any time. The card's model line names the provider.
-- For small jobs that need only one reply, 心腹 answers itself instead of handing them out; when you install a Bot from the role library, 心腹 waits until you have picked one.
-- When handing off work, you can tell 心腹 which folder the receiver should work in; it applies once you confirm. That folder is used only for the topic opened for this task and does not replace the folder the receiver uses for its later topics.
+- When 魔法棒 asks you to confirm, the card shows what will change or who gets the task. Ticking **Don't ask again** sets the matching row on Pi's permissions tab to **Always**. auto-approve mode in Pi's topic can skip eligible cards. A row set to **Never** still refuses.
+- Pi's **Permissions** tab starts with **Manage, assign, repair and configure · 魔法棒 only**: **Manage Bots and groups**, **Assign work to Bots and groups**, **Check and repair stuck state** and **Change settings** can each be **Never**, **Ask** (default) or **Always**. No other Bot has these rows or the tools behind them.
+- 魔法棒 can archive and restore Bots or groups. Deleting them is unavailable. For settings and permissions, see [Let 魔法棒 change settings](#let-pi-change-settings).
+- Assigned work opens a new topic marked **From Pi** at the receiver, which works under its own permissions; a group plans it through its coordinator as usual. When it finishes, fails, stops or needs you, a receipt card appears in Pi's chat (result, summary, outputs, **Open topic**) and 魔法棒 tells you in a sentence or two.
+- **Auto-approve this task** on the hand-off card is ticked by default: the Bot that takes the task doesn't ask you step by step in it, while raising privileges and changing 魔法棒的 own data are still blocked. The task topic shows **Auto-approve · not asking**, and you can turn it off there at any time. The card's model line names the provider.
+- For small jobs that need only one reply, 魔法棒 answers itself instead of handing them out; when you install a Bot from the role library, 魔法棒 waits until you have picked one.
+- When handing off work, you can tell 魔法棒 which folder the receiver should work in; it applies once you confirm. That folder is used only for the topic opened for this task and does not replace the folder the receiver uses for its later topics.
 - At most 3 hand-offs per turn; a Bot or group working on Pi's task cannot hand work on, or back to Pi.
 - This works only in your direct chat with Pi: on the computer, or from your paired phone through the computer (cards and receipts show there too, including **Don't ask again**). Not with the phone's own offline model, an editor (ACP), groups or routines.
 
-## Let 心腹 change settings
+## Let 魔法棒 change settings
 
-In your direct chat with the default 心腹, ask it to check or change a setting, such as “switch to dark mode” or “change Dev's model.” 心腹 checks the current value. When confirmation is required, the card shows the old and new values. Changes use the same controls as Settings and appear in the activity log.
+In your direct chat with the default 魔法棒, ask it to check or change a setting, such as “switch to dark mode” or “change Dev's model.” 魔法棒 checks the current value. When confirmation is required, the card shows the old and new values. Changes use the same controls as Settings and appear in the activity log.
 
-- **Ordinary settings** include language, appearance, chat text size, live island, tray icon, routine sleep and away rules, automatic memory Dream and memory budgets. 心腹 can also change a Bot's model, thinking level, memory options and current working folder. It can change the generation mode for image Bots and editable, non-secret fields on installed connections. To switch to a project folder, the topic must be idle and the folder must already be set up for the Bot on this computer.
-- **Ordinary approvals** follow Pi's **Change settings** permission. **Ask** is the default. When allowing a card, tick **Allow 心腹 to change ordinary settings next time** to switch to **Always**. **Always** or auto-approve mode in Pi's topic lets ordinary changes go through without a card.
-- **Security settings** include global and per-Bot permission levels, command network access and allowed websites, revoking a Bot's remembered permissions, and asking each time a Bot sends something out. 心腹 can also change sandbox settings on supported systems, phone link settings, browser extension controls and whether memory Dream uses only a local model. For connections, 心腹 can change access, confirmation rules, allowed domains and tool permissions. 心腹 can propose changing auto-approve mode for its current topic. To change auto-approve mode in another topic, use "⋯" at the top right of that topic.
+- **Ordinary settings** include language, appearance, chat text size, live island, tray icon, routine sleep and away rules, automatic memory Dream and memory budgets. 魔法棒 can also change a Bot's model, thinking level, memory options and current working folder. It can change the generation mode for image Bots and editable, non-secret fields on installed connections. To switch to a project folder, the topic must be idle and the folder must already be set up for the Bot on this computer.
+- **Ordinary approvals** follow Pi's **Change settings** permission. **Ask** is the default. When allowing a card, tick **Allow 魔法棒 to change ordinary settings next time** to switch to **Always**. **Always** or auto-approve mode in Pi's topic lets ordinary changes go through without a card.
+- **Security settings** include global and per-Bot permission levels, command network access and allowed websites, revoking a Bot's remembered permissions, and asking each time a Bot sends something out. 魔法棒 can also change sandbox settings on supported systems, phone link settings, browser extension controls and whether memory Dream uses only a local model. For connections, 魔法棒 can change access, confirmation rules, allowed domains and tool permissions. 魔法棒 can propose changing auto-approve mode for its current topic. To change auto-approve mode in another topic, use "⋯" at the top right of that topic.
 - **Security approvals** show one change and a risk note per card. Confirm each one yourself. **Always** and auto-approve mode do not skip these cards, and you cannot save the approval for next time.
-- Set **Change settings** to **Never** to block all changes through this feature. 心腹 can still read the supported settings, including whether model credentials are set. The feature gives 心腹 no access to read or change keys, passwords, tokens or saved sign-ins. Manage those in Settings. On desktop, a credential refusal can include an **Open Settings** button.
-- 心腹 can remove remembered sandbox exceptions or withdraw the Windows auto-approve consent. Adding remembered exceptions and granting the Windows auto-approve consent require the app's own controls. 心腹 can only propose settings changes from its allowed list.
-- 心腹 checks the proposed change against the current values again before saving. If they have changed, it stops. Use this feature on the computer or on a connected, paired phone. It is unavailable in the phone's offline mode, an ACP editor, group chats, routines, unattended runs or on another work location.
+- Set **Change settings** to **Never** to block all changes through this feature. 魔法棒 can still read the supported settings, including whether model credentials are set. The feature gives 魔法棒 no access to read or change keys, passwords, tokens or saved sign-ins. Manage those in Settings. On desktop, a credential refusal can include an **Open Settings** button.
+- 魔法棒 can remove remembered sandbox exceptions or withdraw the Windows auto-approve consent. Adding remembered exceptions and granting the Windows auto-approve consent require the app's own controls. 魔法棒 can only propose settings changes from its allowed list.
+- 魔法棒 checks the proposed change against the current values again before saving. If they have changed, it stops. Use this feature on the computer or on a connected, paired phone. It is unavailable in the phone's offline mode, an ACP editor, group chats, routines, unattended runs or on another work location.
 
-## Let 心腹 check for and repair stuck state
+## Let 魔法棒 check for and repair stuck state
 
-When a Bot or group keeps saying it waits for you, will not take a message, has a plan that stopped moving, or a connection that will not connect, tell 心腹 in your direct chat "my group is stuck" or "see what is wrong with Dev". 心腹 runs a check first (read-only; it changes nothing and can look at one Bot or group only) and lists every stuck item in its reply: where, since when, why it is stuck and the suggested fix. When nothing is stuck it says so.
+When a Bot or group keeps saying it waits for you, will not take a message, has a plan that stopped moving, or a connection that will not connect, tell 魔法棒 in your direct chat "my group is stuck" or "see what is wrong with Dev". 魔法棒 runs a check first (read-only; it changes nothing and can look at one Bot or group only) and lists every stuck item in its reply: where, since when, why it is stuck and the suggested fix. When nothing is stuck it says so.
 
-心腹 looks for: approvals that can no longer be answered (a newer turn came after them, or no run waits on them); runs that say running but have no process, and runs queued with nothing to start them; topics that refuse new messages with nothing running behind them; plans and steps waiting for your choice (continue the remaining steps, accept as is, retry or skip, end the plan); tasks open for a long time with no activity; failed connections; background commands whose process is gone.
+魔法棒 looks for: approvals that can no longer be answered (a newer turn came after them, or no run waits on them); runs that say running but have no process, and runs queued with nothing to start them; topics that refuse new messages with nothing running behind them; plans and steps waiting for your choice (continue the remaining steps, accept as is, retry or skip, end the plan); tasks open for a long time with no activity; failed connections; background commands whose process is gone.
 
-- Tap one of the fixes under an item in the list (for example **Stop the run** or **Continue the remaining steps**), or tell 心腹 which item to fix. 心腹 repairs an item only once you agree, and each repair shows a card first that says what will change and what cannot be undone. Every fix uses the same path as the app's own buttons; 心腹 never edits the database or data files and never deletes Bots, groups, messages or snapshots.
-- 心腹 checks the item again right before it acts; if it changed meanwhile, 心腹 says "the state changed; run the check again" and changes nothing.
+- Tap one of the fixes under an item in the list (for example **Stop the run** or **Continue the remaining steps**), or tell 魔法棒 which item to fix. 魔法棒 repairs an item only once you agree, and each repair shows a card first that says what will change and what cannot be undone. Every fix uses the same path as the app's own buttons; 魔法棒 never edits the database or data files and never deletes Bots, groups, messages or snapshots.
+- 魔法棒 checks the item again right before it acts; if it changed meanwhile, 魔法棒 says "the state changed; run the check again" and changes nothing.
 - With **Check and repair stuck state** set to **Always**, or auto-approve mode on, ordinary repairs skip the card; stopping a run that still has a live process, ending a plan and closing a task always ask.
 - Every check (counts only) and every repair is written to the audit log.
-- As above, this works only in your direct chat with 心腹 (on the computer, or from your paired phone through the computer). A damaged database itself is not something 心腹 repairs: restore from a backup instead.
+- As above, this works only in your direct chat with 魔法棒 (on the computer, or from your paired phone through the computer). A damaged database itself is not something 魔法棒 repairs: restore from a backup instead.

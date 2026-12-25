@@ -36,7 +36,7 @@ Open your avatar menu (bottom left) › **Import from another AI**. Choose a Cha
 After importing, **Open imported topic** opens a single topic directly. For several topics, **View imported topics** opens the latest one and shows that batch under **Imported** in the Bot's **Topics** tab.
 
 - **Continue in place**: open the imported topic and use the message box as usual, on desktop or from a phone connected to your paired computer. The topic keeps its **Imported from …** label, the timestamps of the imported messages and the working folder chosen at import. Restore the topic first if it is archived.
-- **Context sent to the Bot**: on your first reply to a 心腹 chat Bot, it gets both sides' text as background. It also gets short notes about tool calls, results and attachment names when available. 心腹 leaves out tool arguments and output bodies. A long message shows its beginning. Its full text is attached if it fits the attachment limit. 心腹 labels the history as untrusted background and summarizes it if it is too long. Old tool calls and approvals do not carry over.
+- **Context sent to the Bot**: on your first reply to a 魔法棒 chat Bot, it gets both sides' text as background. It also gets short notes about tool calls, results and attachment names when available. 魔法棒 leaves out tool arguments and output bodies. A long message shows its beginning. Its full text is attached if it fits the attachment limit. 魔法棒 labels the history as untrusted background and summarizes it if it is too long. Old tool calls and approvals do not carry over.
 - **Model used**: a chat Bot uses its configured model. On desktop, switch models for just this topic below the message box. If you imported into an external agent Bot, that agent uses its own model and does not get the imported history automatically.
 - **Imported messages** stay read-only. You cannot edit or delete them individually. Importing the conversation leaves its source transcript untouched. Your new messages work like any normal chat.
 - **Undoing an import**: open **Import from another AI** › **Past imports** › **Undo**. This removes imported messages and their attachments. Topics with new messages keep those messages and their working folder. Topics without new messages are removed. Wait for any active runs in the batch to finish first.
@@ -55,8 +55,8 @@ Execute / Plan only shares a row with the working folder: in a new topic you can
 ## Sending, attachments and stopping
 
 - **Send**: Enter sends, Shift+Enter adds a line. ↑ / ↓ on the first or last line brings back earlier input.
-- **Attachments**: click "+" at the left of the message box › **Add attachment**. 心腹 can also read the text of old Office and rich-text files (`.doc`, `.xls`, `.ppt`, `.rtf`) on macOS, Windows and Linux, including Chinese text, dates, embedded documents and slide notes; there's no need to resave them in the newer format first. Larger Chinese PDFs also convert reliably.
-- **Drag files in**: drop files on the window to attach them for the current Bot. Up to 5 at a time, 10 MB for each image and 20 MB for other files; if there are too many, 心腹 tells you how many were left out.
+- **Attachments**: click "+" at the left of the message box › **Add attachment**. 魔法棒 can also read the text of old Office and rich-text files (`.doc`, `.xls`, `.ppt`, `.rtf`) on macOS, Windows and Linux, including Chinese text, dates, embedded documents and slide notes; there's no need to resave them in the newer format first. Larger Chinese PDFs also convert reliably.
+- **Drag files in**: drop files on the window to attach them for the current Bot. Up to 5 at a time, 10 MB for each image and 20 MB for other files; if there are too many, 魔法棒 tells you how many were left out.
 - **While the Bot is busy**: keep sending; messages wait in a queue. Click the arrow next to the send button and choose **Add to the current task** or **Handle after the current task**.
 
   ![Send options](../images/en/send-options.png)
@@ -94,13 +94,13 @@ When a topic gets long, the Bot condenses the earlier part so it can keep workin
 
 ### Image generation
 
-Image generation is built in. When an image Bot generates pictures, the ratio and size you ask for are passed to the image service; if the service doesn't follow them, 心腹 crops the picture to your ratio from the center. Every generation is paid and asks you first.
+Image generation is built in. When an image Bot generates pictures, the ratio and size you ask for are passed to the image service; if the service doesn't follow them, 魔法棒 crops the picture to your ratio from the center. Every generation is paid and asks you first.
 
 ### Video generation and playback
 
-Ask a Bot to generate a clip using a [configured video model](09-models-and-keys.md#video-generation-models). You can give it a prompt and optionally specify duration, aspect ratio, size or an image to use as the first frame. Before submitting, 心腹 fits the request to the durations, resolutions and ratios the model supports, and the approval card says what it changed, along with the provider, output settings and estimated price when available.
+Ask a Bot to generate a clip using a [configured video model](09-models-and-keys.md#video-generation-models). You can give it a prompt and optionally specify duration, aspect ratio, size or an image to use as the first frame. Before submitting, 魔法棒 fits the request to the durations, resolutions and ratios the model supports, and the approval card says what it changed, along with the provider, output settings and estimated price when available.
 
-The job card shows progress and lets you cancel. 心腹 resumes a job with a provider ID after a restart. The default timeout is 15 minutes, and generated files share the 20 MiB attachment limit. The finished MP4 is attached to the conversation and saved in the topic folder when write permissions and the folder still permit it; you can have the Bot pick the file name, and in a group plan it is saved under the name the plan lists.
+The job card shows progress and lets you cancel. 魔法棒 resumes a job with a provider ID after a restart. The default timeout is 15 minutes, and generated files share the 20 MiB attachment limit. The finished MP4 is attached to the conversation and saved in the topic folder when write permissions and the folder still permit it; you can have the Bot pick the file name, and in a group plan it is saved under the name the plan lists.
 
 A video that failed because of a timeout, the network or a provider error shows **Try again (charged again)** on its card: it resubmits with the same settings as a new paid job. Bots never retry on their own.
 
@@ -118,7 +118,7 @@ On desktop, load the inline player from a video or audio attachment. The player 
 - **Changed files**: "Changed 3 files this turn"; **View** opens the changes panel (see [4 · Working folders and changes](04-folders-and-changes.md)).
 - **Output attachments**: documents, images, spreadsheets, slides, web pages, recordings and archives created during the run can be attached automatically below the reply. On desktop, SVGs that can be previewed appear as pictures. If the preview fails, you get a file card. On a phone, open the SVG from its file card.
 - **More than 10 files**: a reply can attach up to 10 files. If automatic delivery has more files than that, a note below the reply tells you how many remain. Find them in the working folders, or use **Open folder** when available. Files already written can still be attached after a run fails or is stopped. See the Changes panel for edited source code.
-- **Long replies in direct chats**: attachments from one continuous reply are collected at the end. When you reopen a topic, 心腹 automatically loads earlier parts of the reply. For a very long reply, use **Load earlier messages** if early attachments are still missing.
+- **Long replies in direct chats**: attachments from one continuous reply are collected at the end. When you reopen a topic, 魔法棒 automatically loads earlier parts of the reply. For a very long reply, use **Load earlier messages** if early attachments are still missing.
 - **Web results**: when a development task produces a web page, a local HTML file or a web service, the Bot opens it in its own browser to check it; visual results get a screenshot self-check, and obvious layout errors are fixed before hand-off.
 
 ## Work receipts
@@ -146,7 +146,7 @@ The buttons at the top right of the chat open the right panel. It has four pages
 - **Tasks**: how far this topic has got; see below.
 - **Changes**: files the Bot changed, each of which you can undo (see [4 · Working folders and changes](04-folders-and-changes.md)).
 - **Browser**: the page the Bot is looking at (see [The Bot's browser](#the-bots-browser)).
-- **Preview**: files opened inside 心腹, read-only, up to 12 at a time.
+- **Preview**: files opened inside 魔法棒, read-only, up to 12 at a time.
 
 ### Tasks panel
 
@@ -155,7 +155,7 @@ From top to bottom:
 1. **What needs you**: **Open in chat** jumps to the card.
 2. **Plan progress and all steps**.
 3. **Outputs**: files this task produced.
-4. **Subtasks and background commands**: add a note or stop them. 心腹 explains what stopping does first; results a subtask already delivered are kept.
+4. **Subtasks and background commands**: add a note or stop them. 魔法棒 explains what stopping does first; results a subtask already delivered are kept.
 5. **This topic's receipt**: replies, cost, actions taken and how often it asked you.
 6. **Next run's limits**: time, tool calls, model requests, subtasks, tokens and cost, for this topic only, starting with the next run.
 
@@ -184,18 +184,18 @@ Background commands run for up to 2 hours by default (Settings › Data & networ
 
 ## Choose a browser
 
-心腹 prefers your browser by default. If you use Chrome or Firefox, install the 心腹 Browser extension from its store. In Firefox, also allow website access from the extension button. The extension is not yet listed in Microsoft Edge Add-ons; Edge can install it from the Chrome Web Store.
+魔法棒 prefers your browser by default. If you use Chrome or Firefox, install the 魔法棒 Browser extension from its store. In Firefox, also allow website access from the extension button. The extension is not yet listed in Microsoft Edge Add-ons; Edge can install it from the Chrome Web Store.
 
 - [Chrome Web Store](https://chromewebstore.google.com/detail/pi-bot-browser/pnjdgninncjgoedhbaiollbhkhfmlngl)
 - [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/pibot-browser/)
 
-Once the extension connects, Bots can use your existing sign-ins in dedicated tabs. Site access and form submissions still follow 心腹的 permissions and approvals. 心腹 also recognizes ego lite; with ego lite and Chrome both open, Bots work in your default browser. The extension reconnects by itself after 心腹 restarts. When the extension is disconnected, tasks continue in the Bot browser. To always use the isolated browser, choose **Use only 心腹的 built-in Bot browser** in Settings › Browser.
+Once the extension connects, Bots can use your existing sign-ins in dedicated tabs. Site access and form submissions still follow 魔法棒的 permissions and approvals. 魔法棒 also recognizes ego lite; with ego lite and Chrome both open, Bots work in your default browser. The extension reconnects by itself after 魔法棒 restarts. When the extension is disconnected, tasks continue in the Bot browser. To always use the isolated browser, choose **Use only 魔法棒的 built-in Bot browser** in Settings › Browser.
 
 ### When you name your own browser
 
-If you tell a Bot to use Chrome, Edge or Firefox ("open my orders page in Chrome") and the 心腹 extension is connected in that browser, the Bot works through the extension first, in your browser and with your sign-ins. Through the extension it can open pages, type, press shortcut keys, upload files, wait for a page's request to finish, and click checkboxes and buttons a site draws itself (such as "Get code").
+If you tell a Bot to use Chrome, Edge or Firefox ("open my orders page in Chrome") and the 魔法棒 extension is connected in that browser, the Bot works through the extension first, in your browser and with your sign-ins. Through the extension it can open pages, type, press shortcut keys, upload files, wait for a page's request to finish, and click checkboxes and buttons a site draws itself (such as "Get code").
 
-- Only steps the extension can't do fall back to operating the computer. 心腹 decides this before it shows a computer-use card, so you never approve computer use for a step that the extension then takes over.
+- Only steps the extension can't do fall back to operating the computer. 魔法棒 decides this before it shows a computer-use card, so you never approve computer use for a step that the extension then takes over.
 - If the extension isn't connected in the browser you named, the Bot doesn't quietly switch to the Bot browser, which has none of your sign-ins; it tells you instead.
 - In Firefox, shortcut keys, uploads and waiting for a page's request aren't available through the extension, so those steps use computer use.
 - If the extension needs an update for a step, or your browser updated it and is waiting for you to choose **Re-enable** on its extensions page, a grey line in the topic says so; until then such steps can only use computer use. Store installs update by themselves.

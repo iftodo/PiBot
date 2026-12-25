@@ -152,7 +152,7 @@ export async function verifyMacPackage(
     );
   }
   const plist = readFileSync(join(application, "Contents", "Info.plist"), "utf8");
-  assert(plist.includes("work.mofa.xinfu"), "Wrong application ID");
+  assert(plist.includes("work.mofa.mofabang"), "Wrong application ID");
   assert(plist.includes("心腹"), "Wrong product name");
   assert.match(plist, new RegExp(`<key>PiBotBuildMode</key>\\s*<string>${mode}</string>`));
   if (mode === "release")

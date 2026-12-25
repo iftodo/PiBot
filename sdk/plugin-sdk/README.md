@@ -1,7 +1,7 @@
-# 心腹 Plugin SDK / 插件 SDK
+# 魔法棒 Plugin SDK / 插件 SDK
 
-源码唯一位置是 `sdk/plugin-sdk`。它与 `packages/sdk`（心腹 客户端 SDK）不同。
-The plugin SDK lives here; `packages/sdk` is the separate 心腹 client SDK.
+源码唯一位置是 `sdk/plugin-sdk`。它与 `packages/sdk`（魔法棒 客户端 SDK）不同。
+The plugin SDK lives here; `packages/sdk` is the separate 魔法棒 client SDK.
 
 需要 Node.js 22+。在仓库中构建和打包 / Build and pack in this repository:
 
@@ -12,7 +12,7 @@ pnpm --filter @pibot/plugin-sdk run pack
 
 产物 / Outputs: `dist/index.js` (ESM), `dist/index.d.ts`, `dist/pibot-plugin-sdk-0.0.0.tgz`.
 发布包不含源码工作区依赖；第三方运行依赖会由 npm 安装。
-The tarball bundles 心腹 protocol definitions; npm installs the pinned third-party runtime dependencies.
+The tarball bundles 魔法棒 protocol definitions; npm installs the pinned third-party runtime dependencies.
 
 在自己的项目安装 / Install in your own project:
 
@@ -25,7 +25,7 @@ npm install --save-dev typescript esbuild @types/node
 ## 最小服务 / Minimal server
 
 保存为 `server.ts`。只读工具标记 `readOnlyHint: true`；写工具必须为 false。
-Save this as `server.ts`. 心腹 routes write calls through its confirmation/draft flow; annotations do not grant authorization.
+Save this as `server.ts`. 魔法棒 routes write calls through its confirmation/draft flow; annotations do not grant authorization.
 
 ```ts
 import { serveStdio } from "@pibot/plugin-sdk";
@@ -101,14 +101,14 @@ hello-plugin/
 }
 ```
 
-小匠制作的连接必须声明 `"pibotApp": true`。它会作为 心腹 应用卡片出现在「应用」里；不要把它当作技能包或普通 MCP 导入。
-Plugins made by Forge must declare `"pibotApp": true`. 心腹 shows them as application cards in Applications; do not deliver them as skill-only packages or ordinary MCP imports.
+小匠制作的连接必须声明 `"pibotApp": true`。它会作为 魔法棒 应用卡片出现在「应用」里；不要把它当作技能包或普通 MCP 导入。
+Plugins made by Forge must declare `"pibotApp": true`. 魔法棒 shows them as application cards in Applications; do not deliver them as skill-only packages or ordinary MCP imports.
 
 `userConfig` 支持 `options`（双语选择项）和 `visibleWhen`（按另一个字段的值显示）。互斥登录方式应使用条件显示，并让当前分支的凭据字段设为 `required`；所有字段都应提供用户可读的双语标题和补充说明。敏感字段只是由插件声明所需的凭据类型；`plugin_install` 只接受非敏感配置，实际密钥必须让用户到「连接 → 访问令牌」配置，不把内部环境变量名直接展示给用户。
 `userConfig` supports `options` (bilingual choices) and `visibleWhen` (show a field when another field has a value). For mutually exclusive login methods, use conditional visibility and make the active branch's credential fields `required`; every field should have a human-readable bilingual title and setup guidance. Sensitive fields declare what the plugin needs; `plugin_install` accepts only nonsensitive settings, while the user configures the actual credential under Connections → Access tokens. Do not expose internal environment names as user copy.
 
-`title`、`description` 和选项的 `label` 可以写成「中文 / English」，也可以写成 `{ "zh": "个人访问令牌", "en": "Personal access token" }`；心腹 按界面语言只显示一种。工具可以在 MCP 的 `title`（或 `annotations.title`）里给出给人看的名字，同样支持「中文 / English」；没有时 心腹 把工具名转成词组显示。
-`title`, `description` and option `label`s may be "中文 / English" or `{ "zh": "…", "en": "…" }`; 心腹 shows the one matching the UI language. Give tools a human name in MCP `title` (or `annotations.title`), also "中文 / English" if you like; without one 心腹 turns the tool name into words.
+`title`、`description` 和选项的 `label` 可以写成「中文 / English」，也可以写成 `{ "zh": "个人访问令牌", "en": "Personal access token" }`；魔法棒 按界面语言只显示一种。工具可以在 MCP 的 `title`（或 `annotations.title`）里给出给人看的名字，同样支持「中文 / English」；没有时 魔法棒 把工具名转成词组显示。
+`title`, `description` and option `label`s may be "中文 / English" or `{ "zh": "…", "en": "…" }`; 魔法棒 shows the one matching the UI language. Give tools a human name in MCP `title` (or `annotations.title`), also "中文 / English" if you like; without one 魔法棒 turns the tool name into words.
 
 `.mcp.json`:
 
@@ -116,11 +116,11 @@ Plugins made by Forge must declare `"pibotApp": true`. 心腹 shows them as appl
 {"mcpServers":{"hello":{"command":"node","args":["${CLAUDE_PLUGIN_ROOT}/server.mjs"],"env":{"HELLO_API_KEY":"${user_config.API_KEY}"},"networkDomains":[]}}}
 ```
 
-敏感 userConfig 走 心腹 凭据库，不把真实密钥填进包；运行时 OAuth 刷新令牌使用安装级 `secrets`。
-Sensitive settings use 心腹's credential store; never ship real credentials. Runtime OAuth refresh tokens use installation-scoped `secrets`.
+敏感 userConfig 走 魔法棒 凭据库，不把真实密钥填进包；运行时 OAuth 刷新令牌使用安装级 `secrets`。
+Sensitive settings use 魔法棒's credential store; never ship real credentials. Runtime OAuth refresh tokens use installation-scoped `secrets`.
 
-小匠构造插件需要 API key 或其他 secret 时，应提示用户到「连接 → 访问令牌」配置，使用 心腹 现有的访问令牌 / secret 通道。不得让用户在聊天、`plugin_install` 配置、源码、`.env`、命令参数、日志或插件包中提交或保存密钥；插件只能声明敏感配置字段，由宿主在运行时安全注入。
-When Forge builds a plugin that needs an API key or another secret, direct the user to Connections → Access tokens and use 心腹's existing token / secret channel. Never ask the user to submit or store a credential in chat, `plugin_install` config, source, `.env`, command arguments, logs, or the plugin package; the plugin may only declare sensitive fields for the host to inject at runtime.
+小匠构造插件需要 API key 或其他 secret 时，应提示用户到「连接 → 访问令牌」配置，使用 魔法棒 现有的访问令牌 / secret 通道。不得让用户在聊天、`plugin_install` 配置、源码、`.env`、命令参数、日志或插件包中提交或保存密钥；插件只能声明敏感配置字段，由宿主在运行时安全注入。
+When Forge builds a plugin that needs an API key or another secret, direct the user to Connections → Access tokens and use 魔法棒's existing token / secret channel. Never ask the user to submit or store a credential in chat, `plugin_install` config, source, `.env`, command arguments, logs, or the plugin package; the plugin may only declare sensitive fields for the host to inject at runtime.
 
 `skills/hello/SKILL.md` 使用 YAML front matter 的 `name`、`description`，正文描述工具用途；技能说明不授予权限。
 Use SKILL.md front matter (`name`, `description`) and guidance in the body; a skill never grants permissions.
@@ -134,7 +134,7 @@ npx esbuild server.ts --bundle --platform=node --format=esm --target=node22 --ou
 若依赖使用动态 require，需要提供 createRequire banner 或采用相应构建配置；参照 Gmail 构建脚本。
 Dependencies using dynamic require need a createRequire banner or compatible build configuration; see the Gmail build script.
 
-在 心腹「连接 → 添加 → 从文件夹导入插件包」选择 `hello-plugin`，检查预览、配置敏感字段、确认网络域名和 Bot 访问范围。只读/写工具仍受 心腹 策略、逐次确认和审计约束；不关闭沙箱。`command: node` 使用 心腹 安装包自带的 helper Node。
-In 心腹 choose Connections → Add → Import plugin folder, select the folder, then review settings, network domains and Bot access. Keep the sandbox on; writes still require 心腹's draft/confirmation flow. `command: node` uses 心腹's bundled helper Node.
+在 魔法棒「连接 → 添加 → 从文件夹导入插件包」选择 `hello-plugin`，检查预览、配置敏感字段、确认网络域名和 Bot 访问范围。只读/写工具仍受 魔法棒 策略、逐次确认和审计约束；不关闭沙箱。`command: node` 使用 魔法棒 安装包自带的 helper Node。
+In 魔法棒 choose Connections → Add → Import plugin folder, select the folder, then review settings, network domains and Bot access. Keep the sandbox on; writes still require 魔法棒's draft/confirmation flow. `command: node` uses 魔法棒's bundled helper Node.
 
 完整示例 / Complete example: [Gmail](../../apps/plugins/gmail/plugin/README.md), [build script](../../apps/plugins/gmail/scripts/build.mjs).

@@ -1,24 +1,24 @@
 export const runtimeZh = {
-  "runtime.drainFailedBot": "会话没能停下来，这个 Bot 会一直显示忙。请重启 心腹 后继续。",
-  "runtime.drainFailedGlobal": "有会话没能停下来，心腹 需要重启后才能继续使用。",
+  "runtime.drainFailedBot": "会话没能停下来，这个 Bot 会一直显示忙。请重启 魔法棒 后继续。",
+  "runtime.drainFailedGlobal": "有会话没能停下来，魔法棒 需要重启后才能继续使用。",
   "runtime.auditDrainFailed": "会话排空失败，需要重启",
   "runtime.forceRelease": "强制释放",
   "runtime.forceReleaseConfirm":
-    "会中止正在运行的会话，没写完的输出可能丢失。会话如果还是停不下来，就不会被释放，只能重启 心腹。",
-  "runtime.forceReleaseFailed": "还是没能确认会话退出，请重启 心腹。",
+    "会中止正在运行的会话，没写完的输出可能丢失。会话如果还是停不下来，就不会被释放，只能重启 魔法棒。",
+  "runtime.forceReleaseFailed": "还是没能确认会话退出，请重启 魔法棒。",
   "runtime.auditForceRequested": "强制释放：已请求",
   "runtime.auditForceReleased": "强制释放：已释放",
   "runtime.auditForceRefused": "强制释放：未能确认退出",
   "runtime.commandsPausedRetrying":
-    "命令已暂停：心腹 还没能确认上一条命令已经停下，正在自动检查。确认后会自动恢复。",
+    "命令已暂停：魔法棒 还没能确认上一条命令已经停下，正在自动检查。确认后会自动恢复。",
   "runtime.commandsPausedStuck":
-    "命令已暂停：心腹 没能确认上一条命令已经停下。可以再检查一次；还是不行，请重启 心腹。",
+    "命令已暂停：魔法棒 没能确认上一条命令已经停下。可以再检查一次；还是不行，请重启 魔法棒。",
   "runtime.commandsRecheck": "再检查一次",
-  "runtime.commandsStillPaused": "还是没能确认，命令仍然暂停。请重启 心腹。",
+  "runtime.commandsStillPaused": "还是没能确认，命令仍然暂停。请重启 魔法棒。",
   "runtime.auditCommandsPaused": "命令已暂停：上一条命令未确认停下",
   "runtime.auditCommandsStuck": "命令仍暂停：自动检查没能确认，需要再检查或重启",
   "runtime.auditCommandsRecovered": "已确认上一条命令停下，命令恢复",
-  "runtime.commandCleanupUnconfirmed": "心腹 未能确认一条命令已停下。你可以继续运行其他命令。",
+  "runtime.commandCleanupUnconfirmed": "魔法棒 未能确认一条命令已停下。你可以继续运行其他命令。",
   "runtime.auditCommandCleanupConfirmed": "已确认命令停下",
   "runtime.continuationPrompt": "有未完成的自动接续，是否继续？",
   "runtime.continuationResume": "继续",
@@ -44,28 +44,28 @@ export const runtimeZh = {
 };
 export const runtimeEn: Record<keyof typeof runtimeZh, string> = {
   "runtime.drainFailedBot":
-    "A session didn't stop, so this Bot will keep showing busy. Restart 心腹 to continue.",
-  "runtime.drainFailedGlobal": "A session didn't stop. Restart 心腹 before continuing.",
+    "A session didn't stop, so this Bot will keep showing busy. Restart 魔法棒 to continue.",
+  "runtime.drainFailedGlobal": "A session didn't stop. Restart 魔法棒 before continuing.",
   "runtime.auditDrainFailed": "Session drain failed; restart required",
   "runtime.forceRelease": "Force release",
   "runtime.forceReleaseConfirm":
     "This stops the running session, so unfinished output may be lost. If it still won't stop, nothing is released and only a restart helps.",
-  "runtime.forceReleaseFailed": "The session still didn't stop. Restart 心腹.",
+  "runtime.forceReleaseFailed": "The session still didn't stop. Restart 魔法棒.",
   "runtime.auditForceRequested": "Force release requested",
   "runtime.auditForceReleased": "Force release: released",
   "runtime.auditForceRefused": "Force release refused: still running",
   "runtime.commandsPausedRetrying":
-    "Commands are paused: 心腹 couldn't confirm the previous command stopped and is checking automatically. They resume once it's confirmed.",
+    "Commands are paused: 魔法棒 couldn't confirm the previous command stopped and is checking automatically. They resume once it's confirmed.",
   "runtime.commandsPausedStuck":
-    "Commands are paused: 心腹 couldn't confirm the previous command stopped. Check again, or restart 心腹 if that doesn't help.",
+    "Commands are paused: 魔法棒 couldn't confirm the previous command stopped. Check again, or restart 魔法棒 if that doesn't help.",
   "runtime.commandsRecheck": "Check again",
-  "runtime.commandsStillPaused": "Still not confirmed, so commands stay paused. Restart 心腹.",
+  "runtime.commandsStillPaused": "Still not confirmed, so commands stay paused. Restart 魔法棒.",
   "runtime.auditCommandsPaused": "Commands paused: previous command not confirmed stopped",
   "runtime.auditCommandsStuck":
     "Commands still paused: automatic checks couldn't confirm; check again or restart",
   "runtime.auditCommandsRecovered": "Previous command confirmed stopped; commands resumed",
   "runtime.commandCleanupUnconfirmed":
-    "心腹 couldn't confirm that a command stopped. You can still run other commands.",
+    "魔法棒 couldn't confirm that a command stopped. You can still run other commands.",
   "runtime.auditCommandCleanupConfirmed": "Command confirmed stopped",
   "runtime.continuationPrompt": "Some automatic follow-ups didn't finish. Continue them?",
   "runtime.continuationResume": "Continue",

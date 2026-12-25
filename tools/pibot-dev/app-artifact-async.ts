@@ -64,7 +64,7 @@ export async function inspectMacArtifactAsync(
   const plist = join(path, "Contents", "Info.plist");
   const field = (key: string) =>
     command("/usr/libexec/PlistBuddy", ["-c", `Print :${key}`, plist], signal);
-  if ((await field("CFBundleIdentifier")) !== "work.mofa.xinfu")
+  if ((await field("CFBundleIdentifier")) !== "work.mofa.mofabang")
     throw new Error("mac_artifact_app_id");
   const executable = await field("CFBundleExecutable"),
     version = await field("CFBundleShortVersionString");

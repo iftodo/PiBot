@@ -56,7 +56,7 @@ const iosPush = process.env.PIBOT_IOS_PUSH === "1";
 
 export default {
   name: "心腹",
-  slug: "xinfu-mobile",
+  slug: "mofabang-mobile",
   ...(expoOwner ? { owner: expoOwner } : {}),
   version,
   scheme: "xinfu",
@@ -145,7 +145,7 @@ export default {
     supportsTablet: true,
     // Not space.pibot.mobile like Android: an early free-account test build registered that ID to
     // a Personal Team, which cannot release it.
-    bundleIdentifier: "work.mofa.xinfu",
+    bundleIdentifier: "work.mofa.mofabang",
     ...(appleTeamId ? { appleTeamId } : {}),
     buildNumber: iosBuildNumber,
     // No ITSAppUsesNonExemptEncryption on purpose. The phone link implements standard
@@ -195,7 +195,7 @@ export default {
     // from its dialog's, so BackHandler, sheets and the stack keep working; without the flag Expo
     // writes an explicit opt-out into the manifest.
     predictiveBackGestureEnabled: true,
-    package: "work.mofa.xinfu",
+    package: "work.mofa.mofabang",
     allowBackup: false,
     adaptiveIcon: { foregroundImage: "./assets/adaptive-icon.png", backgroundColor: "#4A20B0" },
     ...(googleServicesFile ? { googleServicesFile } : {}),

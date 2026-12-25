@@ -1,22 +1,22 @@
-# 16 · 在编辑器里用 心腹（ACP）
+# 16 · 在编辑器里用 魔法棒（ACP）
 
-支持 [Agent Client Protocol（ACP）](https://agentclientprotocol.com) 的编辑器（如 Zed）可以直接用 心腹 的 Bot 干活：编辑器里发的话由 心腹 的 Bot 处理，命令执行和审批仍走 心腹 在这台电脑上的权限。
+支持 [Agent Client Protocol（ACP）](https://agentclientprotocol.com) 的编辑器（如 Zed）可以直接用 魔法棒 的 Bot 干活：编辑器里发的话由 魔法棒 的 Bot 处理，命令执行和审批仍走 魔法棒 在这台电脑上的权限。
 
-反过来，把电脑上的 Codex、Claude Agent 等编程助手作为 Bot 加进 心腹，见 [2 · Bot 与角色](02-bots-and-roles.md#外部-agent)。
+反过来，把电脑上的 Codex、Claude Agent 等编程助手作为 Bot 加进 魔法棒，见 [2 · Bot 与角色](02-bots-and-roles.md#外部-agent)。
 
-## 在 pi 里打开 心腹
+## 在 pi 里打开 魔法棒
 
-用 [pi](https://pi.dev) 命令行的话，运行一次 `pi install npm:pibot-desktop`，之后在 pi 里输入 `/pibot`：电脑上装了 心腹 就把它的窗口调到前面，没装就告诉你去 pibot.space 下载。
+用 [pi](https://pi.dev) 命令行的话，运行一次 `pi install npm:pibot-desktop`，之后在 pi 里输入 `/pibot`：电脑上装了 魔法棒 就把它的窗口调到前面，没装就告诉你去 pibot.space 下载。
 
 ## 连接
 
-1. 先打开桌面 心腹（ACP 连接的是正在运行的应用，不会另开一个）。
-2. 在编辑器的 ACP agent 配置里，把命令设为 心腹 本体加 `--acp`：
-   - macOS：`"/Applications/心腹.app/Contents/MacOS/心腹" --acp`
+1. 先打开桌面 魔法棒（ACP 连接的是正在运行的应用，不会另开一个）。
+2. 在编辑器的 ACP agent 配置里，把命令设为 魔法棒 本体加 `--acp`：
+   - macOS：`"/Applications/魔法棒.app/Contents/MacOS/魔法棒" --acp`
    - Linux：安装目录里的 `pi-bot --acp`（已实现，尚未实机验证）
    - Windows：暂不支持连接到运行中的应用，会返回 `attach_unsupported_platform`。
 
-常见返回：`app_not_running`（心腹 没开）、`acp_busy`（已经有另一个编辑器连着）、`version_mismatch`（编辑器调用的不是正在运行的那个版本）。
+常见返回：`app_not_running`（魔法棒 没开）、`acp_busy`（已经有另一个编辑器连着）、`version_mismatch`（编辑器调用的不是正在运行的那个版本）。
 
 ## 选 Bot
 
@@ -30,7 +30,7 @@
 |---|---|
 | Model | 这个 Bot 用的模型。和在 Bot 设置里切换一样，Bot 的其他话题也会跟着变。 |
 | Thinking | 可以选择「关」「低」「中」「高」「极高」「最大」。编辑器只列出当前模型支持的档位，只有一个可用档位时隐藏这项设置。 |
-| 心腹 default model | 全局默认模型（设置 › 模型与密钥），没有单独指定模型的 Bot 都用它。如果新模型不支持你偏好的思考强度，心腹 会使用最接近的可用档位，切回原模型就会恢复。 |
+| 魔法棒 default model | 全局默认模型（设置 › 模型与密钥），没有单独指定模型的 Bot 都用它。如果新模型不支持你偏好的思考强度，魔法棒 会使用最接近的可用档位，切回原模型就会恢复。 |
 
 下拉里只有已经配置好的厂商的模型。群会话不提供这些设置项（群里每个成员用自己的模型）。
 

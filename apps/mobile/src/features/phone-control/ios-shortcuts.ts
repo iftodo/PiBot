@@ -115,7 +115,7 @@ export function buildShortcutCallbackUrl(
   token: string,
 ): string {
   const cb = (status: "ok" | "error" | "cancel") =>
-    `xinfu://shortcut-result?token=${encodeURIComponent(token)}&status=${status}`;
+    `mofabang://shortcut-result?token=${encodeURIComponent(token)}&status=${status}`;
   return (
     `shortcuts://x-callback-url/run-shortcut` +
     `?name=${encodeURIComponent(shortcutName)}` +
@@ -294,7 +294,7 @@ export class IosShortcutsBridge {
   }
 
   /**
-   * Handles `xinfu://shortcut-result?token=...&status=ok|error|cancel`.
+   * Handles `mofabang://shortcut-result?token=...&status=ok|error|cancel`.
    * Rejects any missing, malformed, wrong, expired, or replayed token without touching state.
    */
   async deliverCallback(rawParams: Record<string, unknown>): Promise<IosShortcutCallbackOutcome> {

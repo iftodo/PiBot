@@ -3,7 +3,7 @@ export const languagePacksZh = {
   "languagePacks.title": "语言包",
   "languagePacks.builtinBadge": "内置",
   "languagePacks.openPlugin": "管理语言包",
-  "languagePacks.settingsSummaryEmpty": "用中文、English 以外的语言显示 心腹",
+  "languagePacks.settingsSummaryEmpty": "用中文、English 以外的语言显示 魔法棒",
   "languagePacks.settingsSummaryCount": "已导入 {count} 种语言",
   "languagePacks.note":
     "语言包是一份翻译文件，只换界面上的文字。审批、权限和密钥相关的提示不会被替换，还没翻译的显示英文。",
@@ -39,7 +39,7 @@ export const languagePacksEn: Record<keyof typeof languagePacksZh, string> = {
   "languagePacks.title": "Language packs",
   "languagePacks.builtinBadge": "Built in",
   "languagePacks.openPlugin": "Manage language packs",
-  "languagePacks.settingsSummaryEmpty": "Show 心腹 in a language other than 中文 or English",
+  "languagePacks.settingsSummaryEmpty": "Show 魔法棒 in a language other than 中文 or English",
   "languagePacks.settingsSummaryCount": "Languages imported: {count}",
   "languagePacks.note":
     "A language pack is a translation file that only changes the text you see. Wording about approvals, permissions and keys is never replaced, and anything not translated yet stays in English.",

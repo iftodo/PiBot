@@ -8,7 +8,7 @@ import { createWindowsBackgroundTask } from "./windows-background-task.ts";
 
 // electron-builder.yml appId. Without it macOS lists the login item under the signing
 // certificate's name instead of Pi Bot (maintainers 2026-10-31).
-const MAC_BUNDLE_ID = "work.mofa.xinfu";
+const MAC_BUNDLE_ID = "work.mofa.mofabang";
 
 type Management = IndependentBackgroundState["management"];
 type Command = (

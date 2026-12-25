@@ -55,7 +55,7 @@ You can mark a folder in the folder menu below the message box, or in the list o
 
 When a Bot deletes files or folders, it moves them to the system Trash (the Recycle Bin on Windows, the desktop's Trash on Linux) instead of erasing them, so you can get them back. The approval card says **Moves to Trash and can be restored**, the chat shows "Moved … to Trash", and each move is written to the Log.
 
-- Only the files you approved are moved. 心腹 checks each path again right before moving it, and refuses a shortcut (symbolic link), a path outside the folders the Bot may write, the whole working folder or a folder above it, and, on Windows, network folders.
+- Only the files you approved are moved. 魔法棒 checks each path again right before moving it, and refuses a shortcut (symbolic link), a path outside the folders the Bot may write, the whole working folder or a folder above it, and, on Windows, network folders.
 - Dependency and build-cache folders (such as `node_modules`) and folders with more than 20,000 items aren't sent to the Trash, so they don't fill it up. To clear things that can simply be rebuilt, the Bot uses a delete command instead, which follows the usual command approvals; for a large folder of your own files, it asks you to move it to the Trash yourself.
 - If the system Trash isn't available (for example a drive without a Trash, or a Linux server without a desktop), nothing is deleted and the Bot tells you.
 
@@ -133,7 +133,7 @@ Seeing all uncommitted changes, discarding and committing, and running several g
 
 - **Windows**: the installer includes Git, unpacked the first time it's needed; nothing else to install.
   In builds from source without bundled Git, automatic read-only Git commands use the standard Git for Windows installation locations. A portable or custom installation found only on `PATH` can result in `git_unavailable`.
-- **macOS and Linux**: when the computer has no Git, a **心腹 needs to install Git** card appears where a feature needs it (the changes panel, parallel group steps), with why, what it does and where it goes. After you click **Install**: on macOS, Apple's Command Line Developer Tools installer opens, where you click **Install**; on Linux, the detected system package manager installs it (the card shows the exact command) and the system asks for an administrator password. Git goes to a system location every program can use. This runs outside the sandbox, only after you click **Install**, and is written to the Log.
+- **macOS and Linux**: when the computer has no Git, a **魔法棒 needs to install Git** card appears where a feature needs it (the changes panel, parallel group steps), with why, what it does and where it goes. After you click **Install**: on macOS, Apple's Command Line Developer Tools installer opens, where you click **Install**; on Linux, the detected system package manager installs it (the card shows the exact command) and the system asks for an administrator password. Git goes to a system location every program can use. This runs outside the sandbox, only after you click **Install**, and is written to the Log.
 - **Not now** skips it: the changes panel shows only each turn's changes, and parallel group steps take turns.
 - If the install fails, the card says why; click **Try again**, or install it yourself as the card suggests and click **Check again**.
 
@@ -143,7 +143,7 @@ Seeing all uncommitted changes, discarding and committing, and running several g
 
 ### Group steps at the same time
 
-When several steps of a group task can run at once, 心腹 gives each member its own working copy. Each works separately, and the result is merged into the group folder after it passes its checks (see [6 · Group chats](06-groups.md#tasks-panel-and-plans)). This works on macOS, Windows and Linux without any setup, and includes changes you haven't committed.
+When several steps of a group task can run at once, 魔法棒 gives each member its own working copy. Each works separately, and the result is merged into the group folder after it passes its checks (see [6 · Group chats](06-groups.md#tasks-panel-and-plans)). This works on macOS, Windows and Linux without any setup, and includes changes you haven't committed.
 
 In these cases the steps take turns in the group folder instead. The result is the same, only slower:
 

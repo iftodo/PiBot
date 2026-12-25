@@ -8,7 +8,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   activityWaiting: "Waiting for model · {seconds}s",
   addMember: "Add",
   addRunnerCodeHint:
-    "On the other device, open Pair… in 心腹 and paste this code. If it has no desktop, follow the device setup guide. Use the code once and keep it private.",
+    "On the other device, open Pair… in 魔法棒 and paste this code. If it has no desktop, follow the device setup guide. Use the code once and keep it private.",
   addRunnerCodeTitle: "One-time work location pairing code",
   addRunnerConfirmBody:
     "A work location can be another computer or server so Bots can work in folders you choose, under your permissions and approvals. This creates a one-time code valid for 10 minutes. Keep it private.",
@@ -34,7 +34,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   announcementPlaceholder: "The group's goal, roles and agreements",
   answered: "Answered",
   appearanceTitle: "Appearance",
-  appVersion: "心腹 mobile {version}",
+  appVersion: "魔法棒 mobile {version}",
   attachAfterReply: "A reply is running: a message with attachments goes after it",
   attachCamera: "Take photo",
   attachCameraDenied: "No camera access. You can allow it in system settings",
@@ -61,10 +61,10 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   back: "Back",
   batteryOpen: "Open settings",
   batteryOptimizedHint:
-    "Power saving may cut 心腹's background link to your computer. In App info, tap Battery and choose Unrestricted to stay connected.",
+    "Power saving may cut 魔法棒's background link to your computer. In App info, tap Battery and choose Unrestricted to stay connected.",
   batteryOptimizedTitle: "Battery optimization is on",
   batteryRestrictedHint:
-    "When the screen turns off or you switch apps, Android freezes 心腹 and the link to your computer drops. In App info, tap Battery and choose Unrestricted.",
+    "When the screen turns off or you switch apps, Android freezes 魔法棒 and the link to your computer drops. In App info, tap Battery and choose Unrestricted.",
   batteryRestrictedTitle: "Battery is set to Restricted",
   botDescription: "Description",
   botName: "Name",
@@ -108,7 +108,8 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   busySteerHint: "It sees the message before its next step",
   cameraDenied: "Camera access was denied. Allow it in system settings",
   cameraOpenSettings: "Open system settings",
-  cameraSettingsFailed: "Could not open settings. Allow camera access for 心腹 in system settings.",
+  cameraSettingsFailed:
+    "Could not open settings. Allow camera access for 魔法棒 in system settings.",
   cancel: "Cancel",
   capabilitiesSection: "Capabilities and data",
   capabilitiesSectionTitle: "Capabilities",
@@ -155,8 +156,9 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   compacting: "Compacting context…",
   compactingPart: "Compacting context ({current} / {total})…",
   compatDownload: "Download",
-  compatUpdateDesktop: "Please update 心腹 on your computer (now {version})",
-  compatUpdatePhone: "心腹 on your computer was updated to {version}. Please update the phone app",
+  compatUpdateDesktop: "Please update 魔法棒 on your computer (now {version})",
+  compatUpdatePhone:
+    "魔法棒 on your computer was updated to {version}. Please update the phone app",
   computerBackOnline: "Your computer is back online",
   computerModelUpdated: "The model was changed on the computer; using that one",
   computerOfflineLine: "Your computer is offline · {name}",
@@ -168,7 +170,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   connectedComputer: "Computer this phone connects to",
   connectedToast: "Connected to {name}",
   connecting: "Connecting…",
-  connection_failed: "Connection failed. Check 心腹 on the computer.",
+  connection_failed: "Connection failed. Check 魔法棒 on the computer.",
   connectionSection: "Connection",
   connectors: "Plugins",
   connectorsHint: "View and revoke; add plugins and enter keys on the computer",
@@ -183,13 +185,13 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   createGroup: "Create",
   "dependency.git": "Git couldn’t start on {computer}.",
   "dependency.libreoffice_cleanup_unconfirmed":
-    "心腹 on {computer} is waiting for the converter to exit.",
+    "魔法棒 on {computer} is waiting for the converter to exit.",
   "dependency.libreoffice_failed": "LibreOffice couldn’t finish the conversion on {computer}.",
   "dependency.libreoffice_isolation_unavailable":
     "The system protection needed for conversion couldn’t start on {computer}.",
   "dependency.libreoffice_missing": "File conversion on {computer} needs LibreOffice.",
   "dependency.libreoffice_platform_unsupported":
-    "心腹 can’t run this conversion safely on {computer}.",
+    "魔法棒 can’t run this conversion safely on {computer}.",
   "dependency.libreoffice_timeout": "The conversion on {computer} took too long and was stopped.",
   "dependency.linux_bubblewrap_missing":
     "The command didn’t run. {computer} needs a system component to limit file access.",
@@ -200,11 +202,11 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   "dependency.steps.git":
     "Open this chat on {computer}, follow the steps to repair Apple’s developer tools, then retry.",
   "dependency.steps.libreoffice_cleanup_unconfirmed":
-    "心腹 will delete its private temporary files once the converter exits. You can export the original file in its office app on {computer} in the meantime.",
+    "魔法棒 will delete its private temporary files once the converter exits. You can export the original file in its office app on {computer} in the meantime.",
   "dependency.steps.libreoffice_failed":
     "On {computer}, open the original file in its office app and choose Save As or Export to select the format you need.",
   "dependency.steps.libreoffice_isolation_unavailable":
-    "On {computer}, open 心腹’s Settings → Permissions and check system protection, then retry.",
+    "On {computer}, open 魔法棒’s Settings → Permissions and check system protection, then retry.",
   "dependency.steps.libreoffice_missing":
     "Open this chat on {computer} for the download link. Install LibreOffice, then ask the Bot to try again.",
   "dependency.steps.libreoffice_platform_unsupported":
@@ -212,11 +214,11 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   "dependency.steps.libreoffice_timeout":
     "Ask the Bot to try the conversion again. If it still fails, save or export the original file in its office app on {computer}.",
   "dependency.steps.linux_bubblewrap_missing":
-    "On {computer}, open 心腹’s Settings → Permissions and follow the steps to install bubblewrap. Check protection again before retrying.",
+    "On {computer}, open 魔法棒’s Settings → Permissions and follow the steps to install bubblewrap. Check protection again before retrying.",
   "dependency.steps.linux_socat_missing":
-    "On {computer}, open 心腹’s Settings → Permissions and follow the steps to install socat. Check protection again before retrying.",
+    "On {computer}, open 魔法棒’s Settings → Permissions and follow the steps to install socat. Check protection again before retrying.",
   "dependency.steps.linux_userns_restricted":
-    "On {computer}, open 心腹’s Settings → Permissions and ask your administrator to follow the repair instructions.",
+    "On {computer}, open 魔法棒’s Settings → Permissions and ask your administrator to follow the repair instructions.",
   dependencyComputer: "your connected computer",
   dependencyDone: "Done",
   dependencySteps: "See steps",
@@ -348,7 +350,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
     "Open it in another app or save it to the phone, or view it on the computer.",
   fileOffline: "The computer is offline and this file is not cached on the phone yet.",
   fileOpenWith: "Open in another app",
-  filePhotosDenied: "No permission to save to Photos. Allow 心腹 to add photos in Settings.",
+  filePhotosDenied: "No permission to save to Photos. Allow 魔法棒 to add photos in Settings.",
   fileReadOnly: "Read-only preview",
   fileSave: "Save",
   fileSavedFolder: "Saved to the chosen folder",
@@ -385,7 +387,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
     "You confirmed this plan, but its start was cut off. Continue checks it first and then finishes the start, without running anything twice.",
   gpDecisionApplied: "Your choice was recorded",
   gpDecisionOlderHost:
-    "This computer runs an older 心腹. Only Try again is supported from the phone here; skip, reassign, or accept on your computer, or update desktop.",
+    "This computer runs an older 魔法棒. Only Try again is supported from the phone here; skip, reassign, or accept on your computer, or update desktop.",
   gpDecisionViewChanges: "Changes",
   gpDesktopOnly: "Edit the plan on your computer.",
   gpEmpty: "This group has no current plan.",
@@ -511,7 +513,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
     "Install an agent on the host or in your container image, then tap Refresh to detect again.",
   hostAgentsHint: "See external agents detected on this host and add them as Bots",
   hostAgentsLead:
-    "External agents detected on this host. Each agent uses its own account; 心腹 never reads or stores its credentials.",
+    "External agents detected on this host. Each agent uses its own account; 魔法棒 never reads or stores its credentials.",
   hostAgentsOffline: "This host is offline. Connect to view or manage external agents.",
   hostAgentStatusLoginRequired: "Sign-in required",
   hostAgentStatusQuota: "Quota limited",
@@ -520,7 +522,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   hostAgentStatusVersion: "Incompatible version",
   hostAgentsTitle: "Agents",
   hostAgentsUnsupportedNote:
-    "Update 心腹 on this host to view and add external agents from your phone. For now, you can run this command in the host's terminal:",
+    "Update 魔法棒 on this host to view and add external agents from your phone. For now, you can run this command in the host's terminal:",
   hostAgentsUnsupportedTitle: "Phone management of external agents needs a host update",
   hostAgentUnavailableError: "Could not add this agent on the host. Refresh and try again.",
   hostAgentVersion: "Version {version}",
@@ -556,12 +558,12 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   hostBrowserReasonSandbox:
     "The browser's own sandbox can't start on this host (user namespaces are off). Turn them on and restart the host service; in a container the administrator can set PIBOT_CHROMIUM_NO_SANDBOX=1.",
   hostBrowserReasonSnap:
-    "Only the Snap Chromium was found, and it can't use 心腹's data folder. Install a non-Snap Chromium, or remove it and let 心腹 download one.",
+    "Only the Snap Chromium was found, and it can't use 魔法棒's data folder. Install a non-Snap Chromium, or remove it and let 魔法棒 download one.",
   hostBrowserSheetBody:
-    "The host downloads the pinned headless browser chrome-headless-shell {version} (about {size}) from Google's official Chrome for Testing, checks its SHA-256 and keeps it in 心腹's own data folder. Nothing else is downloaded and nothing is uploaded; deleting that folder removes it.",
+    "The host downloads the pinned headless browser chrome-headless-shell {version} (about {size}) from Google's official Chrome for Testing, checks its SHA-256 and keeps it in 魔法棒's own data folder. Nothing else is downloaded and nothing is uploaded; deleting that folder removes it.",
   hostBrowserSheetConfirm: "Download and turn on",
   hostBrowserSheetTitle: "Download the Bot browser for this host?",
-  hostBrowserSourceDownloaded: "Uses the headless browser 心腹 downloaded {version}",
+  hostBrowserSourceDownloaded: "Uses the headless browser 魔法棒 downloaded {version}",
   hostBrowserSourceOperator: "Uses the browser the administrator chose {version}",
   hostBrowserSourceSystem: "Uses the Chromium / Chrome installed on the host {version}",
   hostBrowserTitle: "Bot browser",
@@ -711,9 +713,9 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   linkRetryQuiet:
     "Connects again by itself when the computer is back. Meanwhile, chat with the phone's own model and direct authorized work locations.",
   linkServiceChannel: "Remote control link",
-  linkServiceOnline: "心腹 remote control connected",
-  linkServiceReconnecting: "心腹 is reconnecting…",
-  linkServiceWake: "心腹 is handling a request from your computer",
+  linkServiceOnline: "魔法棒 remote control connected",
+  linkServiceReconnecting: "魔法棒 is reconnecting…",
+  linkServiceWake: "魔法棒 is handling a request from your computer",
   linkTitle: "Link address",
   listConnecting: "Connecting to {name}… Showing what was synced last.",
   listOffline: "Computer offline · Showing the last synced content",
@@ -784,8 +786,9 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   noticeTaskDone: "Task finished",
   noticeTaskFailed: "Task didn't finish",
   notifyAndSecurity: "Notifications and security",
-  notifyBlocked: "Notifications for 心腹 are off in system settings",
-  notifyDenied: "Notifications are turned off. Allow 心腹 to send notifications in system settings",
+  notifyBlocked: "Notifications for 魔法棒 are off in system settings",
+  notifyDenied:
+    "Notifications are turned off. Allow 魔法棒 to send notifications in system settings",
   notifyHint:
     "For approvals, replies and finished tasks. Only the Bot's name and a short phrase like “Needs your approval”, never any content",
   notifySection: "Notifications",
@@ -837,7 +840,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   offlineLinePhoneOnly: "Computer offline. The phone replies directly.",
   offlineModels: "Models from the computer",
   offlineNewTopic:
-    "Replies below come from the phone's model. When the computer is back, these messages join this Bot's topic there (an older 心腹 on the computer syncs them as a new topic).",
+    "Replies below come from the phone's model. When the computer is back, these messages join this Bot's topic there (an older 魔法棒 on the computer syncs them as a new topic).",
   offlineNoComputer: "No computer is paired yet",
   offlineNoModels: "The computer has not chosen a model for this phone yet.",
   offlineNotSynced: "Nothing synced from “{name}” yet. It syncs once the computer is connected.",
@@ -1002,11 +1005,11 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   relayReasonDetailLocalMdnsOnly:
     "A device only exposed hidden local addresses, so a direct LAN connection couldn't be established. Encrypted traffic continues over the relay.",
   relayReasonDetailLocalTunProxy:
-    "A local VPN or proxy tunnel was detected on your computer and may be blocking direct connections. Exempt 心腹 in your computer's VPN or proxy settings.",
+    "A local VPN or proxy tunnel was detected on your computer and may be blocking direct connections. Exempt 魔法棒 in your computer's VPN or proxy settings.",
   relayReasonDetailPathMtu:
-    "The direct path dropped larger packets (often due to VPN or proxy tunnel limits), so 心腹 is staying on the encrypted relay for stability.",
+    "The direct path dropped larger packets (often due to VPN or proxy tunnel limits), so 魔法棒 is staying on the encrypted relay for stability.",
   relayReasonDetailPeerVpnActive:
-    "A VPN or proxy is active on this phone and may be blocking direct connections. Bypass 心腹 or local networks in your VPN settings.",
+    "A VPN or proxy is active on this phone and may be blocking direct connections. Bypass 魔法棒 or local networks in your VPN settings.",
   relayReasonDetailStunFailed:
     "Unable to determine a public address. Your network may be blocking discovery. Encrypted relay works normally, and direct connection will keep retrying automatically.",
   relayReasonShortDifferentSubnet: "Different networks",
@@ -1055,7 +1058,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   retryGroup: "Retry group messages on the computer",
   retryStarted: "Started again from this message",
   retryTitle: "Start again from this message?",
-  room_empty: "The computer hasn’t connected. Check that 心腹 is open on the computer.",
+  room_empty: "The computer hasn’t connected. Check that 魔法棒 is open on the computer.",
   roundLimit: "Automatic round limit",
   rounds: "{count} rounds",
   routineDesktop: "Edit routine schedules or instructions on your computer.",
@@ -1130,12 +1133,12 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   sectionProfile: "Profile",
   sectionRoutines: "Routines",
   sectionSkillsRoutines: "Skills and routines",
-  sectionUnavailable: "Unavailable. 心腹 on the computer may need an update",
+  sectionUnavailable: "Unavailable. 魔法棒 on the computer may need an update",
   send: "Send",
   sendMessage: "Message",
   sendMode: "Send mode",
   sendModeSummary: "{mode} · while busy: {busy}",
-  session_timeout: "The connection timed out. Check 心腹 on the computer.",
+  session_timeout: "The connection timed out. Check 魔法棒 on the computer.",
   settingsCached: "Computer offline. Showing the last settings read; changes are paused",
   settingsConflict: "Just changed on the computer. Refreshed",
   settingsConnecting: "Connecting to computer…",
@@ -1163,7 +1166,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   shareSent: "Sent",
   shareSkipped:
     "Skipped {count} files that are unsupported or too large (images, PDF, Office and text up to 20 MB each)",
-  shareTitle: "Share to 心腹",
+  shareTitle: "Share to 魔法棒",
   shareTo: "Send to",
   skills: "Skills",
   skillsCount: "{enabled} of {total} on",
@@ -1174,23 +1177,23 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   smsCodeHeld:
     "No Bot is waiting for a code. If one asks within 5 minutes it gets this code; otherwise it's discarded",
   smsCodeInvalid: "No valid code in this link; discarded",
-  smsCodeTested: "Test passed: the Shortcut can hand codes to 心腹",
+  smsCodeTested: "Test passed: the Shortcut can hand codes to 魔法棒",
   smsCodeUnsupported: "This phone doesn't take codes from a Shortcut; discarded",
   smsShortcutAdd: "Add shortcut",
   smsShortcutDone: "I've set it up",
   smsShortcutLead:
-    "iPhone doesn't let apps read messages. The Shortcuts app can hand just the code to 心腹 when a code message arrives. You set it up once; it takes about a minute.",
+    "iPhone doesn't let apps read messages. The Shortcuts app can hand just the code to 魔法棒 when a code message arrives. You set it up once; it takes about a minute.",
   smsShortcutOpenFailed: "Couldn't open it. Finish step 1, then try again",
   smsShortcutOpenShortcuts: "Open Shortcuts",
   smsShortcutPrivacy:
-    "The shortcut hands only the code and the sender to 心腹. Only a Bot waiting for a code (or one that starts waiting within 5 minutes) gets the code and the sender's last four digits; the code stays in memory and is never saved.",
+    "The shortcut hands only the code and the sender to 魔法棒. Only a Bot waiting for a code (or one that starts waiting within 5 minutes) gets the code and the sender's last four digits; the code stays in memory and is never saved.",
   smsShortcutSetup: "Set up the Shortcut",
   smsShortcutStatus: "Status",
   smsShortcutStatusAdded: "added, not tested",
   smsShortcutStatusNone: "not added",
   smsShortcutStatusTested: "tested",
   smsShortcutStep1:
-    "Tap the button below and choose Add Shortcut on the page that opens. It is called “{name}”: it only picks the 4–8 character code out of a message, then opens 心腹.",
+    "Tap the button below and choose Add Shortcut on the page that opens. It is called “{name}”: it only picks the 4–8 character code out of a message, then opens 魔法棒.",
   smsShortcutStep1Title: "1. Add the shortcut",
   smsShortcutStep2:
     "Open the Shortcuts app, tap Automation at the bottom, tap + at the top right and choose Message.",
@@ -1202,7 +1205,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
     "Choose Run Immediately (not Run After Confirmation), tap Next and pick “{name}”.",
   smsShortcutStep4Title: "4. Run immediately",
   smsShortcutStep5:
-    "Come back here, tap I've set it up, then Test: the shortcut opens 心腹 with a test code. To check the automation itself, send yourself a message with “code 123456”.",
+    "Come back here, tap I've set it up, then Test: the shortcut opens 魔法棒 with a test code. To check the automation itself, send yourself a message with “code 123456”.",
   smsShortcutStep5Title: "5. Test it",
   smsShortcutTest: "Test",
   smsShortcutTestHint: "A test code never reaches any Bot.",
@@ -1304,7 +1307,7 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   unavailable: "Remote transport is not integrated yet",
   uncertain: "Outcome unconfirmed. Refresh to check",
   unread: "Unread",
-  unsupported: "心腹 on your computer does not support this yet. Update it first",
+  unsupported: "魔法棒 on your computer does not support this yet. Update it first",
   untitledTopic: "New topic",
   updateAvailable: "New version {version}",
   updateAvailableHint:
@@ -1325,13 +1328,13 @@ export const MOBILE_MESSAGES_EN: Readonly<Record<string, string>> = {
   updateRetry: "Try again",
   updateUnknownSources: "Allow installation",
   updateUnknownSourcesHint:
-    "Allow 心腹 to install apps in system settings, then return to continue",
+    "Allow 魔法棒 to install apps in system settings, then return to continue",
   updateUpToDate: "You’re up to date",
   updateVerifyFailed: "Package verification failed",
   updateVerifyFailedHint:
     "The downloaded file did not match the website record. It was deleted and not installed",
-  versionFooter: "心腹 mobile {phone} · Desktop {desktop}",
-  versionFooterResident: "心腹 mobile {phone} · Host {desktop}",
+  versionFooter: "魔法棒 mobile {phone} · Desktop {desktop}",
+  versionFooterResident: "魔法棒 mobile {phone} · Host {desktop}",
   view: "View",
   viewRecords: "View records",
   viewRunRecord: "View this run’s record",

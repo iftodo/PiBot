@@ -16,7 +16,7 @@ export const routineProposalsZh = {
   rpUpdated: "例行任务已修改",
   rpDeclined: "已拒绝，没有创建或修改任务",
   rpOpenChat: "打开对话",
-  rpOlderComputer: "这张例行任务确认卡要在电脑上处理：电脑上的 心腹 更新后，手机也能确认。",
+  rpOlderComputer: "这张例行任务确认卡要在电脑上处理：电脑上的 魔法棒 更新后，手机也能确认。",
   rpLoadFailed: "没能读取例行任务确认卡",
   rpRetry: "再试一次",
   rpExpired: "这个提议已过期，请让 Bot 按当前情况重新提议。",
@@ -43,7 +43,7 @@ export const routineProposalsEn: Record<keyof typeof routineProposalsZh, string>
   rpDeclined: "Declined. No task was created or changed",
   rpOpenChat: "Open chat",
   rpOlderComputer:
-    "Confirm this routine on your computer. Once 心腹 there is updated, you can confirm it here too.",
+    "Confirm this routine on your computer. Once 魔法棒 there is updated, you can confirm it here too.",
   rpLoadFailed: "Couldn't load the routine card",
   rpRetry: "Try again",
   rpExpired: "This proposal has expired. Ask the Bot to propose it again.",

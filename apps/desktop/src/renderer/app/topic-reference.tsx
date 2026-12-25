@@ -7,7 +7,7 @@ import {
 } from "@pibot/renderer-kit";
 
 /**
- * Opens a topic by its conversation id (a `xinfu://topic/...` reference or a proposal's source).
+ * Opens a topic by its conversation id (a `mofabang://topic/...` reference or a proposal's source).
  * The id is model- or database-supplied, so the target is resolved through the existing locale
  * listing before navigating; an unknown one reports instead of leaving the user on a blank page.
  */

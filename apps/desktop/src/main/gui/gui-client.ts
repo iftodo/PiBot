@@ -845,7 +845,7 @@ async function runGuiClient(
     if (!islandOpens || !readIslandOpenArgument(argv)) reopen(...argv);
   });
   app.on("activate", () => reopen());
-  // macOS delivers xinfu:// links here; Windows / Linux arrive as a second instance.
+  // macOS delivers mofabang:// links here; Windows / Linux arrive as a second instance.
   app.on("open-url", (event, url) => {
     event.preventDefault();
     if (!isAppUrl(url)) return;

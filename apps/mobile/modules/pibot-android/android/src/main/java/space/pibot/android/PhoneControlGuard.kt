@@ -89,7 +89,7 @@ object PhoneControlGuard {
    * and settings), the system permission dialog and the package installer.
    */
   private val PROTECTED_PACKAGE_IDS = setOf(
-    "work.mofa.xinfu",
+    "work.mofa.mofabang",
     "space.pibot.mobile",
     "space.pibot.app",
     "com.google.android.permissioncontroller",

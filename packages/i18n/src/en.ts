@@ -82,7 +82,7 @@ import { yoloEn } from "./sections/yolo.ts";
 import type { TranslationTable } from "./zh.ts";
 
 const common = {
-  "app.name": "心腹",
+  "app.name": "魔法棒",
   "common.back": "Back",
   "common.continue": "Continue",
   "common.getStarted": "Get started",
@@ -158,12 +158,12 @@ const common = {
     "Running commands, sending things out, and controlling apps ask you first, and every step is logged.",
   "welcome.theme.lightShort": "Light",
   "welcome.theme.darkShort": "Dark",
-  "welcome.stage.hello": "Hi, I’m 心腹 👋",
+  "welcome.stage.hello": "Hi, I’m 魔法棒 👋",
   "welcome.stage.pillTeam": "A team",
   "welcome.stage.pillLocal": "On your computer",
   "welcome.stage.pillApproval": "You approve",
   "welcome.stage.pickModelTitle": "Pick a model",
-  "welcome.stage.pickModelSub": "心腹 uses it to think and reply",
+  "welcome.stage.pickModelSub": "魔法棒 uses it to think and reply",
   "welcome.stage.waitingBrowser": "Waiting for browser approval…",
   "welcome.stage.waitingOllama": "Waiting for Ollama…",
   "welcome.stage.connectedBubble": "Ready to think ✨",
@@ -174,24 +174,24 @@ const common = {
   "welcome.stage.readyBubble": "Ready! Tell me one thing on your mind today 🙌",
   "welcome.stage.externalReadyBubble": "{name} is ready ✨",
   "welcome.stage.externalChatBubble": "All set! Pick something to hand to {name} 🙌",
-  "welcome.stage.pairReadyBubble": "心腹 and {name} are both ready ✨",
+  "welcome.stage.pairReadyBubble": "魔法棒 and {name} are both ready ✨",
   "welcome.stage.pairWithHelperBubble": "{agent} and {helper} are joining!",
   "welcome.stage.pairChatBubble": "Both ready! Chat with either of us first 🙌",
   "welcome.privacy.intro":
-    "Chats, files, and keys stay on this computer. 心腹 collects no usage data.",
+    "Chats, files, and keys stay on this computer. 魔法棒 collects no usage data.",
   "credentialStore.darwin": "system Keychain",
   "credentialStore.win32": "Windows credential store",
   "credentialStore.linux": "system keyring",
   "credentialStore.other": "system credential store",
   "welcome.privacy.model":
-    "Keys are encrypted and kept in the {store}. 心腹 keeps them out of uploads and logs. You can change them in Settings · Models & API keys.",
+    "Keys are encrypted and kept in the {store}. 魔法棒 keeps them out of uploads and logs. You can change them in Settings · Models & API keys.",
   "welcome.privacy.helper":
-    "心腹 can chat about anything; helpers specialize in one area. Invite more anytime or put them in a group.",
+    "魔法棒 can chat about anything; helpers specialize in one area. Invite more anytime or put them in a group.",
   "welcome.privacy.permissions":
     "Only captures app windows you allow, never types into password fields; every step is logged and can be stopped anytime.",
   "welcome.privacy.chat":
     "Bots always ask before running commands, sending things out, or operating apps — and you can reply from your phone too.",
-  "welcome.model.title": "Which model should 心腹 think with?",
+  "welcome.model.title": "Which model should 魔法棒 think with?",
   "welcome.model.subtitle":
     "Pick one you already have. Not sure? Start with OpenRouter — one account unlocks many models.",
   "welcome.model.detectedAgentsOne": "{agents} is installed here.",
@@ -208,40 +208,40 @@ const common = {
   "welcome.model.agentInstallingAdapter": "Downloading and verifying {name}’s adapter…",
   "welcome.helper.externalTitle": "Invite external agents on this computer",
   "welcome.helper.externalSubtitle":
-    "Uses your existing accounts at no extra charge; runs in 心腹’s sandbox without reading your tokens.",
+    "Uses your existing accounts at no extra charge; runs in 魔法棒’s sandbox without reading your tokens.",
   "welcome.helper.agentBillingNote": "Uses your existing {vendor} account, no extra charge",
   "welcome.external.stepTitle": "Invite an external agent on this computer",
   "welcome.external.stepSubtitle":
-    "Use a coding assistant you’re already signed in to at no extra charge. You can set up a model for 心腹 anytime in Settings.",
+    "Use a coding assistant you’re already signed in to at no extra charge. You can set up a model for 魔法棒 anytime in Settings.",
   "welcome.external.needOneToContinue": "Add an external agent to continue",
   "welcome.external.backToModelNote":
-    "Built-in helpers need a model for 心腹. Want to use built-in helpers too?",
+    "Built-in helpers need a model for 魔法棒. Want to use built-in helpers too?",
   "welcome.external.backToModelLink": "Go back to model setup",
   "welcome.external.ready": "External Bot added",
   "welcome.external.readyNamed": "{name} is ready",
   "welcome.external.readyNote":
-    "You can open its chat now and set up a model for 心腹 later in Settings.",
+    "You can open its chat now and set up a model for 魔法棒 later in Settings.",
   "welcome.external.readyStarterSubtitle":
     "Click a starter to send it to {name}, or type your own.",
   "welcome.external.chat": "Open chat",
   "welcome.external.chatNamed": "Chat with {name}",
-  "welcome.external.piLaterFootnote": "You can set up a model for 心腹 anytime in Settings",
+  "welcome.external.piLaterFootnote": "You can set up a model for 魔法棒 anytime in Settings",
   "welcome.external.starter.explore": "Map out this project’s directory structure and entry points",
   "welcome.external.starter.review":
     "Review recent changes and flag potential risks or improvements",
   "welcome.external.starter.debug": "Help me trace this error and propose a minimal fix",
   "welcome.external.starter.test": "Write unit tests covering key edge cases for this core module",
-  "welcome.both.readyTitle": "心腹 and {name} are both ready",
+  "welcome.both.readyTitle": "魔法棒 and {name} are both ready",
   "welcome.both.readySubtitle":
     "Both are pinned in your sidebar — pick who to chat with first and switch anytime.",
   "welcome.both.pickFirstLabel": "Who to chat with first",
-  "welcome.both.chatPiFirst": "Chat with 心腹 first",
+  "welcome.both.chatPiFirst": "Chat with 魔法棒 first",
   "welcome.both.chatAgentFirst": "Chat with {name} first",
   "welcome.both.startChat": "Start chatting",
   "welcome.both.footerTip":
-    "Both 心腹 and {agent} are pinned in your sidebar; connect your phone via Settings · Remote access.",
+    "Both 魔法棒 and {agent} are pinned in your sidebar; connect your phone via Settings · Remote access.",
   "welcome.both.footerTipWithHelper":
-    "心腹, {agent}, and {helper} are ready in your sidebar; connect your phone via Settings · Remote access.",
+    "魔法棒, {agent}, and {helper} are ready in your sidebar; connect your phone via Settings · Remote access.",
   "welcome.model.route": "Model source",
   "welcome.model.recommended": "Recommended · OpenRouter",
   "welcome.model.deepseek": "DeepSeek",
@@ -276,10 +276,10 @@ const common = {
   "welcome.model.manualProxy": "Set proxy manually",
   "welcome.model.switchOllama": "Use local Ollama",
   "welcome.model.connectedTitle": "Connected to {provider}",
-  "welcome.model.usingModel": "心腹 will start with {name}",
+  "welcome.model.usingModel": "魔法棒 will start with {name}",
   "welcome.model.disconnect": "Disconnect",
   "welcome.model.getKey": "Get an API key at OpenRouter",
-  "welcome.model.recommendedModel": "心腹 will start with {name}",
+  "welcome.model.recommendedModel": "魔法棒 will start with {name}",
   "welcome.model.changeModel": "Change",
   "welcome.model.local": "Local · Ollama",
   "welcome.model.localNote": "Fully offline and free — conversations never leave this computer",
@@ -307,8 +307,8 @@ const common = {
   "welcome.model.keyPlaceholder": "Paste your API key (e.g. sk-ant-... / sk-or-... / AIza...)",
   "welcome.model.keyDetecting": "Detecting provider…",
   "welcome.model.keyDetectedTitle": "Detected: {provider} key",
-  "welcome.model.keyDetectedModels": "Found {count} models · 心腹 will start with {name}",
-  "welcome.model.keyDetectedModels.one": "Found {count} model · 心腹 will start with {name}",
+  "welcome.model.keyDetectedModels": "Found {count} models · 魔法棒 will start with {name}",
+  "welcome.model.keyDetectedModels.one": "Found {count} model · 魔法棒 will start with {name}",
   "welcome.model.keyInvalidTitle": "{provider} says this key is invalid",
   "welcome.model.keyInvalidBody":
     "A few characters may be missing, or the key was revoked in {provider}. Nothing was saved.",
@@ -363,30 +363,30 @@ const common = {
   "welcome.computer.howToFix": "How to fix",
   "welcome.computer.allReadyTitle": "All set",
   "welcome.computer.allReadyRestart":
-    "Screen Recording was just enabled — reopen 心腹 once for it to take effect.",
+    "Screen Recording was just enabled — reopen 魔法棒 once for it to take effect.",
   "welcome.computer.reopenNow": "Reopen now",
   "welcome.computer.reopenReturns": "(returns to this step)",
   "welcome.computer.restartHint":
-    "If Screen Recording still has not taken effect after you enable it, restart 心腹.",
-  "welcome.computer.restart": "Restart 心腹",
-  "welcome.computer.restartFailed": "Couldn’t restart 心腹. Fully quit and reopen it.",
+    "If Screen Recording still has not taken effect after you enable it, restart 魔法棒.",
+  "welcome.computer.restart": "Restart 魔法棒",
+  "welcome.computer.restartFailed": "Couldn’t restart 魔法棒. Fully quit and reopen it.",
   "welcome.computer.granted": "Enabled",
-  "welcome.pi.title": "心腹 is ready",
-  "welcome.pi.titleWithHelper": "心腹 and {name} are ready",
-  "welcome.pi.subtitle": "Click a starter to send it to 心腹, or type your own.",
+  "welcome.pi.title": "魔法棒 is ready",
+  "welcome.pi.titleWithHelper": "魔法棒 and {name} are ready",
+  "welcome.pi.subtitle": "Click a starter to send it to 魔法棒, or type your own.",
   "welcome.pi.subtitleWithHelper":
-    "Click a starter to send it to 心腹, or type your own. 心腹 will delegate tasks that fit {name}.",
+    "Click a starter to send it to 魔法棒, or type your own. 魔法棒 will delegate tasks that fit {name}.",
   "welcome.pi.footerTip":
-    "Find 心腹 and “+” in the sidebar anytime; connect your phone via Settings · Remote access.",
+    "Find 魔法棒 and “+” in the sidebar anytime; connect your phone via Settings · Remote access.",
   "welcome.pi.footerTipWithHelper":
-    "Find 心腹, {name}, and “+” in the sidebar anytime; connect your phone via Settings · Remote access.",
+    "Find 魔法棒, {name}, and “+” in the sidebar anytime; connect your phone via Settings · Remote access.",
   "welcome.pi.starter.plan": "Help me plan my week",
   "welcome.pi.starter.tidy": "Sort my Downloads folder by file type",
   "welcome.pi.starter.sheet": "Check this spreadsheet and spot anything off",
   "welcome.pi.starter.learn": "I want to learn something new — make a two-week plan",
   "welcome.pi.hello":
-    "Hi, I’m 心腹. Tell me what you have in mind. We can organize ideas, draft text, or talk through a problem. I can read and write files in working folders, run commands, and read webpages, asking for your permission when needed.",
-  "welcome.pi.chat": "Chat with 心腹",
+    "Hi, I’m 魔法棒. Tell me what you have in mind. We can organize ideas, draft text, or talk through a problem. I can read and write files in working folders, run commands, and read webpages, asking for your permission when needed.",
+  "welcome.pi.chat": "Chat with 魔法棒",
   "suggestion.plan": "Help me plan my workday",
   "suggestion.write": "Help me draft an email",
   "suggestion.learn": "Explain a concept in plain language",
@@ -404,20 +404,22 @@ const common = {
     'Help me tidy the folder "{folder}": look at what is in it and propose a plan by type and purpose (which subfolders to make, where each kind of file goes, which files look duplicated or outdated). Show me the plan first and move nothing until I agree. Don\'t delete any file; just list what looks safe to clean up and let me decide.',
   "welcomeCards.browser.title": "Do something in my browser",
   "welcomeCards.browser.detail": "Uses the sites you're signed in to, like the page you have open",
-  "welcomeCards.browser.detailSetup": "Connect the 心腹 browser extension first; it takes a minute",
+  "welcomeCards.browser.detailSetup":
+    "Connect the 魔法棒 browser extension first; it takes a minute",
   "welcomeCards.browser.prompt":
     "Use my own browser to look at the page I have open, sum up the key points, then tell me what you could do next with it.",
   "welcomeCards.browser.optedOutTitle": "You chose the Bot's own browser",
   "welcomeCards.browser.optedOutBody":
     "To let the Bot use your browser and the sites you're signed in to, switch in Settings › Browser.",
-  "welcomeCards.browser.unsupportedTitle": "Your default browser can't take the 心腹 extension yet",
+  "welcomeCards.browser.unsupportedTitle":
+    "Your default browser can't take the 魔法棒 extension yet",
   "welcomeCards.browser.unsupportedBody":
     "The extension works in Chrome, Edge, Brave and Firefox; Settings › Browser shows how to connect. Until then the Bot uses its own browser.",
   "welcomeCards.browser.failed": "Couldn't read the browser extension's status right now.",
   "welcomeCards.browser.settings": "Open browser settings",
   "welcomeCards.team.title": "Set up a team in one tap",
   "welcomeCards.team.detail": "Two or three Bots in one group, each with a job",
-  "welcomeCards.team.agentTitle": "Put your {agent} in a group with 心腹's reviewer and tester",
+  "welcomeCards.team.agentTitle": "Put your {agent} in a group with 魔法棒's reviewer and tester",
   "welcomeCards.team.agentDetail": "Code by {agent}; review and testing keep it in check",
   "welcomeCards.team.pickTitle": "Pick a team",
   "welcomeCards.team.pickBody":
@@ -446,7 +448,7 @@ const common = {
   "suggestion.image.avatar": "Draw a flat-style cartoon avatar",
   "sidebar.chats": "Chats",
   "sidebar.mainBot": "Main bot",
-  "sidebar.piLabel": "心腹 · your main bot",
+  "sidebar.piLabel": "魔法棒 · your main bot",
   "sidebar.settings": "Settings",
   "startup.cached": "Previous interface (read-only cache)",
   "startup.connecting": "Connecting to the background service…",
@@ -467,10 +469,10 @@ const common = {
   "startup.clearFailed":
     "The interface cache could not be cleared; old previews may remain on disk. Retry; run history has not been cleaned.",
   "startup.installIncomplete":
-    "心腹's installation is incomplete: some program files are missing (usually because an update was interrupted). Download the installer and install over it to fix this. Your chats, Bots and settings stay as they are.",
+    "魔法棒's installation is incomplete: some program files are missing (usually because an update was interrupted). Download the installer and install over it to fix this. Your chats, Bots and settings stay as they are.",
   "startup.installDownload": "Download installer",
   "startup.newerData":
-    "This data was created by a newer version of 心腹 and cannot be opened by this version. Update 心腹 and retry; do not delete the data.",
+    "This data was created by a newer version of 魔法棒 and cannot be opened by this version. Update 魔法棒 and retry; do not delete the data.",
   "startup.clear": "Clear startup preview cache",
   "startup.clearNote":
     "Clears only the cached sidebar and recent-message preview used during startup. Does not delete chats or data.",
@@ -506,7 +508,7 @@ const common = {
   "chat.inputHint":
     "Enter to send, Shift+Enter for a new line, ↑/↓ on first/last line for input history",
   "chat.startingWait": "Still starting — sending will be ready in a moment…",
-  "chat.queuedSendWaiting": "Waiting for 心腹 to finish starting — will send automatically…",
+  "chat.queuedSendWaiting": "Waiting for 魔法棒 to finish starting — will send automatically…",
   "media.fromPrice": "From {price} per image",
   "media.modelFailure": "The image model couldn’t complete this request. {reason}",
   "media.chooseImageModel": "Choose an image model",
@@ -530,7 +532,7 @@ const common = {
   "settings.browserSection": "Browser",
   "settings.browserDefault": "Default browser",
   "settings.browserUnknown": "Unknown",
-  "settings.browserExtension": "心腹 browser extension",
+  "settings.browserExtension": "魔法棒 browser extension",
   "settings.browserExtensionNeedsApproval":
     "The browser updated the extension: choose “Re-enable” on its extensions page to accept the new permission",
   "settings.browserExtensionStatus.connected": "Connected",
@@ -540,32 +542,32 @@ const common = {
   "settings.browserExtensionStatus.not_installed": "Extension not detected yet",
   "settings.browserExtensionStatus.unsupported": "Uses Bot browser",
   "settings.browserExtensionStatus.separate_data_dir":
-    "This 心腹 runs with its own data folder (a test copy, for example), so it does not connect to the browser extension. To use the extension, open your installed 心腹.",
+    "This 魔法棒 runs with its own data folder (a test copy, for example), so it does not connect to the browser extension. To use the extension, open your installed 魔法棒.",
   "settings.browserExtensionStatus.other_instance":
-    "The browser extension is connected to another 心腹. Choose Connect here to switch it to this one.",
+    "The browser extension is connected to another 魔法棒. Choose Connect here to switch it to this one.",
   "settings.browserExtensionInstall": "Open store",
   "settings.browserExtensionCheck": "Check connection",
   "settings.browserExtensionRetry": "Try connecting again",
   "settings.browserExtensionEdgeHelp":
     "Install from the Chrome Web Store. If Edge asks, allow extensions from other stores.",
   "settings.browserExtensionSafariHelp":
-    "There is no 心腹 extension for Safari. Bots use the Bot browser automatically. Install the extension in Chrome or Firefox to use your existing sign-ins.",
+    "There is no 魔法棒 extension for Safari. Bots use the Bot browser automatically. Install the extension in Chrome or Firefox to use your existing sign-ins.",
   "settings.browserExtensionStoreHelp":
-    "If the Chrome Web Store is unavailable, check your browser’s network or proxy settings. You can also install the 心腹 extension in Firefox or keep using the Bot browser.",
+    "If the Chrome Web Store is unavailable, check your browser’s network or proxy settings. You can also install the 魔法棒 extension in Firefox or keep using the Bot browser.",
   "settings.browserExtensionCheckHelp":
-    "Open the 心腹 extension from your browser toolbar, then choose Check connection again.",
+    "Open the 魔法棒 extension from your browser toolbar, then choose Check connection again.",
   "settings.browserExtensionStatus.registration_failed":
-    "心腹 could not set up the browser connection. Choose Try connecting again.",
+    "魔法棒 could not set up the browser connection. Choose Try connecting again.",
   "settings.browserExtensionConnectHere": "Connect here",
   "settings.browserPreference": "Use browser",
   "settings.browserPreferenceUser": "Prefer your browser (use your sign-in)",
   "settings.browserPreferenceBot": "Use only the Bot browser",
   "settings.startup": "Startup",
   "settings.openAtLogin": "Open at login",
-  "settings.openAtLoginNote": "Start 心腹 automatically when you log in to this computer.",
+  "settings.openAtLoginNote": "Start 魔法棒 automatically when you log in to this computer.",
   "settings.showTrayIcon": "Show tray icon",
   "settings.showTrayIconNote":
-    "After you close the window, 心腹 keeps running in the background; open it from the tray or menu bar. To quit completely, use Quit completely in the tray menu.",
+    "After you close the window, 魔法棒 keeps running in the background; open it from the tray or menu bar. To quit completely, use Quit completely in the tray menu.",
   "settings.about": "About",
   "settings.exportLogs": "Export logs",
   "settings.exportLogsNote":
@@ -601,7 +603,7 @@ const common = {
   "settings.runCleanupEstimateError":
     "Couldn’t estimate reclaimable space right now. You can retry the estimate or still proceed with cleanup.",
   "settings.runCleanupEstimateIncomplete":
-    "This estimate only counts files 心腹 could check. Retry for a fuller estimate.",
+    "This estimate only counts files 魔法棒 could check. Retry for a fuller estimate.",
   "settings.runCleanupEstimateRetry": "Estimate again",
   "settings.runCleanupDays": "Days",
   "settings.backgroundCommands": "Background commands",
@@ -631,7 +633,7 @@ const common = {
   "errors.no_model":
     "No model is available. Configure a provider in Settings and choose a model for this Bot first.",
   "errors.secrets_unavailable":
-    "Couldn’t access credentials in the system secret store (re-approval may be needed after an app update). Retry and approve any system prompt, or quit 心腹 completely and reopen it.",
+    "Couldn’t access credentials in the system secret store (re-approval may be needed after an app update). Retry and approve any system prompt, or quit 魔法棒 completely and reopen it.",
   "errors.subscription_unsupported":
     "Subscription sign-in is temporarily unavailable. Use an API key instead.",
   "errors.claude_subscription_unsupported":
@@ -661,13 +663,13 @@ const common = {
   "errors.aborted": "The reply was stopped. The text generated so far has been kept.",
   "errors.internal":
     "Something went wrong internally. Try again. If the problem continues, export the logs and contact the developer.",
-  "tray.open": "Open 心腹",
+  "tray.open": "Open 魔法棒",
   "tray.quit": "Quit",
-  "tray.backgroundTitle": "心腹 is still running in the background",
+  "tray.backgroundTitle": "魔法棒 is still running in the background",
   "tray.backgroundBody":
-    "Open 心腹 from the tray. To exit completely, choose Quit completely from the tray menu.",
+    "Open 魔法棒 from the tray. To exit completely, choose Quit completely from the tray menu.",
   "tray.backgroundBodyLinux":
-    "Open 心腹 from its top-bar icon. If you can't see the icon (GNOME needs the AppIndicator extension), open 心腹 again from your app list to get the window back.",
+    "Open 魔法棒 from its top-bar icon. If you can't see the icon (GNOME needs the AppIndicator extension), open 魔法棒 again from your app list to get the window back.",
 } as const;
 
 export const enSections = {

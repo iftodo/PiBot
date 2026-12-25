@@ -220,9 +220,9 @@ export const memorySettingsZh = {
   "memorySettings.export": "导出为 Markdown",
   "memorySettings.import": "从 Markdown 导入…",
   "memorySettings.transferNote":
-    "导出当前归属的全部记忆（含归档），最多 2000 条、1 MiB；导入只接受 心腹 导出格式，逐条确认后保存到当前归属，重复项跳过。来源和历史不随文件导入。",
+    "导出当前归属的全部记忆（含归档），最多 2000 条、1 MiB；导入只接受 魔法棒 导出格式，逐条确认后保存到当前归属，重复项跳过。来源和历史不随文件导入。",
   "memorySettings.invalidImport":
-    "文件无效或超过限制。请选择 心腹 导出的 Markdown（最多 1 MiB、2000 条）。",
+    "文件无效或超过限制。请选择 魔法棒 导出的 Markdown（最多 1 MiB、2000 条）。",
   "memorySettings.importReview": "导入 {current} / {total}：确认保存到当前归属",
   "memorySettings.acceptImport": "确认这一条",
   "memorySettings.skipImport": "跳过这一条",
@@ -324,7 +324,7 @@ export const memorySettingsEn = {
     "At most once a day, while plugged in and idle (10 minutes late at night, or one hour during the day).",
   "memorySettings.dream.localOnly": "Use only a local model",
   "memorySettings.dream.localOnlyNote":
-    "Memory organization uses local models only. If none are available, 心腹 does the organizing that needs no model.",
+    "Memory organization uses local models only. If none are available, 魔法棒 does the organizing that needs no model.",
   "memorySettings.dream.budget": "Budget per run (USD)",
   "memorySettings.dream.budgetNote": "Maximum cost of a single cleanup",
   "memorySettings.dream.dailyLimit": "Daily limit (USD)",
@@ -342,9 +342,9 @@ export const memorySettingsEn = {
   "memorySettings.dream.noModel":
     "No text model is available. Set one in Models and keys, then choose Clean up now.",
   "memorySettings.dream.programOnly":
-    "No local model was available. 心腹 completed the organizing that needs no model.",
+    "No local model was available. 魔法棒 completed the organizing that needs no model.",
   "memorySettings.dream.programOnlyWithoutModel":
-    "心腹 completed the organizing that needs no model. No text model was available.",
+    "魔法棒 completed the organizing that needs no model. No text model was available.",
   "memorySettings.dream.localOnlyNoModel":
     "Local-only is on, but no local model is available. Turn it off or add a local model in Models and keys, then choose Clean up now.",
   "memorySettings.dream.runStopped": "Cleanup stopped. {reason} Completed changes were kept.",
@@ -485,9 +485,9 @@ export const memorySettingsEn = {
   "memorySettings.export": "Export Markdown",
   "memorySettings.import": "Import Markdown…",
   "memorySettings.transferNote":
-    "Export all memories in the selected scope, including archived (up to 2000 entries / 1 MiB). Import only accepts 心腹 exports and confirms each entry before saving to this scope; duplicates are skipped. Sources and history are not imported.",
+    "Export all memories in the selected scope, including archived (up to 2000 entries / 1 MiB). Import only accepts 魔法棒 exports and confirms each entry before saving to this scope; duplicates are skipped. Sources and history are not imported.",
   "memorySettings.invalidImport":
-    "Invalid file or size limit exceeded. Choose a 心腹 Markdown export (up to 1 MiB / 2000 entries).",
+    "Invalid file or size limit exceeded. Choose a 魔法棒 Markdown export (up to 1 MiB / 2000 entries).",
   "memorySettings.importReview": "Import {current} / {total}: confirm saving to this scope",
   "memorySettings.acceptImport": "Confirm this entry",
   "memorySettings.skipImport": "Skip this entry",

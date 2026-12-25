@@ -76,7 +76,7 @@ class PibotAccessibilityService : AccessibilityService() {
     private const val OPEN_APP_MAX_MS = 4_000L
     private const val SETTLE_STEP_MS = 250L
     private const val SETTLE_MAX_MS = 3_000L
-    private const val APPROVAL_LINK_PREFIX = "xinfu://approval/"
+    private const val APPROVAL_LINK_PREFIX = "mofabang://approval/"
     /** A card answered later than this was not part of the same piece of work. */
     private const val RESUME_WINDOW_MS = 5 * 60_000L
 
@@ -403,7 +403,7 @@ class PibotAccessibilityService : AccessibilityService() {
     if (page == null || !PhoneControlGuard.isSettingsApp(front)) return
     try {
       startActivity(
-        Intent(Intent.ACTION_VIEW, Uri.parse("xinfu:///$page"))
+        Intent(Intent.ACTION_VIEW, Uri.parse("mofabang:///$page"))
           .setPackage(packageName)
           .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP),
       )

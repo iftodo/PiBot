@@ -96,7 +96,7 @@ function identity(current?: ClientIdentity): ClientIdentity {
     // pi-ai 把 attribution.name 原样塞进 x-opencode-client / X-BILLING-INVOKE-ORIGIN 等请求头，
     // undici 只接受 latin1：中文品牌名会让 OpenCode Go 探针在发请求前就抛 TypeError（provider_error）。
     // url 仍是心腹域名；name 是协议字段而非界面文案，用 ASCII 转写。
-    attribution: { name: "XinFu", url: "https://xinfu.mofa.work" },
+    attribution: { name: "MoFaBang", url: "https://xinfu.mofa.work" },
   };
 }
 

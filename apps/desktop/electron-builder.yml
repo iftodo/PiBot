@@ -1,5 +1,5 @@
-appId: work.mofa.xinfu
-productName: 心腹
+appId: work.mofa.mofabang
+productName: 魔法棒
 artifactName: xinfu-${version}-${os}-${arch}-test.${ext}
 extraMetadata:
   pibotBuildMode: test
