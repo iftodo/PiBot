@@ -100,13 +100,13 @@ const dist = join(root, "apps/desktop/dist/release");
 const locate = (folder, name) => [join(dist, folder, name)].find((path) => existsSync(path));
 // Manifest key (AppReleaseSchema) → website button key → packaging folder → installer name.
 const artifacts = [
-  ["darwin-arm64", "mac-arm64", "mac-arm64", `PiBot-${version}-mac-arm64.dmg`],
-  ["darwin-x64", "mac-x64", "mac-x64", `PiBot-${version}-mac-x64.dmg`],
-  ["win32-x64", "windows", "win-x64", `PiBot-${version}-win-x64.exe`],
-  ["linux-x64", "linux", "linux-x64", `PiBot-${version}-linux-x86_64.AppImage`],
+  ["darwin-arm64", "mac-arm64", "mac-arm64", `xinfu-${version}-mac-arm64.dmg`],
+  ["darwin-x64", "mac-x64", "mac-x64", `xinfu-${version}-mac-x64.dmg`],
+  ["win32-x64", "windows", "win-x64", `xinfu-${version}-win-x64.exe`],
+  ["linux-x64", "linux", "linux-x64", `xinfu-${version}-linux-x86_64.AppImage`],
   // Ubuntu 24.04+ needs the .deb's AppArmor profile. It is a download button only: installed apps
   // parse the manifest's downloads strictly, and its single linux-x64 entry stays the AppImage.
-  [undefined, "linux-deb", "linux-x64", `PiBot-${version}-linux-amd64.deb`, "Linux · .deb"],
+  [undefined, "linux-deb", "linux-x64", `xinfu-${version}-linux-amd64.deb`, "Linux · .deb"],
 ]
   .map(([platform, button, folder, name, label]) => ({ platform, button, folder, name, label }))
   .map((artifact) => ({ ...artifact, path: locate(artifact.folder, artifact.name) }))
@@ -149,7 +149,7 @@ const uploads = new Map(
 );
 // An APK is advertised only when this release uploads it.
 const apk = join(root, "apps/mobile/android/app/build/outputs/apk/release/app-release.apk");
-const apkName = `PiBot-${version}-android.apk`;
+const apkName = `xinfu-${version}-android.apk`;
 let android;
 if (!desktopOnly && !updateOnly && existsSync(apk)) {
   android = await androidFeed(
@@ -444,9 +444,9 @@ if (outDir) {
   }
   const toMB = (filePath) => (filePath ? Math.round(statSync(filePath).size / (1024 * 1024)) : null);
   const macZip =
-    locate("mac-arm64", `PiBot-${version}-mac-arm64.zip`) ??
-    locate("mac-x64", `PiBot-${version}-mac-x64.zip`);
-  const winExe = locate("win-x64", `PiBot-${version}-win-x64.exe`);
+    locate("mac-arm64", `xinfu-${version}-mac-arm64.zip`) ??
+    locate("mac-x64", `xinfu-${version}-mac-x64.zip`);
+  const winExe = locate("win-x64", `xinfu-${version}-win-x64.exe`);
   const updatedComponents = [
     "desktop",
     ...(android ? ["android"] : []),
