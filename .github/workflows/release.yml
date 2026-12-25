@@ -354,10 +354,10 @@ jobs:
         with:
           name: desktop-mac-arm64
           path: |
-            apps/desktop/dist/release/mac-arm64/PiBot-*.dmg
-            apps/desktop/dist/release/mac-arm64/PiBot-*.dmg.blockmap
-            apps/desktop/dist/release/mac-arm64/PiBot-*.zip
-            apps/desktop/dist/release/mac-arm64/PiBot-*.zip.blockmap
+            apps/desktop/dist/release/mac-arm64/xinfu-*.dmg
+            apps/desktop/dist/release/mac-arm64/xinfu-*.dmg.blockmap
+            apps/desktop/dist/release/mac-arm64/xinfu-*.zip
+            apps/desktop/dist/release/mac-arm64/xinfu-*.zip.blockmap
             apps/desktop/dist/release/mac-arm64/latest-mac.yml
             apps/desktop/dist/release/mac-arm64/release-package.json
           if-no-files-found: error
@@ -473,10 +473,10 @@ jobs:
         with:
           name: desktop-mac-x64
           path: |
-            apps/desktop/dist/release/mac-x64/PiBot-*.dmg
-            apps/desktop/dist/release/mac-x64/PiBot-*.dmg.blockmap
-            apps/desktop/dist/release/mac-x64/PiBot-*.zip
-            apps/desktop/dist/release/mac-x64/PiBot-*.zip.blockmap
+            apps/desktop/dist/release/mac-x64/xinfu-*.dmg
+            apps/desktop/dist/release/mac-x64/xinfu-*.dmg.blockmap
+            apps/desktop/dist/release/mac-x64/xinfu-*.zip
+            apps/desktop/dist/release/mac-x64/xinfu-*.zip.blockmap
             apps/desktop/dist/release/mac-x64/latest-mac.yml
             apps/desktop/dist/release/mac-x64/release-package.json
           if-no-files-found: error
@@ -520,8 +520,8 @@ jobs:
         with:
           name: desktop-win-x64
           path: |
-            apps/desktop/dist/release/win-x64/PiBot-*.exe
-            apps/desktop/dist/release/win-x64/PiBot-*.exe.blockmap
+            apps/desktop/dist/release/win-x64/xinfu-*.exe
+            apps/desktop/dist/release/win-x64/xinfu-*.exe.blockmap
             apps/desktop/dist/release/win-x64/latest.yml
             apps/desktop/dist/release/win-x64/release-package.json
           if-no-files-found: error
@@ -566,9 +566,9 @@ jobs:
         with:
           name: desktop-linux-x64
           path: |
-            apps/desktop/dist/release/linux-x64/PiBot-*.AppImage
-            apps/desktop/dist/release/linux-x64/PiBot-*.deb
-            apps/desktop/dist/release/linux-x64/PiBot-*.tar.gz
+            apps/desktop/dist/release/linux-x64/xinfu-*.AppImage
+            apps/desktop/dist/release/linux-x64/xinfu-*.deb
+            apps/desktop/dist/release/linux-x64/xinfu-*.tar.gz
             apps/desktop/dist/release/linux-x64/latest-linux.yml
             apps/desktop/dist/release/linux-x64/release-package.json
           if-no-files-found: error
@@ -757,13 +757,13 @@ jobs:
           TAG: ${{ needs.prepare.outputs.tag }}
         run: |
           mkdir -p release-assets
-          cp apps/desktop/dist/release/mac-arm64/PiBot-*.dmg release-assets/
-          cp apps/desktop/dist/release/mac-arm64/PiBot-*.zip release-assets/
-          cp apps/desktop/dist/release/mac-x64/PiBot-*.dmg release-assets/
-          cp apps/desktop/dist/release/mac-x64/PiBot-*.zip release-assets/
-          cp apps/desktop/dist/release/win-x64/PiBot-*.exe release-assets/
-          cp apps/desktop/dist/release/linux-x64/PiBot-*.AppImage release-assets/
-          cp apps/desktop/dist/release/linux-x64/PiBot-*.deb release-assets/
+          cp apps/desktop/dist/release/mac-arm64/xinfu-*.dmg release-assets/
+          cp apps/desktop/dist/release/mac-arm64/xinfu-*.zip release-assets/
+          cp apps/desktop/dist/release/mac-x64/xinfu-*.dmg release-assets/
+          cp apps/desktop/dist/release/mac-x64/xinfu-*.zip release-assets/
+          cp apps/desktop/dist/release/win-x64/xinfu-*.exe release-assets/
+          cp apps/desktop/dist/release/linux-x64/xinfu-*.AppImage release-assets/
+          cp apps/desktop/dist/release/linux-x64/xinfu-*.deb release-assets/
           [ -f "dist/runner/PiBot-Runner-${VERSION}-mac-arm64.zip" ] && cp "dist/runner/PiBot-Runner-${VERSION}-mac-arm64.zip" release-assets/
           [ -f "dist/runner/PiBot-Runner-${VERSION}-mac-x64.zip" ] && cp "dist/runner/PiBot-Runner-${VERSION}-mac-x64.zip" release-assets/
           [ -f "dist/runner/installer/Pi Bot Runner Setup ${VERSION}.exe" ] && cp "dist/runner/installer/Pi Bot Runner Setup ${VERSION}.exe" "release-assets/PiBot-Runner-${VERSION}-win-x64.exe"
