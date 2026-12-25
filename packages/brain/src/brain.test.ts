@@ -836,7 +836,8 @@ describe("T8 brain", { timeout: 20_000 }, () => {
     expect(await deps.getApiKey("openai")).toBe(testKey);
     await peer.call("providers.remove", { providerId: "openai" });
     expect(await deps.getApiKey("openai")).toBeUndefined();
-  });
+    // Full provider catalog walk on the slow self-hosted release runner lands at ~24 s.
+  }, 120_000);
 
   it("encrypts all custom headers and keys, restores config in memory and forbids builtin replacement", async () => {
     const header = "secret-proxy-header-XYZ";
